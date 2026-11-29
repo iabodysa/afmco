@@ -155,6 +155,7 @@ extend_doctype_class = {
 	"Employee Incentive": "afmco.people_and_payroll.employee.AfmcoHoldGuard",
 	"Expense Claim": "afmco.people_and_payroll.employee.AfmcoHoldGuard",
 	"File": "afmco.financial_operations.file.AfmcoFile",
+	"Flow Agent": "afmco.my_tasks.flow_agent.AfmcoFlowAgent",
 	"Journal Entry": "afmco.financial_operations.journal_entry.AfmcoJournalEntry",
 	"Leave Application": "afmco.people_and_payroll.leave_application.AfmcoLeaveApplication",
 	"Leave Encashment": "afmco.people_and_payroll.employee.AfmcoHoldGuard",
