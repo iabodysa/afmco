@@ -7,14 +7,25 @@ from frappe.model.document import Document
 from frappe.utils import getdate, nowdate, validate_iban
 
 from afmco.people_and_payroll.doctype.iban_update.iban_update import validate_saudi_iban
-from afmco.people_and_payroll.iban import INTERNATIONAL, refresh_draft_slips, validate_international_account
+from afmco.people_and_payroll.iban import (
+	INTERNATIONAL,
+	get_current_temporary_ibans,
+	is_current,
+	refresh_draft_slips,
+	validate_international_account,
+)
 
 PR_CREATED = "PR Created"
 PAYMENT_DOCTYPES = ("Advance Leave Salary", "End of Service Settlement")
 
 
 class TemporaryIBAN(Document):
+	@property
+	def active(self):
+		return int(self.docstatus == 1 and is_current(self, getdate(nowdate())))
+
 	def validate(self):
+		self.validate_period()
 		if self.account_type == INTERNATIONAL:
 			self.bank_name = validate_international_account(self)
 			return
@@ -23,10 +34,11 @@ class TemporaryIBAN(Document):
 		validate_iban(self.iban, throw=True)
 
 	def before_submit(self):
-		self.validate_single_active()
+		self.validate_no_overlap()
 
 	def before_update_after_submit(self):
-		self.validate_single_active()
+		self.validate_period()
+		self.validate_no_overlap()
 
 	def on_submit(self):
 		refresh_draft_slips(self.employee)
@@ -40,17 +52,21 @@ class TemporaryIBAN(Document):
 		refresh_draft_slips(self.employee)
 		refresh_open_payments(self.employee)
 
-	def validate_single_active(self):
-		if not self.active:
-			return
+	def validate_period(self):
+		if self.valid_from and self.valid_until and getdate(self.valid_until) < getdate(self.valid_from):
+			frappe.throw(_("The end date cannot be before the start date."))
+
+	def validate_no_overlap(self):
 		for other in frappe.get_all(
 			"Temporary IBAN",
-			filters={"employee": self.employee, "docstatus": 1, "active": 1, "name": ("!=", self.name)},
+			filters={"employee": self.employee, "docstatus": 1, "name": ("!=", self.name)},
 			fields=["name", "valid_from", "valid_until"],
 		):
 			if periods_overlap(self, other):
 				frappe.throw(
-					_("Employee {0} already has active Temporary IBAN {1}").format(self.employee, other.name)
+					_("Employee {0} already has Temporary IBAN {1} for an overlapping period").format(
+						self.employee, other.name
+					)
 				)
 
 
@@ -64,23 +80,8 @@ def starts_before_end(first, second):
 	return getdate(first.valid_from) <= getdate(second.valid_until)
 
 
-def get_active_temporary_ibans(employees, on_date):
-	if not employees:
-		return {}
-	on_date = getdate(on_date)
-	return {
-		row.employee: row
-		for row in frappe.get_all(
-			"Temporary IBAN",
-			filters={"employee": ("in", list(employees)), "docstatus": 1, "active": 1},
-			fields=["name", "employee", "iban", "bank_name", "iban_holder_name", "valid_from", "valid_until"],
-		)
-		if (not row.valid_from or row.valid_from <= on_date) and (not row.valid_until or row.valid_until >= on_date)
-	}
-
-
 def get_payment_bank(employee, on_date):
-	temporary_iban = get_active_temporary_ibans([employee], on_date).get(employee)
+	temporary_iban = get_current_temporary_ibans([employee], on_date).get(employee)
 	if temporary_iban:
 		return frappe._dict(
 			account_no=temporary_iban.iban,

@@ -5,7 +5,7 @@ import re
 
 import frappe
 from frappe import _
-from frappe.utils import validate_iban
+from frappe.utils import getdate, validate_iban
 
 BANK_CODES = {
 	"78": "STCJ",
@@ -113,12 +113,33 @@ def recorded_swift_codes(accounts):
 	codes.update(
 		frappe.get_all(
 			"Temporary IBAN",
-			filters={"iban": ("in", accounts), "swift_code": ("is", "set"), "docstatus": 1, "active": 1},
+			filters={"iban": ("in", accounts), "swift_code": ("is", "set"), "docstatus": 1},
 			fields=["iban", "swift_code"],
 			as_list=True,
 		)
 	)
 	return codes
+
+
+def is_current(record, on_date):
+	return (not record.valid_from or getdate(record.valid_from) <= on_date) and (
+		not record.valid_until or getdate(record.valid_until) >= on_date
+	)
+
+
+def get_current_temporary_ibans(employees, on_date):
+	if not employees:
+		return {}
+	on_date = getdate(on_date)
+	return {
+		row.employee: row
+		for row in frappe.get_all(
+			"Temporary IBAN",
+			filters={"employee": ("in", list(employees)), "docstatus": 1},
+			fields=["name", "employee", "iban", "bank_name", "iban_holder_name", "valid_from", "valid_until"],
+		)
+		if is_current(row, on_date)
+	}
 
 
 def refresh_draft_slips(employee):

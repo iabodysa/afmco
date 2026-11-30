@@ -164,7 +164,7 @@ Employee has served more than 5 years. Project Manager review required.,خدمة
 Employee in probation period until {0}.,الموظف في فترة التجربة حتى {0}.
 Employee status is {0}. Contract handling not required.,حالة الموظف {0}. لا يلزم إجراء على العقد.
 Employee updated successfully.,تم تحديث الموظف بنجاح.
-Employee {0} already has active Temporary IBAN {1},الموظف {0} لديه آيبان مؤقت نشط {1}
+Employee {0} already has Temporary IBAN {1} for an overlapping period,الموظف {0} لديه آيبان مؤقت {1} لفترة متداخلة
 Employee {0} excluded due to renewal issue.,استبعد الموظف {0} بسبب مشكلة في التجديد.
 Employee-wise Journal Entry created for Payroll Entry:,أنشئ قيد يومية لكل موظف لمسير الرواتب:
 Employees,الموظفون
@@ -10006,6 +10006,7 @@ Unexpected Naming Series Pattern,نمط سلسلة تسمية غير متوقع
 Unrealized Exchange Gain/Loss Account,حساب أرباح/خسائر الصرف غير المحققة
 Unsubscribe from this Email Digest,إلغاء الاشتراك في ملخص البريد الإلكتروني هذا
 UOM Name,اسم وحدة القياس
+Upcoming,قادم
 Upcoming Calendar Events ,أحداث التقويم القادمة 
 "Upon enabling this, the JV will be submitted for a different exchange rate.",عند تفعيل هذا الخيار، سيعتمد قيد اليومية بسعر صرف مختلف.
 Upper Income,الدخل المرتفع

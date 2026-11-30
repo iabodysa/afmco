@@ -6,12 +6,13 @@ import re
 import frappe
 from frappe import _
 from frappe.model.document import Document
-from frappe.utils import format_date, getdate
+from frappe.utils import add_days, format_date, getdate, nowdate
 
 from afmco.people_and_payroll.iban import (
 	BANK_CODES,
 	INTERNATIONAL,
 	bank_country,
+	get_current_temporary_ibans,
 	refresh_draft_slips,
 	validate_international_account,
 )
@@ -57,7 +58,7 @@ class IBANUpdate(Document):
 	def before_submit(self):
 		if frappe.flags.in_install or frappe.flags.in_migrate or self.workflow_state != APPROVED:
 			return
-		deactivate_temporary_ibans(self.employee)
+		end_current_temporary_iban(self.employee, getdate(nowdate()))
 		if self.account_holder == ANOTHER_PERSON or self.duration == TEMPORARY:
 			self.open_temporary_iban()
 		else:
@@ -97,8 +98,7 @@ class IBANUpdate(Document):
 				"iban_holder_name": self.account_holder_name,
 				"reason": reason,
 				"iban_update": self.name,
-				"active": 1,
-				"valid_from": self.valid_from if period else None,
+				"valid_from": self.valid_from if period else nowdate(),
 				"valid_until": self.valid_until if period else None,
 			}
 		)
@@ -141,10 +141,10 @@ class IBANUpdate(Document):
 		)
 
 
-def deactivate_temporary_ibans(employee):
-	for name in frappe.get_all(
-		"Temporary IBAN", filters={"employee": employee, "docstatus": 1, "active": 1}, pluck="name"
-	):
-		temporary_iban = frappe.get_doc("Temporary IBAN", name)
-		temporary_iban.active = 0
-		temporary_iban.save(ignore_permissions=True)
+def end_current_temporary_iban(employee, on_date):
+	current = get_current_temporary_ibans([employee], on_date).get(employee)
+	if not current or (current.valid_from and getdate(current.valid_from) >= on_date):
+		return
+	temporary_iban = frappe.get_doc("Temporary IBAN", current.name)
+	temporary_iban.valid_until = add_days(on_date, -1)
+	temporary_iban.save(ignore_permissions=True)
