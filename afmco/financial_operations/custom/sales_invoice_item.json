@@ -187,6 +187,16 @@
    "property": "hidden",
    "property_type": "Check",
    "value": "1"
+  },
+  {
+   "doc_type": "Sales Invoice Item",
+   "doctype_or_field": "DocType",
+   "field_name": null,
+   "module": "Financial Operations",
+   "name": "Sales Invoice Item-main-field_order",
+   "property": "field_order",
+   "property_type": "Data",
+   "value": "[\"barcode\", \"has_item_scanned\", \"item_code\", \"location\", \"ot_hour\", \"col_break1\", \"item_name\", \"day_hour\", \"customer_item_code\", \"description_section\", \"description\", \"is_zero_rated\", \"is_exempt\", \"tax_code\", \"item_group\", \"brand\", \"image_section\", \"image\", \"image_view\", \"quantity_and_rate\", \"qty\", \"stock_uom\", \"col_break2\", \"uom\", \"conversion_factor\", \"stock_qty\", \"section_break_17\", \"price_list_rate\", \"base_price_list_rate\", \"discount_and_margin\", \"margin_type\", \"margin_rate_or_amount\", \"rate_with_margin\", \"column_break_19\", \"discount_percentage\", \"discount_amount\", \"distributed_discount_amount\", \"mapped_additional_discount_amount\", \"base_rate_with_margin\", \"custom_zatca_discount_reason\", \"section_break1\", \"rate\", \"amount\", \"item_tax_template\", \"tax_withholding_category\", \"custom_zatca_item_tax_category\", \"tax_rate\", \"tax_amount\", \"total_amount\", \"col_break3\", \"base_rate\", \"base_amount\", \"pricing_rules\", \"stock_uom_rate\", \"is_free_item\", \"apply_tds\", \"grant_commission\", \"allow_zero_valuation_rate\", \"section_break_21\", \"net_rate\", \"net_amount\", \"column_break_24\", \"base_net_rate\", \"base_net_amount\", \"drop_ship\", \"delivered_by_supplier\", \"accounting\", \"income_account\", \"is_fixed_asset\", \"asset\", \"finance_book\", \"asset_gross_value\", \"asset_value_after_depreciation\", \"col_break4\", \"expense_account\", \"discount_account\", \"deferred_revenue\", \"deferred_revenue_account\", \"service_stop_date\", \"enable_deferred_revenue\", \"column_break_50\", \"service_start_date\", \"service_end_date\", \"section_break_18\", \"weight_per_unit\", \"total_weight\", \"column_break_21\", \"weight_uom\", \"warehouse_and_reference\", \"warehouse\", \"target_warehouse\", \"quality_inspection\", \"pick_serial_and_batch\", \"serial_and_batch_bundle\", \"use_serial_batch_fields\", \"col_break5\", \"incoming_rate\", \"item_tax_rate\", \"actual_batch_qty\", \"section_break_eoec\", \"serial_no\", \"column_break_ytgd\", \"batch_no\", \"available_quantity_section\", \"actual_qty\", \"column_break_ogff\", \"company_total_stock\", \"edit_references\", \"sales_order\", \"so_detail\", \"sales_invoice_item\", \"pick_list_item\", \"column_break_74\", \"delivery_note\", \"dn_detail\", \"delivered_qty\", \"column_break_vwhb\", \"pos_invoice\", \"pos_invoice_item\", \"scio_detail\", \"against_pick_list\", \"internal_transfer_section\", \"purchase_order\", \"column_break_92\", \"purchase_order_item\", \"accounting_dimensions_section\", \"cost_center\", \"dimension_col_break\", \"employee\", \"project\", \"section_break_54\", \"page_break\"]"
   }
  ],
  "sync_on_migrate": 1

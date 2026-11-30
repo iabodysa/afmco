@@ -46,6 +46,16 @@
    "property": "options",
    "property_type": "Text",
    "value": "ACC-PAY-.2024.-\nACC-PAY-.2025.-\nACC-PAY-.YYYY.-\nTPE-\nEPE-"
+  },
+  {
+   "doc_type": "Payment Entry",
+   "doctype_or_field": "DocType",
+   "field_name": null,
+   "module": "Financial Operations",
+   "name": "Payment Entry-main-field_order",
+   "property": "field_order",
+   "property_type": "Data",
+   "value": "[\"type_of_payment\", \"naming_series\", \"payment_type\", \"payment_order_status\", \"custom_prepayment_invoice\", \"custom_prepayment_invoice_description\", \"column_break_5\", \"posting_date\", \"custom_posting_time\", \"company\", \"mode_of_payment\", \"bank_account\", \"party_section\", \"party_type\", \"party\", \"party_name\", \"book_advance_payments_in_separate_party_account\", \"reconcile_on_advance_payment_date\", \"apply_tds\", \"column_break_11\", \"party_bank_account\", \"contact_person\", \"contact_email\", \"payment_accounts_section\", \"paid_from\", \"paid_from_account_type\", \"paid_from_account_currency\", \"reference_no\", \"column_break_18\", \"paid_to\", \"paid_to_account_type\", \"paid_to_account_currency\", \"reference_date\", \"clearance_date\", \"payment_amounts_section\", \"paid_amount\", \"paid_amount_after_tax\", \"source_exchange_rate\", \"base_paid_amount\", \"base_paid_amount_after_tax\", \"column_break_21\", \"received_amount\", \"received_amount_after_tax\", \"target_exchange_rate\", \"base_received_amount\", \"base_received_amount_after_tax\", \"section_break_14\", \"get_outstanding_invoices\", \"get_outstanding_orders\", \"references\", \"payment_term_discounts_calculated\", \"section_break_34\", \"total_allocated_amount\", \"base_total_allocated_amount\", \"column_break_36\", \"unallocated_amount\", \"difference_amount\", \"write_off_difference_amount\", \"taxes_and_charges_section\", \"purchase_taxes_and_charges_template\", \"sales_taxes_and_charges_template\", \"tax_withholding_category\", \"taxes\", \"section_break_60\", \"base_total_taxes_and_charges\", \"column_break_61\", \"total_taxes_and_charges\", \"deductions_or_loss_section\", \"deductions\", \"section_tax_withholding_entry\", \"tax_withholding_group\", \"ignore_tax_withholding_threshold\", \"override_tax_withholding_entries\", \"tax_withholding_entries\", \"accounting_dimensions_section\", \"project\", \"custom_expense_request_afmco\", \"dimension_col_break\", \"employee\", \"cost_center\", \"section_break_12\", \"status\", \"custom_remarks\", \"remarks\", \"base_in_words\", \"is_opening\", \"column_break_16\", \"letter_head\", \"print_heading\", \"bank\", \"bank_account_no\", \"payment_order\", \"in_words\", \"amended_from\", \"auto_repeat_section\", \"auto_repeat\", \"title\"]"
   }
  ],
  "sync_on_migrate": 1
