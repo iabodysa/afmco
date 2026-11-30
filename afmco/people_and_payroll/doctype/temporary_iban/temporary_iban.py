@@ -43,12 +43,25 @@ class TemporaryIBAN(Document):
 	def validate_single_active(self):
 		if not self.active:
 			return
-		active = frappe.db.exists(
+		for other in frappe.get_all(
 			"Temporary IBAN",
-			{"employee": self.employee, "docstatus": 1, "active": 1, "name": ("!=", self.name)},
-		)
-		if active:
-			frappe.throw(_("Employee {0} already has active Temporary IBAN {1}").format(self.employee, active))
+			filters={"employee": self.employee, "docstatus": 1, "active": 1, "name": ("!=", self.name)},
+			fields=["name", "valid_from", "valid_until"],
+		):
+			if periods_overlap(self, other):
+				frappe.throw(
+					_("Employee {0} already has active Temporary IBAN {1}").format(self.employee, other.name)
+				)
+
+
+def periods_overlap(first, second):
+	return starts_before_end(first, second) and starts_before_end(second, first)
+
+
+def starts_before_end(first, second):
+	if not first.valid_from or not second.valid_until:
+		return True
+	return getdate(first.valid_from) <= getdate(second.valid_until)
 
 
 def get_active_temporary_ibans(employees, on_date):
