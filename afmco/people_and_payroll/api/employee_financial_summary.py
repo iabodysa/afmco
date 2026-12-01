@@ -7,7 +7,6 @@ from frappe.utils import add_days, cint, flt, getdate, today
 from hrms.hr.doctype.leave_application.leave_application import get_leave_balance_on
 
 from afmco.people_and_payroll.advance_leave_salary import daily_wage, settlement_award
-from afmco.people_and_payroll.api.employee_dues import employee_advance_balance
 from afmco.people_and_payroll.service_calendar import service_years, unpaid_leave, worked_days
 
 PAGE_SIZE = 5
@@ -302,8 +301,7 @@ def advance_filters(ctx):
 
 def advances_section(ctx):
 	advances = advances_page(ctx, 0)
-	debt = ledger_debt(ctx)
-	if not advances["rows"] and not debt:
+	if not advances["rows"]:
 		return EMPTY
 	totals = frappe.get_list(
 		"Employee Advance",
@@ -315,21 +313,11 @@ def advances_section(ctx):
 			{"SUM": "return_amount", "as": "returned"},
 		],
 	)[0]
-	out = {
+	return {
 		"list": advances,
 		"count": cint(totals.count),
 		"balance": flt(totals.paid) - flt(totals.claimed) - flt(totals.returned),
 	}
-	if debt is not None:
-		out["debt"] = debt
-	return out
-
-
-def ledger_debt(ctx):
-	if not can_read("GL Entry", ["debit", "credit"]):
-		return None
-	company = frappe.db.get_value("Employee", ctx.employee, "company")
-	return employee_advance_balance(ctx.employee, company, ctx.as_of)
 
 
 def advances_page(ctx, offset):

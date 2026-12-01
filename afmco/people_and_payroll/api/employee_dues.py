@@ -29,18 +29,15 @@ def get_employee_dues(employee):
 	}
 
 
-def employee_advance_balance(employee, company, as_of=None):
+def employee_advance_balance(employee, company):
 	account = frappe.db.get_value(
 		"Account", {"account_number": EMPLOYEE_ADVANCES_ACCOUNT_NUMBER, "company": company}, "name"
 	)
 	if not account:
 		return 0
-	filters = {"account": account, "party_type": "Employee", "party": employee}
-	if as_of:
-		filters["posting_date"] = ["<=", as_of]
 	totals = frappe.get_list(
 		"GL Entry",
-		filters=filters,
+		filters={"account": account, "party_type": "Employee", "party": employee},
 		fields=[{"SUM": "debit", "as": "total_debit"}, {"SUM": "credit", "as": "total_credit"}],
 	)
 	return flt(totals[0].total_debit) - flt(totals[0].total_credit) if totals else 0

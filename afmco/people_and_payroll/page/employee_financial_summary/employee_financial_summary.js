@@ -147,7 +147,6 @@
 				d.salary && d.salary.structure && [__("Monthly Wage"), d.salary.structure.wage],
 				d.loans && !d.loans.empty && [__("Loans Balance"), d.loans.balance],
 				d.advances && !d.advances.empty && [__("Advances Balance"), d.advances.balance],
-				d.advances && d.advances.debt && [__("Employee Debt"), d.advances.debt],
 				d.eos && d.eos.estimate && [__("End of Service Estimate"), d.eos.estimate.amount],
 			].filter(Boolean);
 			if (!items.length) return "";
@@ -267,8 +266,7 @@
 			list: "Employee Advance",
 			field: "employee",
 			body(p) {
-				const debt = p.debt == null ? [] : [[__("Employee Debt"), money(p.debt)]];
-				return `${kv([[__("Advances"), `<bdi>${p.count}</bdi>`], ...debt, [__("Balance"), money(p.balance), true]])}${this.table("advances", p.list.rows, p.list)}`;
+				return `${kv([[__("Advances"), `<bdi>${p.count}</bdi>`], [__("Balance"), money(p.balance), true]])}${this.table("advances", p.list.rows, p.list)}`;
 			},
 		},
 
