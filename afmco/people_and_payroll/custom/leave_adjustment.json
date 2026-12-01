@@ -1,0 +1,20 @@
+{
+ "custom_fields": [
+  {
+   "default": "0",
+   "dt": "Leave Adjustment",
+   "fieldname": "unpaid_months",
+   "fieldtype": "Int",
+   "insert_after": "leaves_to_adjust",
+   "label": "Unpaid Months",
+   "module": "People and Payroll",
+   "name": "Leave Adjustment-unpaid_months",
+   "no_copy": 1,
+   "non_negative": 1,
+   "read_only": 1
+  }
+ ],
+ "doctype": "Leave Adjustment",
+ "property_setters": [],
+ "sync_on_migrate": 1
+}

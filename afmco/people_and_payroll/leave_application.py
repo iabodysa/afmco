@@ -1,13 +1,12 @@
 # Copyright (c) 2026, AFMCO and contributors
 # For license information, please see license.txt
 
-import math
 from contextlib import contextmanager
 
 import frappe
 from frappe import _
 from frappe.desk.doctype.notification_log.notification_log import enqueue_create_notification
-from frappe.utils import add_days, flt, formatdate, get_fullname, getdate, now_datetime, nowdate
+from frappe.utils import add_days, cint, flt, formatdate, get_fullname, getdate, now_datetime, nowdate
 from frappe.utils.user import get_users_with_role
 from hrms.hr.doctype.leave_application.leave_application import get_employee_leave_approver, get_leave_balance_on
 from hrms.hr.doctype.leave_ledger_entry.leave_ledger_entry import create_leave_ledger_entry
@@ -228,9 +227,22 @@ def cut_unpaid_days(as_of=None):
 
 def cut_unpaid_days_for(employee, year, day) -> str | None:
 	allocation = new_year_allocation(employee, getdate(f"{year + 1}-01-01"))
-	if not allocation or frappe.db.exists("Leave Adjustment", {"leave_allocation": allocation.name, "docstatus": 1}):
+	if not allocation or frappe.db.exists(
+		"Leave Adjustment", {"leave_allocation": allocation.name, "docstatus": 1, "unpaid_months": (">", 0)}
+	):
 		return None
-	leave_days, leaves, absent_days, absences = unpaid_days(employee, getdate(f"{year}-01-01"), getdate(f"{year}-12-31"))
+	leave_days, leaves = unpaid_days(employee, getdate(f"{year}-12-31"))
+	due = int(leave_days // UNPAID_DAYS_PER_MONTH)
+	done = cint(
+		frappe.get_all(
+			"Leave Adjustment",
+			filters={"employee": employee, "docstatus": 1, "unpaid_months": (">", 0)},
+			fields=[{"SUM": "unpaid_months", "as": "months"}],
+		)[0].months
+	)
+	months = due - done
+	if months <= 0:
+		return None
 	monthly = flt(
 		frappe.db.get_value(
 			"Leave Policy Detail",
@@ -238,7 +250,7 @@ def cut_unpaid_days_for(employee, year, day) -> str | None:
 			"annual_allocation",
 		)
 	) / 12
-	cut = quarter_ties_down((leave_days + absent_days) / UNPAID_DAYS_PER_MONTH * monthly)
+	cut = flt(months * monthly, 3)
 	if not cut:
 		return None
 	reduce = flt(min(cut, max(flt(get_leave_balance_on(employee, allocation.leave_type, day)), 0)), 3)
@@ -251,9 +263,10 @@ def cut_unpaid_days_for(employee, year, day) -> str | None:
 			for lang in ("ar", "en")
 			for line in (
 				_("Automatic deduction by the system", lang=lang),
-				_("Unpaid days deduction for {0}: {1} days (unpaid leave {2} days, absence {3} days)", lang=lang).format(
-					year, f"{leave_days + absent_days:g}", f"{leave_days:g}", absent_days
-				),
+				_(
+					"Unpaid leave deduction to end of {0}: {1} unpaid days, {2} months due, {3} months already deducted, {4} months now",
+					lang=lang,
+				).format(year, f"{leave_days:g}", due, done, months),
 				*(
 					[
 						_("Deducted {0} from balance, remainder {1} posted as negative balance", lang=lang).format(
@@ -265,8 +278,7 @@ def cut_unpaid_days_for(employee, year, day) -> str | None:
 				),
 			)
 		]
-		+ ([f"Leave Application: {', '.join(leaves)}"] if leaves else [])
-		+ ([f"Attendance: {', '.join(absences)}"] if absences else [])
+		+ [f"Leave Application: {', '.join(leaves)}"]
 	)
 	doc = frappe.get_doc(
 		doctype="Leave Adjustment",
@@ -276,6 +288,7 @@ def cut_unpaid_days_for(employee, year, day) -> str | None:
 		posting_date=day,
 		adjustment_type="Reduce",
 		leaves_to_adjust=reduce,
+		unpaid_months=months,
 		reason_for_adjustment=text,
 	)
 	doc.insert()
@@ -317,7 +330,7 @@ def new_year_allocation(employee, first_day):
 	return rows[0] if rows else None
 
 
-def unpaid_days(employee, start, end):
+def unpaid_days(employee, end):
 	days, leaves = {}, []
 	for row in frappe.get_all(
 		"Leave Application",
@@ -325,31 +338,16 @@ def unpaid_days(employee, start, end):
 			"employee": employee,
 			"docstatus": 1,
 			"status": "Approved",
-			"leave_type": ("in", frappe.get_all("Leave Type", filters={"is_lwp": 1, "uses_leave_balance": 0}, pluck="name") or [""]),
+			"leave_type": ("in", frappe.get_all("Leave Type", filters={"is_lwp": 1}, pluck="name") or [""]),
 			"from_date": ("<=", end),
-			"to_date": (">=", start),
 		},
 		fields=["name", "from_date", "to_date", "half_day", "half_day_date"],
 		order_by="from_date",
 	):
 		leaves.append(row.name)
-		current, last = max(getdate(row.from_date), start), min(getdate(row.to_date), end)
+		current, last = getdate(row.from_date), min(getdate(row.to_date), end)
 		while current <= last:
 			half = row.half_day and (not row.half_day_date or getdate(row.half_day_date) == current)
 			days[current] = max(days.get(current, 0), 0.5 if half else 1)
 			current = add_days(current, 1)
-	absences = []
-	for row in frappe.get_all(
-		"Attendance",
-		filters={"employee": employee, "docstatus": 1, "status": "Absent", "attendance_date": ("between", [start, end])},
-		fields=["name", "attendance_date"],
-		order_by="attendance_date",
-	):
-		if getdate(row.attendance_date) not in days:
-			days[getdate(row.attendance_date)] = 0
-			absences.append(row.name)
-	return flt(sum(days.values())), leaves, len(absences), absences
-
-
-def quarter_ties_down(value):
-	return math.ceil(round(value * 4, 6) - 0.5) / 4
+	return flt(sum(days.values())), leaves

@@ -16626,7 +16626,6 @@ Bereavement Leave for First-Degree Relatives,إجازة الوفاة (الزوج
 First-year leave policy not assigned,لم تُسند سياسة إجازات السنة الأولى
 Hajj leave not allocated,لم تُخصص إجازة الحج
 Automatic deduction by the system,خصم تلقائي من النظام
-"Unpaid days deduction for {0}: {1} days (unpaid leave {2} days, absence {3} days)",خصم أيام غير مدفوعة لعام {0}: {1} يوم (إجازة بدون راتب {2} يوم، غياب {3} يوم)
 Unpaid days deduction failed,تعذّر خصم الأيام غير المدفوعة
 More than one annual leave allocation covers {0}.,أكثر من تخصيص إجازة سنوية يغطي {0}.
 Unpaid days deductions for {0}: {1} submitted,خصومات الأيام غير المدفوعة لعام {0}: تم اعتماد {1}
@@ -16666,3 +16665,5 @@ Recorded By,سُجّلت بواسطة
 Human Resources Department,إدارة الموارد البشرية
 View Log,سجل الاطلاع
 Viewed On,وقت الاطلاع
+"Unpaid leave deduction to end of {0}: {1} unpaid days, {2} months due, {3} months already deducted, {4} months now",خصم الإجازة بدون راتب حتى نهاية {0}: {1} يوم بدون راتب، المستحق {2} شهر، المخصوم سابقا {3} شهر، المخصوم الآن {4} شهر
+Unpaid Months,أشهر بدون راتب
