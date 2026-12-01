@@ -170,9 +170,18 @@ def settlement_days(reason, service, stored):
     return stored
 
 
+def settlement_ticket_allowance(doc):
+    if doc.ticket_allowance_confirmed or doc.docstatus == 1:
+        return
+    if getdate(doc.date_2 or today()) < TICKET_BRANCH_ONLY_FROM:
+        source, name = "Employee", doc.employee
+    else:
+        source, name = "Branch", doc.branch
+    doc.ticket_allowance = flt(frappe.db.get_value(source, name, "ticket_allowance")) if name else 0
+
+
 def recompute_settlement(doc):
-    if not doc.ticket_allowance_confirmed:
-        default_ticket_allowance(doc)
+    settlement_ticket_allowance(doc)
     doc.salary_per_day = daily_wage(doc.total_salary)
     if not (doc.date_1 and doc.date_2):
         return

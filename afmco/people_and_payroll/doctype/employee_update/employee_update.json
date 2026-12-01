@@ -67,9 +67,10 @@
    "label": "Basic Salary"
   },
   {
+   "fetch_from": "employee.ticket_allowance",
+   "fetch_if_empty": 1,
    "fieldname": "ticket_allowance",
    "fieldtype": "Currency",
-   "hidden": 1,
    "label": "Ticket Allowance"
   },
   {
@@ -109,7 +110,7 @@
  ],
  "index_web_pages_for_search": 1,
  "issingle": 1,
- "modified": "2026-12-02 02:02:00.000000",
+ "modified": "2026-12-02 02:05:00.000000",
  "module": "People and Payroll",
  "name": "Employee Update",
  "owner": "Administrator",

@@ -11,6 +11,7 @@ EMPLOYEE_SYNC_FIELDS = (
 	("Bank Account Number", "bank_ac_no", "bank_account_number"),
 	("Branch", "branch", "project"),
 	("Basic Wage", "basic_wage", "basic_salary"),
+	("Ticket Allowance", "ticket_allowance", "ticket_allowance"),
 	("Mobile", "cell_number", "cell_number"),
 	("Email", "personal_email", "personal_email"),
 )
@@ -20,6 +21,7 @@ LOG_FIELDS = (
 	"bank_account_number",
 	"project",
 	"basic_salary",
+	"ticket_allowance",
 	"cell_number",
 	"personal_email",
 )
