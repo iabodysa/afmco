@@ -11,7 +11,6 @@ Accounting Details,التفاصيل المحاسبية
 Accounting Entries,القيود المحاسبية
 Accounts,الحسابات
 Accrued Expenses,المصروفات المستحقة
-Actual Hours,الساعات الفعلية
 Actual/360,فعلي/360
 Actual/365,فعلي/365
 Actual/Actual,فعلي/فعلي
@@ -50,8 +49,6 @@ Approved By,وافق عليه
 Approvers,مسؤولو الموافقة
 Asset Type,نوع الأصل
 Assignment,الإسناد
-Assignment Details,تفاصيل التكليف
-Assignment Type,نوع التكليف
 Attachments View,عرض المرفقات
 Attachments,المرفقات
 Attendance Allowance,بدل الحضور
@@ -67,7 +64,6 @@ Bank Name,اسم البنك
 Bank Reconciliation Statement by Period,كشف التسوية البنكية حسب الفترة
 Bank code,رمز البنك
 Banking Information,المعلومات البنكية
-Base Salary,الراتب الأساسي
 Basic Details,البيانات الأساسية
 Beneficiary Information,معلومات المستفيد
 Bill Amount,مبلغ الفاتورة
@@ -130,7 +126,6 @@ Default JV Credit Account,حساب القيد الدائن الافتراضي
 Default JV Debit Account,حساب القيد المدين الافتراضي
 Default Payroll Payable Account,حساب الرواتب المستحقة الدفع الافتراضي
 Default Shift,الوردية الافتراضية
-Delegation,التفويض
 Delivery Representative,مندوب التوصيل
 Departments,الأقسام
 Depreciation Schedule,جدول الإهلاك
@@ -379,7 +374,6 @@ Other ID,هوية أخرى
 Out City,خارج المدينة
 Outside Kingdom,خارج المملكة
 Outstanding entries,القيود المعلقة
-Overtime Assignment Request,طلب تكليف بعمل إضافي
 Overtime Cost,تكلفة العمل الإضافي
 Payment Requisition,طلب الصرف
 Pending Action Window (Days),مدة عرض الإجراءات قيد الانتظار (بالأيام)
@@ -516,7 +510,6 @@ Saudi IBAN format: SA followed by 22 digits,صيغة الآيبان السعود
 Saudi mobile format: 05XXXXXXXX or 9665XXXXXXXX,صيغة الجوال السعودي: 05XXXXXXXX أو 9665XXXXXXXX
 Schedule Request,جدولة الطلب
 Schedule for Later,جدولة لاحقًا
-Scheduled Hours,الساعات المجدولة
 Scheduled for {0},مجدول في {0}
 Search employees...,ابحث عن الموظفين...
 Select Payment Type,اختر نوع الدفع
@@ -581,7 +574,6 @@ Title,المسمى
 "Total Cost excluding Salary, VAT, and Profit",إجمالي التكلفة دون الراتب وضريبة القيمة المضافة والربح
 Total Cost with VAT (Contract Duration),إجمالي التكلفة شامل ضريبة القيمة المضافة (مدة العقد)
 Total Cost with VAT (Monthly),إجمالي التكلفة شامل ضريبة القيمة المضافة (شهري)
-Total Days,إجمالي الأيام
 Total Debit must equal Total Credit. The difference is,يجب أن يساوي إجمالي المدين إجمالي الدائن. الفرق هو
 Total Fees,إجمالي الرسوم
 Total Net Pay,إجمالي صافي الراتب
@@ -845,7 +837,6 @@ Amounts,المبالغ
 Invoice,الفاتورة
 Notes,الملاحظات
 Attendance,الحضور
-Completion and Approval,الإنجاز والموافقة
 Deductions and Clearing,الاستقطاعات والتصفية
 Exit and Return Visa,تأشيرة الخروج والعودة
 Report Settings,إعدادات التقرير
@@ -1979,7 +1970,6 @@ Not eligible for a ticket allowance,غير مستحق لبدل التذاكر
 Not updated,لم يحدّث
 Number of tickets,عدد التذاكر
 OT,العمل الإضافي
-OTR-.YYYY.-,OTR-.YYYY.-
 Office - الأدارة,الإدارة
 Order Details,تفاصيل الطلب
 Osama Zaid - أسامة زيد,أسامة زيد

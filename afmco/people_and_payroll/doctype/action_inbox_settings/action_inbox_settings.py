@@ -27,7 +27,6 @@ DOCUMENT_TYPES = (
 		("Rejected", "Paid", "Cancelled"),
 	),
 	("IBAN Update", ("Pending",), ("Approved", "Rejected", "Cancelled")),
-	("Overtime Assignment Request", ("Pending", "Approved", "Document Upload"), ("Cancelled", "Paid", "Rejected")),
 	(
 		"Petty Cash",
 		("Pending", "Waiting Accountant Approval", "Document Upload", "Waiting for liquidation"),
