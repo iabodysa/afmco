@@ -1,17 +1,5 @@
 {
- "custom_fields": [
-  {
-   "dt": "Timesheet",
-   "fieldname": "smsa",
-   "fieldtype": "Table",
-   "idx": "0",
-   "insert_after": "time_logs",
-   "label": "SMSA",
-   "module": "People and Payroll",
-   "name": "Timesheet-smsa",
-   "options": "SMSA"
-  }
- ],
+ "custom_fields": [],
  "doctype": "Timesheet",
  "property_setters": [
   {

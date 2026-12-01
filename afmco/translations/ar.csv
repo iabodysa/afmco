@@ -145,8 +145,6 @@ Dropoff Location,موقع التنزيل
 Dubai,دبي
 Duration must be 1 year for exempted cases.,يجب أن تكون المدة سنة واحدة للحالات المعفاة.
 E-Invoicing QR,رمز QR للفوترة الإلكترونية
-EMP Name,اسم الموظف
-EMP No,الرقم الوظيفي
 EOS Calculations,حسابات نهاية الخدمة
 EOS document has been marked as Paid,تم تعليم مستند نهاية الخدمة كمدفوع
 Employee (Sponsor),الموظف (الكفيل)
@@ -223,7 +221,6 @@ Generated on,أنشئ في
 Get Advance Leave Salary,جلب راتب الإجازة المقدم
 GitHub Sync ID,معرّف مزامنة GitHub
 Google Console,وحدة تحكم Google
-Gov Card,البطاقة الحكومية
 Grade,الدرجة
 Grade must be between 1 and 10.,يجب أن تكون الدرجة بين 1 و10.
 Group Type,نوع المجموعة
@@ -380,7 +377,6 @@ Other Allowance,بدل آخر
 Other Details,تفاصيل أخرى
 Other ID,هوية أخرى
 Out City,خارج المدينة
-OutSource Co,شركة التعهيد
 Outside Kingdom,خارج المملكة
 Outstanding entries,القيود المعلقة
 Overtime Assignment Request,طلب تكليف بعمل إضافي
@@ -542,7 +538,6 @@ Sponsor,صاحب العمل
 Sponsor Name,اسم صاحب العمل
 Sponsorship Transfer,نقل الكفالة
 Sponsorship Transfer Fees ( 24 Months),رسوم نقل الكفالة (24 شهرًا)
-Station,المحطة
 Status has been changed to Awaiting Payment,تم تغيير الحالة إلى بانتظار الدفع
 Status updated to:,تم تحديث الحالة إلى:
 Sub Policy Number,رقم الوثيقة الفرعية
@@ -670,8 +665,6 @@ other,أخرى
 party,الطرف
 period,الفترة
 print builder,منشئ الطباعة
-promo 1,عرض ترويجي 1
-promo 2,عرض ترويجي 2
 rejected,مرفوض
 supervisor,المشرف
 update,تحديث
@@ -855,7 +848,6 @@ Attendance,الحضور
 Completion and Approval,الإنجاز والموافقة
 Deductions and Clearing,الاستقطاعات والتصفية
 Exit and Return Visa,تأشيرة الخروج والعودة
-Performance Details,بيانات الأداء
 Report Settings,إعدادات التقرير
 Reward and Tickets,المكافأة والتذاكر
 Sponsor Status,حالة صاحب العمل
@@ -1845,7 +1837,6 @@ Beneficiary name,اسم المستفيد
 Biller,المفوتر
 Binzagr - بن زقر,بن زقر
 Bon Café - بون كافيه,بون كافيه
-CARD,CARD
 CHAS,CHAS
 CO-.YYYY.-,CO-.YYYY.-
 COMMISSION,العمولة
@@ -1892,7 +1883,6 @@ Due Amount,المبلغ المستحق
 Duration of service ( Days ),مدة الخدمة (أيام)
 Duration of service (years),مدة الخدمة (سنوات)
 EBIL,EBIL
-ECOM,ECOM
 EMP Cost Center,مركز تكلفة الموظف
 Emergency expenses.,مصاريف طارئة.
 Emergency reserve.,احتياطي للطوارئ.
@@ -1952,7 +1942,6 @@ Loading account audit data...,جار تحميل بيانات تدقيق الحس
 Loan Account,حساب القرض
 Loan Amount,مبلغ القرض
 Loan Repayment,سداد القرض
-Loc,Loc
 Local Bank Transfer,تحويل بنكي محلي
 Mahara Co - مهارة,مهارة
 Mark as Urgent,تحديد كطلب عاجل
@@ -2002,7 +1991,6 @@ PC-.YYYY.-,PC-.YYYY.-
 PR Created,تم إنشاء طلب الصرف
 PR Not Created,لم ينشأ طلب الصرف
 PR-.YYYY.-,PR-.YYYY.-
-PUP,PUP
 Passport Fee Payment,سداد رسوم الجواز
 Payment Approver,مسؤول موافقة الدفع
 Payment Date,تاريخ الدفع
@@ -2026,7 +2014,6 @@ Previous Transactions Total,إجمالي الحركات السابقة
 Previous Transfers,التحويلات السابقة
 Principal Amount,أصل القرض
 Purchases.,مشتريات.
-RGN,RGN
 RIBL,RIBL
 RJHI,RJHI
 Radwa Co - رضوى,رضوى
@@ -2061,10 +2048,8 @@ SAMB,SAMB
 SBIN,SBIN
 SIBC,SIBC
 SMB - البسامي,البسامي
-SMSA,SMSA
 SMSA Freelancer - سمسا فري لانسر,سمسا فري لانسر
 SMSA Labours - سمسا عمال,سمسا عمال
-SPO,SPO
 STCJ,STCJ
 Sadad Invoice,فاتورة سداد
 Salary Per Day,الراتب اليومي
