@@ -1,5 +1,5 @@
 from afmco.execute_job_retry_guard import install
 
-__version__ = "0.2.78"
+__version__ = "0.2.79"
 
 install()

@@ -13289,7 +13289,7 @@ Leave Type Name,اسم نوع الإجازة
 Leave Type {0} cannot be allocated since it is leave without pay,لا يمكن تخصيص نوع الإجازة {0} لأنه إجازة بدون راتب
 Leave Type {0} cannot be carry-forwarded,لا يمكن ترحيل نوع الإجازة {0}
 Leave Type {0} is not encashable,نوع الإجازة {0} غير قابل للصرف النقدي
-Leave Without Pay,إجازة بدون راتب
+Leave Without Pay,إجازة دون أجر
 Leave application is linked with leave allocations {0}. Leave application cannot be set as leave without pay,طلب الإجازة مرتبط بتخصيصات الإجازة {0}. لا يمكن تعيين طلب الإجازة كإجازة بدون راتب
 "Leave cannot be allocated before {0}, as leave balance has already been carry-forwarded in the future leave allocation record {1}",لا يمكن تخصيص إجازة قبل {0}، لأن رصيد الإجازات تم ترحيله بالفعل إلى سجل تخصيص إجازات مستقبلي {1}
 "Leave cannot be applied/cancelled before {0}, as leave balance has already been carry-forwarded in the future leave allocation record {1}",لا يمكن تقديم الإجازة أو إلغاؤها قبل {0}، لأن رصيد الإجازات تم ترحيله بالفعل إلى سجل تخصيص إجازات مستقبلي {1}
@@ -13395,7 +13395,7 @@ Shift Request,طلب الوردية
 Shift Start,بداية الوردية
 Show Leaves Of All Department Members In Calendar,إظهار إجازات جميع أعضاء القسم في التقويم
 Show Salary Slip,عرض قسيمة الراتب
-Sick Leave,الإجازة المرضية
+Sick Leave,إجازة مرضية بأجر كامل
 "Skipping Salary Structure Assignment for the following employees, as Salary Structure Assignment records already exists against them. {0}",تخطي تعيين هيكل الرواتب للموظفين التاليين، لأن سجلات تعيين هيكل الرواتب موجودة لهم بالفعل. {0}
 Sponsored Amount,مبلغ الرعاية
 Staffing Plan {0} already exist for designation {1},خطة التوظيف {0} موجودة بالفعل للمسمى الوظيفي {1}
@@ -15530,7 +15530,7 @@ Footer menu,قائمة تذييل الصفحة
 Official holidays,الإجازات الرسمية
 Upcoming official holidays,الإجازات الرسمية القادمة
 There are no open jobs right now.,لا توجد وظائف متاحة حاليًا.
-Paid Annual Leave - 21 days,إجازة سنوية مدفوعة الراتب - 21 يوم
+Paid Annual Leave - 21 days,إجازة سنوية
 "Open jobs, salary account updates and leave requests for AFMCO employees.",الوظائف المتاحة وتحديث حساب الراتب وطلبات الإجازة لموظفي أفمكو.
 See open jobs at AFMCO and apply online.,تصفّح الوظائف المتاحة في أفمكو وقدّم طلبك عبر الإنترنت.
 Send a request to change the bank account your salary is paid into.,أرسل طلبًا لتغيير الحساب البنكي الذي يُحوَّل إليه راتبك.
@@ -16678,3 +16678,9 @@ Leave request of {0} is waiting for your decision,طلب إجازة {0} بانت
 "Select at least one filter such as Account, Party, Cost Center or Voucher No to run this report.",اختر فلتر واحد على الأقل، مثل الحساب أو الطرف أو مركز التكلفة أو رقم المستند، لتشغيل هذا التقرير.
 Filter Required,الفلتر مطلوب
 System prompt does not render: {0},تعذّر تجهيز تعليمات النظام: {0}
+Sick Leave - 60 days with 3/4 pay after 30 days,إجازة مرضية بثلاثة أرباع الأجر
+Sick Leave - 30 days without pay after 90 days,إجازة مرضية دون أجر
+Hajj Leave,إجازة الحج
+Marriage Leave,إجازة الزواج
+Paternity Leave,إجازة المولود
+Bereavement Leave for First-Degree Relatives,إجازة الوفاة (الزوج والأصول والفروع)

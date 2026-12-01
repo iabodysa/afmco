@@ -503,3 +503,12 @@ fmt:jsonl|keys:key,caller|key:ar.csv source string whose live caller sits only i
 {"key": "You're ready to start your journey with ERPNext", "caller": "Module Onboarding:success_message"}
 {"key": "Your website is all set up!", "caller": "Module Onboarding:success_message"}
 {"key": "Amount Due from Employee", "caller": "Print Format:html"}
+{"key": "Paid Annual Leave - 21 days", "caller": "Leave Type:leave_type_name"}
+{"key": "Leave Without Pay", "caller": "Leave Type:leave_type_name"}
+{"key": "Sick Leave", "caller": "Leave Type:leave_type_name"}
+{"key": "Sick Leave - 60 days with 3/4 pay after 30 days", "caller": "Leave Type:leave_type_name"}
+{"key": "Sick Leave - 30 days without pay after 90 days", "caller": "Leave Type:leave_type_name"}
+{"key": "Hajj Leave", "caller": "Leave Type:leave_type_name"}
+{"key": "Marriage Leave", "caller": "Leave Type:leave_type_name"}
+{"key": "Paternity Leave", "caller": "Leave Type:leave_type_name"}
+{"key": "Bereavement Leave for First-Degree Relatives", "caller": "Leave Type:leave_type_name"}

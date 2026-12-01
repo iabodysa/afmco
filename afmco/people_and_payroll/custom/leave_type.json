@@ -12,6 +12,17 @@
   }
  ],
  "doctype": "Leave Type",
- "property_setters": [],
+ "property_setters": [
+  {
+   "doc_type": "Leave Type",
+   "doctype_or_field": "DocType",
+   "field_name": null,
+   "module": "People and Payroll",
+   "name": "Leave Type-main-translated_doctype",
+   "property": "translated_doctype",
+   "property_type": "Check",
+   "value": "1"
+  }
+ ],
  "sync_on_migrate": 1
 }
