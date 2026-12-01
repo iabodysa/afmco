@@ -232,7 +232,7 @@ def cut_unpaid_days_for(employee, year, day) -> str | None:
 	cut = flt(months * monthly, 3)
 	if not cut:
 		return None
-	reduce = flt(min(cut, max(flt(get_leave_balance_on(employee, allocation.leave_type, day)), 0)), 3)
+	reduce = reducible(employee, allocation.leave_type, cut, day)
 	if reduce <= 0:
 		return CUT_PENDING
 	remainder = flt(cut - reduce, 3)
@@ -259,16 +259,35 @@ def cut_unpaid_days_for(employee, year, day) -> str | None:
 		]
 		+ [f"Leave Application: {', '.join(leaves)}"]
 	)
+	post_signed_adjustment(employee, allocation.leave_type, allocation.name, -cut, text, day, unpaid_months=months)
+	return CUT_SUBMITTED
+
+
+def reducible(employee, leave_type, days, on_date):
+	return flt(min(days, max(flt(get_leave_balance_on(employee, leave_type, on_date)), 0)), 3)
+
+
+def post_signed_adjustment(employee, leave_type, allocation, days, reason, posting_date=None, **fields) -> str:
+	day = getdate(posting_date or nowdate())
+	days = flt(days, 3)
+	adjust, remainder = days, 0
+	if days < 0:
+		adjust = reducible(employee, leave_type, -days, day)
+		if adjust <= 0:
+			frappe.throw(
+				_("No leave balance on {0} to carry a deduction of {1} days.").format(formatdate(day), f"{-days:g}")
+			)
+		remainder = flt(-days - adjust, 3)
 	doc = frappe.get_doc(
 		doctype="Leave Adjustment",
 		employee=employee,
-		leave_type=allocation.leave_type,
-		leave_allocation=allocation.name,
+		leave_type=leave_type,
+		leave_allocation=allocation,
 		posting_date=day,
-		adjustment_type="Reduce",
-		leaves_to_adjust=reduce,
-		unpaid_months=months,
-		reason_for_adjustment=text,
+		adjustment_type="Reduce" if days < 0 else "Allocate",
+		leaves_to_adjust=adjust,
+		reason_for_adjustment=reason,
+		**fields,
 	)
 	doc.insert()
 	doc.submit()
@@ -283,8 +302,15 @@ def cut_unpaid_days_for(employee, year, day) -> str | None:
 			},
 			submit=True,
 		)
-	doc.add_comment("Comment", text)
-	return CUT_SUBMITTED
+	doc.add_comment("Comment", reason)
+	frappe.get_doc("Leave Allocation", allocation).add_comment(
+		"Comment",
+		_(
+			"Leave Adjustment {0}: {1} days requested, {2} days adjusted on the allocation, {3} days posted as negative balance",
+			lang="ar",
+		).format(doc.name, f"{days:g}", f"{adjust:g}", f"{remainder:g}"),
+	)
+	return doc.name
 
 
 def new_year_allocation(employee, first_day):

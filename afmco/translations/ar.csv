@@ -16671,3 +16671,5 @@ Ticket Allowance,بدل التذكرة,Branch
 Add Compensatory Leave,إضافة إجازة تعويضية
 "({0}) days of compensatory leave added, reason:",أُضيف ({0}) يوم إجازة تعويضية، والسبب:
 Days must be more than zero,يجب أن يكون عدد الأيام أكبر من صفر
+No leave balance on {0} to carry a deduction of {1} days.,لا يوجد رصيد إجازات بتاريخ {0} يُحمَّل عليه خصم {1} يوم.
+"Leave Adjustment {0}: {1} days requested, {2} days adjusted on the allocation, {3} days posted as negative balance",تسوية الإجازة {0}: المطلوب {1} يوم، والمُسوّى على التخصيص {2} يوم، والمسجَّل رصيدًا سالبًا {3} يوم
