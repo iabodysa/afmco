@@ -1,7 +1,8 @@
 // Copyright (c) 2026, AFMCO and contributors
 
 (() => {
-	const EFS_METHOD = "afmco.people_and_payroll.api.employee_financial_summary.get_employee_financial_summary";
+	const EFS_API = "afmco.people_and_payroll.api.employee_financial_summary";
+	const EFS_METHOD = `${EFS_API}.get_employee_financial_summary`;
 
 	frappe.pages["employee-financial-summary"].on_page_load = (wrapper) => {
 		frappe.require("employee_financial_summary.bundle.css");
@@ -45,6 +46,35 @@
 				frappe.set_route("List", el.attr("data-efs-list"), { [el.attr("data-efs-field")]: this.data.employee.name });
 			});
 			this.body.on("click", "[data-efs-more]", (e) => this.more($(e.currentTarget)));
+			if (frappe.user.has_role("System Manager")) page.set_secondary_action(__("View Log"), () => this.view_log());
+		}
+
+		view_log() {
+			const dialog = new frappe.ui.Dialog({
+				title: __("View Log"),
+				size: "large",
+				fields: [
+					{ fieldtype: "Link", options: "Employee", fieldname: "employee", label: __("Employee"), default: this.employee.get_value() },
+					{ fieldtype: "Column Break" },
+					{ fieldtype: "Link", options: "User", fieldname: "user", label: __("User") },
+					{ fieldtype: "Section Break" },
+					{ fieldtype: "Date", fieldname: "from_date", label: __("From Date") },
+					{ fieldtype: "Column Break" },
+					{ fieldtype: "Date", fieldname: "to_date", label: __("To Date") },
+					{ fieldtype: "Section Break" },
+					{ fieldtype: "HTML", fieldname: "rows" },
+				],
+				primary_action_label: __("Refresh"),
+				primary_action: (values) => this.fill_log(dialog, values),
+			});
+			dialog.show();
+			this.fill_log(dialog, dialog.get_values(true));
+		}
+
+		fill_log(dialog, values) {
+			frappe.call({ method: `${EFS_API}.get_view_log`, args: values }).then((r) => {
+				dialog.fields_dict.rows.$wrapper.html(this.table("view_log", r.message || []));
+			});
 		}
 
 		load() {
@@ -96,7 +126,10 @@
 
 		head(d) {
 			const e = d.employee;
-			const meta = [e.designation, e.department, e.branch].filter(Boolean).map((v) => `<span>${esc(v)}</span>`);
+			const meta = [e.designation, e.department, e.branch, e.corporation, e.nationality].filter(Boolean).map((v) => `<span>${esc(v)}</span>`);
+			if (e.employee_number) meta.push(`<span>${esc(__("ID Number"))} <bdi>${esc(e.employee_number)}</bdi></span>`);
+			if (e.date_of_birth) meta.push(`<span>${esc(__("Date of Birth"))} ${day(e.date_of_birth)}</span>`);
+			if (e.iqama_expiration_date) meta.push(`<span>${esc(__("Iqama Expiry"))} ${day(e.iqama_expiration_date)}</span>`);
 			if (e.date_of_joining) meta.push(`<span>${esc(__("Joined"))} ${day(e.date_of_joining)}</span>`);
 			if (e.relieving_date) meta.push(`<span>${esc(__("Relieved"))} ${day(e.relieving_date)}</span>`);
 			return `<header class="efs-head">
@@ -114,6 +147,7 @@
 				d.salary && d.salary.structure && [__("Monthly Wage"), d.salary.structure.wage],
 				d.loans && !d.loans.empty && [__("Loans Balance"), d.loans.balance],
 				d.advances && !d.advances.empty && [__("Advances Balance"), d.advances.balance],
+				d.advances && d.advances.debt && [__("Employee Debt"), d.advances.debt],
 				d.eos && d.eos.estimate && [__("End of Service Estimate"), d.eos.estimate.amount],
 			].filter(Boolean);
 			if (!items.length) return "";
@@ -191,6 +225,11 @@
 			num: [0, 0, 0, 1],
 			cells: (r) => [form("Advance Leave Salary", r.name), period(r.date_1, r.date_2), esc(__(r.workflow_state)), money(r.amount)],
 		},
+		view_log: {
+			heads: () => [__("Employee"), __("User"), __("Viewed On")],
+			num: [0, 0, 0],
+			cells: (r) => [`<bdi>${esc(r.reference_name)}</bdi>`, esc(r.viewed_by), `<bdi>${frappe.datetime.str_to_user(r.creation)}</bdi>`],
+		},
 		eos: {
 			heads: () => [__("Document"), __("Period"), __("State"), __("Amount")],
 			num: [0, 0, 0, 1],
@@ -228,9 +267,11 @@
 			list: "Employee Advance",
 			field: "employee",
 			body(p) {
-				return `${kv([[__("Advances"), `<bdi>${p.count}</bdi>`], [__("Balance"), money(p.balance), true]])}${this.table("advances", p.list.rows, p.list)}`;
+				const debt = p.debt == null ? [] : [[__("Employee Debt"), money(p.debt)]];
+				return `${kv([[__("Advances"), `<bdi>${p.count}</bdi>`], ...debt, [__("Balance"), money(p.balance), true]])}${this.table("advances", p.list.rows, p.list)}`;
 			},
 		},
+
 		leave: {
 			title: () => __("Leave Balance"),
 			list: "Leave Allocation",

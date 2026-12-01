@@ -7,16 +7,23 @@ from frappe.utils import add_days, cint, flt, getdate, today
 from hrms.hr.doctype.leave_application.leave_application import get_leave_balance_on
 
 from afmco.people_and_payroll.advance_leave_salary import daily_wage, settlement_award
+from afmco.people_and_payroll.api.employee_dues import employee_advance_balance
 from afmco.people_and_payroll.service_calendar import service_years, unpaid_leave, worked_days
 
 PAGE_SIZE = 5
 INSTALLMENTS = 3
 EOS_REASON = "1-End of term or mutual agreement"
 HAJJ_LEAVE = "Hajj Leave"
+LOG_ROWS = 100
 EMPTY = {"empty": True}
 EMPLOYEE_FIELDS = [
 	"name",
 	"employee_name",
+	"employee_number",
+	"corporation",
+	"nationality",
+	"date_of_birth",
+	"iqama_expiration_date",
 	"designation",
 	"department",
 	"branch",
@@ -86,7 +93,28 @@ def get_employee_financial_summary(employee, as_of=None, section=None, offset=0)
 		part = build_section(key, ctx)
 		if part is not None:
 			summary[key] = part
+	frappe.get_doc("Employee", employee).add_viewed(force=True)
 	return summary
+
+
+@frappe.whitelist()
+def get_view_log(employee=None, user=None, from_date=None, to_date=None):
+	filters = [["reference_doctype", "=", "Employee"]]
+	if employee:
+		filters.append(["reference_name", "=", employee])
+	if user:
+		filters.append(["viewed_by", "=", user])
+	if from_date:
+		filters.append(["creation", ">=", getdate(from_date)])
+	if to_date:
+		filters.append(["creation", "<", add_days(getdate(to_date), 1)])
+	return frappe.get_list(
+		"View Log",
+		filters=filters,
+		fields=["reference_name", "viewed_by", "creation"],
+		order_by="creation desc",
+		limit_page_length=LOG_ROWS,
+	)
 
 
 def build_section(key, ctx, offset=None):
@@ -274,7 +302,8 @@ def advance_filters(ctx):
 
 def advances_section(ctx):
 	advances = advances_page(ctx, 0)
-	if not advances["rows"]:
+	debt = ledger_debt(ctx)
+	if not advances["rows"] and not debt:
 		return EMPTY
 	totals = frappe.get_list(
 		"Employee Advance",
@@ -286,11 +315,21 @@ def advances_section(ctx):
 			{"SUM": "return_amount", "as": "returned"},
 		],
 	)[0]
-	return {
+	out = {
 		"list": advances,
 		"count": cint(totals.count),
 		"balance": flt(totals.paid) - flt(totals.claimed) - flt(totals.returned),
 	}
+	if debt is not None:
+		out["debt"] = debt
+	return out
+
+
+def ledger_debt(ctx):
+	if not can_read("GL Entry", ["debit", "credit"]):
+		return None
+	company = frappe.db.get_value("Employee", ctx.employee, "company")
+	return employee_advance_balance(ctx.employee, company, ctx.as_of)
 
 
 def advances_page(ctx, offset):
