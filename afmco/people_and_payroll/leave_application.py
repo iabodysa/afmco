@@ -13,7 +13,6 @@ from hrms.hr.doctype.leave_ledger_entry.leave_ledger_entry import create_leave_l
 
 from afmco.people_and_payroll.employee import FULL_TIME, LEAVE_STATUSES, ON_LEAVE_STATUS
 
-NO_SHOW_ALERT_DAYS = 10
 NO_SHOW_ALERT_ROLE = "HR Manager"
 REJECTION_WINDOW_DAYS = 90
 REJECTION_ALERT_SECONDS = 86400
@@ -60,26 +59,6 @@ def employees_not_returned(employees, as_of) -> set[str]:
 		for employee, leave in latest_approved_leaves(on_leave).items()
 		if getdate(leave.to_date) < getdate(as_of)
 	}
-
-
-def alert_hr_of_employees_not_returned():
-	cutoff = getdate(add_days(nowdate(), -NO_SHOW_ALERT_DAYS))
-	on_leave = frappe.get_all("Employee", filters={"status": ON_LEAVE_STATUS}, pluck="name")
-	due = [leave for leave in latest_approved_leaves(on_leave).values() if getdate(leave.to_date) <= cutoff]
-	users = get_users_with_role(NO_SHOW_ALERT_ROLE) if due else []
-	for leave in due if users else []:
-		enqueue_create_notification(
-			users,
-			{
-				"type": "Alert",
-				"document_type": "Leave Application",
-				"document_name": leave.name,
-				"subject": _("{0} has not resumed work {1} days after leave ended on {2}").format(
-					leave.employee_name, NO_SHOW_ALERT_DAYS, formatdate(leave.to_date)
-				),
-			},
-			dedupe_on=["document_type", "document_name", "subject"],
-		)
 
 
 def annual_leave_types() -> list[str]:

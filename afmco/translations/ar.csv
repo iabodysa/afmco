@@ -15,7 +15,6 @@ Actual/360,فعلي/360
 Actual/365,فعلي/365
 Actual/Actual,فعلي/فعلي
 Add Supplier Details,إضافة بيانات المورد
-Adjust for Previous Salary Difference,تسوية فرق الراتب السابق
 Advance Account,حساب السلف
 Advance paid against {0} {1} cannot be greater than Grand Total {2},السلفة المدفوعة مقابل {0} {1} لا يمكن أن تتجاوز الإجمالي الكلي {2}
 Advanced expenses,المصروفات المقدمة
@@ -27,7 +26,6 @@ Ajeer Fees (Annual),رسوم أجير (سنوية)
 Ajeer Notification End Date,تاريخ انتهاء إشعار أجير
 Ajeer from,أجير من
 Ajman,عجمان
-All Salaries,جميع الرواتب
 Allow Cancel,السماح بالإلغاء
 Amount of expense,مبلغ المصروف
 Amount that has been paid against this advance,المبلغ المدفوع مقابل هذه السلفة
@@ -72,7 +70,6 @@ Border ID,رقم الحدود
 COMMENTS,التعليقات
 COMMISSION 2,العمولة 2
 Calculate,احسب
-Calculated Increase,الزيادة المحسوبة
 Cannot create Payment Request for document {0} because employee {1} is not Active.,لا يمكن إنشاء طلب صرف للمستند {0} لأن الموظف {1} غير نشط.
 Cash Custody and Petty Expenses Policy,سياسة العهد النقدية والمصروفات النثرية
 Chamber of Commerce Subscription,اشتراك الغرفة التجارية
@@ -149,7 +146,6 @@ Employee Financial Summary,الملخص المالي للموظف
 Employee ID Checker,مدقق الرقم الوظيفي
 Employee IDs,الأرقام الوظيفية
 Employee Insurance,تأمين الموظف
-Employee Salary Adjustment,تعديل راتب الموظف
 Employee Update Table,جدول تحديث الموظف
 Employee Visa,تأشيرة الموظف
 Employee card saved to attachments successfully,حفظت بطاقة الموظف في المرفقات بنجاح
@@ -197,7 +193,6 @@ Failed to update documents: {0},تعذر تحديث المستندات: {0}
 Failed to validate employees: {0},تعذر التحقق من الموظفين: {0}
 Fees per Transfer,الرسوم لكل تحويل
 Fetch Details,جلب التفاصيل
-Fetch Salary,جلب الراتب
 Fetching documents...,جار جلب المستندات...
 File already exists: {0},الملف موجود مسبقًا: {0}
 Filter Employees,تصفية الموظفين
@@ -217,7 +212,6 @@ Get Advance Leave Salary,جلب راتب الإجازة المقدم
 GitHub Sync ID,معرّف مزامنة GitHub
 Google Console,وحدة تحكم Google
 Grade,الدرجة
-Grade must be between 1 and 10.,يجب أن تكون الدرجة بين 1 و10.
 Group Type,نوع المجموعة
 HD Agent,موظف الدعم
 HD Service Level Agreement,اتفاقية مستوى الخدمة لمكتب المساعدة
@@ -261,7 +255,6 @@ Important,مهم
 In Process,قيد المعالجة
 Include Health Certificate,تضمين الشهادة الصحية
 Includes accommodation or transportation,يشمل السكن أو النقل
-Increase Rate (out of 100),نسبة الزيادة (من 100)
 Individual Profit,الربح الفردي
 Input Required,يلزم الإدخال
 Integration Status,حالة التكامل
@@ -298,7 +291,6 @@ KSA E-Invoicing QR,رمز QR للفوترة الإلكترونية في المم
 Labor File No.,رقم ملف مكتب العمل
 Labor Office File Number,رقم ملف مكتب العمل
 Labor Operational Costs Quotation Calculator,حاسبة عرض سعر التكاليف التشغيلية للعمالة
-Last Month Salary,راتب الشهر الماضي
 Last Salary Amount,مبلغ آخر راتب
 Last Salary Date,تاريخ آخر راتب
 Layout,التخطيط
@@ -429,7 +421,6 @@ Please select Bank Fees Account and VAT Account if applying fees.,يرجى اخ�
 Please select Payroll Entry,يرجى اختيار مسير الرواتب
 "Please select Transport Type as ""Supplier"" or ""Ticket Purchase"" to create Payment Order.","يرجى اختيار نوع النقل ""Supplier"" أو ""Ticket Purchase"" لإنشاء أمر الدفع."
 Please select a Payment Request first,يرجى اختيار طلب صرف أولًا
-Please select an Employee.,يرجى اختيار موظف.
 Please select an employee first.,يرجى اختيار موظف أولًا.
 Please select at least one document.,يرجى اختيار مستند واحد على الأقل.
 Please select documents to approve renewal.,يرجى اختيار المستندات للموافقة على التجديد.
@@ -504,7 +495,6 @@ Sadad Invoice Amount for Current Year,مبلغ فاتورة سداد للسنة 
 Safety Shoes Cost (Annual),تكلفة حذاء السلامة (سنوية)
 Salary Information,معلومات الراتب
 Salary Slip,قسيمة الراتب
-Salary for Last Month of Previous Year,راتب الشهر الأخير من السنة السابقة
 Sales Invoice Series,سلسلة فواتير المبيعات
 Saudi IBAN format: SA followed by 22 digits,صيغة الآيبان السعودي: SA يليها 22 رقمًا
 Saudi mobile format: 05XXXXXXXX or 9665XXXXXXXX,صيغة الجوال السعودي: 05XXXXXXXX أو 9665XXXXXXXX
@@ -513,7 +503,6 @@ Schedule for Later,جدولة لاحقًا
 Scheduled for {0},مجدول في {0}
 Search employees...,ابحث عن الموظفين...
 Select Payment Type,اختر نوع الدفع
-Select Salaries,اختر الرواتب
 Select reschedule date,اختر تاريخ إعادة الجدولة
 "Selected documents must use ""Supplier"" transport type and not be cancelled or rejected.","يجب أن يكون نوع النقل في المستندات المحددة ""Supplier"" وألا تكون ملغاة أو مرفوضة."
 Selected documents status:,حالة المستندات المحددة:
@@ -577,7 +566,6 @@ Total Cost with VAT (Monthly),إجمالي التكلفة شامل ضريبة ا
 Total Debit must equal Total Credit. The difference is,يجب أن يساوي إجمالي المدين إجمالي الدائن. الفرق هو
 Total Fees,إجمالي الرسوم
 Total Net Pay,إجمالي صافي الراتب
-Total New Salary,إجمالي الراتب الجديد
 Total Passengers,إجمالي الركاب
 Total Profit,إجمالي الربح
 Total Records,إجمالي السجلات
@@ -599,7 +587,6 @@ UNKNOWN,غير معروف
 Update your IBAN,تحديث رقم الآيبان
 Umm Al Quwain,أم القيوين
 Unable to calculate contract. Check joining date.,تعذر حساب العقد. تحقق من تاريخ المباشرة.
-Unexpected Increase,زيادة غير متوقعة
 Uniform Cost (Annual),تكلفة الزي الموحد (سنوية)
 Unregistered Employee,موظف غير مسجل
 Update All,تحديث الكل
@@ -641,7 +628,6 @@ Worker,العامل
 Worker's Contract Duration Cost,تكلفة مدة عقد العامل
 Working Hours Per Day,ساعات العمل اليومية
 Yearly Summary,الملخص السنوي
-Years of Service,سنوات الخدمة
 You are updating {0} document(s),أنت تحدّث {0} مستند
 "You cannot uncheck ""Bank Entry Created"" once it has been set.","لا يمكنك إلغاء تحديد ""Bank Entry Created"" بعد تعيينه."
 approved,موافق عليه
@@ -817,7 +803,6 @@ Contract Vacation Allowance,بدل إجازة العقد
 End of Service Settlement,تصفية نهاية الخدمة
 Location,الموقع
 Timesheet Details,تفاصيل سجل ساعات العمل
-Basic Information,المعلومات الأساسية
 Dependents,التابعون
 Update Log,سجل التحديثات
 Note,ملاحظة
@@ -1356,7 +1341,6 @@ Total Discounts,مجموع الخصومات,Samsa Tax Invoice
 Total Taxable Amount (Excluding VAT),الإجمالي الخاضع للضريبة (غير شامل ضريبة القيمة المضافة),Samsa Tax Invoice
 Total VAT,مجموع ضريبة القيمة المضافة,Samsa Tax Invoice
 Total Amount Due,إجمالي المبلغ المستحق,Samsa Tax Invoice
-Basic Information,المعلومات الأساسية,Employee Profile
 Verified,تم التحقق,Employee Profile
 Not Verified,لم يتم التحقق,Employee Profile
 Employee Number,الرقم الوظيفي,Employee Profile
@@ -16564,7 +16548,6 @@ Resumption Date cannot be in the future,لا يمكن أن يكون تاريخ �
 Resumption Date must be after the leave start date,يجب أن يكون تاريخ المباشرة بعد تاريخ بداية الإجازة
 Return Type,نوع العودة
 Shortened Leave Application,طلب الإجازة المختصر
-{0} has not resumed work {1} days after leave ended on {2},{0} لم يباشر العمل بعد {1} أيام من انتهاء إجازته في {2}
 Print as Table,طباعة كجدول
 Print Salary Slips,طباعة قسائم الرواتب
 No Salary Slip found,لم يعثر على قسيمة راتب

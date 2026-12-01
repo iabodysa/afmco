@@ -193,7 +193,6 @@ scheduler_events = {
 		"afmco.people_and_payroll.doctype.iqama_renewal_fee_tracking.iqama_renewal_fee_tracking.check_iqama_renewal_fee",
 		"afmco.people_and_payroll.doctype.iqama_renewal_tracking.iqama_renewal_tracking.check_iqama_renewal",
 		"afmco.people_and_payroll.leave_application.set_employees_on_leave",
-		"afmco.people_and_payroll.leave_application.alert_hr_of_employees_not_returned",
 	],
 	"hourly": [
 		"afmco.people_and_payroll.iqama.check_iqama_expiration",
