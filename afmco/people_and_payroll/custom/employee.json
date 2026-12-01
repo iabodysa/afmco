@@ -517,7 +517,7 @@
    "label": "Religion",
    "module": "People and Payroll",
    "name": "Employee-religion",
-   "options": "Muslim\nNon-Muslim\nIslam\nOthers\nChristianity",
+   "options": "Muslim\nNon-Muslim\nOthers\nChristianity",
    "reqd": "1"
   },
   {
