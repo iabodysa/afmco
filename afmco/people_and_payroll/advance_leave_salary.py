@@ -45,6 +45,7 @@ PAID = "Paid"
 UNPAID = "unpaid"
 TICKET_BRANCH_ONLY_FROM = getdate("2027-01-01")
 FINAL_EXIT = "Final Exit"
+SPONSORSHIP_TRANSFER = "Transfer of sponsorship"
 FINAL_EXIT_TICKET_ALLOWANCE = 600
 DRIFT_DAYS = 7
 OTHER_CLAIM = "Other"
@@ -177,6 +178,9 @@ def settlement_ticket_allowance(doc):
     if doc.term == FINAL_EXIT:
         doc.ticket_allowance = FINAL_EXIT_TICKET_ALLOWANCE
         return
+    if doc.term == SPONSORSHIP_TRANSFER:
+        doc.ticket_allowance = 0
+        return
     if getdate(doc.date_2 or today()) < TICKET_BRANCH_ONLY_FROM:
         source, name = "Employee", doc.employee
     else:
@@ -202,7 +206,7 @@ def recompute_settlement(doc):
     doc.years, doc.months, doc.days = (fixed(part) for part in span)
     ticket = (
         0
-        if doc.term == "Transfer of sponsorship" and doc.check1 == 0
+        if doc.term == SPONSORSHIP_TRANSFER and doc.check1 == 0
         else flt(doc.ticket_allowance)
     )
     allowance = js_round(unpaid_allowance(doc))
