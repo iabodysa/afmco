@@ -459,6 +459,7 @@
    "module": "People and Payroll",
    "name": "Employee-number_of_vacation_days_per_year",
    "options": "21\n0\n30",
+   "reqd": "1",
    "translatable": "1"
   },
   {

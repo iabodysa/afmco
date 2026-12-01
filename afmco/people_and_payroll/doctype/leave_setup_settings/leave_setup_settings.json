@@ -1,0 +1,79 @@
+{
+ "actions": [],
+ "creation": "2026-12-01 20:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "dry_run",
+  "policy_column",
+  "leave_type",
+  "policy_21",
+  "policy_30"
+ ],
+ "fields": [
+  {
+   "default": "0",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "default": "1",
+   "fieldname": "dry_run",
+   "fieldtype": "Check",
+   "label": "Dry Run"
+  },
+  {
+   "fieldname": "policy_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Paid Annual Leave - 21 days",
+   "fieldname": "leave_type",
+   "fieldtype": "Link",
+   "label": "Annual Leave Type",
+   "options": "Leave Type"
+  },
+  {
+   "default": "HR-LPOL-2024-00000",
+   "fieldname": "policy_21",
+   "fieldtype": "Link",
+   "label": "Leave Policy for 21 Days",
+   "options": "Leave Policy"
+  },
+  {
+   "default": "HR-LPOL-2024-00001",
+   "fieldname": "policy_30",
+   "fieldtype": "Link",
+   "label": "Leave Policy for 30 Days",
+   "options": "Leave Policy"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-01 20:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "People and Payroll",
+ "name": "Leave Setup Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "HR Manager",
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

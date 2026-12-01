@@ -186,6 +186,9 @@ scheduler_events = {
 		"0 8 * * *": [
 			"afmco.people_and_payroll.leave_application.remind_leave_approvers",
 		],
+		"30 2 * * *": [
+			"afmco.people_and_payroll.leave_setup.renew_due",
+		],
 	},
 	"daily": [
 		"afmco.people_and_payroll.doctype.iqama_renewal_tracking.iqama_renewal_tracking.reschedule_due_trackings",

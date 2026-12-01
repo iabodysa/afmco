@@ -6,6 +6,8 @@ from erpnext.setup.doctype.employee.employee import InactiveEmployeeStatusError
 from frappe import _
 from frappe.utils import get_link_to_form
 
+from afmco.people_and_payroll.leave_setup import queue_leave_setup
+
 HOLD_STATUS = "Hold"
 ON_LEAVE_STATUS = "On Leave"
 CORE_STAND_IN_STATUS = {HOLD_STATUS: "Inactive", ON_LEAVE_STATUS: "Active"}
@@ -15,6 +17,10 @@ HOLD_GUARD_FIELDS = {"Loan Disbursement": ("applicant",)}
 class AfmcoEmployee:
 	def validate(self):
 		self.run_with_core_status(super().validate)
+
+	def on_update(self):
+		super().on_update()
+		queue_leave_setup(self)
 
 	def update_user_status(self):
 		self.run_with_core_status(super().update_user_status)
