@@ -18,7 +18,6 @@ NO_SHOW_ALERT_ROLE = "HR Manager"
 REJECTION_WINDOW_DAYS = 90
 REJECTION_ALERT_SECONDS = 86400
 REPEAT_REJECTION_ALERT_METHOD = "repeat_rejection_alert"
-APPROVAL_REMINDER_METHOD = "approval_reminder"
 UNPAID_DAYS_PER_MONTH = 30
 
 
@@ -90,11 +89,6 @@ def send_repeat_rejection_alert(leave_application, rejected_by, rejected_on):
 		rejected_by=rejected_by, rejected_on=rejected_on, window_days=REJECTION_WINDOW_DAYS
 	)
 	doc.run_method(REPEAT_REJECTION_ALERT_METHOD)
-
-
-def remind_leave_approvers():
-	for name in frappe.get_all("Leave Application", filters={"status": "Open", "docstatus": 0}, pluck="name"):
-		frappe.get_doc("Leave Application", name).run_method(APPROVAL_REMINDER_METHOD)
 
 
 class AfmcoLeaveApplication:
