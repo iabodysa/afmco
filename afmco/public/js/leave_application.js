@@ -22,22 +22,12 @@ frappe.ui.form.on('Leave Application', {
         }
     },
     rejoin_after_leave: function(frm) {
-        const is_late = (doc) => frappe.datetime.get_diff(doc.resumption_date, frm.doc.to_date) > 1;
         const dialog = new frappe.ui.Dialog({
             title: __('Rejoin After Leave', null, 'Leave Application'),
             fields: [
                 {
                     fieldname: 'resumption_date', fieldtype: 'Date', label: __('Resumption Date'),
                     reqd: 1, default: frappe.datetime.get_today()
-                },
-                {
-                    fieldname: 'late_treatment', fieldtype: 'Select', label: __('Late Days Treatment'),
-                    options: [
-                        { label: '', value: '' },
-                        { label: __('Absent'), value: 'Absent' },
-                        { label: __('Leave Without Pay'), value: 'Leave Without Pay' }
-                    ],
-                    depends_on: is_late, mandatory_depends_on: is_late
                 }
             ],
             primary_action_label: __('Save'),

@@ -13,8 +13,6 @@ from afmco.people_and_payroll.salary_slip import ACTIVE_STATUS
 ON_TIME = "On Time"
 EARLY = "Early"
 LATE = "Late"
-LEAVE_WITHOUT_PAY = "Leave Without Pay"
-ABSENT = "Absent"
 APPROVED = "Approved"
 
 
@@ -46,7 +44,6 @@ class LeaveResumption(Document):
 			or_filters={
 				"leave_application": self.leave_application,
 				"amended_leave_application": self.leave_application,
-				"late_leave_application": self.leave_application,
 			},
 			pluck="name",
 			limit=1,
@@ -66,8 +63,6 @@ class LeaveResumption(Document):
 		else:
 			self.return_type = ON_TIME
 			self.days_difference = 0
-		if self.return_type != LATE:
-			self.late_treatment = None
 
 	def late_dates(self):
 		return add_days(self.to_date, 1), add_days(self.resumption_date, -1)
@@ -86,8 +81,6 @@ class LeaveResumption(Document):
 	def on_submit(self):
 		if self.return_type == EARLY:
 			self.shorten_leave()
-		elif self.return_type == LATE:
-			self.record_late_days()
 		self.set_leave_rejoining_date(self.resumption_date)
 		self.set_employee_status(ACTIVE_STATUS, self.resumption_date)
 		frappe.get_doc("Employee", self.employee).add_comment(
@@ -103,10 +96,6 @@ class LeaveResumption(Document):
 			)
 
 	def on_cancel(self):
-		if self.late_leave_application:
-			cancel_linked("Leave Application", self.late_leave_application)
-		for name in (self.late_attendance or "").split():
-			cancel_linked("Attendance", name)
 		self.set_leave_rejoining_date(None)
 		self.set_employee_status(ON_LEAVE_STATUS, None)
 
@@ -121,48 +110,13 @@ class LeaveResumption(Document):
 		shortened.submit()
 		self.db_set("amended_leave_application", shortened.name)
 
-	def record_late_days(self):
-		start, end = self.late_dates()
-		if self.late_treatment == LEAVE_WITHOUT_PAY:
-			late = frappe.get_doc(
-				{
-					"doctype": "Leave Application",
-					"employee": self.employee,
-					"company": self.company,
-					"leave_type": LEAVE_WITHOUT_PAY,
-					"from_date": start,
-					"to_date": end,
-					"status": APPROVED,
-					"leave_approver": frappe.db.get_value(
-						"Leave Application", self.leave_application, "leave_approver"
-					),
-					"description": _("Late return from {0}").format(self.leave_application),
-				}
-			)
-			late.insert()
-			late.submit()
-			self.db_set("late_leave_application", late.name)
-			return
-		names = []
-		for day in self.late_working_dates():
-			attendance = frappe.get_doc(
-				{
-					"doctype": "Attendance",
-					"employee": self.employee,
-					"company": self.company,
-					"attendance_date": day,
-					"status": ABSENT,
-				}
-			)
-			attendance.insert()
-			attendance.submit()
-			names.append(attendance.name)
-		self.db_set("late_attendance", "\n".join(names))
-
 	def set_leave_rejoining_date(self, value):
-		leaves = (self.amended_leave_application or self.leave_application, self.late_leave_application)
-		for name in filter(None, leaves):
-			frappe.db.set_value("Leave Application", name, "date_of_rejoing", value)
+		frappe.db.set_value(
+			"Leave Application",
+			self.amended_leave_application or self.leave_application,
+			"date_of_rejoing",
+			value,
+		)
 
 	def set_employee_status(self, status, rejoining_date):
 		employee = frappe.get_doc("Employee", self.employee)

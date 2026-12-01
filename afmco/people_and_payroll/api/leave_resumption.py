@@ -5,13 +5,12 @@ import frappe
 
 
 @frappe.whitelist(methods=["POST"])
-def create(leave_application: str, resumption_date: str, late_treatment: str | None = None) -> str:
+def create(leave_application: str, resumption_date: str) -> str:
 	resumption = frappe.get_doc(
 		{
 			"doctype": "Leave Resumption",
 			"leave_application": leave_application,
 			"resumption_date": resumption_date,
-			"late_treatment": late_treatment,
 		}
 	)
 	resumption.insert()

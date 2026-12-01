@@ -16612,10 +16612,6 @@ An early resumption cannot be cancelled. Amend Leave Application {0} instead.,ل
 Early,مبكرة
 Employee rejoined after leave on {0},باشر الموظف العمل بعد الإجازة في {0}
 Late,متأخرة
-Late Days Attendance,حضور أيام التأخير
-Late Days Leave Application,إجازة أيام التأخير
-Late Days Treatment,معالجة أيام التأخير
-Late return from {0},تأخر في العودة من {0}
 Leave Application {0} is not approved,طلب الإجازة {0} غير معتمد
 Leave Resumption,مباشرة عمل
 Leave Resumption {0} already records this leave,مباشرة العمل {0} مسجلة لهذه الإجازة
