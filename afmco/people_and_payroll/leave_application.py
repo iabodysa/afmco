@@ -280,7 +280,7 @@ def unpaid_days(employee, start, end):
 			"employee": employee,
 			"docstatus": 1,
 			"status": "Approved",
-			"leave_type": ("in", frappe.get_all("Leave Type", filters={"is_lwp": 1}, pluck="name") or [""]),
+			"leave_type": ("in", frappe.get_all("Leave Type", filters={"is_lwp": 1, "uses_leave_balance": 0}, pluck="name") or [""]),
 			"from_date": ("<=", end),
 			"to_date": (">=", start),
 		},
