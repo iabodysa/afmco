@@ -9,7 +9,13 @@
   "policy_column",
   "leave_type",
   "policy_21",
-  "policy_30"
+  "policy_30",
+  "hajj_section",
+  "hajj_leave_type",
+  "hajj_days",
+  "hajj_column",
+  "hajj_after_days",
+  "hajj_to_date"
  ],
  "fields": [
   {
@@ -48,11 +54,47 @@
    "fieldtype": "Link",
    "label": "Leave Policy for 30 Days",
    "options": "Leave Policy"
+  },
+  {
+   "fieldname": "hajj_section",
+   "fieldtype": "Section Break",
+   "label": "Hajj Leave"
+  },
+  {
+   "default": "Hajj Leave",
+   "fieldname": "hajj_leave_type",
+   "fieldtype": "Link",
+   "label": "Hajj Leave Type",
+   "options": "Leave Type"
+  },
+  {
+   "default": "15",
+   "fieldname": "hajj_days",
+   "fieldtype": "Float",
+   "label": "Hajj Leave Days",
+   "non_negative": 1
+  },
+  {
+   "fieldname": "hajj_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "730",
+   "fieldname": "hajj_after_days",
+   "fieldtype": "Int",
+   "label": "Days After Joining",
+   "non_negative": 1
+  },
+  {
+   "default": "2099-12-31",
+   "fieldname": "hajj_to_date",
+   "fieldtype": "Date",
+   "label": "Hajj Leave Valid Until"
   }
  ],
  "issingle": 1,
  "links": [],
- "modified": "2026-12-01 20:00:00.000000",
+ "modified": "2026-12-01 21:00:00.000000",
  "modified_by": "Administrator",
  "module": "People and Payroll",
  "name": "Leave Setup Settings",

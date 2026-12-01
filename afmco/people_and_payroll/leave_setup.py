@@ -6,7 +6,7 @@ import frappe
 from dateutil.relativedelta import relativedelta
 from frappe import _
 from frappe.query_builder.functions import Max
-from frappe.utils import cstr, flt, get_first_day, getdate, today
+from frappe.utils import add_days, cint, cstr, flt, get_first_day, getdate, today
 from hrms.hr.doctype.leave_application.leave_application import get_leave_balance_on
 
 from afmco.people_and_payroll.advance_leave_salary import (
@@ -118,14 +118,23 @@ def run_for_employee(employee, as_of=None):
 	frappe.set_user("Administrator")
 	setup = settings()
 	if setup.dry_run:
-		return preview(employee, as_of)
+		return preview(employee, as_of)["rows"]
 	frappe.db.savepoint("leave_setup")
 	try:
-		return set_up(employee, as_of, setup)
+		rows = set_up(employee, as_of, setup)
 	except Exception:
 		frappe.db.rollback(save_point="leave_setup")
 		frappe.log_error(title=_("Leave setup failed"), reference_doctype="Employee", reference_name=employee)
 		frappe.get_doc("Employee", employee).add_comment("Comment", _("Leave setup failed, see Error Log."))
+		return
+	for skipped in (row for row in rows if row.get("skipped")):
+		frappe.log_error(
+			title=_("Hajj leave allocation skipped"),
+			message=skipped["skipped"],
+			reference_doctype="Employee",
+			reference_name=employee,
+		)
+	return rows
 
 
 def preview(employee=None, as_of=None, start=0, page_length=None):
@@ -140,7 +149,11 @@ def preview(employee=None, as_of=None, start=0, page_length=None):
 			rows.append({"employee": name, "error": cstr(error)})
 		frappe.db.rollback(save_point="leave_setup_preview")
 	frappe.db.rollback()
-	return rows
+	counts = {}
+	for line in rows:
+		key = "error" if line.get("error") else f"{line['doctype']}{' skipped' if line.get('skipped') else ''}"
+		counts[key] = counts.get(key, 0) + 1
+	return {"counts": counts, "rows": rows}
 
 
 def set_up(name, as_of, setup) -> list[dict]:
@@ -168,11 +181,51 @@ def set_up(name, as_of, setup) -> list[dict]:
 			rows.append(
 				row(adjustment, adjustment_type=adjustment.adjustment_type, leaves=adjustment.leaves_to_adjust)
 			)
+	if setup.hajj_leave_type:
+		rows.extend(allocate_hajj(employee, setup))
 	return rows
 
 
 def row(doc, **values):
 	return {"employee": doc.employee, "doctype": doc.doctype, "name": doc.name, **values}
+
+
+def allocate_hajj(employee, setup) -> list[dict]:
+	start = add_days(getdate(employee.date_of_joining), cint(setup.hajj_after_days))
+	end = getdate(setup.hajj_to_date)
+	existing = frappe.get_all(
+		ALLOCATION,
+		filters={
+			"employee": employee.name,
+			"leave_type": setup.hajj_leave_type,
+			"docstatus": 1,
+			"from_date": ["<=", end],
+			"to_date": [">=", start],
+		},
+		fields=["name", "from_date", "to_date"],
+	)
+	if any(getdate(found.from_date) == start and getdate(found.to_date) == end for found in existing):
+		return []
+	hajj = {"employee": employee.name, "doctype": ALLOCATION, "leave_type": setup.hajj_leave_type}
+	if existing:
+		return [{**hajj, "skipped": _("Overlaps {0}").format(", ".join(found.name for found in existing))}]
+	frappe.db.savepoint("leave_setup_hajj")
+	try:
+		doc = frappe.get_doc(
+			doctype=ALLOCATION,
+			employee=employee.name,
+			leave_type=setup.hajj_leave_type,
+			from_date=start,
+			to_date=end,
+			new_leaves_allocated=flt(setup.hajj_days),
+			carry_forward=0,
+		)
+		doc.insert()
+		doc.submit()
+	except Exception as error:
+		frappe.db.rollback(save_point="leave_setup_hajj")
+		return [{**hajj, "skipped": cstr(error)}]
+	return [{**hajj, "name": doc.name, "from_date": doc.from_date, "to_date": doc.to_date, "leaves": doc.new_leaves_allocated}]
 
 
 def ledger_doc(employee, day):

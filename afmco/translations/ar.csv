@@ -16694,3 +16694,9 @@ Leave setup failed,فشل تجهيز الإجازات
 "Leave setup failed, see Error Log.",فشل تجهيز الإجازات، راجع سجل الأخطاء.
 Set the annual leave type in Leave Setup Settings.,حدد نوع الإجازة السنوية في إعدادات تجهيز الإجازات.
 Set the leave policy for {0} days in Leave Setup Settings.,حدد سياسة الإجازات لـ {0} يومًا في إعدادات تجهيز الإجازات.
+Days After Joining,عدد الأيام بعد المباشرة
+Hajj Leave Days,أيام إجازة الحج
+Hajj Leave Type,نوع إجازة الحج
+Hajj Leave Valid Until,صلاحية إجازة الحج حتى
+Hajj leave allocation skipped,تم تخطي تخصيص إجازة الحج
+Overlaps {0},يتداخل مع {0}
