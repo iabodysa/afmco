@@ -171,6 +171,8 @@ def settlement_days(reason, service, stored):
 
 
 def recompute_settlement(doc):
+    if not doc.ticket_allowance_confirmed:
+        default_ticket_allowance(doc)
     doc.salary_per_day = daily_wage(doc.total_salary)
     if not (doc.date_1 and doc.date_2):
         return

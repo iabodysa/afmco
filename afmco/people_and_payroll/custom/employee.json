@@ -69,6 +69,7 @@
    "permlevel": "1"
   },
   {
+   "depends_on": "eval:doc.nationality != 'Saudi Arabia' && doc.employment_type != 'Freelancer'",
    "dt": "Employee",
    "fieldname": "border_id",
    "fieldtype": "Data",
@@ -163,6 +164,7 @@
    "options": "Corporation"
   },
   {
+   "depends_on": "eval:doc.nationality != 'Saudi Arabia' && doc.employment_type != 'Freelancer'",
    "dt": "Employee",
    "fieldname": "ajeer_from",
    "fieldtype": "Link",
@@ -202,7 +204,8 @@
    "insert_after": "attendance_device_id",
    "label": "Date Of Rejoining",
    "module": "People and Payroll",
-   "name": "Employee-date_of_rejoining"
+   "name": "Employee-date_of_rejoining",
+   "read_only": 1
   },
   {
    "dt": "Employee",
@@ -231,6 +234,7 @@
    "name": "Employee-muqeem__gosi"
   },
   {
+   "depends_on": "eval:doc.nationality != 'Saudi Arabia'",
    "dt": "Employee",
    "fieldname": "muqeem_balance",
    "fieldtype": "Int",
@@ -241,6 +245,7 @@
    "name": "Employee-muqeem_balance"
   },
   {
+   "depends_on": "eval:doc.nationality != 'Saudi Arabia'",
    "dt": "Employee",
    "fieldname": "muqeem_violations_cost",
    "fieldtype": "Currency",
@@ -251,6 +256,7 @@
    "name": "Employee-muqeem_violations_cost"
   },
   {
+   "depends_on": "eval:doc.nationality != 'Saudi Arabia'",
    "dt": "Employee",
    "fieldname": "muqeem_violations_count",
    "fieldtype": "Int",
@@ -261,6 +267,7 @@
    "name": "Employee-muqeem_violations_count"
   },
   {
+   "depends_on": "eval:doc.nationality != 'Saudi Arabia'",
    "dt": "Employee",
    "fieldname": "sponsor_name",
    "fieldtype": "Data",
@@ -273,6 +280,7 @@
    "translatable": "1"
   },
   {
+   "depends_on": "eval:doc.nationality != 'Saudi Arabia' && doc.employment_type != 'Freelancer'",
    "dt": "Employee",
    "fieldname": "date_1",
    "fieldtype": "Date",
@@ -305,7 +313,7 @@
    "options": "currency"
   },
   {
-   "depends_on": "eval:doc.salary_mode == 'Bank'",
+   "depends_on": "eval:doc.iban_holder_name",
    "dt": "Employee",
    "fieldname": "iban_holder_name",
    "fieldtype": "Data",
@@ -369,6 +377,7 @@
    "unique": "1"
   },
   {
+   "depends_on": "eval:doc.nationality != 'Saudi Arabia'",
    "dt": "Employee",
    "fieldname": "iqama_expiration_date",
    "fieldtype": "Date",
@@ -382,6 +391,7 @@
    "name": "Employee-iqama_expiration_date"
   },
   {
+   "depends_on": "eval:doc.nationality != 'Saudi Arabia'",
    "dt": "Employee",
    "fieldname": "iqama_issuance_date",
    "fieldtype": "Date",
@@ -539,6 +549,7 @@
    "dt": "Employee",
    "fieldname": "ticket_allowance",
    "fieldtype": "Currency",
+   "hidden": 1,
    "idx": "77",
    "insert_after": "number_of_vacation_days_per_year",
    "label": "Ticket allowance",
@@ -569,6 +580,7 @@
    "name": "Employee-vacation_allowance1"
   },
   {
+   "depends_on": "eval:doc.nationality != 'Saudi Arabia' && doc.employment_type != 'Freelancer'",
    "dt": "Employee",
    "fieldname": "visa_issuance_date",
    "fieldtype": "Date",
@@ -1202,6 +1214,50 @@
    "read": 1,
    "report": 0,
    "role": "Payroll User",
+   "select": 0,
+   "share": 0,
+   "submit": 0,
+   "write": 0
+  },
+  {
+   "amend": 0,
+   "cancel": 0,
+   "create": 0,
+   "delete": 0,
+   "email": 0,
+   "export": 0,
+   "if_owner": 0,
+   "import": 0,
+   "parent": "Employee",
+   "parentfield": "NULL",
+   "parenttype": "NULL",
+   "permlevel": 3,
+   "print": 0,
+   "read": 1,
+   "report": 0,
+   "role": "HR User",
+   "select": 0,
+   "share": 0,
+   "submit": 0,
+   "write": 0
+  },
+  {
+   "amend": 0,
+   "cancel": 0,
+   "create": 0,
+   "delete": 0,
+   "email": 0,
+   "export": 0,
+   "if_owner": 0,
+   "import": 0,
+   "parent": "Employee",
+   "parentfield": "NULL",
+   "parenttype": "NULL",
+   "permlevel": 3,
+   "print": 0,
+   "read": 1,
+   "report": 0,
+   "role": "HR Manager",
    "select": 0,
    "share": 0,
    "submit": 0,
@@ -2495,6 +2551,56 @@
    "property": "label",
    "property_type": "Data",
    "value": "Salary and Bank"
+  },
+  {
+   "doc_type": "Employee",
+   "doctype_or_field": "DocField",
+   "field_name": "passport_number",
+   "module": "People and Payroll",
+   "name": "Employee-passport_number-depends_on",
+   "property": "depends_on",
+   "property_type": "Data",
+   "value": "eval:doc.nationality != 'Saudi Arabia'"
+  },
+  {
+   "doc_type": "Employee",
+   "doctype_or_field": "DocField",
+   "field_name": "valid_upto",
+   "module": "People and Payroll",
+   "name": "Employee-valid_upto-depends_on",
+   "property": "depends_on",
+   "property_type": "Data",
+   "value": "eval:doc.nationality != 'Saudi Arabia'"
+  },
+  {
+   "doc_type": "Employee",
+   "doctype_or_field": "DocField",
+   "field_name": "relieving_date",
+   "module": "People and Payroll",
+   "name": "Employee-relieving_date-depends_on",
+   "property": "depends_on",
+   "property_type": "Data",
+   "value": "eval:doc.status == 'Left' || doc.relieving_date"
+  },
+  {
+   "doc_type": "Employee",
+   "doctype_or_field": "DocField",
+   "field_name": "bank_ac_no",
+   "module": "People and Payroll",
+   "name": "Employee-bank_ac_no-depends_on",
+   "property": "depends_on",
+   "property_type": "Data",
+   "value": "eval:doc.salary_mode == 'Bank' || doc.bank_ac_no"
+  },
+  {
+   "doc_type": "Employee",
+   "doctype_or_field": "DocField",
+   "field_name": "bank_name",
+   "module": "People and Payroll",
+   "name": "Employee-bank_name-depends_on",
+   "property": "depends_on",
+   "property_type": "Data",
+   "value": "eval:doc.salary_mode == 'Bank' || doc.bank_name"
   }
  ],
  "sync_on_migrate": 1

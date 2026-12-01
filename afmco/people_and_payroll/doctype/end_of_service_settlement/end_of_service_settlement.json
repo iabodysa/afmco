@@ -251,7 +251,6 @@
    "fieldtype": "Column Break"
   },
   {
-   "fetch_from": "employee.ticket_allowance",
    "fieldname": "ticket_allowance",
    "fieldtype": "Currency",
    "label": "Ticket allowance"
@@ -583,7 +582,7 @@
    "link_fieldname": "tax_invoice_number"
   }
  ],
- "modified": "2026-11-11 12:00:00.000000",
+ "modified": "2026-12-02 02:02:00.000000",
  "module": "People and Payroll",
  "name": "End of Service Settlement",
  "naming_rule": "By \"Naming Series\" field",
