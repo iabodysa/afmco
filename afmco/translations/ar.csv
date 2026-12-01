@@ -1552,8 +1552,8 @@ Set a default company first.,حدد الشركة الافتراضية أولًا
 Expected exactly one {0} for {1}; found {2}.,المطلوب {0} واحد فقط لـ {1}، والموجود {2}.,SADAD Bulk
 All your services,جميع خدماتك
 in one place,في مكان واحد
-Employee Status Before Relieving,حالة الموظف قبل ترك العمل
-Employee Values Before Relieving,قيم الموظف قبل ترك العمل
+Employee Status Before Relieving,حالة الموظف قبل إنهاء الخدمة
+Employee Values Before Relieving,قيم الموظف قبل إنهاء الخدمة
 Acted On My Documents,مستنداتي التي اتّخذ عليها إجراء
 Acted on by {0},نفّذ الإجراء {0}
 Action Inbox,إجراءاتي
@@ -1687,14 +1687,14 @@ Date for next scheduled assessment,تاريخ التقييم المجدول ال
 Drill Communication Briefing Done,تمت الإحاطة بشأن التمرين والتواصل
 Emergency Policy Awareness,الوعي بسياسة الطوارئ
 Evacuation Roles Assigned,تحديد أدوار الإخلاء
-Exit Leave Policy Awareness,الوعي بسياسة الخروج والإجازات
+Exit Leave Policy Awareness,الاطلاع على سياسة إنهاء الخدمة والإجازات
 First Aid AED Training Done,تم التدريب على الإسعافات الأولية وجهاز الصدمات
 Grievance Policy Awareness,الوعي بسياسة التظلمات
 Has drill and communication briefing been done,هل تمت الإحاطة بشأن التمرين والتواصل
 Has first aid and AED training been completed,هل اكتمل التدريب على الإسعافات الأولية وجهاز الصدمات الكهربائية
 Health Issues Found,وجود مشكلات صحية
 Is participant aware of emergency policy,هل المشارك على علم بسياسة الطوارئ
-Is participant aware of exit/leave policy,هل المشارك على علم بسياسة الخروج والإجازات
+Is participant aware of exit/leave policy,هل المشارك مطلع على سياسة إنهاء الخدمة والإجازات
 Is participant aware of grievance policy,هل المشارك على علم بسياسة التظلمات
 Is participant aware of medical insurance,هل المشارك على علم بالتأمين الطبي
 Issues Identification,تحديد المشكلات
@@ -1884,7 +1884,7 @@ Employee Status,حالة الموظف
 Employee Update,تحديث بيانات الموظف
 Employee details,بيانات الموظف
 Enable JV Creation On Sales Invoice Submit,تفعيل إنشاء قيد اليومية عند اعتماد فاتورة المبيعات
-End of Service Reason,سبب انتهاء الخدمة
+End of Service Reason,سبب إنهاء الخدمة
 EndDate,تاريخ النهاية
 Enter Reason for Urgency,أدخل سبب الاستعجال
 Establishment Name,اسم المنشأة
@@ -2219,7 +2219,7 @@ Is Primary Phone,الهاتف الأساسي
 Maintenance User,مستخدم الصيانة
 No default Address Template found. Please create a new one from Setup > Printing and Branding > Address Template.,لم يتم العثور على قالب عنوان افتراضي. يرجى إنشاء قالب جديد من الإعداد > الطباعة والعلامة التجارية > قالب العنوان.
 Open,مفتوح
-Personal,البيانات الشخصية
+Personal,شخصي
 Please set Email Address,يرجى تحديد عنوان البريد الإلكتروني
 Preferred Billing Address,عنوان الفوترة المفضل
 Preferred Shipping Address,عنوان الشحن المفضل
@@ -9729,7 +9729,7 @@ Exception Budget Approver Role,دور مسؤول موافقة استثناءات
 Exchange Gain / Loss Account,حساب الربح / الخسارة الناتج عن الصرف
 Existing Company,الشركة الحالية
 Existing Company ,الشركة الحالية 
-Exit Interview Held On,تاريخ إجراء مقابلة الخروج
+Exit Interview Held On,تاريخ مقابلة إنهاء الخدمة
 Expenses Added To Stock Account,المصروفات المضافة إلى حساب المخزون
 Expenses Added To Stock Contra Account,المصروفات المضافة إلى الحساب المقابل للمخزون
 Failed to create demo data,فشل إنشاء البيانات التجريبية
@@ -9865,7 +9865,7 @@ Personal Email,البريد الإلكتروني الشخصي
 Personalizing your setup,جار تخصيص الإعداد
 Please enter Approving Role or Approving User,يرجى إدخال دور الموافقة أو المستخدم الموافق
 Please enter Employee Id of this sales person,يرجى إدخال الرقم الوظيفي لمندوب المبيعات هذا
-Please enter relieving date.,يرجى إدخال تاريخ ترك العمل.
+Please enter relieving date.,يرجى إدخال تاريخ إنهاء الخدمة.
 Please generate the To Delete list before submitting,يرجى إنشاء قائمة الحذف قبل الاعتماد
 Please generate To Delete list before submitting,يرجى إنشاء قائمة الحذف قبل الاعتماد
 Please make sure the employees above report to another Active employee.,يرجى التأكد من أن الموظفين أعلاه يتبعون موظفًا نشطًا آخر.
@@ -9897,7 +9897,7 @@ Quotation Lost Reason,سبب خسارة عرض السعر
 Quotation Lost Reason Detail,تفاصيل سبب خسارة عرض السعر
 Reconciliation Takes Effect On,تسري التسوية في
 Referral Code,رمز الإحالة
-Relieving Date,تاريخ ترك العمل
+Relieving Date,تاريخ إنهاء الخدمة
 Remove Zero Counts,إزالة الأعداد الصفرية
 Removed {0} rows with zero document count. Please save to persist changes.,تمت إزالة {0} من الصفوف ذات عدد المستندات الصفري. يرجى الحفظ لتثبيت التغييرات.
 Rented,مستأجر
@@ -11768,7 +11768,7 @@ Effective From,ساري من
 Effective To,ساري حتى
 Employee advance account {0} should be of type {1}.,يجب أن يكون حساب سلف الموظف {0} من النوع {1}.
 "Employee can be named by Employee ID if you assign one, or via Naming Series. Select your preference here.",يمكن تسمية الموظف بالرقم الوظيفي إن عيّنته، أو عبر سلسلة الترقيم. حدد ما تفضله هنا.
-Employee Exit Settings,إعدادات خروج الموظف
+Employee Exit Settings,إعدادات إنهاء خدمة الموظف
 Employee Feedback Criteria,معايير ملاحظات الموظف
 Employee Feedback Rating,تقييم ملاحظات الموظف
 Employee Grievance,تظلم موظف
@@ -11822,16 +11822,16 @@ Exclude Holidays,استبعاد العطلات
 Excluded {0} Non-Encashable Leaves for {1},تم استبعاد {0} من الإجازات غير القابلة للتعويض النقدي لـ {1}
 Existing Record,السجل الحالي
 Existing Shift Assignments,إسنادات الورديات الحالية
-Exit Confirmed,تم تأكيد الخروج
-Exit Interview,مقابلة الخروج
-Exit Interview Pending,مقابلة الخروج قيد الانتظار
-Exit Interview {0} already exists for Employee: {1},مقابلة الخروج {0} موجودة مسبقًا للموظف: {1}
-Exit Questionnaire,استبيان الخروج
-Exit Questionnaire Notification,إشعار استبيان الخروج
-Exit Questionnaire Notification Template,قالب إشعار استبيان الخروج
-Exit Questionnaire Pending,استبيان الخروج قيد الانتظار
-Exit Questionnaire Web Form,نموذج ويب لاستبيان الخروج
-Exits (This Month),حالات الخروج (هذا الشهر)
+Exit Confirmed,تم تأكيد إنهاء الخدمة
+Exit Interview,مقابلة إنهاء الخدمة
+Exit Interview Pending,مقابلة إنهاء الخدمة قيد الانتظار
+Exit Interview {0} already exists for Employee: {1},مقابلة إنهاء الخدمة {0} موجودة مسبقًا للموظف: {1}
+Exit Questionnaire,استبيان إنهاء الخدمة
+Exit Questionnaire Notification,إشعار استبيان إنهاء الخدمة
+Exit Questionnaire Notification Template,قالب إشعار استبيان إنهاء الخدمة
+Exit Questionnaire Pending,استبيان إنهاء الخدمة قيد الانتظار
+Exit Questionnaire Web Form,نموذج ويب لاستبيان إنهاء الخدمة
+Exits (This Month),حالات إنهاء الخدمة (هذا الشهر)
 Expected Average Rating,متوسط التقييم المتوقع
 Expected By,مطلوب بحلول
 Expected Compensation,التعويض المتوقع
@@ -12013,7 +12013,7 @@ Maximum Overtime Hours Allowed,الحد الأقصى المسموح به لسا�
 Maximum Overtime Hours Allowed Per Day,الحد الأقصى المسموح به لساعات العمل الإضافي في اليوم
 Minimum working days required since Date of Joining to apply for this leave,الحد الأدنى لأيام العمل المطلوبة منذ تاريخ المباشرة للتقدم بهذه الإجازة
 Missing Advance Account,حساب السلف مفقود
-Missing Relieving Date,تاريخ ترك العمل مفقود
+Missing Relieving Date,تاريخ إنهاء الخدمة غير مدخل
 modify_half_day_status,تعديل حالة نصف اليوم
 Multiple Shift Assignments,إسنادات ورديات متعددة
 New Hires (This Month),الموظفون الجدد (هذا الشهر)
@@ -12118,7 +12118,7 @@ Please set a date range less than 90 days.,يرجى تعيين نطاق توار
 Please set Earning Component for Leave type: {0}.,يرجى تعيين مكون الاستحقاق لنوع الإجازة: {0}.
 Please set the Appraisal Template for all the {0} or select the template in the Employees table below.,يرجى تعيين نموذج تقييم الأداء لجميع {0} أو تحديد النموذج في جدول الموظفين أدناه.
 Please set the date range.,يرجى تعيين نطاق التواريخ.
-Please set the relieving date for employee {0},يرجى تعيين تاريخ ترك العمل للموظف {0}
+Please set the relieving date for employee {0},يرجى إدخال تاريخ إنهاء الخدمة للموظف {0}
 Please set {0} and {1} in {2}.,يرجى تعيين {0} و{1} في {2}.
 Please set {0} for Employee {1},يرجى تعيين {0} للموظف {1}
 Please set {0} for the Employee: {1},يرجى تعيين {0} للموظف: {1}
@@ -12164,7 +12164,7 @@ Referrer Details,تفاصيل صاحب الترشيح
 Referrer Name,اسم صاحب الترشيح
 Reflections,الانطباعات
 Reject Employee Referral,رفض ترشيح الموظف
-Relieving Date Missing,تاريخ ترك العمل مفقود
+Relieving Date Missing,تاريخ إنهاء الخدمة غير مدخل
 Repeat On Days,التكرار في الأيام
 Reports To,المدير المباشر
 Requested By (Name),مقدم الطلب (الاسم)
@@ -12220,19 +12220,19 @@ Self Appraisal Score,درجة التقييم الذاتي
 Self Score,الدرجة الذاتية
 Self-approval for Expense Claims is not allowed,لا يسمح بالموافقة الذاتية على مطالبات المصروفات
 Self-approval for leaves is not allowed,لا يسمح بالموافقة الذاتية على الإجازات
-Send Exit Questionnaire,إرسال استبيان الخروج
-Send Exit Questionnaires,إرسال استبيانات الخروج
+Send Exit Questionnaire,إرسال استبيان إنهاء الخدمة
+Send Exit Questionnaires,إرسال استبيانات إنهاء الخدمة
 Send Interview Feedback Reminder,إرسال تذكير بتقييم المقابلة
 Send Interview Reminder,إرسال تذكير بالمقابلة
 Send Leave Notification,إرسال إشعار الإجازة
 Sending Failed due to missing email information for employee(s): {1},فشل الإرسال لعدم توفر معلومات البريد الإلكتروني للموظف (الموظفين): {1}
 Sent Successfully: {0},تم الإرسال بنجاح: {0}
-Separation Activities,أنشطة انتهاء الخدمة
-Separation Begins On,يبدأ انتهاء الخدمة في
+Separation Activities,إجراءات إنهاء الخدمة
+Separation Begins On,تاريخ بدء إنهاء الخدمة
 Set filters to fetch employees,تعيين عوامل التصفية لجلب الموظفين
 Set Leave Details,تعيين تفاصيل الإجازة
 Set optional filters to fetch employees in the appraisee list,عيّن عوامل تصفية اختيارية لجلب الموظفين إلى قائمة الخاضعين للتقييم
-Set Relieving Date for Employee: {0},تعيين تاريخ ترك العمل للموظف: {0}
+Set Relieving Date for Employee: {0},إدخال تاريخ إنهاء الخدمة للموظف: {0}
 Set the frequency for holiday reminders,تعيين تكرار تذكيرات العطلات
 Set the properties that should be updated in the Employee master on promotion submission,عيّن الخصائص التي يجب تحديثها في البيانات الرئيسية للموظف عند اعتماد الترقية
 Set the status to {0} if required.,عيّن الحالة إلى {0} إذا لزم الأمر.
@@ -12483,7 +12483,7 @@ Employee Info,معلومات الموظف
 Employee Referral {0} is not applicable for referral bonus.,ترشيح الموظف {0} غير مؤهل لمكافأة الترشيح.
 Employee {0} already submitted an application {1} for the payroll period {2},اعتمد الموظف {0} بالفعل الطلب {1} لفترة الرواتب {2}
 "Employee {0} has already claimed the benefit '{1}' for {2} ({3}).<br>To prevent overpayments, only one claim per benefit type is allowed in each payroll cycle.",طالب الموظف {0} بالفعل بالميزة '{1}' عن {2} ({3}).<br>لمنع الدفع الزائد، يسمح بمطالبة واحدة فقط لكل نوع ميزة في كل دورة رواتب.
-Employee {0} relieved on {1} must be set as 'Left',يجب تعيين حالة الموظف {0} الذي ترك العمل في {1} إلى 'منتهي الخدمة'
+Employee {0} relieved on {1} must be set as 'Left',يجب تعيين حالة الموظف {0} الذي أُنهيت خدمته في {1} إلى 'منتهي الخدمة'
 Employee: {0} have to complete minimum {1} years for gratuity,الموظف: {0} يجب أن يكمل {1} سنوات على الأقل لاستحقاق مكافأة نهاية الخدمة
 Enabled only for Employee Benefit components from Salary Structure Assignment,مفعّل فقط لمكونات مزايا الموظفين من إسناد هيكل الراتب
 End date: {0},تاريخ الانتهاء: {0}
@@ -12494,7 +12494,7 @@ Error in formula or condition: {0} in Income Tax Slab,خطأ في الصيغة �
 Error while evaluating the {doctype} {doclink} at row {row_id}. <br><br> <b>Error:</b> {error} <br><br> <b>Hint:</b> {description},حدث خطأ أثناء تقييم {doctype} {doclink} في الصف {row_id}. <br><br> <b>الخطأ:</b> {error} <br><br> <b>تلميح:</b> {description}
 Exemption,إعفاء
 Exemption Proofs,إثباتات الإعفاء
-Exit Details,تفاصيل الخروج
+Exit Details,تفاصيل إنهاء الخدمة
 Expired Leave(s),الإجازات المنتهية
 Failure Details,تفاصيل الفشل
 Flexible Benefit,ميزة مرنة
@@ -12612,7 +12612,7 @@ Please select From Date.,يرجى اختيار تاريخ البداية.
 Please select the salary slips to email,يرجى اختيار قسائم الرواتب المراد إرسالها بالبريد الإلكتروني
 "Please set ""Default Payroll Payable Account"" in Company Defaults","يرجى تعيين ""حساب رواتب مستحقة الدفع الافتراضي"" في الإعدادات الافتراضية للشركة"
 Please set account in Salary Component {0},يرجى تعيين الحساب في مكون الراتب {0}
-Please set Relieving Date for employee: {0},يرجى تعيين تاريخ ترك العمل للموظف: {0}
+Please set Relieving Date for employee: {0},يرجى إدخال تاريخ إنهاء الخدمة للموظف: {0}
 "Please specify {0} and {1} (if any), for the correct tax calculation in future salary slips.",يرجى تحديد {0} و{1} (إن وجدا) لاحتساب الضريبة بشكل صحيح في قسائم الرواتب المستقبلية.
 Posting date,تاريخ الترحيل
 Printed On {0},طبع في {0}
@@ -12792,7 +12792,7 @@ Gross,الإجمالي قبل الاستقطاع
 Joined,تاريخ الالتحاق
 Loans,القروض
 Net,الصافي
-Relieved,تاريخ ترك العمل
+Relieved,تاريخ إنهاء الخدمة
 Unknown section {0},قسم غير معروف {0}
 Supporting Pack,ملف المستندات المؤيدة
 No Journal Entry is linked to this Payment Requisition.,لا يوجد قيد يومية مرتبط بطلب الصرف هذا.
@@ -13131,8 +13131,8 @@ Employee Onboarding,الإعداد الأولي للموظف
 Employee Onboarding Template,قالب الإعداد الأولي للموظف
 Employee Other Income,الدخل الآخر للموظف
 Employee Property History,سجل تغييرات بيانات الموظف
-Employee Separation,انتهاء خدمة الموظف
-Employee Separation Template,قالب انتهاء خدمة الموظف
+Employee Separation,إنهاء خدمة الموظف
+Employee Separation Template,قالب إنهاء خدمة الموظف
 Employee Tax Exemption Declaration,إقرار الإعفاء الضريبي للموظف
 Employee Tax Exemption Declaration Category,فئة إقرار الإعفاء الضريبي للموظف
 Employee Tax Exemption Proof Submission,تقديم إثبات الإعفاء الضريبي للموظف
@@ -13149,7 +13149,7 @@ Estimated Cost Per Position,التكلفة التقديرية لكل وظيفة
 Event Name,اسم الحدث
 Every Valid Check-in and Check-out,كل تسجيل حضور وانصراف صالح
 Exemption Sub Category,الفئة الفرعية للإعفاء
-Exit Interview Summary,ملخص مقابلة الخروج
+Exit Interview Summary,ملخص مقابلة إنهاء الخدمة
 Expense Approver Mandatory In Expense Claim,المخول بالموافقة على المصروفات إلزامي في مطالبة المصروفات
 Expense Claim Account,حساب مطالبة المصروفات
 Expense Claim Advance,سلفة مطالبة المصروفات
@@ -13166,7 +13166,7 @@ First Check-in and Last Check-out,أول تسجيل حضور وآخر تسجيل
 Fiscal Year {0} not found,السنة المالية {0} غير موجودة
 Flexible Benefits,المزايا المرنة
 From Amount,من المبلغ
-From Date {0} cannot be after employee's relieving Date {1},لا يمكن أن يكون من تاريخ {0} بعد تاريخ ترك الموظف للعمل {1}
+From Date {0} cannot be after employee's relieving Date {1},لا يمكن أن يكون من تاريخ {0} بعد تاريخ إنهاء خدمة الموظف {1}
 Fuel Expense,مصروفات الوقود
 Get Template,جلب القالب
 Half Day Date should be between From Date and To Date,يجب أن يكون تاريخ نصف اليوم بين من تاريخ وإلى تاريخ
@@ -13280,7 +13280,7 @@ Payroll Employee Detail,تفاصيل موظف مسير الرواتب
 Payroll Period,فترة الرواتب
 Payroll Period Date,تاريخ فترة الرواتب
 Payroll Settings,إعدادات الرواتب
-Payroll date can not be greater than employee's relieving date.,لا يمكن أن يكون تاريخ الرواتب بعد تاريخ ترك الموظف للعمل.
+Payroll date can not be greater than employee's relieving date.,لا يمكن أن يكون تاريخ الرواتب بعد تاريخ إنهاء خدمة الموظف.
 Percent Deduction,نسبة الخصم
 Piecework,العمل بالقطعة
 Planned number of Positions,العدد المخطط للوظائف
@@ -13300,7 +13300,7 @@ Proficiency,الإتقان
 Promotion Date,تاريخ الترقية
 Property already added,تمت إضافة الخاصية بالفعل
 Re-allocate Leaves,إعادة تخصيص الإجازات
-Relieving Date ,تاريخ ترك العمل
+Relieving Date ,تاريخ إنهاء الخدمة
 Remaining Benefits (Yearly),المزايا المتبقية (سنوياً)
 Reminded,تم التذكير
 Resume Attachment,مرفق السيرة الذاتية
@@ -13366,9 +13366,9 @@ This will submit Salary Slips and create accrual Journal Entry. Do you want to p
 Time after the end of shift during which check-out is considered for attendance.,الوقت بعد نهاية الوردية الذي يحتسب خلاله تسجيل الانصراف للحضور.
 To Amount,إلى المبلغ
 To date can not be equal or less than from date,لا يمكن أن يكون إلى تاريخ مساوياً لـ من تاريخ أو أقل منه
-To date can not be greater than employee's relieving date.,لا يمكن أن يكون إلى تاريخ بعد تاريخ ترك الموظف للعمل.
+To date can not be greater than employee's relieving date.,لا يمكن أن يكون إلى تاريخ بعد تاريخ إنهاء خدمة الموظف.
 To date can not be less than from date,لا يمكن أن يكون إلى تاريخ قبل من تاريخ
-To date can not greater than employee's relieving date,لا يمكن أن يكون إلى تاريخ بعد تاريخ ترك الموظف للعمل
+To date can not greater than employee's relieving date,لا يمكن أن يكون إلى تاريخ بعد تاريخ إنهاء خدمة الموظف
 Total Advance Amount,إجمالي مبلغ السلفة
 Total Early Exits,إجمالي حالات الخروج المبكر
 Total Earning,إجمالي المستحقات
@@ -16248,7 +16248,7 @@ Good morning,صباح الخير
 "Good morning, {0}",صباح الخير، {0}
 Goods or services you buy from suppliers. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item).,السلع أو الخدمات التي تشتريها من الموردين. راجع [الصنف](https://docs.frappe.io/erpnext/user/manual/en/item).
 Hand it to a person or place,سلّمه لشخص أو موقع
-Handle an exit,تابع مغادرة موظف
+Handle an exit,تابع إنهاء خدمة موظف
 How an employee splits their flexible benefit amount across components. See [Employee Benefit Application](https://docs.frappe.io/hr/employee-benefit-application).,طريقة توزيع الموظف لمبلغ مزاياه المرنة على المكونات. راجع [طلب مزايا الموظف](https://docs.frappe.io/hr/employee-benefit-application).
 How gratuity is calculated from years of service. See [Gratuity Rule](https://docs.frappe.io/hr/gratuity-rule).,طريقة احتساب مكافأة نهاية الخدمة حسب سنوات الخدمة. راجع [قاعدة مكافأة نهاية الخدمة](https://docs.frappe.io/hr/gratuity-rule).
 How many days of each leave type an employee gets in a year. See [Leave Policy](https://docs.frappe.io/hr/leave-policy).,عدد أيام كل نوع إجازة يستحقها الموظف في السنة. راجع [سياسة الإجازة](https://docs.frappe.io/hr/leave-policy).
@@ -16677,3 +16677,5 @@ Job and Contract,الوظيفة والعقد
 Salary and Bank,الراتب والحساب البنكي
 Attendance and Leave,الدوام والإجازات
 Background,المؤهلات والخبرات
+Personal,البيانات الشخصية,Employee
+Left,منتهي الخدمة,Employee
