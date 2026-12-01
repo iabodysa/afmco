@@ -16667,3 +16667,10 @@ View Log,سجل الاطلاع
 Viewed On,وقت الاطلاع
 "Unpaid leave deduction to end of {0}: {1} unpaid days, {2} months due, {3} months already deducted, {4} months now",خصم الإجازة بدون راتب حتى نهاية {0}: {1} يوم بدون راتب، المستحق {2} شهر، المخصوم سابقا {3} شهر، المخصوم الآن {4} شهر
 Unpaid Months,أشهر بدون راتب
+Accountant Bot Settings,إعدادات بوت المحاسبة
+Last Run Count,عدد آخر تشغيل
+Last Run On,وقت آخر تشغيل
+Last Run Status,نتيجة آخر تشغيل
+Requisitions Per Run,عدد الطلبات في كل تشغيل
+Run Interval (Minutes),الفاصل بين كل تشغيل (دقائق)
+Automatic Run,التشغيل التلقائي
