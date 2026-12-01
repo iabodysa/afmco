@@ -34,13 +34,15 @@
    "fieldname": "start_time",
    "fieldtype": "Time",
    "label": "Start Time",
-   "permlevel": 1
+   "permlevel": 1,
+   "mandatory_depends_on": "eval:doc.enabled"
   },
   {
    "fieldname": "end_time",
    "fieldtype": "Time",
    "label": "End Time",
-   "permlevel": 1
+   "permlevel": 1,
+   "mandatory_depends_on": "eval:doc.enabled"
   },
   {
    "fieldname": "column_break_run",
@@ -52,14 +54,16 @@
    "fieldtype": "Int",
    "label": "Run Interval (Minutes)",
    "non_negative": 1,
-   "permlevel": 1
+   "permlevel": 1,
+   "mandatory_depends_on": "eval:doc.enabled"
   },
   {
    "fieldname": "max_per_run",
    "fieldtype": "Int",
    "label": "Requisitions Per Run",
    "non_negative": 1,
-   "permlevel": 1
+   "permlevel": 1,
+   "mandatory_depends_on": "eval:doc.enabled"
   },
   {
    "fieldname": "last_run_section",
@@ -94,7 +98,7 @@
  ],
  "issingle": 1,
  "links": [],
- "modified": "2026-12-02 00:21:00.000000",
+ "modified": "2026-12-02 01:50:00.000000",
  "modified_by": "Administrator",
  "module": "Financial Operations",
  "name": "Accountant Bot Settings",
