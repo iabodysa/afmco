@@ -21,6 +21,16 @@
    "label": "Restructure Limit %",
    "module": "People and Payroll",
    "name": "Branch-loan_restructure_limit"
+  },
+  {
+   "dt": "Branch",
+   "fieldname": "ticket_allowance",
+   "fieldtype": "Currency",
+   "insert_after": "delinquent_limit",
+   "label": "Ticket Allowance",
+   "module": "People and Payroll",
+   "name": "Branch-ticket_allowance",
+   "non_negative": 1
   }
  ],
  "doctype": "Branch",

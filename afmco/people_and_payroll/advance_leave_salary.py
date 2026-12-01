@@ -43,6 +43,8 @@ APPROVED = "Approved"
 SETTLED_STATES = (APPROVED, "Paid")
 PAID = "Paid"
 UNPAID = "unpaid"
+TICKET_BRANCH_ONLY_FROM = getdate("2027-01-01")
+TICKET_ALLOWANCE_BEFORE_BRANCH_ONLY = 600
 DRIFT_DAYS = 7
 OTHER_CLAIM = "Other"
 EXTEND = "Extend"
@@ -209,7 +211,17 @@ def recompute_settlement(doc):
     )
 
 
+def default_ticket_allowance(doc):
+    if flt(doc.ticket_allowance):
+        return
+    amount = flt(frappe.db.get_value("Branch", doc.branch, "ticket_allowance")) if doc.branch else 0
+    if not amount and getdate(today()) < TICKET_BRANCH_ONLY_FROM:
+        amount = TICKET_ALLOWANCE_BEFORE_BRANCH_ONLY
+    doc.ticket_allowance = amount
+
+
 def recompute_advance(doc):
+    default_ticket_allowance(doc)
     doc.salary_per_day = daily_wage(doc.total_salary)
     if not (doc.date_1 and doc.date_2):
         return

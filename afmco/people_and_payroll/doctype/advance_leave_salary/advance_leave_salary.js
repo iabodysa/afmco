@@ -843,17 +843,6 @@ frappe.ui.form.on('Advance Leave Salary', {
         });
     },
   before_save: async function(frm) {
-    if (!frm.doc.ticket_allowance) {
-        if (frm.doc.branch === "Bin Zagr - بن زقر - AF") {
-            frm.doc.ticket_allowance = 960;
-        } else if (frm.doc.branch === "Bon Café - بون كافيه") {
-            frm.doc.ticket_allowance = 800;
-        } else if (frm.doc.branch === "Amazon RUH - امازون الرياض" || frm.doc.branch === "Amazon JED - امازون جدة" || frm.doc.branch === "Amazon - امازون") {
-            frm.doc.ticket_allowance = 750;
-        } else {
-            frm.doc.ticket_allowance = 600;
-        }
-    }
     ['salary_per_day', 'duration_of_service', 'dos_years', 'cva_total', 'deductions', 'amount'].forEach(field => {
       frm.set_df_property(field, 'read_only', 0);
     });
