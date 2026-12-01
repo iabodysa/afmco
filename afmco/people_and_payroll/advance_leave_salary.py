@@ -213,9 +213,9 @@ def leave_day_kinds(employee):
     kinds = {}
     for row in frappe.get_all(
         "Leave Type",
-        fields=["name", "is_lwp", "extends_contract_year", "uses_leave_balance"],
+        fields=["name", "is_lwp", "uses_leave_balance"],
     ):
-        if row.is_lwp or row.extends_contract_year:
+        if row.is_lwp:
             kinds[row.name] = DRAW if row.uses_leave_balance else UNPAID_DAY
         elif row.uses_leave_balance:
             kinds[row.name] = DEBIT
