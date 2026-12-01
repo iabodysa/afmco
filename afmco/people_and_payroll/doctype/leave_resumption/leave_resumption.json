@@ -3,23 +3,37 @@
  "allow_rename": 0,
  "autoname": "LR-.YYYY.-.#####",
  "creation": "2026-10-25 09:00:00.000000",
+ "default_print_format": "Leave Resumption",
  "doctype": "DocType",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
   "leave_application",
-  "employee",
-  "employee_name",
-  "company",
   "leave_type",
   "from_date",
   "to_date",
-  "column_break_return",
+  "approved_days",
+  "planned_return_date",
+  "column_break_employee",
+  "employee",
+  "employee_name",
+  "department",
+  "designation",
+  "company",
+  "section_break_resumption",
   "resumption_date",
   "return_type",
-  "days_difference",
+  "days_taken",
+  "column_break_days",
+  "days_late",
+  "working_days_late",
+  "days_early",
+  "leave_balance_after",
+  "section_break_notes",
   "advance_leave_salary",
   "amended_leave_application",
+  "attachment",
+  "column_break_return",
   "remarks",
   "amended_from"
  ],
@@ -32,31 +46,6 @@
    "label": "Leave Application",
    "options": "Leave Application",
    "reqd": 1
-  },
-  {
-   "fetch_from": "leave_application.employee",
-   "fieldname": "employee",
-   "fieldtype": "Link",
-   "in_standard_filter": 1,
-   "label": "Employee",
-   "options": "Employee",
-   "read_only": 1
-  },
-  {
-   "fetch_from": "leave_application.employee_name",
-   "fieldname": "employee_name",
-   "fieldtype": "Data",
-   "in_list_view": 1,
-   "label": "Employee Name",
-   "read_only": 1
-  },
-  {
-   "fetch_from": "leave_application.company",
-   "fieldname": "company",
-   "fieldtype": "Link",
-   "label": "Company",
-   "options": "Company",
-   "read_only": 1
   },
   {
    "fetch_from": "leave_application.leave_type",
@@ -81,8 +70,68 @@
    "read_only": 1
   },
   {
-   "fieldname": "column_break_return",
+   "fetch_from": "leave_application.total_leave_days",
+   "fieldname": "approved_days",
+   "fieldtype": "Float",
+   "label": "Approved Days",
+   "precision": "1",
+   "read_only": 1
+  },
+  {
+   "fieldname": "planned_return_date",
+   "fieldtype": "Date",
+   "label": "Planned Return Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_employee",
    "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "leave_application.employee",
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Employee",
+   "options": "Employee",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "leave_application.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Employee Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "employee.department",
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Department",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "employee.designation",
+   "fieldname": "designation",
+   "fieldtype": "Link",
+   "label": "Designation",
+   "options": "Designation",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "leave_application.company",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_resumption",
+   "fieldtype": "Section Break",
+   "label": "Resumption"
   },
   {
    "default": "Today",
@@ -102,11 +151,48 @@
    "read_only": 1
   },
   {
-   "depends_on": "eval:doc.days_difference",
-   "fieldname": "days_difference",
+   "fieldname": "days_taken",
    "fieldtype": "Int",
-   "label": "Days",
+   "label": "Days Taken",
    "read_only": 1
+  },
+  {
+   "fieldname": "column_break_days",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.days_late",
+   "fieldname": "days_late",
+   "fieldtype": "Int",
+   "label": "Days Late",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.working_days_late",
+   "fieldname": "working_days_late",
+   "fieldtype": "Int",
+   "label": "Working Days Late",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.days_early",
+   "fieldname": "days_early",
+   "fieldtype": "Int",
+   "label": "Days Early",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.leave_balance_after",
+   "fieldname": "leave_balance_after",
+   "fieldtype": "Float",
+   "label": "Leave Balance After Return",
+   "no_copy": 1,
+   "precision": "1",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_notes",
+   "fieldtype": "Section Break"
   },
   {
    "depends_on": "eval:doc.advance_leave_salary",
@@ -126,6 +212,16 @@
    "read_only": 1
   },
   {
+   "allow_on_submit": 1,
+   "fieldname": "attachment",
+   "fieldtype": "Attach",
+   "label": "Return Ticket"
+  },
+  {
+   "fieldname": "column_break_return",
+   "fieldtype": "Column Break"
+  },
+  {
    "fieldname": "remarks",
    "fieldtype": "Small Text",
    "label": "Remarks"
@@ -143,7 +239,7 @@
  ],
  "is_submittable": 1,
  "links": [],
- "modified": "2026-10-25 03:34:00.000000",
+ "modified": "2026-12-01 23:49:00.000000",
  "modified_by": "Administrator",
  "module": "People and Payroll",
  "name": "Leave Resumption",

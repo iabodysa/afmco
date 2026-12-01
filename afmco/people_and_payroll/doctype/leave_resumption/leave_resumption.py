@@ -5,6 +5,7 @@ import frappe
 from frappe import _
 from frappe.model.document import Document
 from frappe.utils import add_days, date_diff, getdate, today
+from hrms.hr.doctype.leave_application.leave_application import get_leave_balance_on
 from hrms.hr.utils import get_holiday_dates_for_employee
 
 from afmco.people_and_payroll.employee import ON_LEAVE_STATUS
@@ -19,7 +20,7 @@ APPROVED = "Approved"
 class LeaveResumption(Document):
 	def validate(self):
 		self.validate_leave_application()
-		self.set_return_type()
+		self.set_days()
 		self.advance_leave_salary = frappe.db.get_value(
 			"Advance Leave Salary",
 			{"employee": self.employee, "docstatus": 1},
@@ -51,18 +52,20 @@ class LeaveResumption(Document):
 		if recorded:
 			frappe.throw(_("Leave Resumption {0} already records this leave").format(recorded[0]))
 
-	def set_return_type(self):
-		to_date = getdate(self.to_date)
+	def set_days(self):
 		resumption = getdate(self.resumption_date)
-		if resumption <= to_date:
+		planned = getdate(add_days(self.to_date, 1))
+		self.planned_return_date = planned
+		self.days_taken = date_diff(min(resumption, planned), self.from_date)
+		self.days_early = max(date_diff(planned, resumption), 0)
+		self.days_late = max(date_diff(resumption, planned), 0)
+		self.working_days_late = len(self.late_working_dates())
+		if self.days_early:
 			self.return_type = EARLY
-			self.days_difference = date_diff(to_date, resumption) + 1
-		elif self.late_working_dates():
+		elif self.working_days_late:
 			self.return_type = LATE
-			self.days_difference = date_diff(resumption, to_date) - 1
 		else:
 			self.return_type = ON_TIME
-			self.days_difference = 0
 
 	def late_dates(self):
 		return add_days(self.to_date, 1), add_days(self.resumption_date, -1)
@@ -81,6 +84,7 @@ class LeaveResumption(Document):
 	def on_submit(self):
 		if self.return_type == EARLY:
 			self.shorten_leave()
+		self.db_set("leave_balance_after", self.leave_balance())
 		self.set_leave_rejoining_date(self.resumption_date)
 		self.set_employee_status(ACTIVE_STATUS, self.resumption_date)
 		frappe.get_doc("Employee", self.employee).add_comment(
@@ -109,6 +113,16 @@ class LeaveResumption(Document):
 		shortened.insert()
 		shortened.submit()
 		self.db_set("amended_leave_application", shortened.name)
+
+	def leave_balance(self):
+		if frappe.db.get_value("Leave Type", self.leave_type, "is_lwp"):
+			return 0
+		return get_leave_balance_on(
+			self.employee,
+			self.leave_type,
+			self.resumption_date,
+			leave_application=self.amended_leave_application or self.leave_application,
+		)
 
 	def set_leave_rejoining_date(self, value):
 		frappe.db.set_value(

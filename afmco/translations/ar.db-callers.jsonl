@@ -512,3 +512,6 @@ fmt:jsonl|keys:key,caller|key:ar.csv source string whose live caller sits only i
 {"key": "Marriage Leave", "caller": "Leave Type:leave_type_name"}
 {"key": "Paternity Leave", "caller": "Leave Type:leave_type_name"}
 {"key": "Bereavement Leave for First-Degree Relatives", "caller": "Leave Type:leave_type_name"}
+{"key": "Direct Manager", "caller": "Print Format:html"}
+{"key": "Recorded By", "caller": "Print Format:html"}
+{"key": "Human Resources Department", "caller": "Print Format:html"}
