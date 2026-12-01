@@ -2219,7 +2219,7 @@ Is Primary Phone,الهاتف الأساسي
 Maintenance User,مستخدم الصيانة
 No default Address Template found. Please create a new one from Setup > Printing and Branding > Address Template.,لم يتم العثور على قالب عنوان افتراضي. يرجى إنشاء قالب جديد من الإعداد > الطباعة والعلامة التجارية > قالب العنوان.
 Open,مفتوح
-Personal,شخصي
+Personal,البيانات الشخصية
 Please set Email Address,يرجى تحديد عنوان البريد الإلكتروني
 Preferred Billing Address,عنوان الفوترة المفضل
 Preferred Shipping Address,عنوان الشحن المفضل
@@ -11964,7 +11964,7 @@ Late Entries,حالات التأخر في الحضور
 Late Entry & Early Exit Settings for Auto Attendance,إعدادات التأخر في الحضور والانصراف المبكر للحضور التلقائي
 Late Entry By,التأخر في الحضور بمقدار
 Latitude and longitude values are required for checking in.,قيم خط العرض وخط الطول مطلوبة لتسجيل البصمة.
-Leave Adjustment,تعديل الإجازة
+Leave Adjustment,تعديل رصيد الإجازة
 Leave Adjustment for this allocation already exists: {0}. Please amend existing adjustment.,تعديل الإجازة لهذا التخصيص موجود مسبقًا: {0}. يرجى إعادة إصدار التعديل الحالي.
 Leave Allocation Exists,تخصيص الإجازة موجود
 "Leave allocation is skipped for {0}, because number of leaves to be allocated is 0.",تم تخطي تخصيص الإجازة لـ {0}، لأن عدد الإجازات المراد تخصيصها 0.
@@ -12837,7 +12837,7 @@ Sales Partner,شريك مبيعات
 Branch,الفرع
 Parent Task,المهمة الرئيسية
 Multi Currency,تعدد العملات
-Exit,تفاصيل الاستقالة
+Exit,إنهاء الخدمة
 Sales Taxes and Charges Template,قالب الضرائب على المبيعات
 Reports,التقارير
 Set Advances and Allocate (FIFO),FIFO ربط الدفعات المقدمة بناء على
@@ -16555,9 +16555,9 @@ Early,مبكرة
 Employee rejoined after leave on {0},باشر الموظف العمل بعد الإجازة في {0}
 Late,متأخرة
 Leave Application {0} is not approved,طلب الإجازة {0} غير معتمد
-Leave Resumption,مباشرة عمل
-Leave Resumption {0} already records this leave,مباشرة العمل {0} مسجلة لهذه الإجازة
-Leave Resumption {0} saved,تم حفظ مباشرة العمل {0}
+Leave Resumption,مباشرة بعد الإجازة
+Leave Resumption {0} already records this leave,المباشرة بعد الإجازة {0} مسجلة مسبقًا لهذه الإجازة
+Leave Resumption {0} saved,تم حفظ المباشرة بعد الإجازة {0}
 On Time,في الموعد
 Resumption Date,تاريخ المباشرة
 Resumption Date cannot be in the future,لا يمكن أن يكون تاريخ المباشرة في المستقبل
@@ -16620,26 +16620,26 @@ Hajj Leave,إجازة الحج
 Marriage Leave,إجازة الزواج
 Paternity Leave,إجازة المولود
 Bereavement Leave for First-Degree Relatives,إجازة الوفاة (الزوج والأصول والفروع)
-"Expected one submitted Leave Policy without {0} that grants {1} earned leave days, found {2}.",يُتوقع وجود سياسة إجازات واحدة معتمدة بدون {0} تمنح {1} يومًا من الإجازة المكتسبة، وُجد {2}.
-First-year leave policy not assigned,لم تُسند سياسة إجازات السنة الأولى
-Hajj leave not allocated,لم تُخصص إجازة الحج
+"Expected one submitted Leave Policy without {0} that grants {1} earned leave days, found {2}.",يجب وجود سياسة إجازات معتمدة واحدة بدون {0} تمنح {1} يومًا من الإجازة السنوية، والموجود {2}.
+First-year leave policy not assigned,لم تُربط سياسة إجازات السنة الأولى بالموظف
+Hajj leave not allocated,لم يُضف رصيد إجازة الحج
 Automatic deduction by the system,خصم تلقائي من النظام
-Unpaid days deduction failed,تعذّر خصم الأيام غير المدفوعة
-More than one annual leave allocation covers {0}.,أكثر من تخصيص إجازة سنوية يغطي {0}.
-Unpaid days deductions for {0}: {1} submitted,خصومات الأيام غير المدفوعة لعام {0}: تم اعتماد {1}
-"Unpaid days deductions for {0}: {1} submitted, {2} failed",خصومات الأيام غير المدفوعة لعام {0}: تم اعتماد {1}، وتعذّر {2}
-"Deducted {0} from balance, remainder {1} posted as negative balance",خُصم {0} من الرصيد، والمتبقي {1} سُجّل رصيدًا سالبًا
-No leave balance to deduct from for: {0},لا يوجد رصيد إجازات للخصم منه لكل من: {0}
+Unpaid days deduction failed,تعذّر خصم أيام الإجازة بدون راتب
+More than one annual leave allocation covers {0}.,يوجد أكثر من رصيد إجازة سنوية يشمل تاريخ {0}.
+Unpaid days deductions for {0}: {1} submitted,خصم أيام الإجازة بدون راتب لعام {0}: اعتُمد {1}
+"Unpaid days deductions for {0}: {1} submitted, {2} failed",خصم أيام الإجازة بدون راتب لعام {0}: اعتُمد {1}، وتعذّر {2}
+"Deducted {0} from balance, remainder {1} posted as negative balance",خُصم {0} يوم من الرصيد، وسُجّل المتبقي {1} يوم رصيدًا سالبًا
+No leave balance to deduct from for: {0},لا يوجد رصيد إجازات للخصم منه للموظفين: {0}
 Advances Balance,رصيد السلف
 As Of,حتى تاريخ
-Basic Wage,الأجر الأساسي
+Basic Wage,الراتب الأساسي
 Daily Wage,الأجر اليومي
 End of Service,نهاية الخدمة
 End of Service Days,أيام مكافأة نهاية الخدمة
-End of Service Estimate,تقدير مكافأة نهاية الخدمة
+End of Service Estimate,مكافأة نهاية الخدمة التقديرية
 Installment,القسط
 Loans Balance,رصيد القروض
-Monthly Wage,الأجر الشهري
+Monthly Wage,الراتب الشهري
 Next Installments,الأقساط القادمة
 Open List,فتح القائمة
 Open Loans,القروض القائمة
@@ -16648,32 +16648,32 @@ Service Days,أيام الخدمة
 Service Years,سنوات الخدمة
 Settlements,المخالصات
 Show More,عرض المزيد
-Valid To,صالح حتى
+Valid To,تاريخ الانتهاء
 Approved Days,أيام الإجازة المعتمدة
-Days Early,أيام العودة المبكرة
-Days Late,أيام التأخير
-Days Taken,أيام الإجازة الفعلية
-Leave Balance After Return,رصيد الإجازة بعد العودة
-Planned Return Date,تاريخ العودة المقرر
+Days Early,أيام المباشرة المبكرة
+Days Late,أيام التأخر عن المباشرة
+Days Taken,الأيام المستخدمة
+Leave Balance After Return,رصيد الإجازة بعد المباشرة
+Planned Return Date,تاريخ المباشرة المتوقع
 Resumption,المباشرة
 Return Ticket,تذكرة العودة
-Working Days Late,أيام التأخير من أيام العمل
+Working Days Late,أيام التأخر من أيام العمل
 Direct Manager,المدير المباشر
 Recorded By,سُجّلت بواسطة
 Human Resources Department,إدارة الموارد البشرية
 View Log,سجل الاطلاع
 Viewed On,وقت الاطلاع
-"Unpaid leave deduction to end of {0}: {1} unpaid days, {2} months due, {3} months already deducted, {4} months now",خصم الإجازة بدون راتب حتى نهاية {0}: {1} يوم بدون راتب، المستحق {2} شهر، المخصوم سابقا {3} شهر، المخصوم الآن {4} شهر
-Unpaid Months,أشهر بدون راتب
+"Unpaid leave deduction to end of {0}: {1} unpaid days, {2} months due, {3} months already deducted, {4} months now",خصم الإجازة بدون راتب حتى نهاية {0}: إجمالي الأيام {1} يومًا، المستحق خصمه {2} شهر، المخصوم سابقًا {3} شهر، يُخصم الآن {4} شهر
+Unpaid Months,أشهر الإجازة بدون راتب
 Accountant Bot Settings,إعدادات بوت المحاسبة
-Last Run Count,عدد آخر تشغيل
+Last Run Count,عدد الطلبات في آخر تشغيل
 Last Run On,وقت آخر تشغيل
 Last Run Status,نتيجة آخر تشغيل
-Requisitions Per Run,عدد الطلبات في كل تشغيل
-Run Interval (Minutes),الفاصل بين كل تشغيل (دقائق)
+Requisitions Per Run,عدد الطلبات لكل تشغيل
+Run Interval (Minutes),التشغيل كل (دقيقة)
 Automatic Run,التشغيل التلقائي
-Muqeem and Documents,مقيم والوثائق
+Muqeem and Documents,الإقامة والوثائق
 Job and Contract,الوظيفة والعقد
-Salary and Bank,الراتب والبنك
-Attendance and Leave,الحضور والإجازات
-Background,الخلفية
+Salary and Bank,الراتب والحساب البنكي
+Attendance and Leave,الدوام والإجازات
+Background,المؤهلات والخبرات
