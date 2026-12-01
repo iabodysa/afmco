@@ -16679,3 +16679,8 @@ Attendance and Leave,الدوام والإجازات
 Background,المؤهلات والخبرات
 Personal,البيانات الشخصية,Employee
 Left,منتهي الخدمة,Employee
+"Advance leave salary settlement cancelled, no.:",أُلغيت تصفية راتب الإجازة المقدّم رقم:
+Leave Application days: {0},أيام طلب الإجازة: {0}
+Advance leave salary paid for ({0}) days of the annual leave balance; the leave is recorded under Leave Application no.:,صُرف راتب الإجازة المقدّم عن ({0}) يوماً من رصيد الإجازة السنوية، والإجازة مسجلة بموجب طلب الإجازة رقم:
+Advance leave salary paid for ({0}) days of the annual leave balance under advance leave salary settlement no.:,صُرف راتب الإجازة المقدّم عن ({0}) يوماً من رصيد الإجازة السنوية بموجب تصفية راتب الإجازة المقدّم رقم:
+Leave Application,طلب الإجازة,Advance Leave Salary

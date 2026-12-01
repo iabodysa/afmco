@@ -6,6 +6,7 @@ from frappe.model.document import Document
 from afmco.people_and_payroll.advance_leave_salary import (
     APPROVED,
     follow_status_switch,
+    note_leave_application,
     recompute_advance,
     refuse_settled_employee,
     refuse_unearned_rows,
@@ -26,3 +27,9 @@ class AdvanceLeaveSalary(Document):
         refuse_unearned_rows(self)
         if self.workflow_state == APPROVED and self.has_value_changed("workflow_state"):
             refuse_unfinished_contract_year(self)
+
+    def on_submit(self):
+        note_leave_application(self)
+
+    def on_cancel(self):
+        note_leave_application(self, cancelled=True)

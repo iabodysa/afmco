@@ -83,6 +83,39 @@ def unpaid_allowance(doc):
     return sum(flt(row.amount3) for row in doc.cva or [] if row.status != PAID)
 
 
+def note_leave_application(doc, cancelled=False):
+    if not doc.leave_application:
+        return
+    leave = frappe.get_doc("Leave Application", doc.leave_application)
+    if cancelled:
+        text = _("Advance leave salary settlement cancelled, no.:", lang="ar")
+        doc.add_comment("Comment", f"{text}\n{doc.name}")
+        leave.add_comment("Comment", f"{text}\n{doc.name}")
+        return
+    days = sum(flt(row.vad) for row in doc.cva or [] if row.status != PAID)
+    extra = (
+        ""
+        if days == flt(leave.total_leave_days)
+        else "\n" + _("Leave Application days: {0}", lang="ar").format(f"{flt(leave.total_leave_days):g}")
+    )
+    doc.add_comment(
+        "Comment",
+        _(
+            "Advance leave salary paid for ({0}) days of the annual leave balance; the leave is recorded under Leave Application no.:",
+            lang="ar",
+        ).format(f"{days:g}")
+        + f"\n{leave.name}{extra}",
+    )
+    leave.add_comment(
+        "Comment",
+        _(
+            "Advance leave salary paid for ({0}) days of the annual leave balance under advance leave salary settlement no.:",
+            lang="ar",
+        ).format(f"{days:g}")
+        + f"\n{doc.name}{extra}",
+    )
+
+
 def total_deductions(doc):
     return sum(flt(row.amount2) for row in doc.get("table_14") or [] if row.amount2)
 

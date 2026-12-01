@@ -22,6 +22,7 @@
   "column_break_dates",
   "date_1",
   "date_2",
+  "leave_application",
   "accounting_procedures",
   "accounting_procedures_section",
   "table_14",
@@ -171,6 +172,12 @@
    "fieldname": "date_2",
    "fieldtype": "Date",
    "label": "Due Date"
+  },
+  {
+   "fieldname": "leave_application",
+   "fieldtype": "Link",
+   "label": "Leave Application",
+   "options": "Leave Application"
   },
   {
    "fieldname": "accounting_procedures",
@@ -342,13 +349,13 @@
    "label": " Exit and return visa"
   },
   {
+   "allow_on_submit": 1,
    "fieldname": "pr_status",
    "fieldtype": "Select",
    "in_list_view": 1,
    "in_standard_filter": 1,
    "label": "PR Status",
-   "options": "PR Created\nPR Not Created",
-   "allow_on_submit": 1
+   "options": "PR Created\nPR Not Created"
   },
   {
    "fieldname": "create_sadad_pr",
@@ -399,7 +406,7 @@
    "link_fieldname": "tax_invoice_number"
   }
  ],
- "modified": "2026-11-11 12:00:00.000000",
+ "modified": "2026-12-02 01:02:00.000000",
  "module": "People and Payroll",
  "name": "Advance Leave Salary",
  "naming_rule": "By \"Naming Series\" field",
