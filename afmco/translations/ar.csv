@@ -15338,7 +15338,6 @@ Loan Purpose,غرض القرض
 Manual,اليدوي
 Migration Date,تاريخ نقل البيانات
 Moratorium Details,تفاصيل فترة الإمهال
-Muqeem & GOSI,مقيم والتأمينات الاجتماعية
 Primary Applicant Address Details,تفاصيل عنوان مقدم الطلب الرئيسي
 Primary Applicant Contact Info,معلومات التواصل مع مقدم الطلب الرئيسي
 Primary Applicant Details,تفاصيل مقدم الطلب الرئيسي
@@ -16673,3 +16672,8 @@ Last Run Status,نتيجة آخر تشغيل
 Requisitions Per Run,عدد الطلبات في كل تشغيل
 Run Interval (Minutes),الفاصل بين كل تشغيل (دقائق)
 Automatic Run,التشغيل التلقائي
+Muqeem and Documents,مقيم والوثائق
+Job and Contract,الوظيفة والعقد
+Salary and Bank,الراتب والبنك
+Attendance and Leave,الحضور والإجازات
+Background,الخلفية
