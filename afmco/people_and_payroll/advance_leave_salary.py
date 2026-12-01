@@ -17,7 +17,6 @@ from frappe.utils import (
 from afmco.people_and_payroll.service_calendar import (
     ABSENT,
     DEBIT,
-    DRAW,
     ONE_DAY,
     RECORDS_START,
     UNPAID as UNPAID_DAY,
@@ -213,15 +212,15 @@ def leave_day_kinds(employee):
     kinds = {}
     for row in frappe.get_all(
         "Leave Type",
-        fields=["name", "is_lwp", "uses_leave_balance"],
+        fields=["name", "is_lwp", "is_earned_leave"],
     ):
         if row.is_lwp:
-            kinds[row.name] = DRAW if row.uses_leave_balance else UNPAID_DAY
-        elif row.uses_leave_balance:
+            kinds[row.name] = UNPAID_DAY
+        elif row.is_earned_leave:
             kinds[row.name] = DEBIT
         else:
             kinds[row.name] = None
-    rank = {UNPAID_DAY: 3, DRAW: 2, DEBIT: 1, None: 0}
+    rank = {UNPAID_DAY: 2, DEBIT: 1, None: 0}
     days = {}
     for row in frappe.get_all(
         "Leave Application",

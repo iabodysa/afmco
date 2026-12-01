@@ -10,7 +10,7 @@ from frappe.utils import getdate
 ONE_DAY = timedelta(days=1)
 ADVANCE_WINDOW_DAYS = 90
 RECORDS_START = date(2024, 1, 1)
-DRAW, DEBIT, UNPAID, ABSENT = "draw", "debit", "unpaid", "absent"
+DEBIT, UNPAID, ABSENT = "debit", "unpaid", "absent"
 
 
 def inclusive_days(start, end):
@@ -153,12 +153,12 @@ def leave_ledger(anchor, until, entitlement, days, taken=None, extend=True):
                 year.taken = 1 if taken and taken(k, start, end) else 0
                 balance += 0 if year.taken else year.entitlement
             kind = days.get(day)
-            year.leave += kind in (DRAW, UNPAID)
+            year.leave += kind == UNPAID
             year.absent += kind == ABSENT
-            if kind == DEBIT or (kind == DRAW and balance >= 1):
+            if kind == DEBIT:
                 balance -= 1
                 year.used += 1
-            elif kind in (DRAW, UNPAID, ABSENT):
+            elif kind in (UNPAID, ABSENT):
                 year.unpaid += 1
                 unpaid.append(day)
                 if extend:
