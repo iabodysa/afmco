@@ -16619,6 +16619,7 @@ Late return from {0},تأخر في العودة من {0}
 Leave Application {0} is not approved,طلب الإجازة {0} غير معتمد
 Leave Resumption,مباشرة عمل
 Leave Resumption {0} already records this leave,مباشرة العمل {0} مسجلة لهذه الإجازة
+Leave Resumption {0} saved,تم حفظ مباشرة العمل {0}
 On Time,في الموعد
 Resumption Date,تاريخ المباشرة
 Resumption Date cannot be in the future,لا يمكن أن يكون تاريخ المباشرة في المستقبل
