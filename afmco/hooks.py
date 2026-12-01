@@ -183,7 +183,7 @@ scheduler_events = {
 		"* * * * *": [
 			"afmco.financial_operations.accounts_bot_choice.republish_open_choices",
 		],
-		"0 7 1-15 1 *": [
+		"0 7 1-15 1,2 *": [
 			"afmco.people_and_payroll.leave_application.cut_unpaid_days",
 		],
 	},

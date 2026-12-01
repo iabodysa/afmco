@@ -9,7 +9,8 @@ from frappe import _
 from frappe.desk.doctype.notification_log.notification_log import enqueue_create_notification
 from frappe.utils import add_days, flt, formatdate, get_fullname, getdate, now_datetime, nowdate
 from frappe.utils.user import get_users_with_role
-from hrms.hr.doctype.leave_application.leave_application import get_employee_leave_approver
+from hrms.hr.doctype.leave_application.leave_application import get_employee_leave_approver, get_leave_balance_on
+from hrms.hr.doctype.leave_ledger_entry.leave_ledger_entry import create_leave_ledger_entry
 
 from afmco.people_and_payroll.employee import FULL_TIME, LEAVE_STATUSES, ON_LEAVE_STATUS
 
@@ -19,6 +20,9 @@ REJECTION_WINDOW_DAYS = 90
 REJECTION_ALERT_SECONDS = 86400
 REPEAT_REJECTION_ALERT_METHOD = "repeat_rejection_alert"
 UNPAID_DAYS_PER_MONTH = 30
+CUT_SUBMITTED = "submitted"
+CUT_PENDING = "pending"
+LAST_CUT_DAY = (2, 15)
 
 
 def set_employees_on_leave():
@@ -176,19 +180,24 @@ def cut_unpaid_days(as_of=None):
 	day = getdate(as_of or nowdate())
 	year = day.year - 1
 	submitted = failed = 0
+	pending = []
 	for employee in frappe.get_all(
 		"Employee", filters={"employment_type": FULL_TIME, "status": ("in", LEAVE_STATUSES)}, pluck="name"
 	):
 		frappe.db.savepoint("unpaid_days_cut")
 		try:
-			submitted += cut_unpaid_days_for(employee, year, day)
+			result = cut_unpaid_days_for(employee, year, day)
+			submitted += result == CUT_SUBMITTED
+			if result == CUT_PENDING:
+				pending.append(employee)
 		except Exception:
 			frappe.db.rollback(save_point="unpaid_days_cut")
 			frappe.log_error(
 				title=_("Unpaid days deduction failed"), reference_doctype="Employee", reference_name=employee
 			)
 			failed += 1
-	users = get_users_with_role(NO_SHOW_ALERT_ROLE) if submitted or failed else []
+	last_day = (day.month, day.day) >= LAST_CUT_DAY
+	users = get_users_with_role(NO_SHOW_ALERT_ROLE) if submitted or failed or (last_day and pending) else []
 	if users:
 		enqueue_create_notification(
 			users,
@@ -200,15 +209,27 @@ def cut_unpaid_days(as_of=None):
 					if failed
 					else _("Unpaid days deductions for {0}: {1} submitted").format(year, submitted)
 				),
+				"email_content": (
+					_("No leave balance to deduct from for: {0}").format(
+						", ".join(
+							f"{row.name} {row.employee_name}"
+							for row in frappe.get_all(
+								"Employee", filters={"name": ("in", pending)}, fields=["name", "employee_name"]
+							)
+						)
+					)
+					if last_day and pending
+					else ""
+				),
 			},
 		)
-	return {"year": year, "submitted": submitted, "failed": failed}
+	return {"year": year, "submitted": submitted, "failed": failed, "pending": pending}
 
 
-def cut_unpaid_days_for(employee, year, day) -> int:
+def cut_unpaid_days_for(employee, year, day) -> str | None:
 	allocation = new_year_allocation(employee, getdate(f"{year + 1}-01-01"))
 	if not allocation or frappe.db.exists("Leave Adjustment", {"leave_allocation": allocation.name, "docstatus": 1}):
-		return 0
+		return None
 	leave_days, leaves, absent_days, absences = unpaid_days(employee, getdate(f"{year}-01-01"), getdate(f"{year}-12-31"))
 	monthly = flt(
 		frappe.db.get_value(
@@ -219,7 +240,11 @@ def cut_unpaid_days_for(employee, year, day) -> int:
 	) / 12
 	cut = quarter_ties_down((leave_days + absent_days) / UNPAID_DAYS_PER_MONTH * monthly)
 	if not cut:
-		return 0
+		return None
+	reduce = flt(min(cut, max(flt(get_leave_balance_on(employee, allocation.leave_type, day)), 0)), 3)
+	if reduce <= 0:
+		return CUT_PENDING
+	remainder = flt(cut - reduce, 3)
 	text = "\n".join(
 		[
 			line
@@ -228,6 +253,15 @@ def cut_unpaid_days_for(employee, year, day) -> int:
 				_("Automatic deduction by the system", lang=lang),
 				_("Unpaid days deduction for {0}: {1} days (unpaid leave {2} days, absence {3} days)", lang=lang).format(
 					year, f"{leave_days + absent_days:g}", f"{leave_days:g}", absent_days
+				),
+				*(
+					[
+						_("Deducted {0} from balance, remainder {1} posted as negative balance", lang=lang).format(
+							f"{reduce:g}", f"{remainder:g}"
+						)
+					]
+					if remainder > 0
+					else []
 				),
 			)
 		]
@@ -241,13 +275,24 @@ def cut_unpaid_days_for(employee, year, day) -> int:
 		leave_allocation=allocation.name,
 		posting_date=day,
 		adjustment_type="Reduce",
-		leaves_to_adjust=cut,
+		leaves_to_adjust=reduce,
 		reason_for_adjustment=text,
 	)
 	doc.insert()
 	doc.submit()
+	if remainder > 0:
+		create_leave_ledger_entry(
+			doc,
+			{
+				"leaves": -remainder,
+				"from_date": doc.from_date,
+				"to_date": doc.to_date,
+				"is_lwp": frappe.db.get_value("Leave Type", doc.leave_type, "is_lwp"),
+			},
+			submit=True,
+		)
 	doc.add_comment("Comment", text)
-	return 1
+	return CUT_SUBMITTED
 
 
 def new_year_allocation(employee, first_day):

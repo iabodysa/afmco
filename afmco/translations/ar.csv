@@ -16673,3 +16673,5 @@ Unpaid days deduction failed,تعذّر خصم الأيام غير المدفو�
 More than one annual leave allocation covers {0}.,أكثر من تخصيص إجازة سنوية يغطي {0}.
 Unpaid days deductions for {0}: {1} submitted,خصومات الأيام غير المدفوعة لعام {0}: تم اعتماد {1}
 "Unpaid days deductions for {0}: {1} submitted, {2} failed",خصومات الأيام غير المدفوعة لعام {0}: تم اعتماد {1}، وتعذّر {2}
+"Deducted {0} from balance, remainder {1} posted as negative balance",خُصم {0} من الرصيد، والمتبقي {1} سُجّل رصيدًا سالبًا
+No leave balance to deduct from for: {0},لا يوجد رصيد إجازات للخصم منه لكل من: {0}
