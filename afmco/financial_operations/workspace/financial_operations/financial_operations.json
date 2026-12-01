@@ -61,8 +61,8 @@
   },
   {
    "label": "Employee Financial Summary",
-   "link_to": "Employee Financial Summary",
-   "link_type": "DocType",
+   "link_to": "employee-financial-summary",
+   "link_type": "Page",
    "type": "Link"
   },
   {
@@ -80,7 +80,7 @@
    "type": "Link"
   }
  ],
- "modified": "2026-10-12 08:38:00.000000",
+ "modified": "2026-12-01 23:35:00.000000",
  "module": "Financial Operations",
  "name": "Financial Operations",
  "owner": "Administrator",

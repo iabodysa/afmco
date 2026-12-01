@@ -3,14 +3,17 @@
 
 import frappe
 from frappe import _
-from frappe.query_builder.functions import Replace, Upper
-from frappe.utils import cint, flt, getdate
+from frappe.utils import add_days, cint, flt, getdate, today
+from hrms.hr.doctype.leave_application.leave_application import get_leave_balance_on
 
 from afmco.people_and_payroll.advance_leave_salary import daily_wage, settlement_award
 from afmco.people_and_payroll.service_calendar import service_years, unpaid_leave, worked_days
 
 PAGE_SIZE = 5
+INSTALLMENTS = 3
 EOS_REASON = "1-End of term or mutual agreement"
+HAJJ_LEAVE = "Hajj Leave"
+EMPTY = {"empty": True}
 EMPLOYEE_FIELDS = [
 	"name",
 	"employee_name",
@@ -34,15 +37,11 @@ STRUCTURE_FIELDS = [
 	"attendance_allowance",
 ]
 SLIP_FIELDS = ["name", "start_date", "gross_pay", "total_deduction", "net_pay"]
-SLIP_DETAIL_FIELDS = ["parentfield", "salary_component", "amount"]
-LOAN_FIELDS = [
-	"name",
-	"posting_date",
-	"status",
-	"loan_amount",
-	"disbursed_amount",
-	"total_principal_paid",
-]
+LOAN_FIELDS = ["name", "posting_date", "status", "loan_product", "loan_amount"]
+DISBURSEMENT_FIELDS = ["against_loan", "disbursement_date", "disbursed_amount"]
+REPAYMENT_FIELDS = ["against_loan", "posting_date", "principal_amount_paid"]
+SCHEDULE_FIELDS = ["name", "loan", "status"]
+INSTALLMENT_FIELDS = ["parent", "payment_date", "total_payment"]
 ADVANCE_FIELDS = [
 	"name",
 	"posting_date",
@@ -52,7 +51,11 @@ ADVANCE_FIELDS = [
 	"claimed_amount",
 	"return_amount",
 ]
-EOS_FIELDS = ["total_salary", "salary_per_day", "total_eos"]
+ALLOCATION_FIELDS = ["leave_type", "from_date", "to_date", "total_leaves_allocated"]
+LEDGER_FIELDS = ["leave_type", "leaves", "from_date", "to_date"]
+APPLICATION_FIELDS = ["name", "leave_type", "from_date", "to_date", "total_leave_days", "status"]
+VACATION_FIELDS = ["name", "date_1", "date_2", "amount", "workflow_state"]
+SERVICE_FIELDS = ["date_of_joining", "relieving_date", "basic_wage"]
 EOS_RECORD_FIELDS = [
 	"name",
 	"date_1",
@@ -62,62 +65,45 @@ EOS_RECORD_FIELDS = [
 	"workflow_state",
 	"end_of_service_reason",
 ]
-VACATION_FIELDS = ["name", "date_1", "date_2", "amount", "workflow_state"]
-LEAVE_FIELDS = ["leave_type", "leaves", "to_date", "is_expired"]
-LEDGER_FIELDS = ["account", "debit", "credit", "party_type", "party", "is_cancelled"]
-REQUISITION_FIELDS = ["name", "creation", "amount", "workflow_state", "account_no"]
-SOURCE_FIELDS = [
-	"name",
-	"date_of_joining",
-	"relieving_date",
-	"basic_wage",
-	"bank_ac_no",
-]
 
 
 @frappe.whitelist()
-def get_employee_financial_summary(employee, section=None, offset=0):
-	frappe.only_for(("HR Manager", "Payroll User", "Accounts Manager"))
-	frappe.has_permission("Employee Financial Summary", "read", throw=True)
+def get_employee_financial_summary(employee, as_of=None, section=None, offset=0):
 	if not frappe.db.exists("Employee", employee):
 		frappe.throw(_("Employee {0} not found").format(employee), frappe.DoesNotExistError)
 	frappe.has_permission("Employee", "read", employee, throw=True)
-	source = read_source(employee)
+	ctx = frappe._dict(employee=employee, as_of=min(getdate(as_of or today()), getdate(today())))
 	if section:
 		if section not in SECTIONS or not SECTIONS[section][2]:
 			frappe.throw(_("Unknown section {0}").format(section))
-		return {section: build_section(section, source, max(cint(offset), 0))}
-	summary = {"page_size": PAGE_SIZE}
+		return {section: build_section(section, ctx, max(cint(offset), 0))}
+	summary = {
+		"as_of": ctx.as_of,
+		"page_size": PAGE_SIZE,
+		"employee": frappe.get_list("Employee", filters={"name": employee}, fields=EMPLOYEE_FIELDS)[0],
+	}
 	for key in SECTIONS:
-		summary[key] = build_section(key, source, 0)
+		part = build_section(key, ctx)
+		if part is not None:
+			summary[key] = part
 	return summary
 
 
-def read_source(employee):
-	meta = frappe.get_meta("Employee")
-	levels = meta.get_permlevel_access("read")
-	readable = [
-		field
-		for field in SOURCE_FIELDS
-		if not meta.get_field(field) or meta.get_field(field).permlevel in levels
-	]
-	source = frappe.db.get_value("Employee", employee, readable, as_dict=True)
-	return frappe._dict({field: source.get(field) for field in SOURCE_FIELDS})
-
-
-def build_section(key, source, offset):
-	gates, builder, _paged = SECTIONS[key]
+def build_section(key, ctx, offset=None):
+	gates, builder, pager = SECTIONS[key]
+	if not all(can_read(*gate) for gate in gates):
+		return None
 	try:
-		if not all(can_read(*gate) for gate in gates):
-			return {"hidden": True}
-		return builder(source, offset)
-	except Exception:
+		return builder(ctx) if offset is None else pager(ctx, offset)
+	except frappe.PermissionError:
+		return None
+	except (frappe.ValidationError, TypeError, ValueError, KeyError, AttributeError, ZeroDivisionError):
 		frappe.log_error(
 			title=f"Employee Financial Summary: {key}",
 			reference_doctype="Employee",
-			reference_name=source.name,
+			reference_name=ctx.employee,
 		)
-		return {"hidden": True}
+		return None
 
 
 def can_read(doctype, fields, parenttype=None):
@@ -128,34 +114,49 @@ def can_read(doctype, fields, parenttype=None):
 	return all(meta.get_field(field).permlevel in levels for field in fields if meta.get_field(field))
 
 
-def page(rows, offset):
-	return {
-		"rows": rows[:PAGE_SIZE],
-		"has_more": len(rows) > PAGE_SIZE,
-		"offset": offset,
-	}
+def is_whole(doctype, filters):
+	visible = frappe.get_list(doctype, filters=filters, fields=[{"COUNT": "*", "as": "visible"}])[0].visible
+	return cint(visible) == frappe.db.count(doctype, filters)
 
 
-def page_window(offset):
-	return {"limit_start": offset, "limit_page_length": PAGE_SIZE + 1}
+def check_whole(doctype, filters):
+	if not is_whole(doctype, filters):
+		raise frappe.PermissionError
 
 
-def employee_section(source, offset):
-	rows = frappe.get_list("Employee", filters={"name": source.name}, fields=EMPLOYEE_FIELDS)
-	return rows[0] if rows else {"hidden": True}
+def paged(doctype, filters, fields, order_by, offset):
+	check_whole(doctype, filters)
+	rows = frappe.get_list(
+		doctype,
+		filters=filters,
+		fields=fields,
+		order_by=order_by,
+		limit_start=offset,
+		limit_page_length=PAGE_SIZE + 1,
+	)
+	return {"rows": rows[:PAGE_SIZE], "has_more": len(rows) > PAGE_SIZE, "offset": offset}
 
 
-def structure_section(source, offset):
+def salary_section(ctx):
+	filters = {"employee": ctx.employee, "docstatus": 1, "from_date": ["<=", ctx.as_of]}
+	check_whole("Salary Structure Assignment", filters)
 	assignments = frappe.get_list(
 		"Salary Structure Assignment",
-		filters={"employee": source.name, "docstatus": 1},
+		filters=filters,
 		fields=STRUCTURE_FIELDS,
 		order_by="from_date desc",
 		limit_page_length=1,
 	)
-	if not assignments:
-		return {"value": None}
-	assignment = assignments[0]
+	slips = slips_page(ctx, 0)
+	if not assignments and not slips["rows"]:
+		return EMPTY
+	out = {"list": slips}
+	if assignments:
+		out["structure"] = structure(assignments[0])
+	return out
+
+
+def structure(assignment):
 	parts = [
 		["Basic", flt(assignment.base)],
 		["Housing", flt(assignment.housing_allowance) or flt(assignment.housing)],
@@ -165,285 +166,304 @@ def structure_section(source, offset):
 		["Attendance", flt(assignment.attendance_allowance)],
 	]
 	return {
-		"value": {
-			"name": assignment.name,
-			"salary_structure": assignment.salary_structure,
-			"from_date": assignment.from_date,
-			"parts": [part for part in parts if part[1]],
-			"wage": sum(part[1] for part in parts),
-		}
+		"name": assignment.name,
+		"salary_structure": assignment.salary_structure,
+		"from_date": assignment.from_date,
+		"parts": [part for part in parts if part[1]],
+		"wage": sum(part[1] for part in parts),
 	}
 
 
-def last_slip_section(source, offset):
-	slips = frappe.get_list(
+def slips_page(ctx, offset):
+	return paged(
 		"Salary Slip",
-		filters={"employee": source.name, "docstatus": 1},
-		fields=["name", "start_date", "net_pay"],
-		order_by="start_date desc",
-		limit_page_length=1,
+		{"employee": ctx.employee, "docstatus": 1, "start_date": ["<=", ctx.as_of]},
+		SLIP_FIELDS,
+		"start_date desc",
+		offset,
 	)
-	breakdown = []
-	if slips:
-		breakdown = frappe.get_list(
-			"Salary Detail",
-			filters={"parent": slips[0].name, "parenttype": "Salary Slip"},
-			fields=SLIP_DETAIL_FIELDS,
-			order_by="parentfield asc, idx asc",
-			parent_doctype="Salary Slip",
-			limit_page_length=0,
-		)
-	year = getdate().year
-	ytd = frappe.get_list(
-		"Salary Slip",
+
+
+def loans_section(ctx):
+	filters = {
+		"applicant_type": "Employee",
+		"applicant": ctx.employee,
+		"docstatus": 1,
+		"posting_date": ["<=", ctx.as_of],
+	}
+	check_whole("Loan", filters)
+	loans = frappe.get_list(
+		"Loan", filters=filters, fields=LOAN_FIELDS, order_by="posting_date desc", limit_page_length=0
+	)
+	if not loans:
+		return EMPTY
+	names = [loan.name for loan in loans]
+	disbursed = loan_totals(
+		"Loan Disbursement",
+		"disbursed_amount",
+		{"against_loan": ["in", names], "docstatus": 1, "disbursement_date": ["<=", ctx.as_of]},
+	)
+	repaid = loan_totals(
+		"Loan Repayment",
+		"principal_amount_paid",
+		{"against_loan": ["in", names], "docstatus": 1, "posting_date": ["<", add_days(ctx.as_of, 1)]},
+	)
+	for loan in loans:
+		loan.disbursed = disbursed.get(loan.name, 0)
+		loan.repaid = repaid.get(loan.name, 0)
+		loan.balance = loan.disbursed - loan.repaid
+	out = {
+		"rows": loans,
+		"balance": sum(loan.balance for loan in loans),
+		"open": sum(1 for loan in loans if loan.balance > 0.005),
+	}
+	installments = next_installments(ctx, names)
+	if installments is not None:
+		out["installments"] = installments
+	return out
+
+
+def loan_totals(doctype, field, filters):
+	check_whole(doctype, filters)
+	rows = frappe.get_list(
+		doctype,
+		filters=filters,
+		fields=["against_loan", {"SUM": field, "as": "total"}],
+		group_by="against_loan",
+		limit_page_length=0,
+	)
+	return {row.against_loan: flt(row.total) for row in rows}
+
+
+def next_installments(ctx, names):
+	if not (
+		can_read("Loan Repayment Schedule", SCHEDULE_FIELDS)
+		and can_read("Repayment Schedule", INSTALLMENT_FIELDS, "Loan Repayment Schedule")
+	):
+		return None
+	filters = {"loan": ["in", names], "docstatus": 1, "status": "Active"}
+	if not is_whole("Loan Repayment Schedule", filters):
+		return None
+	schedules = {
+		row.name: row.loan
+		for row in frappe.get_list("Loan Repayment Schedule", filters=filters, fields=SCHEDULE_FIELDS)
+	}
+	if not schedules:
+		return []
+	rows = frappe.get_list(
+		"Repayment Schedule",
 		filters={
-			"employee": source.name,
-			"docstatus": 1,
-			"start_date": ["between", [f"{year}-01-01", f"{year}-12-31"]],
+			"parent": ["in", list(schedules)],
+			"parenttype": "Loan Repayment Schedule",
+			"payment_date": [">", ctx.as_of],
 		},
+		fields=INSTALLMENT_FIELDS,
+		order_by="payment_date asc",
+		parent_doctype="Loan Repayment Schedule",
+		limit_page_length=INSTALLMENTS,
+	)
+	return [
+		{"loan": schedules[row.parent], "payment_date": row.payment_date, "amount": row.total_payment}
+		for row in rows
+	]
+
+
+def advance_filters(ctx):
+	return {"employee": ctx.employee, "docstatus": 1, "posting_date": ["<=", ctx.as_of]}
+
+
+def advances_section(ctx):
+	advances = advances_page(ctx, 0)
+	if not advances["rows"]:
+		return EMPTY
+	totals = frappe.get_list(
+		"Employee Advance",
+		filters=advance_filters(ctx),
 		fields=[
-			{"SUM": "gross_pay", "as": "gross"},
-			{"SUM": "total_deduction", "as": "deduction"},
-			{"SUM": "net_pay", "as": "net"},
-			{"COUNT": "*", "as": "slips"},
+			{"COUNT": "*", "as": "count"},
+			{"SUM": "paid_amount", "as": "paid"},
+			{"SUM": "claimed_amount", "as": "claimed"},
+			{"SUM": "return_amount", "as": "returned"},
 		],
 	)[0]
 	return {
-		"slip": slips[0] if slips else None,
-		"breakdown": breakdown,
-		"ytd": {
-			"gross": flt(ytd.gross),
-			"deduction": flt(ytd.deduction),
-			"net": flt(ytd.net),
-			"slips": cint(ytd.slips),
-		},
+		"list": advances,
+		"count": cint(totals.count),
+		"balance": flt(totals.paid) - flt(totals.claimed) - flt(totals.returned),
 	}
 
 
-def slips_section(source, offset):
-	rows = frappe.get_list(
-		"Salary Slip",
-		filters={"employee": source.name, "docstatus": 1},
-		fields=SLIP_FIELDS,
-		order_by="start_date desc",
-		**page_window(offset),
-	)
-	return page(rows, offset)
-
-
-def loan_balance(loan):
-	return flt(loan.disbursed_amount or loan.loan_amount) - flt(loan.total_principal_paid)
-
-
-def loans_section(source, offset):
-	filters = {"applicant_type": "Employee", "applicant": source.name, "docstatus": 1}
-	rows = frappe.get_list(
-		"Loan",
-		filters=filters,
-		fields=LOAN_FIELDS,
-		order_by="posting_date desc",
-		**page_window(offset),
-	)
-	for loan in rows:
-		loan.balance = loan_balance(loan)
-	out = page(rows, offset)
-	if not offset:
-		every = frappe.get_list("Loan", filters=filters, fields=LOAN_FIELDS, limit_page_length=0)
-		out["count"] = len(every)
-		out["balance"] = sum(loan_balance(loan) for loan in every)
-	return out
-
-
-def advances_section(source, offset):
-	filters = {"employee": source.name, "docstatus": 1}
-	rows = frappe.get_list(
-		"Employee Advance",
-		filters=filters,
-		fields=ADVANCE_FIELDS,
-		order_by="posting_date desc",
-		**page_window(offset),
-	)
-	for advance in rows:
+def advances_page(ctx, offset):
+	out = paged("Employee Advance", advance_filters(ctx), ADVANCE_FIELDS, "posting_date desc", offset)
+	for advance in out["rows"]:
 		advance.balance = flt(advance.paid_amount) - flt(advance.claimed_amount) - flt(advance.return_amount)
-	out = page(rows, offset)
-	if not offset:
-		totals = frappe.get_list(
-			"Employee Advance",
-			filters=filters,
-			fields=[
-				{"COUNT": "*", "as": "count"},
-				{"SUM": "paid_amount", "as": "paid"},
-				{"SUM": "claimed_amount", "as": "claimed"},
-				{"SUM": "return_amount", "as": "returned"},
-			],
-		)[0]
-		out["count"] = cint(totals.count)
-		out["balance"] = flt(totals.paid) - flt(totals.claimed) - flt(totals.returned)
 	return out
 
 
-def eos_section(source, offset):
-	wage = flt(source.basic_wage)
-	if not source.date_of_joining or not wage:
-		return {"estimate": None}
-	as_of = getdate(source.relieving_date) if source.relieving_date else getdate()
-	per_day = daily_wage(wage)
-	unpaid = unpaid_leave(source.name)
-	span, eos_days, amount = settlement_award(EOS_REASON, source.date_of_joining, as_of, per_day, unpaid=unpaid)
-	return {
-		"estimate": {
-			"years": round(service_years(*span), 2),
-			"service_days": worked_days(source.date_of_joining, as_of, unpaid),
-			"eos_days": round(eos_days, 2),
-			"wage": wage,
-			"per_day": per_day,
-			"amount": amount,
-			"as_of": as_of,
-			"reason": EOS_REASON,
-		}
+def leave_section(ctx):
+	filters = {
+		"employee": ctx.employee,
+		"docstatus": 1,
+		"from_date": ["<=", ctx.as_of],
+		"to_date": [">=", ctx.as_of],
+		"leave_type": ["!=", HAJJ_LEAVE],
 	}
-
-
-def eos_records_section(source, offset):
-	rows = frappe.get_list(
-		"End of Service Settlement",
-		filters={"employee": source.name, "docstatus": ["<", 2]},
-		fields=EOS_RECORD_FIELDS,
-		order_by="creation desc",
-		**page_window(offset),
-	)
-	return page(rows, offset)
-
-
-def vacation_records_section(source, offset):
-	rows = frappe.get_list(
-		"Advance Leave Salary",
-		filters={"employee": source.name, "docstatus": ["<", 2]},
-		fields=VACATION_FIELDS,
-		order_by="creation desc",
-		**page_window(offset),
-	)
-	return page(rows, offset)
-
-
-def leave_balance_section(source, offset):
-	grouped = frappe.get_list(
-		"Leave Ledger Entry",
-		filters={
-			"employee": source.name,
-			"docstatus": 1,
-			"is_expired": 0,
-			"to_date": [">=", getdate()],
-		},
-		fields=["leave_type", {"SUM": "leaves", "as": "balance"}],
-		group_by="leave_type",
+	check_whole("Leave Allocation", filters)
+	check_whole("Leave Ledger Entry", {"employee": ctx.employee})
+	allocations = frappe.get_list(
+		"Leave Allocation",
+		filters=filters,
+		fields=ALLOCATION_FIELDS,
 		order_by="leave_type asc",
 		limit_page_length=0,
 	)
-	rows = [row for row in grouped if flt(row.balance)]
-	return page(rows[offset : offset + PAGE_SIZE + 1], offset)
+	if not allocations:
+		return EMPTY
+	return {
+		"rows": [
+			{
+				"leave_type": allocation.leave_type,
+				"allocated": flt(allocation.total_leaves_allocated),
+				"balance": flt(
+					get_leave_balance_on(ctx.employee, allocation.leave_type, ctx.as_of, to_date=ctx.as_of)
+				),
+				"to_date": allocation.to_date,
+			}
+			for allocation in allocations
+		]
+	}
 
 
-def ledger_section(source, offset):
-	grouped = frappe.get_list(
-		"GL Entry",
-		filters={"party_type": "Employee", "party": source.name, "is_cancelled": 0},
-		fields=[
-			"account",
-			{"SUM": "debit", "as": "debit"},
-			{"SUM": "credit", "as": "credit"},
-		],
-		group_by="account",
-		order_by="account asc",
+def hajj_section(ctx):
+	allocation_filters = {
+		"employee": ctx.employee,
+		"leave_type": HAJJ_LEAVE,
+		"docstatus": 1,
+		"from_date": ["<=", ctx.as_of],
+	}
+	application_filters = {
+		"employee": ctx.employee,
+		"leave_type": HAJJ_LEAVE,
+		"docstatus": 1,
+		"status": "Approved",
+		"from_date": ["<=", ctx.as_of],
+	}
+	check_whole("Leave Allocation", allocation_filters)
+	check_whole("Leave Application", application_filters)
+	allocated = frappe.get_list(
+		"Leave Allocation",
+		filters=allocation_filters,
+		fields=[{"SUM": "total_leaves_allocated", "as": "days"}],
+	)[0].days
+	trips = frappe.get_list(
+		"Leave Application",
+		filters=application_filters,
+		fields=APPLICATION_FIELDS,
+		order_by="from_date desc",
 		limit_page_length=0,
 	)
-	rows = []
-	for row in grouped:
-		balance = flt(row.debit) - flt(row.credit)
-		if abs(balance) > 0.005:
-			rows.append({"account": row.account, "balance": balance})
-	return page(rows[offset : offset + PAGE_SIZE + 1], offset)
+	if not (allocated or trips):
+		return EMPTY
+	return {
+		"allocated": flt(allocated),
+		"taken": sum(flt(trip.total_leave_days) for trip in trips),
+		"rows": trips,
+	}
 
 
-def requisitions_section(source, offset):
-	account_no = (source.bank_ac_no or "").replace(" ", "").upper()
-	if len(account_no) < 10:
-		return {
-			"rows": [],
-			"has_more": False,
-			"offset": offset,
-			"account_no": "",
-			"paid": 0,
-		}
-	requisition = frappe.qb.DocType("Payment Requisition")
-	names = (
-		frappe.qb.from_(requisition)
-		.select(requisition.name)
-		.where(Upper(Replace(requisition.account_no, " ", "")) == account_no)
-		.run(pluck=True)
+def vacation_section(ctx):
+	records = vacation_page(ctx, 0)
+	return {"list": records} if records["rows"] else EMPTY
+
+
+def vacation_page(ctx, offset):
+	return paged(
+		"Advance Leave Salary",
+		{"employee": ctx.employee, "docstatus": ["<", 2], "date_2": ["<=", ctx.as_of]},
+		VACATION_FIELDS,
+		"date_2 desc",
+		offset,
 	)
-	rows = []
-	if names:
-		rows = frappe.get_list(
-			"Payment Requisition",
-			filters={"name": ["in", names], "docstatus": ["<", 2]},
-			fields=["name", "creation", "amount", "workflow_state"],
-			order_by="creation desc",
-			**page_window(offset),
-		)
-	out = page(rows, offset)
-	out["account_no"] = account_no
-	if not offset:
-		out["paid"] = 0
-		if names:
-			out["paid"] = flt(
-				frappe.get_list(
-					"Payment Requisition",
-					filters={"name": ["in", names], "workflow_state": "Paid"},
-					fields=[{"SUM": "amount", "as": "paid"}],
-				)[0].paid
-			)
+
+
+def eos_section(ctx):
+	check_whole("Leave Application", {"employee": ctx.employee, "docstatus": 1})
+	source = frappe.get_list("Employee", filters={"name": ctx.employee}, fields=SERVICE_FIELDS)[0]
+	records = eos_page(ctx, 0)
+	estimate = eos_estimate(ctx, source)
+	if not estimate and not records["rows"]:
+		return EMPTY
+	out = {"list": records}
+	if estimate:
+		out["estimate"] = estimate
 	return out
 
 
+def eos_estimate(ctx, source):
+	wage = flt(source.basic_wage)
+	if not (source.date_of_joining and wage):
+		return None
+	end = min(getdate(source.relieving_date), ctx.as_of) if source.relieving_date else ctx.as_of
+	if end < getdate(source.date_of_joining):
+		return None
+	per_day = daily_wage(wage)
+	unpaid = [span for span in unpaid_leave(ctx.employee) if span[0] <= end]
+	span, eos_days, amount = settlement_award(EOS_REASON, source.date_of_joining, end, per_day, unpaid=unpaid)
+	return {
+		"years": round(service_years(*span), 2),
+		"service_days": worked_days(source.date_of_joining, end, unpaid),
+		"eos_days": round(eos_days, 2),
+		"wage": wage,
+		"per_day": per_day,
+		"amount": amount,
+		"end": end,
+	}
+
+
+def eos_page(ctx, offset):
+	return paged(
+		"End of Service Settlement",
+		{"employee": ctx.employee, "docstatus": ["<", 2], "date_2": ["<=", ctx.as_of]},
+		EOS_RECORD_FIELDS,
+		"date_2 desc",
+		offset,
+	)
+
+
 SECTIONS = {
-	"employee": ([("Employee", EMPLOYEE_FIELDS)], employee_section, False),
-	"structure": (
-		[("Salary Structure Assignment", STRUCTURE_FIELDS)],
-		structure_section,
-		False,
+	"salary": (
+		[("Salary Structure Assignment", STRUCTURE_FIELDS), ("Salary Slip", SLIP_FIELDS)],
+		salary_section,
+		slips_page,
 	),
-	"last_slip": (
+	"loans": (
 		[
-			("Salary Slip", SLIP_FIELDS),
-			("Salary Detail", SLIP_DETAIL_FIELDS, "Salary Slip"),
+			("Loan", LOAN_FIELDS),
+			("Loan Disbursement", DISBURSEMENT_FIELDS),
+			("Loan Repayment", REPAYMENT_FIELDS),
 		],
-		last_slip_section,
-		False,
+		loans_section,
+		None,
 	),
-	"slips": ([("Salary Slip", SLIP_FIELDS)], slips_section, True),
-	"loans": ([("Loan", LOAN_FIELDS)], loans_section, True),
-	"advances": ([("Employee Advance", ADVANCE_FIELDS)], advances_section, True),
-	"eos": ([("End of Service Settlement", EOS_FIELDS)], eos_section, False),
-	"eos_records": (
-		[("End of Service Settlement", EOS_RECORD_FIELDS)],
-		eos_records_section,
-		True,
+	"advances": ([("Employee Advance", ADVANCE_FIELDS)], advances_section, advances_page),
+	"leave": (
+		[("Leave Allocation", ALLOCATION_FIELDS), ("Leave Ledger Entry", LEDGER_FIELDS)],
+		leave_section,
+		None,
 	),
-	"vacation_records": (
-		[("Advance Leave Salary", VACATION_FIELDS)],
-		vacation_records_section,
-		True,
+	"hajj": (
+		[("Leave Allocation", ALLOCATION_FIELDS), ("Leave Application", APPLICATION_FIELDS)],
+		hajj_section,
+		None,
 	),
-	"leave_balance": (
-		[("Leave Ledger Entry", LEAVE_FIELDS)],
-		leave_balance_section,
-		True,
-	),
-	"ledger": ([("GL Entry", LEDGER_FIELDS)], ledger_section, True),
-	"requisitions": (
-		[("Payment Requisition", REQUISITION_FIELDS)],
-		requisitions_section,
-		True,
+	"advance_leave_salary": ([("Advance Leave Salary", VACATION_FIELDS)], vacation_section, vacation_page),
+	"eos": (
+		[
+			("Employee", SERVICE_FIELDS),
+			("Leave Application", ["employee", "leave_type", "from_date", "to_date", "status"]),
+			("End of Service Settlement", EOS_RECORD_FIELDS),
+		],
+		eos_section,
+		eos_page,
 	),
 }

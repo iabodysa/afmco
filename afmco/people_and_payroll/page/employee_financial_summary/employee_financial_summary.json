@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2026-12-01 23:35:00.000000",
+ "doctype": "Page",
+ "modified": "2026-12-01 23:35:00.000000",
+ "module": "People and Payroll",
+ "name": "employee-financial-summary",
+ "owner": "Administrator",
+ "page_name": "employee-financial-summary",
+ "roles": [
+  {
+   "role": "HR Manager"
+  },
+  {
+   "role": "HR User"
+  },
+  {
+   "role": "Payroll User"
+  },
+  {
+   "role": "Accounts Manager"
+  }
+ ],
+ "standard": "Yes",
+ "title": "Employee Financial Summary"
+}

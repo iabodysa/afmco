@@ -12797,45 +12797,13 @@ Dues,المستحقات
 Residency & Family,الإقامة والعائلة
 Advance,السلفة,Employee Financial Summary
 Balance,الرصيد
-Contract end estimate as of {0},تقدير نهاية العقد حتى {0}
-Could not load the summary,تعذر تحميل الملخص
-Daily wage,الأجر اليومي
-Deductions this year,استقطاعات هذا العام
-End of service,نهاية الخدمة
-End of service days,أيام مكافأة نهاية الخدمة
-End of service estimate,تقدير مكافأة نهاية الخدمة
-End of service settlements,مخالصات نهاية الخدمة
 Estimate,التقدير
 Gross,الإجمالي قبل الاستقطاع
 Joined,تاريخ الالتحاق
-Last net pay,صافي آخر راتب
-Last salary slip,آخر قسيمة راتب
-Leave and vacation,الإجازات وراتب الإجازة المقدم
-Leave balance,رصيد الإجازات
-Ledger balances,أرصدة دفتر الأستاذ
 Loans,القروض
-Loans and advances,القروض والسلف
-Loans and advances due,المستحق من القروض والسلف
-Monthly wage,الأجر الشهري
 Net,الصافي
-No bank account on the employee,لا يوجد حساب بنكي للموظف
-No estimate,لا يوجد تقدير
-No records,لا توجد سجلات
-No salary slips,لا توجد قسائم رواتب
-No salary structure,لا يوجد هيكل راتب
-Paid total,إجمالي المدفوع
-Payment requisitions,طلبات الصرف
-Recent salary slips,أحدث قسائم الرواتب
 Relieved,تاريخ ترك العمل
-Salary structure,هيكل الراتب
-Select an employee to see the summary,اختر موظفًا لعرض الملخص
-Service years,سنوات الخدمة
-Since,منذ
 Unknown section {0},قسم غير معروف {0}
-Advance Leave Salaries,رواتب الإجازة المقدمة
-Wage basis,أساس الأجر
-records,سجلات
-slips,قسائم
 Supporting Pack,ملف المستندات المؤيدة
 No Journal Entry is linked to this Payment Requisition.,لا يوجد قيد يومية مرتبط بطلب الصرف هذا.
 Preparing the supporting pack...,جار تجهيز ملف المستندات المؤيدة...
@@ -16675,3 +16643,22 @@ Unpaid days deductions for {0}: {1} submitted,خصومات الأيام غير �
 "Unpaid days deductions for {0}: {1} submitted, {2} failed",خصومات الأيام غير المدفوعة لعام {0}: تم اعتماد {1}، وتعذّر {2}
 "Deducted {0} from balance, remainder {1} posted as negative balance",خُصم {0} من الرصيد، والمتبقي {1} سُجّل رصيدًا سالبًا
 No leave balance to deduct from for: {0},لا يوجد رصيد إجازات للخصم منه لكل من: {0}
+Advances Balance,رصيد السلف
+As Of,حتى تاريخ
+Basic Wage,الأجر الأساسي
+Daily Wage,الأجر اليومي
+End of Service,نهاية الخدمة
+End of Service Days,أيام مكافأة نهاية الخدمة
+End of Service Estimate,تقدير مكافأة نهاية الخدمة
+Installment,القسط
+Loans Balance,رصيد القروض
+Monthly Wage,الأجر الشهري
+Next Installments,الأقساط القادمة
+Open List,فتح القائمة
+Open Loans,القروض القائمة
+Repaid,المسدد
+Service Days,أيام الخدمة
+Service Years,سنوات الخدمة
+Settlements,المخالصات
+Show More,عرض المزيد
+Valid To,صالح حتى
