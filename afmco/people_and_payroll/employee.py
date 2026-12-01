@@ -14,6 +14,8 @@ HAJJ_LEAVE_TYPE = "Hajj Leave"
 HAJJ_LEAVE_DAYS = 15
 HAJJ_AFTER_DAYS = 730
 HAJJ_VALID_UNTIL = "2099-12-31"
+FULL_TIME = "Full-Time"
+LEAVE_STATUSES = ("Active", ON_LEAVE_STATUS)
 
 
 class AfmcoEmployee:
@@ -22,11 +24,21 @@ class AfmcoEmployee:
 
 	def after_insert(self):
 		super().after_insert()
+		if self.date_of_joining and getdate(self.date_of_joining).year >= getdate(today()).year:
+			self.set_up_leave(getdate(self.date_of_joining))
+
+	def on_update(self):
+		super().on_update()
+		before = self.get_doc_before_save()
+		if before and before.employment_type != FULL_TIME and self.employment_type == FULL_TIME:
+			self.set_up_leave(getdate(today()))
+
+	def set_up_leave(self, start):
 		days = flt(self.number_of_vacation_days_per_year)
-		if not days or not self.date_of_joining or getdate(self.date_of_joining).year < getdate(today()).year:
+		if not days or self.employment_type != FULL_TIME or self.status not in LEAVE_STATUSES:
 			return
-		run_logged(_("First-year leave policy not assigned"), self.name, assign_first_year_policy, self, days)
-		run_logged(_("Hajj leave not allocated"), self.name, allocate_hajj_leave, self)
+		run_logged(_("First-year leave policy not assigned"), self.name, assign_first_year_policy, self, days, start)
+		run_logged(_("Hajj leave not allocated"), self.name, allocate_hajj_leave, self, start)
 
 	def update_user_status(self):
 		self.run_with_core_status(super().update_user_status)
@@ -102,41 +114,40 @@ def annual_leave_policy(days):
 	return names[0]
 
 
-def assign_first_year_policy(employee, days):
-	joining = getdate(employee.date_of_joining)
+def assign_first_year_policy(employee, days, start):
+	effective_from, effective_to = get_first_day(start), get_year_ending(start)
+	if frappe.db.exists(
+		"Leave Policy Assignment",
+		{
+			"employee": employee.name,
+			"docstatus": 1,
+			"effective_from": ["<=", effective_to],
+			"effective_to": [">=", effective_from],
+		},
+	):
+		return
 	doc = frappe.get_doc(
 		doctype="Leave Policy Assignment",
 		employee=employee.name,
 		company=employee.company,
 		leave_policy=annual_leave_policy(days),
 		assignment_based_on="",
-		effective_from=get_first_day(joining),
-		effective_to=get_year_ending(joining),
+		effective_from=effective_from,
+		effective_to=effective_to,
 		carry_forward=1,
 	)
 	doc.insert()
 	doc.submit()
 
 
-def allocate_hajj_leave(employee):
-	start = add_days(getdate(employee.date_of_joining), HAJJ_AFTER_DAYS)
-	overlap = frappe.db.exists(
-		"Leave Allocation",
-		{
-			"employee": employee.name,
-			"leave_type": HAJJ_LEAVE_TYPE,
-			"docstatus": 1,
-			"from_date": ["<=", HAJJ_VALID_UNTIL],
-			"to_date": [">=", start],
-		},
-	)
-	if overlap:
-		frappe.throw(_("{0} already allocated in {1}.").format(HAJJ_LEAVE_TYPE, overlap))
+def allocate_hajj_leave(employee, start):
+	if frappe.db.exists("Leave Allocation", {"employee": employee.name, "leave_type": HAJJ_LEAVE_TYPE, "docstatus": 1}):
+		return
 	doc = frappe.get_doc(
 		doctype="Leave Allocation",
 		employee=employee.name,
 		leave_type=HAJJ_LEAVE_TYPE,
-		from_date=start,
+		from_date=add_days(start, HAJJ_AFTER_DAYS),
 		to_date=HAJJ_VALID_UNTIL,
 		new_leaves_allocated=HAJJ_LEAVE_DAYS,
 		carry_forward=0,
