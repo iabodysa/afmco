@@ -16684,19 +16684,7 @@ Hajj Leave,إجازة الحج
 Marriage Leave,إجازة الزواج
 Paternity Leave,إجازة المولود
 Bereavement Leave for First-Degree Relatives,إجازة الوفاة (الزوج والأصول والفروع)
-Annual Leave Type,نوع الإجازة السنوية
-Dry Run,تشغيل تجريبي
-Leave Policy for 21 Days,سياسة الإجازات لـ 21 يومًا
-Leave Policy for 30 Days,سياسة الإجازات لـ 30 يومًا
-Leave Setup Settings,إعدادات تجهيز الإجازات
-Leave setup could not be queued,تعذّر جدولة تجهيز الإجازات
-Leave setup failed,فشل تجهيز الإجازات
-"Leave setup failed, see Error Log.",فشل تجهيز الإجازات، راجع سجل الأخطاء.
-Set the annual leave type in Leave Setup Settings.,حدد نوع الإجازة السنوية في إعدادات تجهيز الإجازات.
-Set the leave policy for {0} days in Leave Setup Settings.,حدد سياسة الإجازات لـ {0} يومًا في إعدادات تجهيز الإجازات.
-Days After Joining,عدد الأيام بعد المباشرة
-Hajj Leave Days,أيام إجازة الحج
-Hajj Leave Type,نوع إجازة الحج
-Hajj Leave Valid Until,صلاحية إجازة الحج حتى
-Hajj leave allocation skipped,تم تخطي تخصيص إجازة الحج
-Overlaps {0},يتداخل مع {0}
+"Expected one submitted Leave Policy without {0} that grants {1} earned leave days, found {2}.",يُتوقع وجود سياسة إجازات واحدة معتمدة بدون {0} تمنح {1} يومًا من الإجازة المكتسبة، وُجد {2}.
+First-year leave policy not assigned,لم تُسند سياسة إجازات السنة الأولى
+Hajj leave not allocated,لم تُخصص إجازة الحج
+{0} already allocated in {1}.,{0} مخصصة مسبقًا في {1}.
