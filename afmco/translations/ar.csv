@@ -16687,3 +16687,9 @@ Bereavement Leave for First-Degree Relatives,إجازة الوفاة (الزوج
 "Expected one submitted Leave Policy without {0} that grants {1} earned leave days, found {2}.",يُتوقع وجود سياسة إجازات واحدة معتمدة بدون {0} تمنح {1} يومًا من الإجازة المكتسبة، وُجد {2}.
 First-year leave policy not assigned,لم تُسند سياسة إجازات السنة الأولى
 Hajj leave not allocated,لم تُخصص إجازة الحج
+Automatic deduction by the system,خصم تلقائي من النظام
+"Unpaid days deduction for {0}: {1} days (unpaid leave {2} days, absence {3} days)",خصم أيام غير مدفوعة لعام {0}: {1} يوم (إجازة بدون راتب {2} يوم، غياب {3} يوم)
+Unpaid days deduction failed,تعذّر خصم الأيام غير المدفوعة
+More than one annual leave allocation covers {0}.,أكثر من تخصيص إجازة سنوية يغطي {0}.
+Unpaid days deductions for {0}: {1} submitted,خصومات الأيام غير المدفوعة لعام {0}: تم اعتماد {1}
+"Unpaid days deductions for {0}: {1} submitted, {2} failed",خصومات الأيام غير المدفوعة لعام {0}: تم اعتماد {1}، وتعذّر {2}

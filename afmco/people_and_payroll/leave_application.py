@@ -1,16 +1,17 @@
 # Copyright (c) 2026, AFMCO and contributors
 # For license information, please see license.txt
 
+import math
 from contextlib import contextmanager
 
 import frappe
 from frappe import _
 from frappe.desk.doctype.notification_log.notification_log import enqueue_create_notification
-from frappe.utils import add_days, formatdate, get_fullname, getdate, now_datetime, nowdate
+from frappe.utils import add_days, flt, formatdate, get_fullname, getdate, now_datetime, nowdate
 from frappe.utils.user import get_users_with_role
 from hrms.hr.doctype.leave_application.leave_application import get_employee_leave_approver
 
-from afmco.people_and_payroll.employee import ON_LEAVE_STATUS
+from afmco.people_and_payroll.employee import FULL_TIME, LEAVE_STATUSES, ON_LEAVE_STATUS
 
 NO_SHOW_ALERT_DAYS = 10
 NO_SHOW_ALERT_ROLE = "HR Manager"
@@ -18,6 +19,7 @@ REJECTION_WINDOW_DAYS = 90
 REJECTION_ALERT_SECONDS = 86400
 REPEAT_REJECTION_ALERT_METHOD = "repeat_rejection_alert"
 APPROVAL_REMINDER_METHOD = "approval_reminder"
+UNPAID_DAYS_PER_MONTH = 30
 
 
 def set_employees_on_leave():
@@ -174,3 +176,141 @@ def guest_web_form_balance_read():
 		yield
 	finally:
 		frappe.session.user = "Guest"
+
+
+def cut_unpaid_days(as_of=None):
+	day = getdate(as_of or nowdate())
+	year = day.year - 1
+	submitted = failed = 0
+	for employee in frappe.get_all(
+		"Employee", filters={"employment_type": FULL_TIME, "status": ("in", LEAVE_STATUSES)}, pluck="name"
+	):
+		frappe.db.savepoint("unpaid_days_cut")
+		try:
+			submitted += cut_unpaid_days_for(employee, year, day)
+		except Exception:
+			frappe.db.rollback(save_point="unpaid_days_cut")
+			frappe.log_error(
+				title=_("Unpaid days deduction failed"), reference_doctype="Employee", reference_name=employee
+			)
+			failed += 1
+	users = get_users_with_role(NO_SHOW_ALERT_ROLE) if submitted or failed else []
+	if users:
+		enqueue_create_notification(
+			users,
+			{
+				"type": "Alert",
+				"document_type": "Leave Adjustment",
+				"subject": (
+					_("Unpaid days deductions for {0}: {1} submitted, {2} failed").format(year, submitted, failed)
+					if failed
+					else _("Unpaid days deductions for {0}: {1} submitted").format(year, submitted)
+				),
+			},
+		)
+	return {"year": year, "submitted": submitted, "failed": failed}
+
+
+def cut_unpaid_days_for(employee, year, day) -> int:
+	allocation = new_year_allocation(employee, getdate(f"{year + 1}-01-01"))
+	if not allocation or frappe.db.exists("Leave Adjustment", {"leave_allocation": allocation.name, "docstatus": 1}):
+		return 0
+	leave_days, leaves, absent_days, absences = unpaid_days(employee, getdate(f"{year}-01-01"), getdate(f"{year}-12-31"))
+	monthly = flt(
+		frappe.db.get_value(
+			"Leave Policy Detail",
+			{"parent": allocation.leave_policy, "parenttype": "Leave Policy", "leave_type": allocation.leave_type},
+			"annual_allocation",
+		)
+	) / 12
+	cut = quarter_ties_down((leave_days + absent_days) / UNPAID_DAYS_PER_MONTH * monthly)
+	if not cut:
+		return 0
+	text = "\n".join(
+		[
+			line
+			for lang in ("ar", "en")
+			for line in (
+				_("Automatic deduction by the system", lang=lang),
+				_("Unpaid days deduction for {0}: {1} days (unpaid leave {2} days, absence {3} days)", lang=lang).format(
+					year, f"{leave_days + absent_days:g}", f"{leave_days:g}", absent_days
+				),
+			)
+		]
+		+ ([f"Leave Application: {', '.join(leaves)}"] if leaves else [])
+		+ ([f"Attendance: {', '.join(absences)}"] if absences else [])
+	)
+	doc = frappe.get_doc(
+		doctype="Leave Adjustment",
+		employee=employee,
+		leave_type=allocation.leave_type,
+		leave_allocation=allocation.name,
+		posting_date=day,
+		adjustment_type="Reduce",
+		leaves_to_adjust=cut,
+		reason_for_adjustment=text,
+	)
+	doc.insert()
+	doc.submit()
+	doc.add_comment("Comment", text)
+	return 1
+
+
+def new_year_allocation(employee, first_day):
+	allocation = frappe.qb.DocType("Leave Allocation")
+	assignment = frappe.qb.DocType("Leave Policy Assignment")
+	rows = (
+		frappe.qb.from_(allocation)
+		.join(assignment)
+		.on(assignment.name == allocation.leave_policy_assignment)
+		.select(allocation.name, allocation.leave_type, assignment.leave_policy)
+		.where(
+			(allocation.employee == employee)
+			& (allocation.docstatus == 1)
+			& allocation.leave_type.isin(annual_leave_types() or [""])
+			& (allocation.from_date <= first_day)
+			& (allocation.to_date >= first_day)
+		)
+		.run(as_dict=True)
+	)
+	if len(rows) > 1:
+		frappe.throw(_("More than one annual leave allocation covers {0}.").format(formatdate(first_day)))
+	return rows[0] if rows else None
+
+
+def unpaid_days(employee, start, end):
+	days, leaves = {}, []
+	for row in frappe.get_all(
+		"Leave Application",
+		filters={
+			"employee": employee,
+			"docstatus": 1,
+			"status": "Approved",
+			"leave_type": ("in", frappe.get_all("Leave Type", filters={"is_lwp": 1}, pluck="name") or [""]),
+			"from_date": ("<=", end),
+			"to_date": (">=", start),
+		},
+		fields=["name", "from_date", "to_date", "half_day", "half_day_date"],
+		order_by="from_date",
+	):
+		leaves.append(row.name)
+		current, last = max(getdate(row.from_date), start), min(getdate(row.to_date), end)
+		while current <= last:
+			half = row.half_day and (not row.half_day_date or getdate(row.half_day_date) == current)
+			days[current] = max(days.get(current, 0), 0.5 if half else 1)
+			current = add_days(current, 1)
+	absences = []
+	for row in frappe.get_all(
+		"Attendance",
+		filters={"employee": employee, "docstatus": 1, "status": "Absent", "attendance_date": ("between", [start, end])},
+		fields=["name", "attendance_date"],
+		order_by="attendance_date",
+	):
+		if getdate(row.attendance_date) not in days:
+			days[getdate(row.attendance_date)] = 0
+			absences.append(row.name)
+	return flt(sum(days.values())), leaves, len(absences), absences
+
+
+def quarter_ties_down(value):
+	return math.ceil(round(value * 4, 6) - 0.5) / 4
