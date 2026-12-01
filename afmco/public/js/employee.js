@@ -3,8 +3,34 @@ frappe.ui.form.on('Employee', {
         frm.page.add_menu_item(__('Download Employee Card'), function() {
             create_card_image(frm);
         });
+        if (!frm.is_new() && frappe.model.can_create('Leave Allocation')) {
+            frm.add_custom_button(__('Add Compensatory Leave'), () => add_compensatory_leave(frm), __('Create'));
+        }
     }
 });
+
+function add_compensatory_leave(frm) {
+    const dialog = new frappe.ui.Dialog({
+        title: __('Add Compensatory Leave'),
+        fields: [
+            { fieldtype: 'Float', fieldname: 'days', label: __('Days'), reqd: 1, precision: 1 },
+            { fieldtype: 'Small Text', fieldname: 'reason', label: __('Reason'), reqd: 1 },
+        ],
+        primary_action_label: __('Add'),
+        primary_action: (values) => {
+            frappe.call({
+                method: 'afmco.people_and_payroll.api.compensatory_leave.add_compensatory_leave',
+                args: { employee: frm.doc.name, days: values.days, reason: values.reason },
+                freeze: true,
+            }).then((r) => {
+                dialog.hide();
+                frappe.show_alert({ message: r.message, indicator: 'green' });
+                frm.reload_doc();
+            });
+        },
+    });
+    dialog.show();
+}
 
 function employee_card_id(frm) {
     return frm.doc.id_number_cf || frm.doc.name;

@@ -16668,3 +16668,6 @@ Advance leave salary paid for ({0}) days of the annual leave balance; the leave 
 Advance leave salary paid for ({0}) days of the annual leave balance under advance leave salary settlement no.:,صُرف راتب الإجازة المقدّم عن ({0}) يوماً من رصيد الإجازة السنوية بموجب تصفية راتب الإجازة المقدّم رقم:
 Leave Application,طلب الإجازة,Advance Leave Salary
 Ticket Allowance,بدل التذكرة,Branch
+Add Compensatory Leave,إضافة إجازة تعويضية
+"({0}) days of compensatory leave added, reason:",أُضيف ({0}) يوم إجازة تعويضية، والسبب:
+Days must be more than zero,يجب أن يكون عدد الأيام أكبر من صفر
