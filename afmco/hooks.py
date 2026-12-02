@@ -65,11 +65,6 @@ doctype_list_js = {
 }
 
 after_install = "afmco.install.after_install"
-after_migrate = [
-	"afmco.financial_operations.zatca_workspace.remove_premium_promotion",
-	"afmco.vendor_desk_style.fill_empty_vendor_desk_style",
-	"afmco.vendor_data_lock.lock_vendor_data_paths",
-]
 
 permission_query_conditions = {
 	"Payment Requisition": "afmco.financial_operations.doctype.payment_requisition.payment_requisition.get_permission_query_conditions",
