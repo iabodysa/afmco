@@ -128,13 +128,6 @@ const visas = computed(() =>
 	})),
 );
 
-const visa_note = computed(() => {
-	const count = muqeem.value?.visa_count || 0;
-	return count > visas.value.length
-		? __("Showing the latest 6 of {0} — click the section title to view all", [count], "Employee")
-		: null;
-});
-
 const insurances = computed(() =>
 	(muqeem.value?.insurance || []).map((insurance) => ({
 		key: insurance.name,
@@ -197,7 +190,6 @@ const shown = computed(
 				:title="__('Visas', null, 'Employee')"
 				:columns="VISA_COLUMNS"
 				:rows="visas"
-				:note="visa_note"
 				:open_all="open_list('Employee Visa')"
 			/>
 			<MuqeemTable

@@ -5,7 +5,6 @@ defineProps({
 	title: { type: String, required: true },
 	columns: { type: Array, required: true },
 	rows: { type: Array, required: true },
-	note: { type: String, default: null },
 	open_all: { type: Function, required: true },
 });
 
@@ -62,7 +61,5 @@ const TONE = { plain: "text-ink-gray-8", danger: "text-ink-red-7", warning: "tex
 				</dl>
 			</li>
 		</ul>
-
-		<p v-if="note" class="mt-2 text-sm text-ink-gray-5">{{ note }}</p>
 	</section>
 </template>
