@@ -6,8 +6,7 @@ import os
 FILE_NAME_LIMIT = 140
 
 
-def shorten_file_name(doc, method=None):
-	# Background report exports name the file after every filter value, which passes File.file_name's 140 characters
+def shorten_file_name(doc):
 	name = doc.file_name or ""
 	if len(name) <= FILE_NAME_LIMIT:
 		return
