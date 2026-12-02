@@ -173,6 +173,7 @@
    "name": "Employee-column_break_xh9tk"
   },
   {
+   "depends_on": "eval:doc.date_of_rejoining",
    "dt": "Employee",
    "fieldname": "date_of_rejoining",
    "fieldtype": "Date",
@@ -214,6 +215,7 @@
    "dt": "Employee",
    "fieldname": "muqeem_balance",
    "fieldtype": "Int",
+   "hidden": 1,
    "idx": "8",
    "insert_after": "status",
    "label": "Muqeem Balance",
@@ -225,6 +227,7 @@
    "dt": "Employee",
    "fieldname": "muqeem_violations_cost",
    "fieldtype": "Currency",
+   "hidden": 1,
    "idx": "10",
    "insert_after": "muqeem_violations_count",
    "label": "Violations Cost",
@@ -236,6 +239,7 @@
    "dt": "Employee",
    "fieldname": "muqeem_violations_count",
    "fieldtype": "Int",
+   "hidden": 1,
    "idx": "9",
    "insert_after": "muqeem_balance",
    "label": "Violations Count",
@@ -2444,7 +2448,7 @@
    "name": "Employee-valid_upto-depends_on",
    "property": "depends_on",
    "property_type": "Data",
-   "value": "eval:doc.nationality != 'Saudi Arabia'"
+   "value": "eval:(doc.nationality != 'Saudi Arabia' && doc.passport_number) || doc.valid_upto"
   },
   {
    "doc_type": "Employee",
@@ -2475,6 +2479,66 @@
    "property": "depends_on",
    "property_type": "Data",
    "value": "eval:doc.salary_mode == 'Bank' || doc.bank_name"
+  },
+  {
+   "doc_type": "Employee",
+   "doctype_or_field": "DocField",
+   "field_name": "prefered_contact_email",
+   "module": "People and Payroll",
+   "name": "Employee-prefered_contact_email-depends_on",
+   "property": "depends_on",
+   "property_type": "Data",
+   "value": "eval:(doc.company_email && doc.personal_email) || doc.prefered_contact_email"
+  },
+  {
+   "doc_type": "Employee",
+   "doctype_or_field": "DocField",
+   "field_name": "reason_for_leaving",
+   "module": "People and Payroll",
+   "name": "Employee-reason_for_leaving-depends_on",
+   "property": "depends_on",
+   "property_type": "Data",
+   "value": "eval:doc.status == 'Left' || doc.reason_for_leaving"
+  },
+  {
+   "doc_type": "Employee",
+   "doctype_or_field": "DocField",
+   "field_name": "resignation_letter_date",
+   "module": "People and Payroll",
+   "name": "Employee-resignation_letter_date-depends_on",
+   "property": "depends_on",
+   "property_type": "Data",
+   "value": "eval:doc.status == 'Left' || doc.resignation_letter_date"
+  },
+  {
+   "doc_type": "Employee",
+   "doctype_or_field": "DocField",
+   "field_name": "contract_end_date",
+   "module": "People and Payroll",
+   "name": "Employee-contract_end_date-depends_on",
+   "property": "depends_on",
+   "property_type": "Data",
+   "value": "eval:doc.employment_type != 'Freelancer' || doc.contract_end_date"
+  },
+  {
+   "doc_type": "Employee",
+   "doctype_or_field": "DocField",
+   "field_name": "grade",
+   "module": "People and Payroll",
+   "name": "Employee-grade-depends_on",
+   "property": "depends_on",
+   "property_type": "Data",
+   "value": "eval:doc.employment_type != 'Freelancer' || doc.grade"
+  },
+  {
+   "doc_type": "Employee",
+   "doctype_or_field": "DocField",
+   "field_name": "salary_currency",
+   "module": "People and Payroll",
+   "name": "Employee-salary_currency-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
   }
  ],
  "sync_on_migrate": 1

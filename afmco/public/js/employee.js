@@ -345,6 +345,7 @@ function renderMuqeemDashboard(frm) {
         const html = buildMuqeemDashboardHTML(frm, visas || [], insurances || [], dependents || []);
 
         frm.dashboard.parent.find('.mq-dash-section').remove();
+        if (!html) return;
         const body = frm.dashboard.add_section(html, __('Muqeem — Visas, Insurance and Dependents', null, 'Employee'));
         if (body && body.closest) body.closest('.form-dashboard-section').addClass('mq-dash-section');
         frm.dashboard.show();
@@ -361,13 +362,13 @@ function buildMuqeemDashboardHTML(frm, visas, insurances, dependents) {
 
     let pills = '';
     const balance = frm.doc.muqeem_balance;
-    if (balance !== undefined && balance !== null) {
+    if (balance) {
         pills += pill(__('Muqeem balance: {0}', [esc(balance)], 'Employee'), balance > 0 ? 'blue' : 'gray');
     }
     const vCount = frm.doc.muqeem_violations_count || 0;
     const vCost = frm.doc.muqeem_violations_cost || 0;
-    pills += pill(__('Violations: {0}', [esc(vCount)], 'Employee'), vCount > 0 ? 'red' : 'green');
-    if (vCount > 0) pills += pill(__('Amount: {0} SAR', [esc(format_number(vCost, null, 0))], 'Employee'), 'orange');
+    if (vCount) pills += pill(__('Violations: {0}', [esc(vCount)], 'Employee'), 'red');
+    if (vCost) pills += pill(__('Amount: {0} SAR', [esc(format_number(vCost, null, 0))], 'Employee'), 'orange');
 
     const ins = insurances.length ? insurances[0] : null;
     if (ins && ins.end_date) {
@@ -381,8 +382,10 @@ function buildMuqeemDashboardHTML(frm, visas, insurances, dependents) {
     if (dependents.length) pills += pill(__('Dependents: {0}', [dependents.length], 'Employee'), 'blue');
     if (visas.length) pills += pill(__('Visas: {0}', [visas.length], 'Employee'), 'blue');
 
+    if (!pills && !visas.length && !ins && !dependents.length) return '';
+
     let html = `<div class="mq-dash" style="width:100%;">`;
-    html += `<div style="display:flex;flex-wrap:wrap;align-items:center;margin-bottom:10px;">${pills}</div>`;
+    if (pills) html += `<div style="display:flex;flex-wrap:wrap;align-items:center;margin-bottom:10px;">${pills}</div>`;
 
     if (visas.length) {
         const visaStatusPill = (s) => {
@@ -449,10 +452,6 @@ function buildMuqeemDashboardHTML(frm, visas, insurances, dependents) {
             </tr>`;
         });
         html += `</tbody></table></div>`;
-    }
-
-    if (!visas.length && !ins && !dependents.length) {
-        html += `<div class="text-muted" style="padding:8px 0;">${__('No Muqeem data yet — run the advanced sync from the Muqeem script.', null, 'Employee')}</div>`;
     }
 
     html += `</div>`;
