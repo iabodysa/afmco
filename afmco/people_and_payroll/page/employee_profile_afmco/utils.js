@@ -28,3 +28,16 @@ export function leave_label(leave) {
 
 	return __("Back {0}", [date]);
 }
+
+export function html_lines(html) {
+	const body = new DOMParser().parseFromString(html || "", "text/html").body;
+	body.querySelectorAll("br").forEach((node) => node.replaceWith("\n"));
+	body.querySelectorAll("p, div, li, h1, h2, h3, h4, h5, h6, tr").forEach((node) =>
+		node.append("\n"),
+	);
+	return body.textContent
+		.split("\n")
+		.map((line) => line.trim())
+		.filter(Boolean)
+		.join("\n");
+}

@@ -33,15 +33,8 @@ const account_rows = (account, request = null) => [
 		value: account.bank_ac_no,
 		reveal: reveal("bank_ac_no", request),
 	},
-	props.has_ifsc
-		? { label: __("IFSC"), icon: "lucide-git-branch", value: account.ifsc_code }
-		: {
-				label: __("IBAN"),
-				icon: "lucide-globe",
-				value: account.iban,
-				reveal: reveal("iban", request),
-		  },
-];
+	props.has_ifsc && { label: __("IFSC"), icon: "lucide-git-branch", value: account.ifsc_code },
+].filter(Boolean);
 const has_account = computed(() => Boolean(props.bank.bank_ac_no));
 
 const FIELDS = computed(() => [
@@ -59,9 +52,12 @@ const FIELDS = computed(() => [
 		type: "data",
 		reqd: true,
 	},
-	props.has_ifsc
-		? { fieldname: "ifsc_code", label: __("IFSC"), icon: "lucide-git-branch", type: "data" }
-		: { fieldname: "iban", label: __("IBAN"), icon: "lucide-globe", type: "data" },
+	props.has_ifsc && {
+		fieldname: "ifsc_code",
+		label: __("IFSC"),
+		icon: "lucide-git-branch",
+		type: "data",
+	},
 	{
 		fieldname: "proof",
 		label: __("Proof"),
@@ -71,16 +67,17 @@ const FIELDS = computed(() => [
 		description: __("A cancelled cheque or a bank statement of this account"),
 	},
 	{ fieldname: "reason", label: __("Reason"), icon: "lucide-message-square", type: "text" },
-]);
+].filter(Boolean));
 
-const DIRECT_FIELDS = computed(() => [
-	{ ...FIELDS.value[0] },
-	{
-		...FIELDS.value[1],
-		placeholder: props.bank.bank_ac_no ? __("Replaces {0}", [props.bank.bank_ac_no]) : null,
-	},
-	{ ...FIELDS.value[2] },
-]);
+const DIRECT_FIELDS = computed(() =>
+	FIELDS.value
+		.filter((field) => ["bank_name", "bank_ac_no", "ifsc_code"].includes(field.fieldname))
+		.map((field) =>
+			field.fieldname === "bank_ac_no" && props.bank.bank_ac_no
+				? { ...field, placeholder: __("Replaces {0}", [props.bank.bank_ac_no]) }
+				: field,
+		),
+);
 const direct_values = computed(() => ({
 	bank_name: props.bank.bank_name,
 	ifsc_code: props.bank.ifsc_code,
@@ -88,7 +85,7 @@ const direct_values = computed(() => ({
 
 const REQUEST_FIELDS = computed(() =>
 	FIELDS.value.map((field) =>
-		["bank_ac_no", "iban"].includes(field.fieldname) && props.request?.[field.fieldname]
+		field.fieldname === "bank_ac_no" && props.request?.bank_ac_no
 			? {
 					...field,
 					reqd: false,
