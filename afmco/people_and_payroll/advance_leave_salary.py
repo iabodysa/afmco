@@ -566,17 +566,19 @@ def clears(record):
     )
 
 
+def contract_year_end(doc):
+    end = max((getdate(row.contract_end_date) for row in doc.cva or [] if row.contract_end_date), default=None)
+    year = contract_year_of(doc.date_1, end, contract_year_unpaid(doc)) if end and doc.date_1 else None
+    return end - ONE_DAY if year and year[0] > 1 and year[1] == end else end
+
+
 def last_contract_end(names):
-    ends = frappe.get_all(
-        PERIOD_DOCTYPE,
-        filters={"parenttype": ADVANCE_LEAVE_SALARY, "parentfield": "cva", "parent": ["in", names]},
-        pluck="contract_end_date",
-    ) if names else []
-    return max((getdate(end) for end in ends if end), default=None)
+    ends = (contract_year_end(frappe.get_doc(ADVANCE_LEAVE_SALARY, name)) for name in names)
+    return max((end for end in ends if end), default=None)
 
 
 def sync_last_clearance(doc):
-    own = max((getdate(row.contract_end_date) for row in doc.cva or [] if row.contract_end_date), default=None)
+    own = contract_year_end(doc)
     if not (doc.employee and own):
         return
     current = frappe.db.get_value("Employee", doc.employee, CLEARANCE)
