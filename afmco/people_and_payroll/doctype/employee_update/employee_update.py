@@ -37,16 +37,17 @@ class EmployeeUpdate(Document):
 		if not self.employee:
 			frappe.throw(_("Please select an employee first."))
 		employee = frappe.get_doc("Employee", self.employee)
-		note = "".join(
-			f"{label}: {employee.get(target)} -> {self.get(source)}\n"
+		changes = [
+			(label, target, source)
 			for label, target, source in EMPLOYEE_SYNC_FIELDS
-			if comparable(employee.get(target)) != comparable(self.get(source))
-		)
+			if self.get(source) and comparable(employee.get(target)) != comparable(self.get(source))
+		]
+		note = "".join(f"{label}: {employee.get(target)} -> {self.get(source)}\n" for label, target, source in changes)
 		if note:
 			log = {field: self.get(field) for field in LOG_FIELDS}
 			log.update({"modification_date": today(), "modified_by1": frappe.session.user, "note": note})
 			self.append("log", log)
 			self.save()
-		employee.update({target: self.get(source) for _label, target, source in EMPLOYEE_SYNC_FIELDS})
+		employee.update({target: self.get(source) for _label, target, source in changes})
 		employee.save()
 		frappe.msgprint(_("Employee updated successfully."))
