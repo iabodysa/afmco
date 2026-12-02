@@ -234,6 +234,7 @@ override_whitelisted_methods = {
 	"frappe.desk.reportview.export_query": "afmco.people_and_payroll.api.report_view.export_query",
 	"frappe.desk.query_report.get_script": "afmco.people_and_payroll.api.query_report.get_script",
 	"hrms.overrides.employee_overview.get_employee_overview": "afmco.people_and_payroll.api.employee_overview.get_employee_overview",
+	"hrms.overrides.employee_overview.get_employee_transactions": "afmco.people_and_payroll.api.employee_overview.get_employee_transactions",
 }
 
 regional_overrides = {

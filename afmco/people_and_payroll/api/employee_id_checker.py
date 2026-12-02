@@ -12,7 +12,6 @@ EMPLOYEE_FIELDS = [
 	"nationality",
 	"status",
 	"department",
-	"payroll_cost_center",
 	"branch",
 	"labor_office_file_number",
 	"iqama_expiration_date",

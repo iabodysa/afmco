@@ -2633,7 +2633,7 @@
    "name": "Employee-payroll_cost_center-in_list_view",
    "property": "in_list_view",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Employee",
@@ -2674,6 +2674,26 @@
    "property": "depends_on",
    "property_type": "Data",
    "value": "eval:doc.salary_mode == 'Bank' || doc.bank_ac_no || doc.swift_code"
+  },
+  {
+   "doc_type": "Employee",
+   "doctype_or_field": "DocField",
+   "field_name": "employee_profile",
+   "module": "People and Payroll",
+   "name": "Employee-employee_profile-options",
+   "property": "options",
+   "property_type": "Text",
+   "value": "afmco.page.employee-profile-afmco"
+  },
+  {
+   "doc_type": "Employee",
+   "doctype_or_field": "DocField",
+   "field_name": "overview_tab",
+   "module": "People and Payroll",
+   "name": "Employee-overview_tab-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
   }
  ],
  "sync_on_migrate": 1

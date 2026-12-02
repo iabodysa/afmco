@@ -8,7 +8,6 @@ const EIC_COLUMNS = [
 	["nationality", __("Nationality"), "Nationality"],
 	["status", __("Status"), "Status"],
 	["department", __("Department"), "Department"],
-	["payroll_cost_center", __("Cost Center"), "Cost Center"],
 	["branch", __("Branch"), "Branch"],
 	["labor_office_file_number", __("Labor File No."), "Labor File No."],
 	["iqama_expiration_date", __("Iqama Expiry"), "Iqama Expiry"],
@@ -95,7 +94,6 @@ class EmployeeIdChecker {
 			nationality: "-",
 			status: "-",
 			department: "-",
-			payroll_cost_center: "-",
 			branch: "-",
 			labor_office_file_number: "-",
 			iqama_expiration_date: "-",
@@ -115,7 +113,6 @@ class EmployeeIdChecker {
 			nationality: emp.nationality || "-",
 			status: emp.status || "-",
 			department: emp.department || "-",
-			payroll_cost_center: emp.payroll_cost_center || "-",
 			branch: emp.branch || "-",
 			labor_office_file_number: emp.labor_office_file_number || "-",
 		});
@@ -226,7 +223,6 @@ class EmployeeIdChecker {
 						<td>${esc(r.nationality)}</td>
 						<td>${status}</td>
 						<td>${esc(r.department)}</td>
-						<td>${esc(r.payroll_cost_center)}</td>
 						<td>${esc(r.branch)}</td>
 						<td>${esc(r.labor_office_file_number)}</td>
 						<td>${esc(r.iqama_expiration_date)}</td>
