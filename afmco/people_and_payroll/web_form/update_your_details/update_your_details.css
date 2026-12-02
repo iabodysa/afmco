@@ -1,0 +1,327 @@
+body {
+	--afm-ink: #111915;
+	--afm-green: #00824e;
+	--afm-green-dark: #006b40;
+	--afm-line: #c9d2cd;
+	--afm-muted: #48544e;
+	--afm-page: #f4f6f5;
+	--control-bg: #fff;
+	--afm-font: system-ui, -apple-system, "Segoe UI", "SF Arabic", "Noto Sans Arabic", Tahoma, sans-serif;
+	background: var(--afm-page);
+	color: var(--afm-ink);
+}
+
+body:not(#afm) .page-header,
+body:not(#afm) .web-form-container,
+body:not(#afm) .success-page,
+body:not(#afm) .web-form-container .form-control {
+	font-family: var(--afm-font);
+}
+
+body:not(#afm) .page-header .web-form-banner-image {
+	display: block;
+	width: 100%;
+	height: 104px;
+	margin: 0;
+	padding: 28px 24px;
+	object-fit: contain;
+	object-position: center;
+	background: var(--afm-green);
+	border-radius: 16px;
+}
+
+body:not(#afm) .page-content-wrapper .container {
+	max-width: 760px;
+	padding-inline: 16px;
+}
+
+body:not(#afm) .page-content-wrapper .container .page_content .web-form-container {
+	margin-block: 16px 48px;
+}
+
+body:not(#afm) .web-form-container .web-form-header,
+body:not(#afm) .web-form-container .web-form {
+	background: #fff;
+	border: 1px solid var(--afm-line);
+	border-radius: 16px;
+	box-shadow: 0 1px 2px rgba(17, 25, 21, 0.06);
+}
+
+body:not(#afm) .web-form-container .web-form-header {
+	padding: 24px 20px;
+	margin-block-end: 16px;
+}
+
+body:not(#afm) .web-form-container .web-form-header .web-form-head {
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+body:not(#afm) .web-form-container .web-form-title h1 {
+	margin: 0;
+	font-size: 26px;
+	font-weight: 700;
+	line-height: 1.35;
+	white-space: normal;
+	color: var(--afm-ink);
+}
+
+body:not(#afm) #not-saved-badge,
+body:not(#afm) .web-form-container .web-form-head .web-form-actions,
+body:not(#afm) .web-form-container .web-form-stepper,
+body:not(#afm) .web-form-container .web-form-footer .left-area,
+body:not(#afm) .web-form-container .web-form-footer .discard-btn {
+	display: none !important;
+}
+
+body:not(#afm) .web-form-container .web-form-introduction {
+	margin-block-start: 12px;
+	font-size: 17px;
+	line-height: 1.75;
+	color: var(--afm-muted);
+}
+
+body:not(#afm) .web-form-container .web-form-introduction p {
+	margin: 0;
+}
+
+body:not(#afm) .web-form-container .web-form-introduction .afm-wf-private {
+	margin-block-start: 14px;
+	padding: 10px 14px;
+	border-radius: 10px;
+	background: #fff6dc;
+	color: #5c4300;
+	font-size: 16px;
+}
+
+body:not(#afm) .web-form-container .web-form {
+	padding: 4px 20px 20px;
+}
+
+body:not(#afm) .web-form-container .web-form .form-section {
+	margin: 0;
+	padding-block: 20px 2px;
+	border-block-start: 1px solid var(--afm-line);
+}
+
+body:not(#afm) .web-form-container .web-form .form-section:first-child {
+	border-block-start: 0;
+}
+
+body:not(#afm) .web-form-container .web-form .form-section .section-head {
+	margin: 0 0 14px;
+	padding: 0;
+	font-size: 20px;
+	font-weight: 700;
+	color: var(--afm-green-dark);
+}
+
+body:not(#afm) .web-form-container .web-form .section-body {
+	gap: 0 16px;
+	padding: 0;
+}
+
+body:not(#afm) .web-form-container .web-form .section-body .form-column {
+	flex: 1 1 0;
+	max-width: none;
+	padding: 0;
+}
+
+@media (max-width: 575.98px) {
+	body:not(#afm) .web-form-container .web-form .section-body {
+		flex-direction: column;
+	}
+
+	body:not(#afm) .web-form-container .web-form .section-body .form-column {
+		flex: none;
+		width: 100%;
+	}
+}
+
+body:not(#afm) .web-form-container .web-form .frappe-control {
+	margin-block-end: 18px;
+}
+
+body:not(#afm) .web-form-container .web-form .control-label {
+	margin-block-end: 6px;
+	font-size: 16px;
+	font-weight: 600;
+	color: var(--afm-ink);
+}
+
+body:not(#afm) .web-form-container .web-form .frappe-control .form-control {
+	min-height: 48px;
+	padding: 10px 14px;
+	font-size: 17px;
+	color: var(--afm-ink);
+	background-color: #fff;
+	border: 1px solid var(--afm-line);
+	border-radius: 10px;
+	box-shadow: none;
+}
+
+body:not(#afm) .web-form-container .web-form .frappe-control textarea.form-control {
+	height: 96px;
+	min-height: 96px;
+	resize: none;
+}
+
+body:not(#afm) .web-form-container .web-form .frappe-control select.form-control {
+	padding-inline-end: 40px;
+}
+
+body:not(#afm) .web-form-container .web-form .frappe-control[data-fieldname="blood_group"] select.form-control {
+	direction: ltr;
+	text-align: start;
+}
+
+html[dir="rtl"] body:not(#afm) .web-form-container .web-form .frappe-control[data-fieldname="blood_group"] select.form-control {
+	text-align: right;
+}
+
+body:not(#afm) .web-form-container .web-form .select-icon {
+	top: 50%;
+	inset-inline: auto 14px;
+	transform: translateY(-50%);
+}
+
+html[dir="rtl"] body:not(#afm) .web-form-container .web-form .select-icon {
+	right: auto;
+	left: 14px;
+}
+
+body:not(#afm) .web-form-container .web-form .frappe-control .form-control:focus {
+	border-color: var(--afm-green);
+	box-shadow: 0 0 0 3px rgba(0, 130, 78, 0.18);
+	outline: 0;
+}
+
+body:not(#afm) .web-form-container .web-form .help-box {
+	margin-block-start: 6px;
+	font-size: 15px;
+	color: var(--afm-muted);
+}
+
+body:not(#afm) .web-form-container .web-form-footer {
+	margin-block-start: 4px;
+	padding: 0;
+	border: 0;
+}
+
+body:not(#afm) .web-form-container .web-form-footer .web-form-actions,
+body:not(#afm) .web-form-container .web-form-footer .right-area {
+	display: block;
+	width: 100%;
+	margin: 0;
+}
+
+body:not(#afm) .web-form-container .web-form-footer .submit-btn {
+	display: block;
+	width: 100%;
+	min-height: 54px;
+	margin: 0;
+	font-size: 18px;
+	font-weight: 700;
+	color: #fff;
+	background: var(--afm-green);
+	border: 0;
+	border-radius: 12px;
+}
+
+body:not(#afm) .web-form-container .web-form-footer .submit-btn:hover,
+body:not(#afm) .web-form-container .web-form-footer .submit-btn:focus-visible {
+	background: var(--afm-green-dark);
+}
+
+body:not(#afm) .success-page {
+	margin-block: 16px 48px;
+	padding: 40px 20px;
+	text-align: center;
+	background: #fff;
+	border: 1px solid var(--afm-line);
+	border-radius: 16px;
+}
+
+body:not(#afm) .success-page .success-icon {
+	color: var(--afm-green);
+}
+
+body:not(#afm) .success-page .success-title {
+	font-size: 26px;
+	font-weight: 700;
+	color: var(--afm-ink);
+}
+
+body:not(#afm) .success-page .success-message {
+	font-size: 17px;
+	color: var(--afm-muted);
+}
+
+@media (min-width: 768px) {
+	body:not(#afm) .page-header .web-form-banner-image {
+		height: 128px;
+		padding-block: 32px;
+	}
+
+	body:not(#afm) .web-form-container .web-form-header,
+	body:not(#afm) .web-form-container .web-form {
+		padding-inline: 32px;
+	}
+}
+
+@media (min-width: 1920px) {
+	body:not(#afm) .page-content-wrapper .container {
+		max-width: 880px;
+	}
+
+	body:not(#afm) .page-header .web-form-banner-image {
+		height: 144px;
+	}
+}
+
+body:not(#afm) .page-content-wrapper .container .page-header {
+	margin: 0;
+	padding-block-start: 16px;
+	background: none;
+}
+
+body:not(#afm) .page-content-wrapper .container .page_content {
+	max-width: none;
+}
+
+body:not(#afm) .page-content-wrapper .container .page-header,
+body:not(#afm) .page-content-wrapper .container .page_content {
+	margin-block-end: 0;
+	padding-inline: 0;
+	padding-block-end: 0;
+}
+
+body:not(#afm) .page-content-wrapper .container .page_content {
+	padding-block-start: 0;
+}
+
+body:not(#afm) .page-header .web-form-banner-image {
+	padding: 18px 24px;
+}
+
+body:not(#afm) .web-form-container .web-form-footer .submit-btn {
+	margin-inline: 0 !important;
+}
+
+body:not(#afm) .web-form-container .web-form-introduction p {
+	font-size: 17px;
+}
+
+body:not(#afm) .web-form-container .web-form-introduction p.afm-wf-private {
+	font-size: 15px;
+}
+
+body:not(#afm) .web-form-container .web-form .help-box {
+	font-size: 15px;
+	color: var(--afm-muted) !important;
+}
+
+body:not(#afm) .web-form-container > div:not([class]) {
+	display: none;
+}
