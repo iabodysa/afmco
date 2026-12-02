@@ -109,6 +109,9 @@ scheduler_events = {
 		"0 7 1-15 1,2 *": [
 			"afmco.people_and_payroll.leave_application.cut_unpaid_days",
 		],
+		"0 2 1 1 *": [
+			"afmco.people_and_payroll.leave_policy_renewal.renew_on_schedule",
+		],
 	},
 	"daily": [
 		"afmco.people_and_payroll.doctype.iqama_renewal_tracking.iqama_renewal_tracking.reschedule_due_trackings",
@@ -125,9 +128,6 @@ scheduler_events = {
 	],
 	"monthly": [
 		"afmco.people_and_payroll.payroll.deactivate_employees_without_salary_slip",
-	],
-	"yearly": [
-		"afmco.people_and_payroll.leave_policy_renewal.renew_on_schedule",
 	],
 }
 
