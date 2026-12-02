@@ -27,7 +27,7 @@ def set_employees_on_leave():
 	today = nowdate()
 	on_leave_today = frappe.get_all(
 		"Leave Application",
-		filters={"status": "Approved", "from_date": ("<=", today), "to_date": (">=", today)},
+		filters={"docstatus": 1, "status": "Approved", "from_date": ("<=", today), "to_date": (">=", today)},
 		pluck="employee",
 		distinct=True,
 	)
