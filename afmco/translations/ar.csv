@@ -16598,9 +16598,9 @@ Last Run Status,نتيجة آخر تشغيل
 Requisitions Per Run,عدد الطلبات لكل تشغيل
 Run Interval (Minutes),التشغيل كل (دقيقة)
 Automatic Run,التشغيل التلقائي
-Muqeem and Documents,الإقامة والوثائق
-Job and Contract,الوظيفة والعقد
-Salary and Bank,الراتب والحساب البنكي
+Muqeem and Documents,الوثائق الرسمية
+Job and Contract,البيانات الوظيفية
+Salary and Bank,البيانات المالية
 Attendance and Leave,الدوام والإجازات
 Background,المؤهلات والخبرات
 Personal,البيانات الشخصية,Employee
@@ -16822,3 +16822,26 @@ section,قسم
 {0} worked,{0} عمل
 {0} years at {1},{0} سنوات في {1}
 {0} yet to be paid,{0} لم تُصرف بعد
+Exit,إنهاء الخدمة,Employee
+Background,السيرة المهنية,Employee
+Address & Contacts,بيانات التواصل,Employee
+Profile,الملف التعريفي,Employee
+Connections,السجلات المرتبطة,Employee
+Employee Details,البيانات الأساسية,Employee
+Contact Details,بيانات التواصل,Employee
+Company Details,بيانات التعيين,Employee
+Additional Information,بيانات إضافية,Employee
+Leaving Notes,ملاحظات ترك العمل,Employee
+Passport Details,بيانات الجواز,Employee
+Bank Details,البيانات البنكية,Employee
+Previous Work Experience,الخبرات السابقة,Employee
+History In Company,السجل الوظيفي,Employee
+Branch,الفرع,Employee
+Bio / Cover Letter,نبذة تعريفية,Employee
+Employee Exit,إنهاء الخدمة
+Employee Salary Adjustment,تعديل راتب الموظف
+Overtime Assignment Request,طلب تكليف بعمل إضافي
+Contact Message,رسالة تواصل
+WPS Consolidated Report,التقرير الموحد لحماية الأجور
+Gosi,التأمينات الاجتماعية
+Iqama Renewal Management,إدارة تجديد الإقامات

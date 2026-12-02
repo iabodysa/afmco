@@ -521,3 +521,10 @@ fmt:jsonl|keys:key,caller|key:ar.csv source string whose live caller sits only i
 {"key": "Ajeer", "caller": "Employment Type:name"}
 {"key": "Freelancer", "caller": "Employment Type:name"}
 {"key": "Full-Time", "caller": "Employment Type:name"}
+{"key": "Leaving Notes", "caller": "Property Setter:value"}
+{"key": "Employee Salary Adjustment", "caller": "Workspace Sidebar Item:label"}
+{"key": "Overtime Assignment Request", "caller": "Workspace Sidebar Item:label"}
+{"key": "Contact Message", "caller": "Workspace Sidebar Item:label"}
+{"key": "WPS Consolidated Report", "caller": "Workspace Sidebar Item:label"}
+{"key": "Gosi", "caller": "Workspace Sidebar Item:label"}
+{"key": "Iqama Renewal Management", "caller": "Workspace Sidebar Item:label"}
