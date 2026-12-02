@@ -16660,7 +16660,7 @@ Due {0},مستحق في {0}
 Edit bio,تعديل النبذة
 Edit request for {0},تعديل طلب {0}
 Edit return of {0},تعديل إرجاع {0}
-Email copied,تم نسخ البريد الإلكتروني
+Email copied,البريد الإلكتروني في الحافظة
 Emergency contact,جهة الاتصال في الطوارئ
 Employment,الوظيفة
 Enter a phone number of 7 to 15 digits,أدخل رقم جوال من 7 إلى 15 رقمًا
@@ -16688,7 +16688,7 @@ Holiday list,قائمة العطلات
 How I like to work,أسلوبي في العمل
 Ideas for your profile,أفكار لملفك
 In review,قيد المراجعة
-"It comes off their record, with the file they gave.",يزول من سجله مع الملف الذي أرفقه.
+"It comes off their record, with the file they gave.",الحذف يزيل المستند من سجله ومعه الملف الذي أرفقه.
 Joined {0} recently,انضم إلى {0} مؤخرًا
 Keep,إبقاء
 Keep request,إبقاء الطلب
@@ -16751,10 +16751,10 @@ Return {0},إرجاع {0}
 Review asset request,مراجعة طلب الأصل
 Review return request,مراجعة طلب الإرجاع
 Review {0},مراجعة {0}
-Salary goes to {0} from the next payroll.,يحوّل الراتب إلى {0} من مسير الرواتب القادم.
+Salary goes to {0} from the next payroll.,ينتقل الراتب إلى {0} بدءاً من مسير الرواتب القادم.
 Salary is paid into this account.,يصرف الراتب على هذا الحساب.
 Salary keeps going to {0}.,يستمر تحويل الراتب إلى {0}.
-Salary moves to the new account,يحوّل الراتب إلى الحساب الجديد
+Salary moves to the new account,ينتقل الراتب إلى الحساب الجديد
 Same as current address,مطابق للعنوان الحالي
 "Say what is wrong, so they can fix it",وضّح الخطأ ليتمكن من تصحيحه
 "Say why, so they know what to do next",وضّح السبب ليعرف الخطوة التالية
@@ -16779,7 +16779,7 @@ You do not have access to this profile,ليس لديك صلاحية على هذ�
 Your HR team has not set up any assets to request yet.,لم تجهز الموارد البشرية أي أصول للطلب بعد.
 Your salary is paid into this account. A change needs HR's approval.,يصرف راتبك على هذا الحساب، وأي تغيير يحتاج اعتماد الموارد البشرية.
 Your salary keeps going to {0}. You can request a change again later.,يستمر تحويل راتبك إلى {0}، ويمكنك طلب التغيير لاحقًا.
-Your upload is taken back before HR checks it.,تسحب ملفك قبل أن تراجعه الموارد البشرية.
+Your upload is taken back before HR checks it.,تلغي هذه الخطوة رفع ملفك قبل أن تراجعه الموارد البشرية.
 "approved, not paid",معتمدة وغير مصروفة
 "e.g. payroll, Figma, chess",مثل: الرواتب، Figma، الشطرنج
 section,قسم
