@@ -17,6 +17,7 @@ defineProps({
 				:label="card.label"
 				:value="card.value"
 				:caption="card.caption"
+				:interactive="Boolean(card.open)"
 				@open="card.open"
 			/>
 		</div>

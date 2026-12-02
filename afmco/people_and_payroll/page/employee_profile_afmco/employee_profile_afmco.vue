@@ -450,7 +450,12 @@ function open_profile(id) {
 		<div v-else class="px-4 sm:px-6" :class="in_form ? 'pt-2' : 'pt-8'">
 			<div class="mx-auto w-full max-w-6xl">
 				<div
-					class="group relative h-28 overflow-hidden rounded-6 bg-surface-gray-2 sm:h-44"
+					class="group relative overflow-hidden rounded-6"
+					:class="
+						cover
+							? 'h-28 bg-surface-gray-2 sm:h-44'
+							: 'h-12 bg-[color:color-mix(in_srgb,var(--brand-color)_6%,transparent)] bg-[image:repeating-linear-gradient(135deg,color-mix(in_srgb,var(--brand-color)_7%,transparent)_0_1px,transparent_1px_12px)]'
+					"
 				>
 					<img v-if="cover" :src="cover" alt="" class="size-full object-cover" />
 					<div
@@ -487,12 +492,13 @@ function open_profile(id) {
 
 				<div class="flex flex-col gap-8 px-4 sm:px-6 md:flex-row md:items-start md:gap-10">
 					<aside
-						class="relative z-10 -mt-10 sm:-mt-12 md:sticky md:mb-6 md:w-72 md:shrink-0"
-						:class="
+						class="relative z-10 md:sticky md:mb-6 md:w-72 md:shrink-0"
+						:class="[
+							cover ? '-mt-10 sm:-mt-12' : 'mt-4',
 							in_form
 								? 'md:top-[calc(var(--page-head-height,48px)+4.25rem)]'
-								: 'md:top-6'
-						"
+								: 'md:top-6',
+						]"
 					>
 						<ProfileCard
 							:card="profile.card"
@@ -587,12 +593,13 @@ function open_profile(id) {
 					</aside>
 
 					<div
-						class="min-w-0 flex-1 pb-24 md:pt-8"
-						:class="
+						class="min-w-0 flex-1 pb-24"
+						:class="[
+							cover ? 'md:pt-8' : 'md:pt-4',
 							in_form
 								? 'md:min-h-[calc(100vh-var(--page-head-height,48px)-7.25rem)]'
-								: 'md:min-h-[calc(100vh-var(--page-head-height,48px)-4.5rem)]'
-						"
+								: 'md:min-h-[calc(100vh-var(--page-head-height,48px)-4.5rem)]',
+						]"
 					>
 						<p
 							v-if="profile.private && active !== 'overview'"

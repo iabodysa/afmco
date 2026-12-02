@@ -1,6 +1,7 @@
 <script setup>
 import { computed, toRef } from "vue";
 import DetailCard from "./DetailCard.vue";
+import MuqeemSection from "./MuqeemSection.vue";
 import RecentTransactions from "./RecentTransactions.vue";
 import StatGrid from "./StatGrid.vue";
 import { useEmployeeOverview } from "../composables/useEmployeeOverview.js";
@@ -64,6 +65,7 @@ const pending = computed(() =>
 		</section>
 		<StatGrid v-if="stats.length" :cards="stats" />
 		<StatGrid v-if="pending.length" :title="__('Pending Items')" :cards="pending" />
+		<MuqeemSection :employee="employee" />
 		<RecentTransactions v-if="transactions.length" :rows="transactions" />
 	</div>
 </template>

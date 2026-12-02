@@ -1,13 +1,31 @@
 frappe.ui.form.on('Employee', {
+    setup: function(frm) {
+        new MutationObserver(() => merge_action_groups(frm))
+            .observe(frm.page.inner_toolbar[0], { childList: true, subtree: true });
+    },
     refresh: function(frm) {
         frm.page.add_menu_item(__('Download Employee Card'), function() {
             create_card_image(frm);
         });
         if (!frm.is_new() && frappe.model.can_create('Leave Allocation')) {
-            frm.add_custom_button(__('Add Compensatory Leave'), () => add_compensatory_leave(frm), __('Create'));
+            frm.add_custom_button(__('Add Compensatory Leave'), () => add_compensatory_leave(frm), __('Actions'));
         }
     }
 });
+
+function merge_action_groups(frm) {
+    const dropped = [__('Shift'), __('Shift Schedule')];
+    [__('Create Assignments'), __('Create')].forEach((group) => {
+        frm.page.get_inner_group_button(group).find('.dropdown-menu > a').each((_, item) => {
+            const label = decodeURIComponent(item.dataset.label);
+            const $item = $(item).detach();
+            frm.remove_custom_button(label, group);
+            if (!dropped.includes(label)) {
+                frm.add_custom_button(label, () => $item.trigger('click'), __('Actions'));
+            }
+        });
+    });
+}
 
 function add_compensatory_leave(frm) {
     const dialog = new frappe.ui.Dialog({
@@ -296,165 +314,8 @@ frappe.ui.form.on('Employee', {
 
         handleIqamaExpiredStatus(frm);
         displayIqamaExpiredAlert(frm);
-
-        renderMuqeemDashboard(frm);
     }
 });
-
-
-function renderMuqeemDashboard(frm) {
-    if (frm.doc.__islocal) return;
-    
-    const canVisa = frappe.model.can_read('Employee Visa');
-    const canIns  = frappe.model.can_read('Employee Insurance');
-    const canDep  = frappe.model.can_read('Employee Dependent');
-
-    const seq = frm._mq_dash_seq = (frm._mq_dash_seq || 0) + 1;
-
-    Promise.all([
-        canVisa ? frappe.db.get_list('Employee Visa', {
-            filters: { employee: frm.doc.name },
-            fields: ['name', 'visa_number', 'visa_type', 'visa_status', 'visa_issue_date',
-                     'travel_before', 'return_before', 'visa_duration'],
-            order_by: 'visa_issue_date desc',
-            limit: 20
-        }) : Promise.resolve(null),
-        canIns ? frappe.db.get_list('Employee Insurance', {
-            filters: { employee: frm.doc.name },
-            fields: ['name', 'policy_number', 'company_name', 'start_date', 'end_date'],
-            order_by: 'end_date desc',
-            limit: 5
-        }) : Promise.resolve(null),
-        canDep ? frappe.db.get_list('Employee Dependent', {
-            filters: { employee: frm.doc.name },
-            fields: ['name', 'full_name', 'relationship', 'iqama_expiry_date', 'status', 'outside_kingdom'],
-            order_by: 'iqama_expiry_date asc',
-            limit: 20
-        }) : Promise.resolve(null)
-    ]).then(([visas, insurances, dependents]) => {
-        if (seq !== frm._mq_dash_seq) return;
-
-        const html = buildMuqeemDashboardHTML(frm, visas || [], insurances || [], dependents || []);
-
-        frm.dashboard.parent.find('.mq-dash-section').remove();
-        if (!html) return;
-        const body = frm.dashboard.add_section(html, __('Muqeem — Visas, Insurance and Dependents', null, 'Employee'));
-        if (body && body.closest) body.closest('.form-dashboard-section').addClass('mq-dash-section');
-        frm.dashboard.show();
-    });
-}
-
-function buildMuqeemDashboardHTML(frm, visas, insurances, dependents) {
-    const esc = (t) => (frappe.utils.escape_html ? frappe.utils.escape_html(String(t ?? '')) : String(t ?? ''));
-    const du = (d) => (d ? frappe.datetime.str_to_user(d) : '—');
-    const today = frappe.datetime.get_today();
-
-    const pill = (text, color) =>
-        `<span class="indicator-pill whitespace-nowrap ${color}" style="margin-inline-end:8px;margin-bottom:6px;"><span>${text}</span></span>`;
-
-    let pills = '';
-    const balance = frm.doc.muqeem_balance;
-    if (balance) {
-        pills += pill(__('Muqeem balance: {0}', [esc(balance)], 'Employee'), balance > 0 ? 'blue' : 'gray');
-    }
-    const vCount = frm.doc.muqeem_violations_count || 0;
-    const vCost = frm.doc.muqeem_violations_cost || 0;
-    if (vCount) pills += pill(__('Violations: {0}', [esc(vCount)], 'Employee'), 'red');
-    if (vCost) pills += pill(__('Amount: {0} SAR', [esc(format_number(vCost, null, 0))], 'Employee'), 'orange');
-
-    const ins = insurances.length ? insurances[0] : null;
-    if (ins && ins.end_date) {
-        const daysLeft = frappe.datetime.get_day_diff(ins.end_date, today);
-        const color = daysLeft < 0 ? 'red' : (daysLeft <= 30 ? 'orange' : 'green');
-        const label = daysLeft < 0
-            ? __('Insurance expired on {0}', [du(ins.end_date)], 'Employee')
-            : __('Insured until {0}', [du(ins.end_date)], 'Employee');
-        pills += pill(label, color);
-    }
-    if (dependents.length) pills += pill(__('Dependents: {0}', [dependents.length], 'Employee'), 'blue');
-    if (visas.length) pills += pill(__('Visas: {0}', [visas.length], 'Employee'), 'blue');
-
-    if (!pills && !visas.length && !ins && !dependents.length) return '';
-
-    let html = `<div class="mq-dash" style="width:100%;">`;
-    if (pills) html += `<div style="display:flex;flex-wrap:wrap;align-items:center;margin-bottom:10px;">${pills}</div>`;
-
-    if (visas.length) {
-        const visaStatusPill = (s) => {
-            s = String(s || '');
-            if (/used/i.test(s))      return `<span class="indicator-pill blue"><span>${__('Used — travelled', null, 'Employee')}</span></span>`;
-            if (/cancel/i.test(s))    return `<span class="indicator-pill gray"><span>${__('Cancelled', null, 'Employee')}</span></span>`;
-            return `<span class="indicator-pill green"><span>${esc(s) || __('Valid', null, 'Employee')}</span></span>`;
-        };
-        html += subHead(__('Visas', null, 'Employee'), `${frappe.router.make_url(["employee-visa"])}?employee=${encodeURIComponent(frm.doc.name)}`);
-        html += `<div class="form-grid" style="overflow-x:auto;"><table class="table table-borderless" style="margin:0;font-size:var(--text-md);">`;
-        html += `<thead><tr class="text-muted">
-                    <th>${__('Visa Number', null, 'Employee')}</th><th>${__('Type', null, 'Employee')}</th><th>${__('Status', null, 'Employee')}</th>
-                    <th>${__('Issued', null, 'Employee')}</th><th>${__('Travel Before', null, 'Employee')}</th><th>${__('Return Before', null, 'Employee')}</th><th>${__('Duration', null, 'Employee')}</th>
-                 </tr></thead><tbody>`;
-        visas.slice(0, 6).forEach(v => {
-            html += `<tr>
-                <td><a href="${frappe.utils.get_form_link("Employee Visa", v.name)}">${esc(v.visa_number)}</a></td>
-                <td>${esc(v.visa_type) || '—'}</td>
-                <td>${visaStatusPill(v.visa_status)}</td>
-                <td>${du(v.visa_issue_date)}</td>
-                <td>${du(v.travel_before)}</td>
-                <td>${du(v.return_before)}</td>
-                <td>${v.visa_duration ? esc(v.visa_duration) + ' ' + __('days', null, 'Employee') : '—'}</td>
-            </tr>`;
-        });
-        html += `</tbody></table></div>`;
-        if (visas.length > 6) {
-            html += `<div class="text-muted" style="font-size:var(--text-sm);margin:4px 0 0;">${__('Showing the latest 6 of {0} — click the section title to view all', [visas.length], 'Employee')}</div>`;
-        }
-    }
-
-    if (ins) {
-        html += subHead(__('Medical Insurance', null, 'Employee'), `${frappe.router.make_url(["employee-insurance"])}?employee=${encodeURIComponent(frm.doc.name)}`);
-        html += `<div class="form-grid" style="overflow-x:auto;"><table class="table table-borderless" style="margin:0;font-size:var(--text-md);">`;
-        html += `<thead><tr class="text-muted">
-                    <th>${__('Policy Number', null, 'Employee')}</th><th>${__('Company', null, 'Employee')}</th><th>${__('Start', null, 'Employee')}</th><th>${__('End', null, 'Employee')}</th>
-                 </tr></thead><tbody>`;
-        insurances.forEach(i => {
-            const expired = i.end_date && frappe.datetime.get_day_diff(i.end_date, today) < 0;
-            html += `<tr>
-                <td><a href="${frappe.utils.get_form_link("Employee Insurance", i.name)}">${esc(i.policy_number)}</a></td>
-                <td>${esc(i.company_name) || '—'}</td>
-                <td>${du(i.start_date)}</td>
-                <td class="${expired ? 'text-danger' : ''}">${du(i.end_date)}</td>
-            </tr>`;
-        });
-        html += `</tbody></table></div>`;
-    }
-
-    if (dependents.length) {
-        html += subHead(__('Dependents', null, 'Employee'), `${frappe.router.make_url(["employee-dependent"])}?employee=${encodeURIComponent(frm.doc.name)}`);
-        html += `<div class="form-grid" style="overflow-x:auto;"><table class="table table-borderless" style="margin:0;font-size:var(--text-md);">`;
-        html += `<thead><tr class="text-muted">
-                    <th>${__('Name', null, 'Employee')}</th><th>${__('Relation', null, 'Employee')}</th><th>${__('Iqama Expiry', null, 'Employee')}</th><th>${__('Status', null, 'Employee')}</th>
-                 </tr></thead><tbody>`;
-        dependents.forEach(d => {
-            const days = d.iqama_expiry_date ? frappe.datetime.get_day_diff(d.iqama_expiry_date, today) : null;
-            const dateClass = days !== null && days < 0 ? 'text-danger' : (days !== null && days <= 30 ? 'text-warning' : '');
-            html += `<tr>
-                <td><a href="${frappe.utils.get_form_link("Employee Dependent", d.name)}">${esc(d.full_name) || esc(d.name)}</a></td>
-                <td>${esc(d.relationship) || '—'}</td>
-                <td class="${dateClass}">${du(d.iqama_expiry_date)}</td>
-                <td>${esc(d.status) || '—'}</td>
-            </tr>`;
-        });
-        html += `</tbody></table></div>`;
-    }
-
-    html += `</div>`;
-    return html;
-
-    function subHead(title, href) {
-        return `<div style="margin:12px 0 6px;font-weight:600;color:var(--heading-color);font-size:var(--text-md);">
-                    <a href="${href}" style="color:inherit;text-decoration:none;">${title} <span class="text-muted" style="font-weight:400;">↗</span></a>
-                </div>`;
-    }
-}
 
 
 function addOpeningLeaveAllocationButton(frm) {

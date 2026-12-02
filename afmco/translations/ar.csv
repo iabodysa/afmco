@@ -1116,18 +1116,15 @@ Approve Renewal,الموافقة على التجديد,Iqama Control
 SAR,ر.س,Iqama Control
 Violations Cost,قيمة المخالفات,Employee
 Violations Count,عدد المخالفات,Employee
-"Muqeem — Visas, Insurance and Dependents",مقيم — التأشيرات والتأمين والتابعون,Employee
-Muqeem balance: {0},رصيد مقيم: {0},Employee
-Violations: {0},المخالفات: {0},Employee
 Amount: {0} SAR,المبلغ: {0} ريال,Employee
-Insurance expired on {0},التأمين منته منذ {0},Employee
-Insured until {0},التأمين حتى {0},Employee
-Dependents: {0},التابعون: {0},Employee
-Visas: {0},التأشيرات: {0},Employee
 Used — travelled,مستخدمة — سافر,Employee
 Cancelled,ملغاة,Employee
 Valid,سارية,Employee
 Visas,التأشيرات,Employee
+Muqeem balance,رصيد مقيم,Employee
+Violations,المخالفات,Employee
+Insured until,التأمين ساري حتى,Employee
+Insurance expired on,انتهى التأمين في,Employee
 Visa Number,رقم التأشيرة,Employee
 Type,النوع,Employee
 Status,الحالة,Employee
@@ -16872,3 +16869,5 @@ Leave Balance,رصيد الإجازات,Employee Financial Summary
 Hajj Leave,إجازة الحج,Employee Financial Summary
 Leave Type,نوع الإجازة,Employee Financial Summary
 No Records in These Sections,لا توجد سجلات في هذه الأقسام
+Create Assignments,إنشاء التعيينات
+Request via Web Form,طلب عبر نموذج ويب
