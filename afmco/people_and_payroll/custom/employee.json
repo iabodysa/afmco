@@ -318,6 +318,7 @@
    "read_only": "1"
   },
   {
+   "depends_on": "eval:doc.iban_verified || frappe.user.has_role('Payroll Manager')",
    "dt": "Employee",
    "fieldname": "iban_verified",
    "fieldtype": "Check",
@@ -1808,6 +1809,16 @@
   {
    "doc_type": "Employee",
    "doctype_or_field": "DocField",
+   "field_name": "feedback",
+   "module": "People and Payroll",
+   "name": "Employee-feedback-depends_on",
+   "property": "depends_on",
+   "property_type": "Data",
+   "value": "eval:doc.status == 'Left' || doc.feedback"
+  },
+  {
+   "doc_type": "Employee",
+   "doctype_or_field": "DocField",
    "field_name": "final_confirmation_date",
    "module": "People and Payroll",
    "name": "Employee-final_confirmation_date-hidden",
@@ -2074,6 +2085,16 @@
    "property": "in_list_view",
    "property_type": "Check",
    "value": "0"
+  },
+  {
+   "doc_type": "Employee",
+   "doctype_or_field": "DocField",
+   "field_name": "new_workplace",
+   "module": "People and Payroll",
+   "name": "Employee-new_workplace-depends_on",
+   "property": "depends_on",
+   "property_type": "Data",
+   "value": "eval:doc.status == 'Left' || doc.new_workplace"
   },
   {
    "doc_type": "Employee",
