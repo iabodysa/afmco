@@ -7,6 +7,6 @@ from afmco.people_and_payroll.doctype.sponsor.sponsor import dashboard_counts
 
 
 @frappe.whitelist()
-def get_sponsor_dashboard(sponsor: str) -> dict:
+def get_sponsor_dashboard(sponsor: str) -> list:
 	frappe.has_permission("Sponsor", "read", doc=sponsor, throw=True)
 	return dashboard_counts(sponsor)

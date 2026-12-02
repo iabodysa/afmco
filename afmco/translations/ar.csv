@@ -16615,14 +16615,21 @@ Add Compensatory Leave,إضافة إجازة تعويضية
 "({0}) days of compensatory leave added, reason:",أُضيف ({0}) يوم إجازة تعويضية، والسبب:
 Days must be more than zero,يجب أن يكون عدد الأيام أكبر من صفر
 "Leave Adjustment {0}: {1} days requested, {2} days adjusted on the allocation, {3} days posted as negative balance",تسوية الإجازة {0}: المطلوب {1} يوم، والمُسوّى على التخصيص {2} يوم، والمسجَّل رصيدًا سالبًا {3} يوم
-Active: {0},نشط: {0},Sponsor
-"On leave, on hold or suspended: {0}",في إجازة أو معلّق أو موقوف: {0},Sponsor
-Left: {0},منتهي الخدمة: {0},Sponsor
-Inactive: {0},غير نشط: {0},Sponsor
-Iqama expired: {0},إقامات منتهية: {0},Sponsor
-Iqama expires within 30 days: {0},إقامات تنتهي خلال 30 يومًا: {0},Sponsor
-Active employees by department,الموظفون النشطون حسب القسم,Sponsor
-Other departments,الأقسام الأخرى,Sponsor
+Active,على رأس العمل,Sponsor
+Of {0} on record,من أصل {0} مسجلين,Sponsor
+Saudis,السعوديون,Sponsor
+Saudization {0}%,نسبة التوطين {0}٪,Sponsor
+On leave or suspended,في إجازة أو موقوفون,Sponsor
+On leave {0},إجازة {0},Sponsor
+On hold {0},معلّق {0},Sponsor
+Suspended {0},موقوف {0},Sponsor
+Left this year,انتهت خدماتهم هذا العام,Sponsor
+Iqama expired,إقامات منتهية,Sponsor
+{0}% of active,بنسبة {0}٪ من العاملين,Sponsor
+Year {0},عام {0},Sponsor
+Iqama expires within 30 days,إقامات تنتهي خلال 30 يومًا,Sponsor
+By {0},حتى {0},Sponsor
+No iqama expiry date,بدون تاريخ انتهاء إقامة,Sponsor
 Full-Time,دوام كامل
 Freelancer,عمل حر
 Ajeer,أجير

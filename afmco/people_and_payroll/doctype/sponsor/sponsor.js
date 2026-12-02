@@ -13,45 +13,43 @@ frappe.ui.form.on("Sponsor", {
 			})
 			.then((r) => {
 				if (seq !== frm._sponsor_dash_seq || frm.doc.name !== sponsor) return;
-				render_sponsor_dashboard(frm, r.message || {});
+				const cards = r.message || [];
+				if (cards.length) render_sponsor_cards(frm, cards);
 			});
 	},
 });
 
-function render_sponsor_dashboard(frm, data) {
-	const status = data.status || {};
-	const iqama = data.iqama || {};
-	const n = (value) => format_number(value, null, 0);
-	const indicators = [
-		[status.active, __("Active: {0}", [n(status.active)], "Sponsor"), "green"],
-		[status.away, __("On leave, on hold or suspended: {0}", [n(status.away)], "Sponsor"), "orange"],
-		[status.left, __("Left: {0}", [n(status.left)], "Sponsor"), "gray"],
-		[status.inactive, __("Inactive: {0}", [n(status.inactive)], "Sponsor"), "gray"],
-		...(data.employment_type || []).map(([type, count]) => [
-			count,
-			`${frappe.utils.escape_html(__(type))}: ${n(count)}`,
-			"blue",
-		]),
-		[iqama.expired, __("Iqama expired: {0}", [n(iqama.expired)], "Sponsor"), "red"],
-		[iqama.due_30d, __("Iqama expires within 30 days: {0}", [n(iqama.due_30d)], "Sponsor"), "orange"],
-	];
-	indicators.filter(([count]) => count).forEach(([, label, color]) => frm.dashboard.add_indicator(label, color));
-
-	const departments = data.department || [];
-	if (departments.length < 2) return;
-	const area = frm.dashboard.chart_area;
-	area.show();
-	area.body.empty();
-	new frappe.Chart(area.body[0], {
-		title: __("Active employees by department", null, "Sponsor"),
-		type: "percentage",
-		height: 160,
-		truncateLegends: 0,
-		maxSlices: departments.length,
-		data: {
-			labels: departments.map(([label]) => frappe.utils.escape_html(label)),
-			datasets: [{ values: departments.map(([, count]) => count) }],
-		},
+function render_sponsor_cards(frm, cards) {
+	const classic = frappe.ui.chart.is_classic({ type: "number" });
+	const row = $('<div class="row"></div>');
+	cards.forEach((card) => {
+		const value = format_number(card.value, null, 0);
+		const $col = $(`<div class="col-6 col-md-3 mb-7">
+			<div class="widget number-widget-box">
+				<div class="widget-head"><div class="widget-label"><div class="widget-title"></div></div></div>
+				<div class="widget-body"><div class="widget-content"></div></div>
+			</div>
+		</div>`).appendTo(row);
+		$col.find(".widget-title").text(card.label);
+		const $content = $col.find(".widget-content");
+		const tone = card.alert ? "red-stat" : "";
+		if (classic) {
+			$(`<div class="number ${tone}"></div>`).text(value).appendTo($content);
+		} else {
+			frappe.ui.chart($("<div></div>").appendTo($content), {
+				type: "number",
+				title: "",
+				card: false,
+				value,
+				color: card.alert ? "var(--ink-red-7)" : undefined,
+			});
+		}
+		if (card.sub) $('<div class="card-stats grey-stat"></div>').text(card.sub).appendTo($content);
+		$col.find(".widget").on("click", () => {
+			frappe.route_options = card.filters;
+			frappe.set_route("List", "Employee");
+		});
 	});
+	frm.dashboard.add_section(row, __("Employees"));
 	frm.dashboard.show();
 }
