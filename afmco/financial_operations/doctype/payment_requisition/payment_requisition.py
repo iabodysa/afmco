@@ -430,14 +430,12 @@ class PaymentRequisition(Document):
 				)
 
 	def sync_workflow_state_to_jv(self):
-		try:
-			linked_jv = frappe.db.get_value("Journal Entry", {"expense_request_cf": self.name}, "name")
-
-			if linked_jv:
-				self.jv_status = "JV Created"
-				frappe.db.set_value("Journal Entry", linked_jv, "pr_status", self.workflow_state)
-		except Exception:
-			pass
+		linked_jv = frappe.db.get_value(
+			"Journal Entry", {"expense_request_cf": self.name, "docstatus": ["<", 2]}, "name"
+		)
+		if linked_jv:
+			self.jv_status = "JV Created"
+			frappe.db.set_value("Journal Entry", linked_jv, "pr_status", self.workflow_state)
 
 	def sync_paid_eos_settlement(self):
 		if self.workflow_state != "Paid" or not (self.tax_invoice_number or "").startswith("Exit-"):

@@ -139,7 +139,10 @@ class AfmcoJournalEntry:
 		self.mark_expense_request_jv_not_created()
 
 	def mark_expense_request_jv_not_created(self):
-		if not self.expense_request_cf:
+		if not self.expense_request_cf or frappe.db.exists(
+			self.doctype,
+			{"expense_request_cf": self.expense_request_cf, "docstatus": ["<", 2], "name": ["!=", self.name]},
+		):
 			return
 		frappe.db.set_value("Payment Requisition", self.expense_request_cf, "jv_status", "JV Not Created")
 		frappe.msgprint(
