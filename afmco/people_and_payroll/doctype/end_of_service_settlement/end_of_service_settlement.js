@@ -37,7 +37,7 @@ frappe.ui.form.on('End of Service Settlement', {
       ['salary_per_day', 'duration_of_service', 'dos_years', 'cva_total','total_eos', 'deductions', 'amount'].forEach(field => {
       frm.set_df_property(field, 'read_only', 1);
     });
-    frm.add_custom_button('watsapp', function() {
+    frm.add_custom_button(__('WhatsApp'), function() {
             if (frm.doc.cell_number && frm.doc.cell_number.length >= 9) {
                 var modified_number = frm.doc.cell_number.slice(-9);
                 var full_number = "966" + modified_number;
@@ -214,9 +214,9 @@ function add_qiwa_calculator_button(frm) {
     return;
   }
 
-  frm.add_custom_button('Qiwa EOS Calculator', async function () {
+  frm.add_custom_button(__('Qiwa EOS Calculator'), async function () {
     if (!frm.doc.date_1 || !frm.doc.date_2 || !frm.doc.total_salary || !frm.doc.end_of_service_reason) {
-      frappe.msgprint('Please complete all required fields: Start Date, End Date, Salary, End of Service Reason.');
+      frappe.msgprint(__('Please complete all required fields: Start Date, End Date, Salary, End of Service Reason.'));
       return;
     }
 
@@ -276,7 +276,7 @@ function add_qiwa_calculator_button(frm) {
 
     await navigator.clipboard.writeText(codeToCopy);
 
-    frappe.msgprint('The Qiwa request script has been copied to your clipboard. Open the Qiwa calculator page and paste the script into the browser console.');
+    frappe.msgprint(__('The Qiwa request script has been copied to your clipboard. Open the Qiwa calculator page and paste the script into the browser console.'));
 
     window.open('https://www.qiwa.sa/ar/tools-and-calculators/end-of-service-reward-calculator', '_blank');
   }).addClass('btn-primary');
@@ -312,26 +312,26 @@ function renderEOSCalculations(frm) {
     const cva_paid = (frm.doc.cva || []).filter(c => c.status === 'Paid').reduce((sum, c) => sum + (c.amount3 || 0), 0);
     const cva_unpaid = (frm.doc.cva || []).filter(c => c.status !== 'Paid').reduce((sum, c) => sum + (c.amount3 || 0), 0);
     const total_benefits = (frm.doc.cva_total || 0) + (frm.doc.total_eos || 0) + (safeTicketAllowance2 || 0);
-    const ticket_eligible = (frm.doc.term === "Transfer of sponsorship" && frm.doc.check1 === 0) ? 'No' : 'Yes';
+    const ticket_eligible = (frm.doc.term === "Transfer of sponsorship" && frm.doc.check1 === 0) ? __('No') : __('Yes');
     
     const html = `
         <div id="eos-dashboard">
             <div class="eos-summary">
                 <div class="summary-card">
-                    <div class="summary-label">Total Benefits</div>
+                    <div class="summary-label">${__("Total Benefits")}</div>
                     <div class="summary-value">${fmt(total_benefits)}</div>
                 </div>
                 <div class="summary-card">
-                    <div class="summary-label">Deductions</div>
+                    <div class="summary-label">${__("Deductions")}</div>
                     <div class="summary-value">${fmt(frm.doc.deductions || 0)}</div>
                 </div>
                 <div class="summary-card">
-                    <div class="summary-label">Net Amount</div>
+                    <div class="summary-label">${__("Net Amount")}</div>
                     <div class="summary-value primary">${fmt(frm.doc.amount || 0)}</div>
                 </div>
                 <div class="summary-card">
-                    <div class="summary-label">Service Duration</div>
-                    <div class="summary-value">${frm.doc.dos_years || 0} Years</div>
+                    <div class="summary-label">${__("Service Duration")}</div>
+                    <div class="summary-value">${__('{0} Years', [frm.doc.dos_years || 0])}</div>
                 </div>
             </div>
             
@@ -339,28 +339,28 @@ function renderEOSCalculations(frm) {
                 <div class="col-md-6 mb-2">
                     <div class="eos-card">
                         <div class="card-header">
-                            <span class="card-title">Financial Details</span>
+                            <span class="card-title">${__("Financial Details")}</span>
                         </div>
                         <table class="eos-table">
                             <tbody>
                                 <tr>
-                                    <td>CVA Paid</td>
+                                    <td>${__("CVA Paid")}</td>
                                     <td class="amount-cell">${fmt(cva_paid)}</td>
                                 </tr>
                                 <tr>
-                                    <td>CVA Unpaid</td>
+                                    <td>${__("CVA Unpaid")}</td>
                                     <td class="amount-cell">${fmt(cva_unpaid)}</td>
                                 </tr>
                                 <tr>
-                                    <td>End of Service</td>
+                                    <td>${__("End of Service")}</td>
                                     <td class="amount-cell">${fmt(frm.doc.total_eos || 0)}</td>
                                 </tr>
                                 <tr>
-                                    <td>Ticket Allowance</td>
+                                    <td>${__("Ticket Allowance")}</td>
                                     <td class="amount-cell">${fmt(frm.doc.ticket_allowance || 0)}</td>
                                 </tr>
                                 <tr class="total-row">
-                                    <td><strong>Total</strong></td>
+                                    <td><strong>${__("Total")}</strong></td>
                                     <td class="amount-cell total">${fmt(frm.doc.amount || 0)}</td>
                                 </tr>
                             </tbody>
@@ -371,30 +371,30 @@ function renderEOSCalculations(frm) {
                 <div class="col-md-6 mb-2">
                     <div class="eos-card">
                         <div class="card-header">
-                            <span class="card-title">Service & Salary Info</span>
+                            <span class="card-title">${__("Service & Salary Info")}</span>
                         </div>
                         <table class="eos-table">
                             <tbody>
                                 <tr>
-                                    <td>Basic Salary</td>
+                                    <td>${__("Basic Salary")}</td>
                                     <td class="amount-cell">${fmt(frm.doc.total_salary || 0)}</td>
                                 </tr>
                                 <tr>
-                                    <td>Salary per Day</td>
+                                    <td>${__("Salary per Day")}</td>
                                     <td class="amount-cell">${fmt(frm.doc.salary_per_day || 0)}</td>
                                 </tr>
                                 <tr>
-                                    <td>Service Period</td>
-                                    <td class="amount-cell">${parseInt(frm.doc.years || 0)}Y ${parseInt(frm.doc.months || 0)}M ${parseInt(frm.doc.days || 0)}D</td>
+                                    <td>${__("Service Period")}</td>
+                                    <td class="amount-cell">${__('{0} years, {1} months, {2} days', [parseInt(frm.doc.years || 0), parseInt(frm.doc.months || 0), parseInt(frm.doc.days || 0)])}</td>
                                 </tr>
                                 <tr>
-                                    <td>Ticket Eligible</td>
+                                    <td>${__("Ticket Eligible")}</td>
                                     <td class="amount-cell">${ticket_eligible}</td>
                                 </tr>
                                 <tr>
-                                    <td>PR Status</td>
+                                    <td>${__("PR Status")}</td>
                                     <td class="amount-cell">
-                                        <span class="indicator-pill ${frm.doc.pr_status === 'PR Created' ? 'success' : 'warning'}">${frm.doc.pr_status || 'Not Created'}</span>
+                                        <span class="indicator-pill ${frm.doc.pr_status === 'PR Created' ? 'success' : 'warning'}">${__(frm.doc.pr_status || 'Not Created')}</span>
                                     </td>
                                 </tr>
                             </tbody>
@@ -505,147 +505,6 @@ function renderEOSCalculations(frm) {
     frm.dashboard.add_section(html, __('EOS Calculations'));
     frm.dashboard.show();
 }
-function renderEOSCalculations_old(frm) {
-    if (!frm.doc.employee) return;
-    
-    $("div").remove(".form-dashboard-section.custom");
-    
-    let safeTicketAllowance2;
-    if (frm.doc.term === "Transfer of sponsorship" && frm.doc.check1 === 0) {
-        safeTicketAllowance2 = 0;
-
-    } else {
-        safeTicketAllowance2 = frm.doc.ticket_allowance || 0;
-        
-    };
-    const cva_paid = (frm.doc.cva || []).filter(c => c.status === 'Paid').reduce((sum, c) => sum + (c.amount3 || 0), 0);
-    const cva_unpaid = (frm.doc.cva || []).filter(c => c.status !== 'Paid').reduce((sum, c) => sum + (c.amount3 || 0), 0);
-    const total_benefits = (frm.doc.cva_total || 0) + (frm.doc.total_eos || 0) + (safeTicketAllowance2 || 0);
-    const pr_color = frm.doc.pr_status === 'PR Created' ? 'green' : 'orange';
-    const ticket_eligible = (frm.doc.term === "Transfer of sponsorship" && frm.doc.check1 === 0) ? 'No' : 'Yes';
-    
-    
-    const html = `
-        <div class="frappe-card" style="margin-bottom: 15px;">
-            <div class="row">
-                <div class="col-md-3 col-sm-6">
-                    <div class="text-muted small">Total Benefits</div>
-                    <div class="h4 text-dark font-weight-bold">${fmt(total_benefits)}</div>
-                </div>
-                <div class="col-md-3 col-sm-6">
-                    <div class="text-muted small">Deductions</div>
-                    <div class="h4 text-dark font-weight-bold">${fmt(frm.doc.deductions)}</div>
-                </div>
-                <div class="col-md-3 col-sm-6">
-                    <div class="text-muted small">Net Amount</div>
-                    <div class="h4 text-primary font-weight-bold">${fmt(frm.doc.amount)}</div>
-                </div>
-                <div class="col-md-3 col-sm-6">
-                    <div class="text-muted small">Service Duration</div>
-                    <div class="h4 text-dark font-weight-bold">${frm.doc.dos_years} Years</div>
-                </div>
-            </div>
-        </div>
-        
-        <div class="row">
-            <div class="col-md-6">
-                <div class="frappe-card">
-                    <h6 class="text-muted">Financial Details</h6>
-                    <table class="table table-sm">
-                        <tbody>
-                            <tr>
-                                <td class="text-muted">CVA Paid</td>
-                                <td class="text-right font-weight-bold">${fmt(cva_paid)}</td>
-                            </tr>
-                            <tr>
-                                <td class="text-muted">CVA Unpaid</td>
-                                <td class="text-right font-weight-bold">${fmt(cva_unpaid)}</td>
-                            </tr>
-                            <tr>
-                                <td class="text-muted">End of Service</td>
-                                <td class="text-right font-weight-bold">${fmt(frm.doc.total_eos)}</td>
-                            </tr>
-                            <tr>
-                                <td class="text-muted">Ticket Allowance</td>
-                                <td class="text-right font-weight-bold">${fmt(frm.doc.ticket_allowance)}</td>
-                            </tr>
-                            <tr class="border-top">
-                                <td class="font-weight-bold">Total</td>
-                                <td class="text-right font-weight-bold text-primary">${fmt(frm.doc.amount)}</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-            
-            <div class="col-md-6">
-                <div class="frappe-card">
-                    <h6 class="text-muted">Service & Salary Info</h6>
-                    <table class="table table-sm">
-                        <tbody>
-                            <tr>
-                                <td class="text-muted">Basic Salary</td>
-                                <td class="text-right font-weight-bold">${fmt(frm.doc.total_salary)}</td>
-                            </tr>
-                            <tr>
-                                <td class="text-muted">Salary per Day</td>
-                                <td class="text-right font-weight-bold">${fmt(frm.doc.salary_per_day)}</td>
-                            </tr>
-                            <tr>
-                                <td class="text-muted">Service Period</td>
-                                <td class="text-right font-weight-bold">${parseInt(frm.doc.years || 0)}Y ${parseInt(frm.doc.months || 0)}M ${parseInt(frm.doc.days || 0)}D</td>
-                            </tr>
-                            <tr>
-                                <td class="text-muted">Ticket Eligible</td>
-                                <td class="text-right font-weight-bold">${ticket_eligible}</td>
-                            </tr>
-                            <tr>
-                                <td class="text-muted">PR Status</td>
-                                <td class="text-right">
-                                    <span class="indicator ${pr_color}">${frm.doc.pr_status}</span>
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-        </div>
-        
-        <style>
-            .frappe-card {
-                background: #fff;
-                padding: 15px;
-                border-radius: 4px;
-                box-shadow: 0 1px 3px rgba(0,0,0,0.12);
-                margin-bottom: 15px;
-            }
-            .frappe-card h6 {
-                margin-bottom: 15px;
-                font-weight: 500;
-            }
-            .frappe-card table {
-                margin-bottom: 0;
-            }
-            .frappe-card .indicator {
-                padding: 3px 8px;
-                border-radius: 3px;
-                font-size: 12px;
-            }
-            .frappe-card .indicator.green {
-                background-color: #d4edda;
-                color: #155724;
-            }
-            .frappe-card .indicator.orange {
-                background-color: #fff3cd;
-                color: #856404;
-            }
-        </style>
-    `;
-    
-    frm.dashboard.add_section(html, __('EOS Calculations'));
-    frm.dashboard.show();
-}
-
 function fmt(num) {
     return (num || 0).toLocaleString('en-US', {
         minimumFractionDigits: 2,

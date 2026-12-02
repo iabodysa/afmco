@@ -16887,3 +16887,22 @@ Unpaid Annual Leave,إجازة سنوية دون أجر
 Umrah Leave,إجازة العمرة
 Payment Requisition {0}: JV status set to {1}.,طلب الصرف {0}: أصبحت حالة القيد {1}.
 "Presentation Currency cannot be {0}, when {1} is enabled.",لا يمكن أن تكون عملة العرض {0} عند تفعيل {1}.
+Are you sure you want to cancel this request?,هل تريد إلغاء هذا الطلب؟
+CVA Paid,بدل إجازة العقد المدفوع
+CVA Unpaid,بدل إجازة العقد غير المدفوع
+Cancel Request,إلغاء الطلب
+Cancellation aborted.,بقي الطلب دون إلغاء.
+Employee data must be added before saving the file: {0},يجب إدخال بيانات الموظف قبل حفظ الملف: {0}
+Financial Details,التفاصيل المالية
+"Please complete all required fields: Start Date, End Date, Salary, End of Service Reason.",يرجى استكمال الحقول المطلوبة: تاريخ البداية، وتاريخ النهاية، والراتب، وسبب إنهاء الخدمة.
+Qiwa EOS Calculator,حاسبة نهاية الخدمة في قوى
+Request cancelled.,الطلب ملغى.
+Salary per Day,الراتب اليومي
+Service Duration,مدة الخدمة
+Service Period,فترة الخدمة
+The Qiwa request script has been copied to your clipboard. Open the Qiwa calculator page and paste the script into the browser console.,أصبح نص طلب قوى في الحافظة. افتح صفحة حاسبة قوى، ثم الصق النص في وحدة تحكم المتصفح.
+Ticket Eligible,استحقاق التذكرة
+Total Benefits,إجمالي المستحقات
+Workflow Error,خطأ في سير العمل
+{0} Years,{0} سنة
+"{0} years, {1} months, {2} days",{0} سنة و{1} شهر و{2} يوم

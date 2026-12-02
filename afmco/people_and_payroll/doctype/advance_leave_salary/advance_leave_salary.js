@@ -744,7 +744,7 @@ frappe.ui.form.on('Advance Leave Salary', {
 
     requiredFields.forEach((field) => {
       if (!frm.doc[field]) {
-        frappe.msgprint(`Employee data must be added before saving the file: ${field}`);
+        frappe.msgprint(__('Employee data must be added before saving the file: {0}', [__(frappe.meta.get_label(frm.doctype, field, frm.docname))], 'Advance Leave Salary'));
         frappe.validated = false;
       }
     });
@@ -753,7 +753,7 @@ frappe.ui.form.on('Advance Leave Salary', {
         updateDashboards(frm);
 
         if (["Paid", "Approved"].includes(frm.doc.workflow_state)) {
-            frm.add_custom_button('Cancel Request', () => Cancel_Request(frm)).addClass('btn-danger');
+            frm.add_custom_button(__('Cancel Request', null, 'Advance Leave Salary'), () => Cancel_Request(frm)).addClass('btn-danger');
         }
         
     ['salary_per_day', 'duration_of_service', 'dos_years', 'cva_total', 'deductions', 'amount'].forEach(field => {
@@ -930,14 +930,14 @@ async function Cancel_Request(frm) {
 
     const confirmed = await new Promise((resolve) => {
         frappe.confirm(
-            "Are you sure you want to cancel this request?",
+            __("Are you sure you want to cancel this request?", null, 'Advance Leave Salary'),
             () => resolve(true),
             () => resolve(false)
         );
     });
 
     if (!confirmed) {
-        frappe.show_alert({ message: "Cancellation aborted.", indicator: 'blue' });
+        frappe.show_alert({ message: __("Cancellation aborted.", null, 'Advance Leave Salary'), indicator: 'blue' });
         return;
     }
 
@@ -953,11 +953,11 @@ async function Cancel_Request(frm) {
         });
 
         await frm.reload_doc();
-        frappe.show_alert({ message: "Request cancelled.", indicator: 'orange' });
+        frappe.show_alert({ message: __("Request cancelled.", null, 'Advance Leave Salary'), indicator: 'orange' });
 
     } catch (err) {
         frappe.msgprint({
-            title: "Workflow Error",
+            title: __("Workflow Error", null, 'Advance Leave Salary'),
             message: (err && err.message) || err,
             indicator: 'red'
         });
