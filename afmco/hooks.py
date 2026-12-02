@@ -77,7 +77,6 @@ doctype_js = {
 	"Loan Restructure": "public/js/loan_restructure.js",
 	"Payroll Entry": "public/js/payroll_entry.js",
 	"Sales Invoice": "public/js/sales_invoice_form.js",
-	"Task": "public/js/task.js",
 }
 doctype_list_js = {
 	"Employee": "public/js/employee_list.js",
