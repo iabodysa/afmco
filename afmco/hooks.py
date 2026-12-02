@@ -1,5 +1,3 @@
-from . import __version__ as app_version  # noqa: F401
-
 app_name = "afmco"
 app_title = "AFMCO"
 app_publisher = "AFMCO"
@@ -27,15 +25,10 @@ page_renderer = [
 	"afmco.doctype_case_page.DocTypeCaseNotFoundPage",
 ]
 
-# Includes in <head>
-# ------------------
-
-# include js, css files in header of desk.html
 app_include_css = "afmco_form_grid.bundle.css"
 
 app_include_js = ["accounts_bot_choice.bundle.js", "list_column_width.bundle.js"]
 
-# include js, css files in header of web template
 web_include_css = "/assets/afmco/css/login.css"
 
 website_redirects = [
@@ -54,19 +47,7 @@ website_redirects = [
 	{"source": r"/jobs", "target": "/careers", "redirect_http_status": 302},
 	{"source": r"/iban-update(/.*)?", "target": "/iban", "redirect_http_status": 302},
 ]
-# web_include_js = "/assets/afmco/js/afmco.js"
 
-# include custom scss in every website theme (without file extension ".scss")
-# website_theme_scss = "afmco/public/scss/website"
-
-# include js, css files in header of web form
-# webform_include_js = {"doctype": "public/js/doctype.js"}
-# webform_include_css = {"doctype": "public/css/doctype.css"}
-
-# include js in page
-# page_js = {"page" : "public/js/file.js"}
-
-# include js in doctype views
 doctype_js = {
 	"Additional Salary": "public/js/additional_salary.js",
 	"Employee": "public/js/employee.js",
@@ -82,52 +63,13 @@ doctype_list_js = {
 	"Employee": "public/js/employee_list.js",
 	"Salary Slip": "public/js/salary_slip_list.js",
 }
-# doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
-# doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
 
-# Home Pages
-# ----------
-
-# application home page (will override Website Settings)
-# home_page = "login"
-
-# website user home page (by Role)
-# role_home_page = {
-#	"Role": "home_page"
-# }
-
-# Generators
-# ----------
-
-# automatically create page for each record of this doctype
-# website_generators = ["Web Page"]
-
-# Installation
-# ------------
-
-# before_install = "afmco.install.before_install"
 after_install = "afmco.install.after_install"
 after_migrate = [
 	"afmco.financial_operations.zatca_workspace.remove_premium_promotion",
 	"afmco.vendor_desk_style.fill_empty_vendor_desk_style",
 	"afmco.vendor_data_lock.lock_vendor_data_paths",
 ]
-
-# Uninstallation
-# ------------
-
-# before_uninstall = "afmco.uninstall.before_uninstall"
-# after_uninstall = "afmco.uninstall.after_uninstall"
-
-# Desk Notifications
-# ------------------
-# See frappe.core.notifications.get_notification_config
-
-# notification_config = "afmco.notifications.get_notification_config"
-
-# Permissions
-# -----------
-# Permissions evaluated in scripted ways
 
 permission_query_conditions = {
 	"Payment Requisition": "afmco.financial_operations.doctype.payment_requisition.payment_requisition.get_permission_query_conditions",
@@ -137,14 +79,6 @@ permission_query_conditions = {
 has_permission = {
 	"File": "afmco.financial_operations.journal_entry_dossier.file_permission",
 }
-
-# DocType Class
-# ---------------
-# Override standard doctype classes
-
-# override_doctype_class = {
-#	"ToDo": "custom_app.overrides.CustomToDo"
-# }
 
 extend_doctype_class = {
 	"Additional Salary": "afmco.people_and_payroll.employee.AfmcoHoldGuard",
@@ -172,11 +106,6 @@ extend_doctype_class = {
 	"Shift Type": "afmco.people_and_payroll.shift_type.AfmcoShiftType",
 }
 
-# Scheduled Tasks
-# ---------------
-
-# Each entry replaces a database-owned Server Script of the same cadence. The frequency is the one
-# the production record carried, never a fresh choice.
 scheduler_events = {
 	"cron": {
 		"* * * * *": [
@@ -207,9 +136,6 @@ scheduler_events = {
 	],
 }
 
-# Overriding Methods
-# ------------------------------
-#
 after_request = ["afmco.seo.add_robots_header"]
 
 pdf_body_html = "afmco.draft_watermark.pdf_body_html"
@@ -249,23 +175,3 @@ regional_overrides = {
 		"erpnext.controllers.taxes_and_totals.update_itemised_tax_data": "afmco.financial_operations.itemised_tax.update_itemised_tax_data",
 	},
 }
-#
-# each overriding function accepts a `data` argument;
-# generated from the base implementation of the doctype dashboard,
-# along with any modifications made in other Frappe apps
-# override_doctype_dashboards = {
-#	"Task": "afmco.task.get_dashboard_data"
-# }
-
-# exempt linked doctypes from being automatically cancelled
-#
-# auto_cancel_exempted_doctypes = ["Auto Repeat"]
-
-
-# Authentication and authorization
-# --------------------------------
-
-# auth_hooks = [
-#	"afmco.auth.validate"
-# ]
-
