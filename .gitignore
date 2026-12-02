@@ -56,6 +56,7 @@ jspm_packages/
 
 # Keep local agent state and working material outside the private app repository.
 .claude/
+.ctl/
 .agents/
 .gemini/
 /archive/
