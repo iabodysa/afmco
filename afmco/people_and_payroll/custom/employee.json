@@ -132,7 +132,7 @@
    "fieldname": "corporation",
    "fieldtype": "Link",
    "idx": "53",
-   "in_standard_filter": "1",
+   "in_standard_filter": "0",
    "insert_after": "muqeem",
    "label": "Corporation",
    "module": "People and Payroll",
@@ -145,6 +145,7 @@
    "fieldname": "ajeer_from",
    "fieldtype": "Link",
    "idx": "43",
+   "in_standard_filter": "1",
    "insert_after": "additional_information",
    "label": "Ajeer from",
    "module": "People and Payroll",
@@ -190,7 +191,7 @@
    "fieldtype": "Check",
    "hidden": 1,
    "idx": "65",
-   "in_list_view": "1",
+   "in_list_view": "0",
    "in_standard_filter": "1",
    "insert_after": "iqama_expiration_date",
    "label": "iQama Expired",
@@ -334,9 +335,9 @@
    "fieldname": "iqama_expiration_date",
    "fieldtype": "Date",
    "idx": "64",
-   "in_list_view": "1",
+   "in_list_view": "0",
    "in_preview": "1",
-   "in_standard_filter": "1",
+   "in_standard_filter": "0",
    "insert_after": "iqama_issuance_date",
    "label": "iQama expiration date",
    "module": "People and Payroll",
@@ -392,7 +393,7 @@
    "fieldname": "number_of_vacation_days_per_year",
    "fieldtype": "Select",
    "idx": "76",
-   "in_list_view": "1",
+   "in_list_view": "0",
    "insert_after": "column_break_mcmqb",
    "label": "Number of vacation days per year",
    "module": "People and Payroll",
@@ -1570,7 +1571,7 @@
    "name": "Employee-iqama_expired-in_list_view",
    "property": "in_list_view",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Employee",
@@ -1602,7 +1603,7 @@
    "name": "Employee-date_of_joining-in_list_view",
    "property": "in_list_view",
    "property_type": "Check",
-   "value": "0"
+   "value": "1"
   },
   {
    "doc_type": "Employee",
@@ -1622,7 +1623,7 @@
    "name": "Employee-department-in_list_view",
    "property": "in_list_view",
    "property_type": "Check",
-   "value": "0"
+   "value": "1"
   },
   {
    "doc_type": "Employee",
@@ -1642,7 +1643,7 @@
    "name": "Employee-designation-in_list_view",
    "property": "in_list_view",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Employee",
@@ -1732,7 +1733,7 @@
    "name": "Employee-employee_number-in_list_view",
    "property": "in_list_view",
    "property_type": "Check",
-   "value": "0"
+   "value": "1"
   },
   {
    "doc_type": "Employee",
@@ -1751,6 +1752,16 @@
    "module": "People and Payroll",
    "name": "Employee-employee_number-reqd",
    "property": "reqd",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Employee",
+   "doctype_or_field": "DocField",
+   "field_name": "employee_number",
+   "module": "People and Payroll",
+   "name": "Employee-employee_number-in_standard_filter",
+   "property": "in_standard_filter",
    "property_type": "Check",
    "value": "1"
   },
@@ -1932,7 +1943,7 @@
    "name": "Employee-iqama_expiration_date-in_list_view",
    "property": "in_list_view",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Employee",
@@ -2502,6 +2513,16 @@
    "module": "People and Payroll",
    "name": "Employee-salary_currency-hidden",
    "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Employee",
+   "doctype_or_field": "DocField",
+   "field_name": "payroll_cost_center",
+   "module": "People and Payroll",
+   "name": "Employee-payroll_cost_center-in_list_view",
+   "property": "in_list_view",
    "property_type": "Check",
    "value": "1"
   }
