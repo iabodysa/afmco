@@ -305,17 +305,9 @@ frappe.ui.form.on('Employee', {
 function renderMuqeemDashboard(frm) {
     if (frm.doc.__islocal) return;
     
-    const isAdmin = frappe.user.has_role("System Manager");
-    const isHRManager = frappe.user.has_role("HR Manager");
-
-    if (!isAdmin && !isHRManager) {
-        return; 
-    }
-
     const canVisa = frappe.model.can_read('Employee Visa');
     const canIns  = frappe.model.can_read('Employee Insurance');
     const canDep  = frappe.model.can_read('Employee Dependent');
-    if (!canVisa && !canIns && !canDep) return;
 
     const seq = frm._mq_dash_seq = (frm._mq_dash_seq || 0) + 1;
 

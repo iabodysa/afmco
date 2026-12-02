@@ -12,7 +12,7 @@
    "name": "Employee-additional_information"
   },
   {
-   "depends_on": "eval:doc.ajer_notification_end_date",
+   "depends_on": "eval:doc.employment_type == 'Ajeer' || doc.ajer_notification_end_date",
    "dt": "Employee",
    "fieldname": "ajer_notification_end_date",
    "fieldtype": "Date",
@@ -1616,7 +1616,7 @@
    "name": "Employee-muqeem_balance-in_list_view",
    "property": "in_list_view",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Employee",
