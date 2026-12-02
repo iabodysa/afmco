@@ -518,3 +518,6 @@ fmt:jsonl|keys:key,caller|key:ar.csv source string whose live caller sits only i
 {"key": "Job and Contract", "caller": "Property Setter:value"}
 {"key": "Salary and Bank", "caller": "Property Setter:value"}
 {"key": "Attendance and Leave", "caller": "Property Setter:value"}
+{"key": "Ajeer", "caller": "Employment Type:name"}
+{"key": "Freelancer", "caller": "Employment Type:name"}
+{"key": "Full-Time", "caller": "Employment Type:name"}
