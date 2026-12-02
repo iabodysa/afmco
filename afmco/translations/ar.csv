@@ -1461,7 +1461,7 @@ Batch {0} submitted.,تم اعتماد الدفعة {0}.,SADAD Bulk
 Only a submitted batch whose payment request is submitted and has no journal entry.,متاح لدفعة معتمدة طلب صرفها معتمد وليس لها قيد يومية.,SADAD Bulk
 "Only a submitted batch or one with linked documents, by a user who may cancel it.",متاح لدفعة معتمدة أو لها مستندات مرتبطة، لمن يملك صلاحية إلغائها.,SADAD Bulk
 Cancel batch,إلغاء الدفعة,SADAD Bulk
-"Cancel batch {0}? Its journal entry is cancelled, its draft documents are deleted, and a submitted payment request stays for its own approval.",هل تلغي الدفعة {0}؟ سيلغى قيد اليومية المرتبط بها وتحذف مستنداتها المسودة، ويبقى طلب الصرف المعتمد بانتظار الموافقة عليه.,SADAD Bulk
+"Cancel batch {0}? Its journal entry is cancelled, its draft documents are deleted, and a submitted payment request stays for its own approval.",هل تلغي الدفعة {0}؟ سيلغى قيد اليومية المرتبط بها وتحذف مستنداتها المسودة، ويبقى طلب الصرف المعتمد دون تغيير.,SADAD Bulk
 {0} cancelled,ألغي {0},SADAD Bulk
 {0} deleted,حذف {0},SADAD Bulk
 {0} kept for its own approval,بقي {0} بانتظار الموافقة عليه,SADAD Bulk
@@ -1469,7 +1469,7 @@ Batch {0} reversed.,تم عكس الدفعة {0}.,SADAD Bulk
 Payment request {0} must be submitted through its approval before its journal entry.,يجب اعتماد طلب الصرف {0} عبر مسار الموافقة قبل إنشاء قيده.,SADAD Bulk
 Payment request {0} already records a journal entry.,طلب الصرف {0} مسجّل له قيد مسبقًا.,SADAD Bulk
 Batch {0} needs exactly one payment request; found {1}.,تحتاج الدفعة {0} إلى طلب صرف واحد بالضبط، والموجود {1}.,SADAD Bulk
-Cancel {0} {1} through its workflow.,ألغ {0} {1} عبر سير عمله.,SADAD Bulk
+Cancel {0} {1} through its workflow.,يلغى {0} {1} من خلال سير العمل.,SADAD Bulk
 Inputs,البيانات,SADAD Bulk
 Preview,معاينة,SADAD Bulk
 "{0} employees, total {1}",{0} موظف، الإجمالي {1},SADAD Bulk
@@ -12947,7 +12947,7 @@ Review these points in the attachments,راجع هذه النقاط في الم�
 Attachments match the request,المرفقات مطابقة للطلب
 Verify attachments,تحقق من المرفقات
 Read {0},قُرئت {0}
-Attachments of {0} are not verified.,لم يتم التحقق من مرفقات {0}.
+Attachments of {0} are not verified.,مرفقات {0} لا تخضع للتحقق.
 Only an approver at the current workflow step can verify the attachments.,التحقق من المرفقات متاح فقط للمعتمد في مرحلة سير العمل الحالية.
 Attachment readings are not kept for {0}.,لا تُحفظ قراءات المرفقات لـ {0}.
 Attached without a lock: {0},أرفق بدون قفل: {0},
@@ -15800,9 +15800,9 @@ This video will give a quick introduction to [**Stock Entry**](https://docs.erpn
 Stock entry allows you to register the movement of stock for various purposes like transfer, received, issues, repacked, etc. To address issues related to theft and pilferages,  you can always ensure that the movement of goods happens against a document reference Stock Entry in ERPNext.
 
 Let’s get a quick walk-through on the various scenarios covered in Stock Entry by watching [*this video*](https://www.youtube.com/watch?v=Njt107hlY3I).","# إدارة حركات المخزون
-تتيح لك حركة مخزون تسجيل حركة البضاعة لأغراض مختلفة مثل التحويل والاستلام والصرف وإعادة التعبئة وغيرها. وللحد من السرقة والفقد، تأكد دائمًا من أن حركة البضاعة تجري بموجب مستند حركة مخزون في ERPNext.
+تتيح لك حركة مخزون تسجيل حركة البضاعة لأغراض مختلفة مثل التحويل والاستلام والصرف وإعادة التعبئة وغيرها. للحد من السرقة والفقد، تأكد دائماً من أن حركة البضاعة تجري بموجب مستند حركة مخزون في ERPNext.
 
-للتعرّف سريعًا على الحالات المختلفة التي تغطيها حركة مخزون، شاهد [*هذا الفيديو*](https://www.youtube.com/watch?v=Njt107hlY3I)."
+للتعرّف سريعاً على الحالات المختلفة التي تغطيها حركة مخزون، شاهد [*هذا الفيديو*](https://www.youtube.com/watch?v=Njt107hlY3I)."
 "# Navigation in ERPNext
 
 Ease of navigating and browsing around the ERPNext is one of our core strengths. In the following video, you will learn how to reach a specific feature in ERPNext via module page or AwesomeBar.","# التنقل في ERPNext
@@ -16816,7 +16816,7 @@ section,قسم
 {0} yet to be paid,{0} لم تُصرف بعد
 Exit,إنهاء الخدمة,Employee
 Background,السيرة المهنية,Employee
-Address & Contacts,بيانات التواصل,Employee
+Address & Contacts,العنوان وبيانات التواصل,Employee
 Profile,الملف التعريفي,Employee
 Connections,السجلات المرتبطة,Employee
 Employee Details,البيانات الأساسية,Employee
@@ -16852,7 +16852,7 @@ Your Contact Details,بيانات التواصل
 Your Passport,بيانات جواز السفر
 Your details are saved,تم حفظ بياناتك
 Relation to You,صلة القرابة
-Your changes are saved straight to your employee file.,تُحفظ التعديلات مباشرةً في ملفك الوظيفي.
+Your changes are saved straight to your employee file.,تحفظ التعديلات مباشرة في ملفك الوظيفي.
 Allocated Days,الأيام المستحقة
 Award Days,أيام المكافأة
 Days of Service,أيام الخدمة
@@ -16868,11 +16868,11 @@ Leave Type,نوع الإجازة,Employee Financial Summary
 No Records in These Sections,لا توجد سجلات في هذه الأقسام
 Create Assignments,إنشاء التعيينات
 Request via Web Form,طلب عبر نموذج إلكتروني
-Holiday list not assigned,لم يتم ربط قائمة العطلات بالموظف
+Holiday list not assigned,قائمة العطلات غير مرتبطة بالموظف
 Leave policy renewal failed,تعذّر تجديد سياسة الإجازات
 Renew Leave Policy Yearly,تجديد سياسة الإجازات سنويًا
 Unpaid Leave,إجازة دون أجر
-"With company approval, deducted first from the annual leave balance, then without pay.",بموافقة الشركة، وتُخصم أولًا من رصيد الإجازة السنوية، ثم تكون دون أجر.
+"With company approval, deducted first from the annual leave balance, then without pay.",بموافقة الشركة، تخصم أولاً من رصيد الإجازة السنوية، ثم تكون دون أجر.
 "21 days with pay a year, rising to 30 days after five continuous years of service, within the leave balance.",واحد وعشرون يومًا بأجر في السنة، تصبح ثلاثين يومًا بعد خمس سنوات خدمة متصلة، في حدود رصيد الإجازة.
 Sick Leave with Full Pay,إجازة مرضية بأجر كامل
 "The first 30 sick days in a year, with a medical report.",أول ثلاثين يومًا مرضية في السنة، بتقرير طبي.
