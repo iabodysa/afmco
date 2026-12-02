@@ -12395,7 +12395,7 @@ Employee Info,معلومات الموظف
 Employee Referral {0} is not applicable for referral bonus.,ترشيح الموظف {0} غير مؤهل لمكافأة الترشيح.
 Employee {0} already submitted an application {1} for the payroll period {2},اعتمد الموظف {0} بالفعل الطلب {1} لفترة الرواتب {2}
 "Employee {0} has already claimed the benefit '{1}' for {2} ({3}).<br>To prevent overpayments, only one claim per benefit type is allowed in each payroll cycle.",طالب الموظف {0} بالفعل بالميزة '{1}' عن {2} ({3}).<br>لمنع الدفع الزائد، يسمح بمطالبة واحدة فقط لكل نوع ميزة في كل دورة رواتب.
-Employee {0} relieved on {1} must be set as 'Left',يجب تعيين حالة الموظف {0} الذي أُنهيت خدمته في {1} إلى 'منتهي الخدمة'
+Employee {0} relieved on {1} must be set as 'Left',يجب تعيين حالة الموظف {0} المنتهية خدمته في {1} إلى 'منتهي الخدمة'
 Employee: {0} have to complete minimum {1} years for gratuity,الموظف: {0} يجب أن يكمل {1} سنوات على الأقل لاستحقاق مكافأة نهاية الخدمة
 Enabled only for Employee Benefit components from Salary Structure Assignment,مفعّل فقط لمكونات مزايا الموظفين من إسناد هيكل الراتب
 End date: {0},تاريخ الانتهاء: {0}
@@ -16498,7 +16498,7 @@ Taken,مستخدمة
 The contract year extends by {0} days. Check the exit and re-entry records before extending.,تمتد السنة العقدية {0} يوم. راجع سجلات الخروج والعودة قبل التمديد.
 The employee joined before 2024 and has no leave records before 2024. Choose how the contract years before 2024 count.,باشر الموظف قبل 2024 ولا توجد له سجلات إجازات قبل 2024. اختر طريقة احتساب السنوات العقدية قبل 2024.
 Unpaid Days,أيام بدون أجر
-A Saudi bank account must be entered as a Saudi IBAN.,الحساب في بنك سعودي يُدخل برقم آيبان سعودي.
+A Saudi bank account must be entered as a Saudi IBAN.,يجب إدخال الحساب في بنك سعودي برقم آيبان سعودي.
 Account is outside Saudi Arabia,الحساب خارج المملكة
 Account number must be 5 to 34 letters and digits.,رقم الحساب من 5 إلى 34 حرفًا ورقمًا.
 Bank Country,دولة البنك
@@ -16515,8 +16515,8 @@ Rejection Reason Required,سبب الرفض مطلوب
 Write the reason for rejecting this annual leave.,اكتب سبب رفض هذه الإجازة السنوية.
 "Your annual leave request ({0}) cannot be rejected, because an annual leave of yours was rejected on {1}, within the last {2} days. It has to be approved.",لا يمكن رفض طلب إجازتك السنوية ({0})، لأن إجازة سنوية لك رُفضت بتاريخ {1} خلال آخر {2} يومًا، ويجب أن يُعتمد هذا الطلب.
 Your annual leave request {0},طلب إجازتك السنوية {0}
-"{0} tried to reject the annual leave of {1} ({2}). An annual leave of {1} was rejected on {3}, within the last {4} days, so this request must be approved.",حاول {0} رفض الإجازة السنوية لـ {1} ({2}). رُفضت إجازة سنوية لـ {1} بتاريخ {3} خلال آخر {4} يومًا، لذلك يجب اعتماد هذا الطلب.
-"{0} was refused annual leave on {1}, within the last {2} days. This request must be approved.",رُفضت إجازة سنوية لـ {0} بتاريخ {1} خلال آخر {2} يومًا، ويجب اعتماد هذا الطلب.
+"{0} tried to reject the annual leave of {1} ({2}). An annual leave of {1} was rejected on {3}, within the last {4} days, so this request must be approved.",حاول {0} رفض الإجازة السنوية لـ {1} ({2}). سبق رفض إجازة سنوية لـ {1} بتاريخ {3} خلال آخر {4} يوماً، لذلك يجب اعتماد هذا الطلب.
+"{0} was refused annual leave on {1}, within the last {2} days. This request must be approved.",سبق رفض إجازة سنوية لـ {0} بتاريخ {1} خلال آخر {2} يوماً، ويجب اعتماد هذا الطلب.
 "{0} is {1} MB, above the maximum file size of {2} MB; the previous print with attachments is kept.",حجم {0} هو {1} ميجابايت، وهو أكبر من الحد الأقصى لحجم الملف {2} ميجابايت، وأبقيت الطباعة السابقة مع المرفقات.
 "Select at least one filter such as Account, Party, Cost Center or Voucher No to run this report.",اختر فلتر واحد على الأقل، مثل الحساب أو الطرف أو مركز التكلفة أو رقم المستند، لتشغيل هذا التقرير.
 Filter Required,الفلتر مطلوب
@@ -16528,14 +16528,14 @@ Marriage Leave,إجازة الزواج
 Paternity Leave,إجازة المولود
 Bereavement Leave for First-Degree Relatives,إجازة الوفاة (الزوج والأصول والفروع)
 "Expected one submitted Leave Policy without {0} that grants {1} earned leave days, found {2}.",يجب وجود سياسة إجازات معتمدة واحدة بدون {0} تمنح {1} يومًا من الإجازة السنوية، والموجود {2}.
-First-year leave policy not assigned,لم تُربط سياسة إجازات السنة الأولى بالموظف
-Hajj leave not allocated,لم يُضف رصيد إجازة الحج
+First-year leave policy not assigned,سياسة إجازات السنة الأولى غير مربوطة بالموظف
+Hajj leave not allocated,رصيد إجازة الحج غير مضاف
 Automatic deduction by the system,خصم تلقائي من النظام
 Unpaid days deduction failed,تعذّر خصم أيام الإجازة بدون راتب
 More than one annual leave allocation covers {0}.,يوجد أكثر من رصيد إجازة سنوية يشمل تاريخ {0}.
-Unpaid days deductions for {0}: {1} submitted,خصم أيام الإجازة بدون راتب لعام {0}: اعتُمد {1}
-"Unpaid days deductions for {0}: {1} submitted, {2} failed",خصم أيام الإجازة بدون راتب لعام {0}: اعتُمد {1}، وتعذّر {2}
-"Deducted {0} from balance, remainder {1} posted as negative balance",خُصم {0} يوم من الرصيد، وسُجّل المتبقي {1} يوم رصيدًا سالبًا
+Unpaid days deductions for {0}: {1} submitted,خصم أيام الإجازة بدون راتب لعام {0}: المعتمد {1}
+"Unpaid days deductions for {0}: {1} submitted, {2} failed",خصم أيام الإجازة بدون راتب لعام {0}: المعتمد {1}، والمتعذر {2}
+"Deducted {0} from balance, remainder {1} posted as negative balance",الخصم من الرصيد {0} يوم، والمتبقي {1} يوم مسجل رصيداً سالباً
 No leave balance to deduct from for: {0},لا يوجد رصيد إجازات للخصم منه للموظفين: {0}
 Advances Balance,رصيد السلف
 As Of,حتى تاريخ
@@ -16561,11 +16561,11 @@ Resumption,المباشرة
 Return Ticket,تذكرة العودة
 Working Days Late,أيام التأخر من أيام العمل
 Direct Manager,المدير المباشر
-Recorded By,سُجّلت بواسطة
+Recorded By,المسجل
 Human Resources Department,إدارة الموارد البشرية
 View Log,سجل الاطلاع
 Viewed On,وقت الاطلاع
-"Unpaid leave deduction to end of {0}: {1} unpaid days, {2} months due, {3} months already deducted, {4} months now",خصم الإجازة بدون راتب حتى نهاية {0}: إجمالي الأيام {1} يومًا، المستحق خصمه {2} شهر، المخصوم سابقًا {3} شهر، يُخصم الآن {4} شهر
+"Unpaid leave deduction to end of {0}: {1} unpaid days, {2} months due, {3} months already deducted, {4} months now",خصم الإجازة بدون راتب حتى نهاية {0}: إجمالي الأيام {1} يوماً، المستحق خصمه {2} شهر، المخصوم سابقاً {3} شهر، الخصم الآن {4} شهر
 Unpaid Months,أشهر الإجازة بدون راتب
 Accountant Bot Settings,إعدادات بوت المحاسبة
 Last Run Count,عدد الطلبات في آخر تشغيل
@@ -16581,16 +16581,16 @@ Attendance and Leave,الدوام والإجازات
 Background,المؤهلات والخبرات
 Personal,البيانات الشخصية,Employee
 Left,منتهي الخدمة,Employee
-"Advance leave salary settlement cancelled, no.:",أُلغيت تصفية راتب الإجازة المقدّم رقم:
+"Advance leave salary settlement cancelled, no.:",إلغاء تصفية راتب الإجازة المقدّم رقم:
 Leave Application days: {0},أيام طلب الإجازة: {0}
-Advance leave salary paid for ({0}) days of the annual leave balance; the leave is recorded under Leave Application no.:,صُرف راتب الإجازة المقدّم عن ({0}) يوماً من رصيد الإجازة السنوية، والإجازة مسجلة بموجب طلب الإجازة رقم:
-Advance leave salary paid for ({0}) days of the annual leave balance under advance leave salary settlement no.:,صُرف راتب الإجازة المقدّم عن ({0}) يوماً من رصيد الإجازة السنوية بموجب تصفية راتب الإجازة المقدّم رقم:
+Advance leave salary paid for ({0}) days of the annual leave balance; the leave is recorded under Leave Application no.:,صرف راتب الإجازة المقدّم عن ({0}) يوماً من رصيد الإجازة السنوية، والإجازة مسجلة بموجب طلب الإجازة رقم:
+Advance leave salary paid for ({0}) days of the annual leave balance under advance leave salary settlement no.:,صرف راتب الإجازة المقدّم عن ({0}) يوماً من رصيد الإجازة السنوية بموجب تصفية راتب الإجازة المقدّم رقم:
 Leave Application,طلب الإجازة,Advance Leave Salary
 Ticket Allowance,بدل التذكرة,Branch
 Add Compensatory Leave,إضافة إجازة تعويضية
-"({0}) days of compensatory leave added, reason:",أُضيف ({0}) يوم إجازة تعويضية، والسبب:
+"({0}) days of compensatory leave added, reason:",إضافة ({0}) يوم إجازة تعويضية، والسبب:
 Days must be more than zero,يجب أن يكون عدد الأيام أكبر من صفر
-"Leave Adjustment {0}: {1} days requested, {2} days adjusted on the allocation, {3} days posted as negative balance",تسوية الإجازة {0}: المطلوب {1} يوم، والمُسوّى على التخصيص {2} يوم، والمسجَّل رصيدًا سالبًا {3} يوم
+"Leave Adjustment {0}: {1} days requested, {2} days adjusted on the allocation, {3} days posted as negative balance",تسوية الإجازة {0}: المطلوب {1} يوم، والمسوّى على التخصيص {2} يوم، والمسجّل رصيداً سالباً {3} يوم
 Active,على رأس العمل,Sponsor
 Of {0} on record,من أصل {0} في السجل,Sponsor
 Saudis,السعوديون,Sponsor
@@ -16635,8 +16635,8 @@ Ask for a document,طلب مستند
 Ask for it again,اطلبه مرة أخرى
 Ask for {0},طلب {0}
 Ask me about,اسألني عن
-Asked on {0},طُلب في {0}
-"Asked on {0}, needed by {1}",طُلب في {0}، ومطلوب قبل {1}
+Asked on {0},تاريخ الطلب {0}
+"Asked on {0}, needed by {1}",تاريخ الطلب {0}، والمطلوب قبل {1}
 Assign asset,تسليم أصل
 Back {0},يعود {0}
 Bank account,الحساب البنكي
@@ -16647,20 +16647,20 @@ Cancel this change?,إلغاء هذا التغيير؟
 Caption,وصف الصورة
 Change cover,تغيير الغلاف
 Change request,طلب تغيير
-Change requested,طُلب التغيير
+Change requested,طلب تغيير
 "Check back later, or ask HR directly.",راجع لاحقًا أو تواصل مع الموارد البشرية مباشرة.
 Claims Awaiting Approval,مطالبات بانتظار الاعتماد
 Claims to Reimburse,مطالبات بانتظار الصرف
 Contact and emergency,التواصل والطوارئ
 Copy email,نسخ البريد الإلكتروني
 Current address,العنوان الحالي
-Currently,حاليًا
+Currently,الوضع الحالي
 Date of birth,تاريخ الميلاد
 Due {0},مستحق في {0}
 Edit bio,تعديل النبذة
 Edit request for {0},تعديل طلب {0}
 Edit return of {0},تعديل إرجاع {0}
-Email copied,نُسخ البريد الإلكتروني
+Email copied,تم نسخ البريد الإلكتروني
 Emergency contact,جهة الاتصال في الطوارئ
 Employment,الوظيفة
 Enter a phone number of 7 to 15 digits,أدخل رقم جوال من 7 إلى 15 رقمًا
@@ -16688,7 +16688,7 @@ Holiday list,قائمة العطلات
 How I like to work,أسلوبي في العمل
 Ideas for your profile,أفكار لملفك
 In review,قيد المراجعة
-"It comes off their record, with the file they gave.",يُحذف من سجله مع الملف الذي أرفقه.
+"It comes off their record, with the file they gave.",يزول من سجله مع الملف الذي أرفقه.
 Joined {0} recently,انضم إلى {0} مؤخرًا
 Keep,إبقاء
 Keep request,إبقاء الطلب
@@ -16698,7 +16698,7 @@ Leave Requests,طلبات الإجازة
 Leave empty to keep {0},اتركه فارغًا للإبقاء على {0}
 Link {0} URL,عنوان الرابط {0}
 Link {0} title,عنوان الرابط {0} الظاهر
-Manages,يدير
+Manages,المرؤوسون
 Marital status,الحالة الاجتماعية
 More for {0},المزيد لـ {0}
 Move down,نقل للأسفل
@@ -16718,7 +16718,7 @@ On file,محفوظ
 On leave,في إجازة
 "One line about you, at the top of your profile",سطر واحد عنك يظهر أعلى ملفك
 Open Employee record,فتح سجل الموظف
-PDF or image. A document you upload for them counts as on file at once.,ملف PDF أو صورة. المستند الذي ترفعه عنه يُحفظ مباشرة.
+PDF or image. A document you upload for them counts as on file at once.,ملف PDF أو صورة. المستند الذي ترفعه عنه يضاف إلى ملفه مباشرة.
 PDF or image. HR checks each upload before it counts as on file.,ملف PDF أو صورة. تراجع الموارد البشرية كل ملف قبل حفظه.
 Pending Items,بانتظار الإجراء
 Permanent address,العنوان الدائم
@@ -16727,12 +16727,12 @@ Personal email,البريد الإلكتروني الشخصي
 Photos,الصور
 Profile sections,أقسام الملف
 Proof,الإثبات
-Proof added,أُرفق الإثبات
+Proof added,الإثبات مرفق
 Public profile,الملف العام
 Read more,قراءة المزيد
 Reject this change?,رفض هذا التغيير؟
 Rejected by {0}: {1},رفضه {0}: {1}
-Rejected on {0},رُفض في {0}
+Rejected on {0},مرفوض في {0}
 Remove cover,إزالة الغلاف
 Remove link,إزالة الرابط
 Remove photo,إزالة الصورة
@@ -16744,17 +16744,17 @@ Request,طلب
 Request an asset,طلب أصل
 Request asset,طلب أصل
 Request change,طلب تغيير
-Return approved,اعتُمد الإرجاع
-Return rejected,رُفض الإرجاع
-Return requested,طُلب الإرجاع
+Return approved,الإرجاع معتمد
+Return rejected,الإرجاع مرفوض
+Return requested,طلب إرجاع
 Return {0},إرجاع {0}
 Review asset request,مراجعة طلب الأصل
 Review return request,مراجعة طلب الإرجاع
 Review {0},مراجعة {0}
-Salary goes to {0} from the next payroll.,يُحوَّل الراتب إلى {0} من مسير الرواتب القادم.
-Salary is paid into this account.,يُصرف الراتب على هذا الحساب.
+Salary goes to {0} from the next payroll.,يحوّل الراتب إلى {0} من مسير الرواتب القادم.
+Salary is paid into this account.,يصرف الراتب على هذا الحساب.
 Salary keeps going to {0}.,يستمر تحويل الراتب إلى {0}.
-Salary moves to the new account,يُحوَّل الراتب إلى الحساب الجديد
+Salary moves to the new account,يحوّل الراتب إلى الحساب الجديد
 Same as current address,مطابق للعنوان الحالي
 "Say what is wrong, so they can fix it",وضّح الخطأ ليتمكن من تصحيحه
 "Say why, so they know what to do next",وضّح السبب ليعرف الخطوة التالية
@@ -16776,10 +16776,10 @@ Why is it rejected?,ما سبب الرفض؟
 Withdraw,سحب الطلب
 You can add your bank details again later.,يمكنك إضافة بياناتك البنكية لاحقًا.
 You do not have access to this profile,ليس لديك صلاحية على هذا الملف
-Your HR team has not set up any assets to request yet.,لم تُعدّ الموارد البشرية أي أصول للطلب بعد.
-Your salary is paid into this account. A change needs HR's approval.,يُصرف راتبك على هذا الحساب، وأي تغيير يحتاج اعتماد الموارد البشرية.
+Your HR team has not set up any assets to request yet.,لم تجهز الموارد البشرية أي أصول للطلب بعد.
+Your salary is paid into this account. A change needs HR's approval.,يصرف راتبك على هذا الحساب، وأي تغيير يحتاج اعتماد الموارد البشرية.
 Your salary keeps going to {0}. You can request a change again later.,يستمر تحويل راتبك إلى {0}، ويمكنك طلب التغيير لاحقًا.
-Your upload is taken back before HR checks it.,يُسحب ملفك قبل مراجعة الموارد البشرية له.
+Your upload is taken back before HR checks it.,تسحب ملفك قبل أن تراجعه الموارد البشرية.
 "approved, not paid",معتمدة وغير مصروفة
 "e.g. payroll, Figma, chess",مثل: الرواتب، Figma، الشطرنج
 section,قسم
@@ -16800,7 +16800,7 @@ section,قسم
 {0} salary slips,{0} قسائم رواتب
 {0} worked,{0} عمل
 {0} years at {1},{0} سنوات في {1}
-{0} yet to be paid,{0} لم تُصرف بعد
+{0} yet to be paid,{0} لم تصرف بعد
 Exit,إنهاء الخدمة,Employee
 Background,السيرة المهنية,Employee
 Address & Contacts,العنوان وبيانات التواصل,Employee
