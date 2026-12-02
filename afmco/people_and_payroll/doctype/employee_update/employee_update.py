@@ -40,7 +40,8 @@ class EmployeeUpdate(Document):
 		changes = [
 			(label, target, source)
 			for label, target, source in EMPLOYEE_SYNC_FIELDS
-			if self.get(source) not in (None, "") and comparable(employee.get(target)) != comparable(self.get(source))
+			if self.get(source) not in (None, "", self.meta.get_field(source).default)
+			and comparable(employee.get(target)) != comparable(self.get(source))
 		]
 		note = "".join(f"{label}: {employee.get(target)} -> {self.get(source)}\n" for label, target, source in changes)
 		values = {target: self.get(source) for _label, target, source in changes}
