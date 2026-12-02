@@ -1,20 +1,9 @@
 # Copyright (c) 2026, AFMCO and contributors
 # For license information, please see license.txt
 
-# import frappe
-
-
-def execute(filters=None):
-	columns, data = [], []
-	return columns, data
-
-def execute(filters=None):
-	columns, data = [], []
-	return columns, data
-import frappe
 from frappe import _
-from frappe.utils import cstr
 from frappe.core.doctype.user.user import get_all_roles, get_perm_info
+
 
 def execute(filters=None):
 	columns, data = [], []
