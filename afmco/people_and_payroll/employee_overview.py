@@ -6,6 +6,8 @@ from erpnext.selling.doctype.customer.customer_overview import PERIODS, resolve_
 from frappe.utils import cint, getdate, today
 from hrms.overrides import employee_overview as hrms_overview
 
+from afmco.people_and_payroll.leave_application import annual_leave_types
+
 
 def hides_fields(doctype):
 	meta = frappe.get_meta(doctype)
@@ -14,6 +16,19 @@ def hides_fields(doctype):
 
 def readable(doctype):
 	return frappe.has_permission(doctype, "read") and not hides_fields(doctype)
+
+
+def annual_leave_balance(employee, as_of):
+	balances = hrms_overview.leave_balances(employee, as_of)
+	if not balances:
+		return balances
+	annual_types = set(annual_leave_types())
+	types = [row for row in balances["types"] if row["leave_type"] in annual_types]
+	return {
+		"types": types,
+		"remaining": sum(row["remaining"] for row in types),
+		"pending": sum(row["pending"] for row in types),
+	}
 
 
 def restricted():
@@ -48,7 +63,7 @@ def overview(employee, period):
 
 	tiles = [
 		("attendance", hrms_overview.attendance, (employee, from_date, min(to_date, as_of))),
-		("leave", hrms_overview.leave_balances, (employee, as_of)),
+		("leave", annual_leave_balance, (employee, as_of)),
 		("pipeline", pipeline, (employee, company, currency)),
 	]
 	if payroll:

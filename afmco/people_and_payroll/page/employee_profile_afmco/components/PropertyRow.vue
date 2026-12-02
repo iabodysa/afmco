@@ -36,9 +36,9 @@ async function toggle() {
 
 <template>
 	<div class="flex min-h-9 items-start gap-3 py-1.5">
-		<div class="flex w-36 shrink-0 items-center gap-2 pt-px text-base text-ink-gray-5 sm:w-40">
-			<span :class="icon" class="size-4 shrink-0 text-ink-gray-5" />
-			<span class="truncate">{{ label }}</span>
+		<div class="flex w-36 shrink-0 items-start gap-2 pt-px text-base text-ink-gray-5 sm:w-40">
+			<span :class="icon" class="mt-0.5 size-4 shrink-0 text-ink-gray-5" />
+			<span class="min-w-0 break-words">{{ label }}</span>
 		</div>
 		<div class="min-w-0 flex-1 whitespace-pre-line break-words text-base text-ink-gray-8">
 			<a
@@ -48,9 +48,9 @@ async function toggle() {
 				rel="noopener noreferrer"
 				class="block truncate hover:underline"
 			>
-				{{ value }}
+				<bdi>{{ value }}</bdi>
 			</a>
-			<template v-else>{{ whole || value || "-" }}</template>
+			<bdi v-else>{{ whole || value || "-" }}</bdi>
 		</div>
 		<Button
 			v-if="reveal && value"

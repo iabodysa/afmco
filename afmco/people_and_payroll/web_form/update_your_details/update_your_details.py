@@ -17,6 +17,6 @@ def get_context(context):
 		if name
 		else escape_html(_("Please review your details and complete anything missing."))
 	)
-	why = escape_html(_("It takes about two minutes. Your details are saved straight to your employee file."))
+	why = escape_html(_("Your changes are saved straight to your employee file."))
 	private = escape_html(_("This link is for you only. Do not share it."))
 	context.introduction_text = f'<p>{greeting}</p><p>{why}</p><p class="afm-wf-private">{private}</p>'

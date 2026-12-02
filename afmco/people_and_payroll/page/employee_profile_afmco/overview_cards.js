@@ -88,11 +88,9 @@ export function stat_cards(data, employee) {
 	if (leave?.types.length) {
 		cards.push({
 			key: "leave",
-			label: __("Leave Balance"),
+			label: __("Annual Leave Balance"),
 			value: COUNT.days(leave.remaining),
-			caption: flt(leave.pending)
-				? __("{0} pending approval", [COUNT.days(leave.pending)])
-				: __("Across {0} leave types", [leave.types.length]),
+			caption: flt(leave.pending) ? __("{0} pending approval", [COUNT.days(leave.pending)]) : "",
 			open: () => {
 				window.frappe.route_options = { company: data.company, employee };
 				window.frappe.set_route("query-report", "Employee Leave Balance");

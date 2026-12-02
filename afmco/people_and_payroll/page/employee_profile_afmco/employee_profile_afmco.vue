@@ -557,17 +557,7 @@ function open_profile(id) {
 										</template>
 									</Button>
 								</template>
-								<template v-if="profile.private">
-									<p
-										class="mb-1 mt-4 flex items-center gap-2 px-4 text-sm text-ink-gray-5"
-									>
-										<span class="lucide-lock size-4 shrink-0" />
-										{{
-											profile.is_self
-												? __("Only you and HR")
-												: __("Only {0} and HR", [profile.card.name])
-										}}
-									</p>
+								<div v-if="profile.private" class="mt-4 flex flex-col gap-1">
 									<Button
 										v-for="section in SECTIONS"
 										:key="section.value"
@@ -587,7 +577,7 @@ function open_profile(id) {
 											/>
 										</template>
 									</Button>
-								</template>
+								</div>
 							</div>
 						</nav>
 					</aside>
@@ -602,20 +592,11 @@ function open_profile(id) {
 						]"
 					>
 						<p
-							v-if="profile.private && active !== 'overview'"
+							v-if="profile.private && active === 'public'"
 							class="mb-6 flex items-center gap-2 text-sm text-ink-gray-5 md:hidden"
 						>
-							<span
-								:class="active === 'public' ? 'lucide-users' : 'lucide-lock'"
-								class="size-4 shrink-0"
-							/>
-							{{
-								active === "public"
-									? __("Everyone at {0} sees this", [profile.card.company])
-									: profile.is_self
-									  ? __("Only you and HR see this")
-									  : __("Only {0} and HR see this", [profile.card.name])
-							}}
+							<span class="lucide-users size-4 shrink-0" />
+							{{ __("Everyone at {0} sees this", [profile.card.company]) }}
 						</p>
 
 						<OverviewSection

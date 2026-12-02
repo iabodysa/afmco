@@ -185,7 +185,7 @@ function copy_email() {
 					<dt class="sr-only">{{ __("Mobile") }}</dt>
 					<span class="lucide-phone size-4 shrink-0 text-ink-gray-5" />
 					<dd class="min-w-0 flex-1 truncate text-base tabular-nums text-ink-gray-8">
-						{{ show_mobile ? mobile : masked_mobile }}
+						<bdi dir="ltr">{{ show_mobile ? mobile : masked_mobile }}</bdi>
 					</dd>
 					<Tooltip :text="show_mobile ? __('Hide') : __('Show')">
 						<Button

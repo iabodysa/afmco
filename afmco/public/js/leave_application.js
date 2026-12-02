@@ -15,12 +15,12 @@ frappe.ui.form.on('Leave Application', {
         return [
             {
                 title: __('Annual Leave'),
-                answer: __('21 days with pay every year, rising to 30 days after five continuous years. Needs a leave balance.'),
+                answer: __('21 days with pay a year, rising to 30 days after five continuous years of service, within the leave balance.'),
                 leave_types: ['Paid Annual Leave - 21 days', 'Annual Leave - 30 days with pay', 'Paid Annual Leave']
             },
             {
                 title: __('Unpaid Leave'),
-                answer: __('With company approval. Deducted from your annual balance first, then taken without pay.'),
+                answer: __('With company approval, deducted first from the annual leave balance, then without pay.'),
                 leave_types: ['Leave Without Pay', 'Unpaid Annual Leave']
             },
             {
@@ -40,17 +40,17 @@ frappe.ui.form.on('Leave Application', {
             },
             {
                 title: __('Hajj Leave'),
-                answer: __('10 to 15 days with pay including Eid al-Adha, once in your service, after two continuous years.'),
+                answer: __('10 to 15 days with pay including Eid al-Adha, once during the whole service, after two continuous years.'),
                 leave_types: ['Hajj Leave']
             },
             {
                 title: __('Marriage Leave'),
-                answer: __('5 days with pay when you marry.'),
+                answer: __('5 days with pay on marriage.'),
                 leave_types: ['Marriage Leave']
             },
             {
                 title: __('Newborn Leave'),
-                answer: __('3 days with pay within 7 days of the birth.'),
+                answer: __('3 days with pay within 7 days of the date of birth.'),
                 leave_types: ['Paternity Leave']
             },
             {
@@ -60,7 +60,7 @@ frappe.ui.form.on('Leave Application', {
             },
             {
                 title: __('Sibling Bereavement Leave'),
-                answer: __('3 days with pay.'),
+                answer: __('3 days with pay on the death of a brother or sister.'),
                 leave_types: ['Bereavement Leave - Sibling']
             },
             {
@@ -69,13 +69,8 @@ frappe.ui.form.on('Leave Application', {
                 leave_types: ['Iddah Leave - Muslim Widow']
             },
             {
-                title: __('Widowhood Leave for Non-Muslim Women'),
-                answer: __("15 days with pay from the date of the husband's death."),
-                leave_types: ['Bereavement Leave - Non-Muslim Widow']
-            },
-            {
                 title: __('Exam Leave'),
-                answer: __('With pay for the exam days if the company approved your studies, and without pay for a repeated year.'),
+                answer: __('With pay for the exam days if the company approved the studies, and without pay for a repeated year.'),
                 leave_types: ['Exam Leave']
             }
         ];

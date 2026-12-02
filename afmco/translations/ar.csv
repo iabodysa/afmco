@@ -16633,7 +16633,7 @@ Ajeer,أجير
 A cancelled cheque or a bank statement of this account,شيك ملغى أو كشف حساب بنكي لهذا الحساب
 About me,نبذة عني
 Account change,تغيير الحساب
-Across {0} leave types,في {0} من أنواع الإجازات
+Annual Leave Balance,رصيد الإجازة السنوية
 Add a document,إضافة مستند
 Add a line about you,أضف سطرًا عنك
 Add a section,إضافة قسم
@@ -16730,10 +16730,6 @@ Notice period,فترة الإشعار
 On file,محفوظ
 On leave,في إجازة
 "One line about you, at the top of your profile",سطر واحد عنك يظهر أعلى ملفك
-Only you and HR,أنت والموارد البشرية فقط
-Only you and HR see this,لا يطلع عليه إلا أنت والموارد البشرية
-Only {0} and HR,{0} والموارد البشرية فقط
-Only {0} and HR see this,لا يطلع عليه إلا {0} والموارد البشرية
 Open Employee record,فتح سجل الموظف
 PDF or image. A document you upload for them counts as on file at once.,ملف PDF أو صورة. المستند الذي ترفعه عنه يُحفظ مباشرة.
 PDF or image. HR checks each upload before it counts as on file.,ملف PDF أو صورة. تراجع الموارد البشرية كل ملف قبل حفظه.
@@ -16856,7 +16852,7 @@ Your Contact Details,بيانات التواصل
 Your Passport,بيانات جواز السفر
 Your details are saved,تم حفظ بياناتك
 Relation to You,صلة القرابة
-It takes about two minutes. Your details are saved straight to your employee file.,لن يستغرق ذلك أكثر من دقيقتين. تحفظ بياناتك مباشرة في ملفك الوظيفي.
+Your changes are saved straight to your employee file.,تُحفظ التعديلات مباشرةً في ملفك الوظيفي.
 Allocated Days,الأيام المستحقة
 Award Days,أيام المكافأة
 Days of Service,أيام الخدمة
@@ -16876,28 +16872,26 @@ Holiday list not assigned,لم يتم ربط قائمة العطلات بالم�
 Leave policy renewal failed,تعذّر تجديد سياسة الإجازات
 Renew Leave Policy Yearly,تجديد سياسة الإجازات سنويًا
 Unpaid Leave,إجازة دون أجر
-"With company approval. Deducted from your annual balance first, then taken without pay.",بموافقة الشركة. تُخصم من رصيدك السنوي أولًا، ثم تكون دون أجر.
-"21 days with pay every year, rising to 30 days after five continuous years. Needs a leave balance.",21 يومًا بأجر كل سنة، وتصير 30 يومًا بعد خمس سنوات متصلة. تحتاج رصيد إجازة.
+"With company approval, deducted first from the annual leave balance, then without pay.",بموافقة الشركة، وتُخصم أولًا من رصيد الإجازة السنوية، ثم تكون دون أجر.
+"21 days with pay a year, rising to 30 days after five continuous years of service, within the leave balance.",واحد وعشرون يومًا بأجر في السنة، تصبح ثلاثين يومًا بعد خمس سنوات خدمة متصلة، في حدود رصيد الإجازة.
 Sick Leave with Full Pay,إجازة مرضية بأجر كامل
-"The first 30 sick days in a year, with a medical report.",أول 30 يومًا مرضية في السنة، بتقرير طبي.
+"The first 30 sick days in a year, with a medical report.",أول ثلاثين يومًا مرضية في السنة، بتقرير طبي.
 Sick Leave with Three-Quarter Pay,إجازة مرضية بثلاثة أرباع الأجر
 The next 60 sick days.,الستون يومًا المرضية التالية.
 Unpaid Sick Leave,إجازة مرضية دون أجر
 The 30 sick days after that.,الثلاثون يومًا المرضية التي بعدها.
-"10 to 15 days with pay including Eid al-Adha, once in your service, after two continuous years.",من 10 إلى 15 يومًا بأجر بما فيها عيد الأضحى، مرة واحدة في خدمتك، بعد سنتين متصلتين.
-5 days with pay when you marry.,5 أيام بأجر عند زواجك.
+"10 to 15 days with pay including Eid al-Adha, once during the whole service, after two continuous years.",من عشرة إلى خمسة عشر يومًا بأجر شاملة عيد الأضحى، مرة واحدة طوال مدة الخدمة، بعد سنتين متصلتين.
+5 days with pay on marriage.,خمسة أيام بأجر عند الزواج.
 Newborn Leave,إجازة المولود
-3 days with pay within 7 days of the birth.,3 أيام بأجر خلال 7 أيام من الولادة.
+3 days with pay within 7 days of the date of birth.,ثلاثة أيام بأجر خلال سبعة أيام من تاريخ الولادة.
 "Bereavement Leave (Spouse, Ascendants and Descendants)",إجازة الوفاة (الزوج والأصول والفروع)
-"5 days with pay on the death of a spouse, a parent, a grandparent, a child or a grandchild.",5 أيام بأجر عند وفاة الزوج أو أحد الوالدين أو الأجداد أو الأبناء أو الأحفاد.
+"5 days with pay on the death of a spouse, a parent, a grandparent, a child or a grandchild.",خمسة أيام بأجر عند وفاة الزوج أو أحد الوالدين أو الأجداد أو الأبناء أو الأحفاد.
 Sibling Bereavement Leave,إجازة وفاة الأخ أو الأخت
-3 days with pay.,3 أيام بأجر.
+3 days with pay on the death of a brother or sister.,ثلاثة أيام بأجر عند وفاة الأخ أو الأخت.
 Iddah Leave,إجازة العدة
 Four months and ten days with pay from the date of the husband's death.,أربعة أشهر وعشرة أيام بأجر من تاريخ وفاة الزوج.
-Widowhood Leave for Non-Muslim Women,إجازة وفاة الزوج لغير المسلمة
-15 days with pay from the date of the husband's death.,15 يومًا بأجر من تاريخ وفاة الزوج.
 Exam Leave,إجازة الامتحان
-"With pay for the exam days if the company approved your studies, and without pay for a repeated year.",بأجر بعدد أيام الامتحان إذا وافقت الشركة على دراستك، ودون أجر عن السنة المعادة.
+"With pay for the exam days if the company approved the studies, and without pay for a repeated year.",بأجر بعدد أيام الامتحان إذا وافقت الشركة على الدراسة، ودون أجر عن السنة المعادة.
 The company may ask for supporting documents.,للشركة أن تطلب المستندات المؤيدة.
 Leave Rules,أحكام الإجازات
 Annual Leave - 30 days with pay,إجازة سنوية بأجر - 30 يومًا

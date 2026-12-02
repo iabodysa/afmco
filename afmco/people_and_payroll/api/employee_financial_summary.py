@@ -7,6 +7,7 @@ from frappe.utils import add_days, cint, flt, getdate, today
 from hrms.hr.doctype.leave_application.leave_application import get_leave_balance_on
 
 from afmco.people_and_payroll.advance_leave_salary import daily_wage, settlement_award
+from afmco.people_and_payroll.leave_application import annual_leave_types
 from afmco.people_and_payroll.service_calendar import service_years, unpaid_leave, worked_days
 
 PAGE_SIZE = 5
@@ -353,19 +354,20 @@ def leave_section(ctx):
 	)
 	if not allocations:
 		return EMPTY
-	return {
-		"rows": [
-			{
-				"leave_type": allocation.leave_type,
-				"allocated": flt(allocation.total_leaves_allocated),
-				"balance": flt(
-					get_leave_balance_on(ctx.employee, allocation.leave_type, ctx.as_of, to_date=ctx.as_of)
-				),
-				"to_date": allocation.to_date,
-			}
-			for allocation in allocations
-		]
-	}
+	rows = [
+		{
+			"leave_type": allocation.leave_type,
+			"allocated": flt(allocation.total_leaves_allocated),
+			"balance": flt(
+				get_leave_balance_on(ctx.employee, allocation.leave_type, ctx.as_of, to_date=ctx.as_of)
+			),
+			"to_date": allocation.to_date,
+		}
+		for allocation in allocations
+	]
+	annual_types = set(annual_leave_types())
+	annual = [row for row in rows if row["leave_type"] in annual_types]
+	return {"rows": rows, "annual": annual and {"balance": sum(row["balance"] for row in annual)}}
 
 
 def hajj_section(ctx):

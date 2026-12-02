@@ -180,6 +180,47 @@ html[dir="rtl"] body:not(#afm) .web-form-container .web-form .frappe-control[dat
 	text-align: right;
 }
 
+body:not(#afm) .web-form-container .web-form .frappe-control:is([data-fieldname="cell_number"], [data-fieldname="emergency_phone_number"], [data-fieldname="personal_email"]) .form-control {
+	direction: ltr;
+	unicode-bidi: isolate;
+}
+
+html[dir="rtl"] body:not(#afm) .web-form-container .web-form .frappe-control:is([data-fieldname="cell_number"], [data-fieldname="emergency_phone_number"], [data-fieldname="personal_email"]) .form-control {
+	text-align: right;
+}
+
+body:not(#afm) .web-form-container .web-form-head .title {
+	align-items: flex-start;
+	flex-wrap: nowrap;
+}
+
+body:not(#afm) .web-form-container .web-form-head .afm-wf-lang {
+	display: inline-flex;
+	flex-shrink: 0;
+	align-items: center;
+	gap: 6px;
+	min-height: 40px;
+	padding-inline: 12px;
+	border: 1px solid var(--afm-line);
+	border-radius: 999px;
+	background: #fff;
+	color: var(--afm-ink);
+	font-size: 14px;
+	font-weight: 500;
+	text-decoration: none;
+	box-shadow: none;
+}
+
+body:not(#afm) .web-form-container .web-form-head .afm-wf-lang:hover {
+	border-color: var(--afm-green);
+	color: var(--afm-green-dark);
+}
+
+body:not(#afm) .web-form-container .web-form-head .afm-wf-lang:focus-visible {
+	outline: 2px solid var(--afm-green);
+	outline-offset: 2px;
+}
+
 body:not(#afm) .web-form-container .web-form .select-icon {
 	top: 50%;
 	inset-inline: auto 14px;
@@ -256,6 +297,12 @@ body:not(#afm) .success-page .success-title {
 body:not(#afm) .success-page .success-message {
 	font-size: 17px;
 	color: var(--afm-muted);
+}
+
+@media (min-width: 576px) {
+	body:not(#afm) .web-form-container .web-form .section-body {
+		align-items: flex-end;
+	}
 }
 
 @media (min-width: 768px) {

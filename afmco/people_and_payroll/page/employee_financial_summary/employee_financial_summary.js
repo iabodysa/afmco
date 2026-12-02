@@ -179,12 +179,12 @@
 		}
 
 		figures(d) {
-			const leave = d.leave && !d.leave.empty && d.leave.rows.reduce((a, b) => (b.allocated > a.allocated ? b : a));
+			const leave = d.leave && !d.leave.empty && d.leave.annual;
 			const items = [
 				d.salary && d.salary.structure && [__("Monthly Salary", null, "Employee"), money_text(d.salary.structure.wage)],
 				d.loans && [__("Loans Balance"), money_text(d.loans.empty ? 0 : d.loans.balance)],
 				d.eos && d.eos.estimate && [__("End of Service Estimate"), money_text(d.eos.estimate.amount)],
-				leave && [__("Leave Balance", null, "Employee Financial Summary"), __("{0} days", [format_number(leave.balance, null, 2)]), local(leave.leave_type)],
+				leave && [__("Annual Leave Balance"), __("{0} days", [format_number(leave.balance, null, 2)])],
 			].filter(Boolean);
 			if (!items.length) return null;
 			const classic = frappe.ui.chart.is_classic({ type: "number" });
