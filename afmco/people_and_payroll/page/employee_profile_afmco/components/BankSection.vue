@@ -64,7 +64,6 @@ const FIELDS = computed(() => [
 		icon: "lucide-file-check",
 		type: "file",
 		reqd: true,
-		description: __("A cancelled cheque or a bank statement of this account"),
 	},
 	{ fieldname: "reason", label: __("Reason"), icon: "lucide-message-square", type: "text" },
 ].filter(Boolean));
@@ -313,15 +312,6 @@ async function decide() {
 					/>
 				</template>
 			</DetailCard>
-			<p class="mt-3 text-sm text-ink-gray-5">
-				{{
-					can_edit
-						? __(
-								"Your salary is paid into this account. A change needs HR's approval.",
-						  )
-						: __("Salary is paid into this account.")
-				}}
-			</p>
 		</div>
 
 		<DetailCard v-if="editing && has_account && !can_manage" :title="__('New account')">

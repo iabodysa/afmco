@@ -336,9 +336,6 @@ function request_line(request) {
 				<p class="text-base text-ink-gray-8">
 					{{ __("Your HR team has not set up any assets to request yet.") }}
 				</p>
-				<p class="mt-1 text-base text-ink-gray-6">
-					{{ __("Check back later, or ask HR directly.") }}
-				</p>
 			</div>
 			<CardEditor
 				v-else-if="requesting"

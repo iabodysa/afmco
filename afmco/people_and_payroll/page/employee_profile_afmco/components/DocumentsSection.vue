@@ -303,14 +303,6 @@ function review(status) {
 		</div>
 		<p v-else class="text-base text-ink-gray-6">{{ __("No documents yet") }}</p>
 
-		<p class="mt-3 text-sm text-ink-gray-5">
-			{{
-				can_manage
-					? __("PDF or image. A document you upload for them counts as on file at once.")
-					: __("PDF or image. HR checks each upload before it counts as on file.")
-			}}
-		</p>
-
 		<Dialog
 			v-if="can_edit || can_manage"
 			v-model="dialog.open"
@@ -333,13 +325,6 @@ function review(status) {
 			v-model="removing.open"
 			:title="removing.doc ? __('Remove {0}?', [removing.doc.document_type]) : ''"
 		>
-			<p v-if="removing.doc" class="text-p-base text-ink-gray-7">
-				{{
-					can_manage
-						? __("It comes off their record, with the file they gave.")
-						: __("Your upload is taken back before HR checks it.")
-				}}
-			</p>
 			<template #actions>
 				<div v-if="removing.doc" class="flex justify-end gap-2">
 					<Button :label="__('Keep')" @click="removing.open = false" />

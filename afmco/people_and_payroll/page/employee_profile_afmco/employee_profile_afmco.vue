@@ -151,9 +151,9 @@ const SECTION_OPTIONS = computed(() => [
 ]);
 const DESCRIPTION = {
 	personal: () => __("Contact and emergency"),
-	bank: (count) => (count ? __("1 open request") : __("Salary account")),
-	documents: (count) => (count ? __("{0} due", [count]) : __("Nothing due")),
-	assets: (count) => (count ? __("{0} assigned", [count]) : __("None assigned")),
+	bank: (count) => (count ? __("1 open request") : null),
+	documents: (count) => (count ? __("{0} due", [count]) : null),
+	assets: (count) => (count ? __("{0} assigned", [count]) : null),
 	employment: () => __("Job details"),
 };
 
@@ -770,13 +770,6 @@ function open_profile(id) {
 									/>
 								</template>
 							</DetailCard>
-							<p v-if="!profile.can_manage" class="text-sm text-ink-gray-5">
-								{{
-									__(
-										"Kept by HR. To change something here, talk to your manager or HR.",
-									)
-								}}
-							</p>
 						</div>
 					</div>
 				</div>
