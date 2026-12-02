@@ -528,3 +528,7 @@ fmt:jsonl|keys:key,caller|key:ar.csv source string whose live caller sits only i
 {"key": "WPS Consolidated Report", "caller": "Workspace Sidebar Item:label"}
 {"key": "Gosi", "caller": "Workspace Sidebar Item:label"}
 {"key": "Iqama Renewal Management", "caller": "Workspace Sidebar Item:label"}
+{"key": "Annual Leave - 30 days with pay", "caller": "Leave Type:leave_type_name"}
+{"key": "Paid Annual Leave", "caller": "Leave Type:leave_type_name"}
+{"key": "Unpaid Annual Leave", "caller": "Leave Type:leave_type_name"}
+{"key": "Umrah Leave", "caller": "Leave Type:leave_type_name"}
