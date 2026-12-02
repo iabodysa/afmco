@@ -16898,3 +16898,5 @@ Annual Leave - 30 days with pay,إجازة سنوية بأجر - 30 يومًا
 Paid Annual Leave,إجازة سنوية بأجر
 Unpaid Annual Leave,إجازة سنوية دون أجر
 Umrah Leave,إجازة العمرة
+Payment Requisition {0}: JV status set to {1}.,طلب الصرف {0}: أصبحت حالة القيد {1}.
+"Presentation Currency cannot be {0}, when {1} is enabled.",لا يمكن أن تكون عملة العرض {0} عند تفعيل {1}.

@@ -71,10 +71,9 @@ class AfmcoJournalEntry:
 			return
 		frappe.db.set_value("Payment Requisition", self.expense_request_cf, "jv_status", "JV Created")
 		frappe.msgprint(
-			_(
-				"Expencse Request {0} , JV status is updated to <b>JV Created</b>".format(
-					frappe.bold(get_link_to_form("Payment Requisition", self.expense_request_cf))
-				)
+			_("Payment Requisition {0}: JV status set to {1}.").format(
+				frappe.bold(get_link_to_form("Payment Requisition", self.expense_request_cf)),
+				frappe.bold(_("JV Created")),
 			),
 			title=_("Expense Request"),
 			alert=1,
@@ -144,10 +143,9 @@ class AfmcoJournalEntry:
 			return
 		frappe.db.set_value("Payment Requisition", self.expense_request_cf, "jv_status", "JV Not Created")
 		frappe.msgprint(
-			_(
-				"Expencse Request {0} , JV status is updated to <b>JV Not Created</b>".format(
-					frappe.bold(get_link_to_form("Payment Requisition", self.expense_request_cf))
-				)
+			_("Payment Requisition {0}: JV status set to {1}.").format(
+				frappe.bold(get_link_to_form("Payment Requisition", self.expense_request_cf)),
+				frappe.bold(_("JV Not Created")),
 			),
 			title=_("Expense Request"),
 			alert=1,

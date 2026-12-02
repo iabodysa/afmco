@@ -48,5 +48,5 @@ class AfmcoSalesInvoice:
 		journal_entry.save(ignore_permissions=True)
 		journal_entry.submit()
 		frappe.msgprint(
-			_("Journal Entry {0} is created.".format(frappe.bold(get_link_to_form("Journal Entry", journal_entry.name))))
+			_("Journal Entry {0} is created.").format(frappe.bold(get_link_to_form("Journal Entry", journal_entry.name)))
 		)
