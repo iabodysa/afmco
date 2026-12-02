@@ -75,7 +75,7 @@
   }
  ],
  "index_web_pages_for_search": 1,
- "modified": "2026-07-02 17:01:48.761173",
+ "modified": "2026-12-02 22:00:00.000000",
  "module": "People and Payroll",
  "name": "Employee Insurance",
  "naming_rule": "Expression (old style)",
@@ -117,6 +117,10 @@
    "set_user_permissions": "0",
    "share": 1,
    "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Employee"
   }
  ],
  "sort_field": "modified",
