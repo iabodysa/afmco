@@ -199,7 +199,7 @@ Encrypt Salary Slips in Emails	hrms	kept	R09
 End Date cannot be before Start Date	hrms	kept	R09
 End time cannot be before start time	hrms	override	R08
 Estimated Cost Per Position	hrms	override	R09-meaning
-Evaluation	hrms	kept	R09
+Evaluation	hrms	override	R09-meaning
 Evaluation Date	hrms	kept	R09
 Event Details	hrms	kept	R09
 Event Link	hrms	kept	R09
@@ -366,7 +366,7 @@ Leave cannot be applied/cancelled before {0}, as leave balance has already been 
 Leaves	hrms	override	R22
 Leaves Allocated	hrms	override	R09-meaning
 Leaves per Year	hrms	override	R22
-Lifecycle	hrms	kept	R09
+Lifecycle	hrms	override	R09-meaning
 Loan Repayment Entry	hrms	override	R18
 Location / Device ID	hrms	kept	R09
 Lodging Required	hrms	override	R09-meaning

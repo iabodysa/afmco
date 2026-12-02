@@ -234,6 +234,17 @@ override_whitelisted_methods = {
 	"frappe.desk.query_report.get_script": "afmco.people_and_payroll.api.query_report.get_script",
 	"hrms.overrides.employee_overview.get_employee_overview": "afmco.people_and_payroll.api.employee_overview.get_employee_overview",
 	"hrms.overrides.employee_overview.get_employee_transactions": "afmco.people_and_payroll.api.employee_overview.get_employee_transactions",
+	"hrms.hr.page.employee_profile.employee_profile.get_profile": "afmco.people_and_payroll.api.employee_profile.get_profile",
+	"hrms.hr.page.employee_profile.employee_profile.get_bank_number": "afmco.people_and_payroll.api.employee_profile.get_bank_number",
+	"hrms.hr.page.employee_profile.employee_profile.save_details": "afmco.people_and_payroll.api.employee_profile.save_details",
+	"hrms.hr.page.employee_profile.employee_profile.request_bank_details_change": "afmco.people_and_payroll.api.employee_profile.request_bank_details_change",
+	"hrms.hr.page.employee_profile.employee_profile.request_asset": "afmco.people_and_payroll.api.employee_profile.request_asset",
+	"hrms.hr.page.employee_profile.employee_profile.withdraw_request": "afmco.people_and_payroll.api.employee_profile.withdraw_request",
+	"hrms.hr.page.employee_profile.employee_profile.review_request": "afmco.people_and_payroll.api.employee_profile.review_request",
+	"hrms.hr.page.employee_profile.employee_profile.upload_document": "afmco.people_and_payroll.api.employee_profile.upload_document",
+	"hrms.hr.page.employee_profile.employee_profile.review_document": "afmco.people_and_payroll.api.employee_profile.review_document",
+	"hrms.hr.page.employee_profile.employee_profile.request_document": "afmco.people_and_payroll.api.employee_profile.request_document",
+	"hrms.hr.page.employee_profile.employee_profile.remove_document": "afmco.people_and_payroll.api.employee_profile.remove_document",
 }
 
 regional_overrides = {

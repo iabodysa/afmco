@@ -13018,7 +13018,7 @@ Auto Leave Encashment,الصرف التلقائي لرصيد الإجازات
 Bank Entries,قيود البنك
 Base,الأساسي
 Begin check-in before shift start time (in minutes),بدء تسجيل الحضور قبل وقت بداية الوردية (بالدقائق)
-Benefit,الميزة
+Benefit,المزايا
 Bonus Amount,مبلغ المكافأة
 Bonus Payment Date cannot be a past date,لا يمكن أن يكون تاريخ دفع المكافأة تاريخاً سابقاً
 Cannot find active Leave Period,لا يمكن العثور على فترة إجازة نشطة
@@ -16741,7 +16741,7 @@ Only {0} and HR see this,يظهر لـ {0} وللموارد البشرية فق�
 Open Employee record,فتح سجل الموظف
 PDF or image. A document you upload for them counts as on file at once.,ملف PDF أو صورة. المستند الذي ترفعه عنه يُحفظ مباشرة.
 PDF or image. HR checks each upload before it counts as on file.,ملف PDF أو صورة. تراجع الموارد البشرية كل ملف قبل حفظه.
-Pending Items,بنود معلقة
+Pending Items,بانتظار الإجراء
 Permanent address,العنوان الدائم
 Personal details,البيانات الشخصية
 Personal email,البريد الإلكتروني الشخصي
@@ -16845,3 +16845,5 @@ Contact Message,رسالة تواصل
 WPS Consolidated Report,التقرير الموحد لحماية الأجور
 Gosi,التأمينات الاجتماعية
 Iqama Renewal Management,إدارة تجديد الإقامات
+Lifecycle,المسار الوظيفي
+Evaluation,تقييم الأداء
