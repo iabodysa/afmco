@@ -61,22 +61,22 @@ frappe.ui.form.on('Leave Application', {
             {
                 title: __('Sibling Bereavement Leave'),
                 answer: __('3 days with pay.'),
-                leave_types: []
+                leave_types: ['Bereavement Leave - Sibling']
             },
             {
                 title: __('Iddah Leave'),
                 answer: __("Four months and ten days with pay from the date of the husband's death."),
-                leave_types: []
+                leave_types: ['Iddah Leave - Muslim Widow']
             },
             {
                 title: __('Widowhood Leave for Non-Muslim Women'),
                 answer: __("15 days with pay from the date of the husband's death."),
-                leave_types: []
+                leave_types: ['Bereavement Leave - Non-Muslim Widow']
             },
             {
                 title: __('Exam Leave'),
                 answer: __('With pay for the exam days if the company approved your studies, and without pay for a repeated year.'),
-                leave_types: []
+                leave_types: ['Exam Leave']
             }
         ];
     },
