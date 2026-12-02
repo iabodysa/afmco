@@ -51,6 +51,17 @@ frappe.listview_settings['Payment Requisition'] = {
     formatters: {
         if_it__urgent(value) {
             return value ? `<span class="indicator-pill red">${__('Urgent')}</span>` : '';
+        },
+        remark(value, df) {
+            const text = frappe.utils.escape_html(
+                (value || '')
+                    .replace(/[-—–_=](?:[ \t]*[-—–_=]){2,}/g, ' ')
+                    .split('\n')
+                    .map((line) => line.replace(/\s+/g, ' ').trim())
+                    .filter(Boolean)
+                    .join('\n')
+            );
+            return `<span class="ellipsis" title="${__(df.label)}: ${text}"><span class="ellipsis">${text}</span></span>`;
         }
     }
 };
