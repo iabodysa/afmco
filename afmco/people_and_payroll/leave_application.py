@@ -273,24 +273,24 @@ def post_signed_adjustment(employee, leave_type, allocation, days, reason, posti
 	adjust, remainder = days, 0
 	if days < 0:
 		adjust = reducible(employee, leave_type, -days, day)
-		if adjust <= 0:
-			frappe.throw(
-				_("No leave balance on {0} to carry a deduction of {1} days.").format(formatdate(day), f"{-days:g}")
-			)
 		remainder = flt(-days - adjust, 3)
-	doc = frappe.get_doc(
-		doctype="Leave Adjustment",
-		employee=employee,
-		leave_type=leave_type,
-		leave_allocation=allocation,
-		posting_date=day,
-		adjustment_type="Reduce" if days < 0 else "Allocate",
-		leaves_to_adjust=adjust,
-		reason_for_adjustment=reason,
-		**fields,
-	)
-	doc.insert()
-	doc.submit()
+	allocation_doc = frappe.get_doc("Leave Allocation", allocation)
+	doc = allocation_doc
+	if adjust:
+		doc = frappe.get_doc(
+			doctype="Leave Adjustment",
+			employee=employee,
+			leave_type=leave_type,
+			leave_allocation=allocation,
+			posting_date=day,
+			adjustment_type="Reduce" if days < 0 else "Allocate",
+			leaves_to_adjust=adjust,
+			reason_for_adjustment=reason,
+			**fields,
+		)
+		doc.insert()
+		doc.submit()
+		doc.add_comment("Comment", reason)
 	if remainder > 0:
 		create_leave_ledger_entry(
 			doc,
@@ -298,12 +298,13 @@ def post_signed_adjustment(employee, leave_type, allocation, days, reason, posti
 				"leaves": -remainder,
 				"from_date": doc.from_date,
 				"to_date": doc.to_date,
-				"is_lwp": frappe.db.get_value("Leave Type", doc.leave_type, "is_lwp"),
+				"is_lwp": frappe.db.get_value("Leave Type", leave_type, "is_lwp"),
 			},
 			submit=True,
 		)
-	doc.add_comment("Comment", reason)
-	frappe.get_doc("Leave Allocation", allocation).add_comment(
+	if doc is allocation_doc:
+		allocation_doc.add_comment("Comment", reason)
+	allocation_doc.add_comment(
 		"Comment",
 		_(
 			"Leave Adjustment {0}: {1} days requested, {2} days adjusted on the allocation, {3} days posted as negative balance",
