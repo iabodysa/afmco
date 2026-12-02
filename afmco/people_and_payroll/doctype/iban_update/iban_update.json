@@ -75,7 +75,7 @@
    "read_only": 1
   },
   {
-   "fetch_from": "employee.project_branch",
+   "fetch_from": "employee.branch",
    "fieldname": "project",
    "fieldtype": "Data",
    "in_list_view": 1,
@@ -245,7 +245,7 @@
  ],
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
- "modified": "2026-11-17 19:30:00.000000",
+ "modified": "2026-12-02 16:41:32.000000",
  "module": "People and Payroll",
  "name": "IBAN Update",
  "naming_rule": "By \"Naming Series\" field",

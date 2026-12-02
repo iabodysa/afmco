@@ -434,7 +434,6 @@ Policy Number,رقم الوثيقة
 Posting Date,تاريخ الترحيل
 Profit Margin (%),هامش الربح (%)
 Profit and Discount,الربح والخصم
-Project Branch,فرع المشروع
 Property manager,مدير العقار
 Purchase Invoice Series,سلسلة فواتير الشراء
 Purchase Receipt,سند استلام المشتريات
@@ -1767,25 +1766,15 @@ Accountant,المحاسب
 Accounting Procedures,الإجراءات المحاسبية
 Accounts Details,بيانات الحسابات
 Advance Balance Information,معلومات رصيد السلفة
-Al Hokair - الحكير,الحكير
-Al Idress - الإدريس,الإدريس
-Al Osaimi - العصيمي,العصيمي
-Al Youser - اليسر,اليسر
-Al Zain - الزيني,الزيني
 Alahli Bank,البنك الأهلي
-Almozon Food  - المزن فود,المزن فود
 Already paid,مدفوع مسبقاً
 Alternative Reward,المكافأة البديلة
-Amazon JED - امازون جدة,أمازون جدة
-Amazon RUH - امازون الرياض,أمازون الرياض
 Amount in Words,المبلغ كتابة
 Apex,أبكس
 Applicant Information,معلومات مقدم الطلب
-Aramex - آرامكس,آرامكس
 Archived records displayed,تم عرض السجلات المؤرشفة
 Archived records hidden,تم إخفاء السجلات المؤرشفة
 Attach the Declaration,أرفق الإقرار
-Awatif Co - عواطف,عواطف
 BJAZ,BJAZ
 BMUS,BMUS
 BNPA,BNPA
@@ -1793,22 +1782,12 @@ BSFR,BSFR
 Balance Loan Amount,رصيد القرض المتبقي
 Bank Transfer,تحويل بنكي
 Bank cheque,شيك بنكي
-Barn Café Al Amjad - بارن كافيه الامجاد,بارن كافيه الأمجاد
-Barn Café Sadara - بارن كافية صدارة,بارن كافيه صدارة
 Beneficiary name,اسم المستفيد
 Biller,المفوتر
-Binzagr - بن زقر,بن زقر
-Bon Café - بون كافيه,بون كافيه
 CHAS,CHAS
 CO-.YYYY.-,CO-.YYYY.-
 COMMISSION,العمولة
-Car Wash - كارلو,كارلو
 Car damage,أضرار السيارة
-Carrefour Bikers - كارفور توصيل,كارفور توصيل
-Carrefour Cleaners - كارفور نظافة,كارفور نظافة
-Carrefour Pickers - كارفور تحميل,كارفور تحميل
-Carrefour Stockers - كارفور تصفيف ارفف,كارفور تصفيف أرفف
-Carrefour Trolly Boy - كارفور خدمات العربيات,كارفور خدمات العربيات
 Cash Payment,الدفع النقدي
 Cash Payment if Account Suspended,دفع نقدي في حال إيقاف الحساب
 Cash Supplier Name,اسم المورد النقدي
@@ -1817,7 +1796,6 @@ Cash payments for employees without bank accounts.,مدفوعات نقدية ل�
 Change of profession,تغيير المهنة
 Changes History Failed,فشل تحميل سجل التغييرات
 Check Account Transactions,مراجعة حركات الحساب
-Cinna Bon Sasco -  -سينا بون ساسكو,سينا بون ساسكو
 Claim type,نوع المطالبة
 Clearing end of service,تصفية نهاية الخدمة
 Commercial Registration Number,رقم السجل التجاري
@@ -1832,7 +1810,6 @@ Current Request,الطلب الحالي
 Customer Name in Arabic,اسم العميل بالعربية
 DBAK,DBAK
 DEUT,DEUT
-DHL - دي اتش ال,دي اتش ال
 Data Records,سجلات البيانات
 Date Of Rejoing,تاريخ العودة للعمل
 Days of EOS,أيام نهاية الخدمة
@@ -1874,7 +1851,6 @@ HR Procedures,إجراءات الموارد البشرية
 HR note,ملاحظة الموارد البشرية
 Has a final exit visa been issued or the sponsorship transferred?,هل صدرت تأشيرة خروج نهائي أو نقلت الكفالة؟
 Hide Archive,إخفاء الأرشيف
-House of Donuts - بيت الدونات,بيت الدونات
 IBAN contains spaces or formatting issues.,رقم الآيبان يحتوي على مسافات أو تنسيق غير صحيح.
 IBAN spaces removed and formatted successfully!,تمت إزالة المسافات من رقم الآيبان وتنسيقه بنجاح!
 IBAN-.YYYY.-,IBAN-.YYYY.-
@@ -1888,14 +1864,10 @@ Issue or renew residence permit,إصدار أو تجديد الإقامة
 JV,قيد يومية
 JV Created,تم إنشاء قيد اليومية
 JV Not Created,لم ينشأ قيد اليومية
-Jarir - جرير,جرير
 Journal Entry Dialog Failed,فشل فتح نافذة قيد اليومية
 Journal Entry Employees Draft,مسودات قيود اليومية للموظفين
 Journal Entry creation is not configured for payment type: {0},إنشاء قيد اليومية غير معدّ لنوع الدفع: {0}
 Justifications for the request,مبررات الطلب
-Kayan RUH - كيان الرياض,كيان الرياض
-Kun Sports - كون للرياضة,كون للرياضة
-Kyan Tabouk - كيان تبوك,كيان تبوك
 Last working day,آخر يوم عمل
 Legal Note,ملاحظة الشؤون القانونية
 Legal Procedures,إجراءات الشؤون القانونية
@@ -1905,10 +1877,8 @@ Loan Account,حساب القرض
 Loan Amount,مبلغ القرض
 Loan Repayment,سداد القرض
 Local Bank Transfer,تحويل بنكي محلي
-Mahara Co - مهارة,مهارة
 Mark as Urgent,تحديد كطلب عاجل
 Marking this request as urgent will notify all concerned parties for immediate action. Please provide a clear justification for the urgency.,تحديد هذا الطلب كعاجل سيشعر جميع الأطراف المعنية لاتخاذ إجراء فوري. يرجى توضيح سبب الاستعجال بوضوح.
-Masdar Al Hayat - مصدر حياة,مصدر حياة
 Maximum Allowed Limit,الحد الأقصى المسموح
 Medical Insurance Bill Payment,سداد فاتورة التأمين الطبي
 Medical Insurance issue,مشكلة التأمين الطبي
@@ -1923,10 +1893,7 @@ NBOK,NBOK
 NBPA,NBPA
 NCBK,NCBK
 NO,لا
-Nana Biker - نعناع تحميل,نعناع تحميل
-Nana Pickers - نعناع توصيل,نعناع توصيل
 New Iqama Expiration Date,تاريخ انتهاء الإقامة الجديد
-Ninja Delivery - نينجا توصيل,نينجا توصيل
 No changes history found for this document.,لا يوجد سجل تغييرات لهذا المستند.
 No employee account record linked to this IBAN.,لا يوجد سجل حساب موظف مرتبط بهذا الآيبان.
 No previous transaction totals,لا توجد إجماليات لحركات سابقة
@@ -1934,16 +1901,12 @@ No previous transfers found for this account.,لا توجد تحويلات سا�
 No reason provided,لم يذكر سبب
 No structured SADAD rows with Type and Amount were found in the remark.,لم يعثر في الملاحظة على صفوف سداد منظمة تحتوي على النوع والمبلغ.
 Non-Muslim,غير مسلم
-Noon Jed - نون جدة,نون جدة
-Noon RUH - نون الرياض,نون الرياض
 Not Created,لم ينشأ
 Not eligible for a ticket allowance,غير مستحق لبدل التذاكر
 Not updated,لم يحدّث
 Number of tickets,عدد التذاكر
 OT,العمل الإضافي
-Office - الأدارة,الإدارة
 Order Details,تفاصيل الطلب
-Osama Zaid - أسامة زيد,أسامة زيد
 Other Allowances,بدلات أخرى
 Other Payment,دفعة أخرى
 Other.,أخرى.
@@ -1977,7 +1940,6 @@ Principal Amount,أصل القرض
 Purchases.,مشتريات.
 RIBL,RIBL
 RJHI,RJHI
-Radwa Co - رضوى,رضوى
 Re-.YYYY.-.employee.-.##,Re-.YYYY.-.employee.-.##
 Re2-.YYYY.-.employee.-.##,Re2-.YYYY.-.employee.-.##
 Record,السجل
@@ -1986,7 +1948,6 @@ Recruitment,استقدام
 Refundable Balance,الرصيد القابل للاسترداد
 Registration Status,حالة التسجيل
 Religion,الديانة
-Remotely - عن بعد,عن بعد
 Renewal Period,مدة التجديد
 Renewal Procedures,إجراءات التجديد
 Renewal expiration violation on employee,مخالفة انتهاء التجديد على الموظف
@@ -2008,9 +1969,6 @@ SAMA,SAMA
 SAMB,SAMB
 SBIN,SBIN
 SIBC,SIBC
-SMB - البسامي,البسامي
-SMSA Freelancer - سمسا فري لانسر,سمسا فري لانسر
-SMSA Labours - سمسا عمال,سمسا عمال
 STCJ,STCJ
 Sadad Invoice,فاتورة سداد
 Salary Per Day,الراتب اليومي
@@ -2048,7 +2006,6 @@ Valid Saudi IBAN (SA),آيبان سعودي صالح (SA)
 Was a liquidation form signed by the employee attached?,هل أرفق نموذج المخالصة موقّعاً من الموظف؟
 Work Permit Fee Payment,سداد رسوم رخصة العمل
 You do not have the necessary permission to modify this document.,ليس لديك الصلاحية اللازمة لتعديل هذا المستند.
-Z FM - PICKUP,Z FM - PICKUP
 cell_number,رقم الجوال
 contract end date,تاريخ نهاية العقد
 contract start date,تاريخ بدء العقد
@@ -2064,7 +2021,6 @@ ticket_allowance_confirmed,تأكيد بدل التذاكر
 unique_log_id,معرّف السجل الفريد
 unpaid,غير مدفوع
 vacation days per year,أيام الإجازة في السنة
-سينا بون ساسكو - Cinna Bon Sasco,سينا بون ساسكو
 "<p>Your OTP secret on {0} has been reset. If you did not perform this reset and did not request it, please contact your System Administrator immediately.</p>",<p>تمت إعادة تعيين المفتاح السري لرمز التحقق لمرة واحدة الخاص بك على {0}. إذا لم تجر إعادة التعيين هذه ولم تطلبها، فيرجى التواصل مع مسؤول النظام فورًا.</p>
 App {} is not installed,التطبيق {} غير مثبت
 Cache Cleared,تم مسح ذاكرة التخزين المؤقت
@@ -16659,3 +16615,4 @@ Add Compensatory Leave,إضافة إجازة تعويضية
 "({0}) days of compensatory leave added, reason:",أُضيف ({0}) يوم إجازة تعويضية، والسبب:
 Days must be more than zero,يجب أن يكون عدد الأيام أكبر من صفر
 "Leave Adjustment {0}: {1} days requested, {2} days adjusted on the allocation, {3} days posted as negative balance",تسوية الإجازة {0}: المطلوب {1} يوم، والمُسوّى على التخصيص {2} يوم، والمسجَّل رصيدًا سالبًا {3} يوم
+Main Project,المشروع الرئيسي

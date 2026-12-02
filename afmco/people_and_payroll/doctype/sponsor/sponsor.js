@@ -12,7 +12,7 @@ function load_employee_dashboard(frm) {
             filters: {
                 'ajeer_from': frm.doc.sponsor_name
             },
-            fields: ['name', 'employee_name', 'status', 'department', 'project_branch', 'designation', 'date_of_joining', 'basic_wage', 'company'],
+            fields: ['name', 'employee_name', 'status', 'department', 'branch', 'designation', 'date_of_joining', 'basic_wage', 'company'],
             limit_page_length: 1000
         },
         callback: function(r) {
@@ -142,7 +142,7 @@ function analyze_employee_data(employees) {
             stats.inactiveEmployees.push(emp);
         }
 
-        const project = emp.project_branch || 'Not Specified';
+        const project = emp.branch || 'Not Specified';
         stats.projects[project] = (stats.projects[project] || 0) + 1;
 
         const department = emp.department || 'Not Specified';
