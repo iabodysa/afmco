@@ -199,7 +199,6 @@ Fleet,الأسطول
 Food Allowance,بدل الطعام
 Found,موجود
 From Employee,من الموظف
-Fuel Cost (Months),تكلفة الوقود (أشهر)
 Fujairah,الفجيرة
 GOSI (Months),التأمينات الاجتماعية (أشهر)
 General Administrative Expenses (Months),المصروفات الإدارية العامة (أشهر)
@@ -592,7 +591,6 @@ Vacation Day,يوم إجازة
 Vacation Days,أيام الإجازة
 Validate IBAN format,التحقق من صيغة الآيبان
 Validity Dates,تواريخ الصلاحية
-Vehicle Cost (Months),تكلفة المركبة (أشهر)
 Vehicle Expenses,مصروفات المركبات
 Visa Cost ( 24 Months),تكلفة التأشيرة (24 شهرًا)
 Visa Details,تفاصيل التأشيرة
@@ -1731,7 +1729,6 @@ Policy Acknowledged,تم الإقرار
 "<img src=""http://afmco.sa/files/Logo-01.png"" alt=""AFMCO"" style=""max-width:70px; opacity:.9;"">","<img src=""http://afmco.sa/files/Logo-01.png"" alt=""AFMCO"" style=""max-width:70px; opacity:.9;"">"
 "<p style=""margin:6px 0 0; font-size:11px; color:#6b7280;"">AFMCO Operations System</p>","<p style=""margin:6px 0 0; font-size:11px; color:#6b7280;"">نظام عمليات AFMCO</p>"
 "<table style=""width:100%; border-collapse:collapse;"">","<table style=""width:100%; border-collapse:collapse;"">"
-"<td style=""padding:10px 14px; color:#6b7280; font-size:12px;"">Driver</td>","<td style=""padding:10px 14px; color:#6b7280; font-size:12px;"">السائق</td>"
 "<td style=""padding:10px 14px; color:#6b7280; font-size:12px;"">Dropoff</td>","<td style=""padding:10px 14px; color:#6b7280; font-size:12px;"">التسليم</td>"
 "<td style=""padding:10px 14px; color:#6b7280; font-size:12px;"">Pickup</td>","<td style=""padding:10px 14px; color:#6b7280; font-size:12px;"">الاستلام</td>"
 "<td style=""padding:10px 14px; color:#6b7280; font-size:12px;"">Status</td>","<td style=""padding:10px 14px; color:#6b7280; font-size:12px;"">الحالة</td>"

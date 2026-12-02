@@ -62,8 +62,6 @@ class LaborOperationalCostsQuotationCalculator(Document):
 		cleaning_supplies_cost = (self.cleaning_supplies_cost or 0) if self.position == 'Worker' else 0
 		mobile_cost = (self.mobile_cost / 12 if self.position == 'Delivery Representative' and self.specific_costs == 1 else 0)
 		sim_card_cost = (self.sim_card_cost or 0) if self.position == 'Delivery Representative' and self.specific_costs == 1 else 0
-		vehicle_cost = (self.vehicle_cost or 0) if self.position == 'Delivery Representative' and self.specific_costs == 1 else 0
-		fuel_cost = (self.fuel_cost or 0) if self.position == 'Delivery Representative' and self.specific_costs == 1 else 0
 		housing_cost = (self.housing_cost or 0) if self.housing_and_transportation == 1 else 0
 		transportation_cost = (self.transportation_cost or 0) if self.housing_and_transportation == 1 else 0
 		health_certificate_cost = (self.health_certificate_cost or 0) / 24 if self.toggle_health_certificate == 1 else 0
@@ -87,7 +85,7 @@ class LaborOperationalCostsQuotationCalculator(Document):
 			visa_cost + medical_exam_fee + iqama_cost + work_permit +
 			sponsorship_transfer_fees + gosi + agency_fees + ajeer_fees +
 			uniform_cost + safety_shoes_cost + cleaning_supplies_cost + mobile_cost +
-			sim_card_cost + vehicle_cost + fuel_cost + housing_cost + transportation_cost +
+			sim_card_cost + housing_cost + transportation_cost +
 			commissions + general_administrative_expenses + saudization_expenses + overtime_cost + health_certificate_cost
 		)
 
@@ -98,7 +96,7 @@ class LaborOperationalCostsQuotationCalculator(Document):
 			visa_cost + medical_exam_fee + iqama_cost + work_permit +
 			sponsorship_transfer_fees + gosi + agency_fees + ajeer_fees +
 			uniform_cost + safety_shoes_cost + cleaning_supplies_cost + mobile_cost +
-			sim_card_cost + vehicle_cost + fuel_cost + housing_cost + transportation_cost +
+			sim_card_cost + housing_cost + transportation_cost +
 			commissions + general_administrative_expenses + saudization_expenses + health_certificate_cost
 		)
 

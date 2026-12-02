@@ -60,13 +60,6 @@
           <td style="padding:10px 14px; text-align:right; color:#111827; font-weight:600;">{{ doc.transport_type or '-' }}</td>
         </tr>
 
-        {% if doc.transport_type == 'From Company' %}
-        <tr style="border-top:1px dashed #d1d5db;">
-          <td style="padding:10px 14px; color:#6b7280; font-size:12px;">Driver</td>
-          <td style="padding:10px 14px; text-align:right; color:#111827; font-weight:600;">{{ doc.driver or '-' }}</td>
-        </tr>
-        {% endif %}
-
         {% if doc.transport_type == 'Supplier' or doc.transport_type == 'Ticket Purchase' %}
         <tr style="border-top:1px dashed #d1d5db;">
           <td style="padding:10px 14px; color:#6b7280; font-size:12px;">Supplier</td>
