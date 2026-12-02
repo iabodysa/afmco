@@ -833,16 +833,7 @@ Monthly share of half a month's salary for each year of service.,الحصة ال
 Must be 24 characters and start with SA.,يجب أن يتكون من 24 خانة وأن يبدأ بـ SA.
 "If the account is not in your name, explain why.",إذا لم يكن الحساب باسمك، فاذكر السبب.
 "I confirm the data above is correct and accept full responsibility for any error in it, or if the amount is returned, not received, or paid to an account whose beneficiary name does not match the name given.",أقر بصحة البيانات أعلاه وأتحمل المسؤولية كاملة عن أي خطأ فيها، أو في حال إرجاع المبلغ أو عدم استلامه أو تحويله لحساب لا يطابق اسم المستفيد فيه الاسم المذكور.
-Do not edit; these values are updated from GOSI.,لا تعدّل هذه البيانات، فالتأمينات الاجتماعية تحدّثها.
-"Update the Employee record first: joining date, bank, salary, allowances, leave.",حدّث ملف الموظف أولًا: تاريخ المباشرة والبنك والراتب والبدلات والإجازات.
-"Add all advances and fines; enter allowances as negative, reason Other, with proof.","أضف كل السلف والغرامات، وأدخل البدلات بقيمة سالبة مع اختيار السبب ""أخرى"" وإرفاق الإثبات."
-"After review, file the payment request on this form with supporting documents.",بعد المراجعة، ارفع طلب الصرف من هذا النموذج مع المستندات المؤيدة.
-"Enter the new sponsor ID or exit visa number, and every step taken.",أدخل رقم صاحب العمل الجديد أو رقم تأشيرة الخروج، وكل الإجراءات المتخذة.
-"Select the replacement employee; if there is none, escalate to management at once.",اختر الموظف البديل، وإذا لم يتوفر بديل فارفع الموضوع للإدارة فورًا.
-"Two months' wage, owed if the employee ends the contract without a valid reason.",أجر شهرين يلتزم به الموظف إذا أنهى العقد من طرفه دون سبب مشروع.
-One ticket allowance per year of leave deferred with Operations Management approval.,بدل تذاكر واحد عن كل سنة يؤجل فيها الموظف إجازته بموافقة إدارة العمليات.
 "Save, print with the Petty Cash Format, sign, then attach the signed form here.",احفظ النموذج واطبعه بصيغة Petty Cash Format، ثم وقّعه وأرفقه هنا.
-"Fill only for a past year, as 4 digits (e.g. 2024).",يعبأ فقط لسنة سابقة، بأربعة أرقام (مثل 2024).
 Enter up to 12 hours; hours above 8 are charged as overtime at 1.5 times the hourly rate.,أدخل 12 ساعة كحد أقصى، وما زاد على 8 ساعات يحسب عملًا إضافيًا بمرة ونصف أجر الساعة.
 One-time costs are spread over 24 months in the monthly cost.,التكاليف لمرة واحدة توزّع على 24 شهرًا في التكلفة الشهرية.
 Company bank account the petty cash is paid from.,حساب الشركة البنكي الذي تدفع منه العهدة.
@@ -1133,7 +1124,6 @@ Travel Before,السفر قبل,Employee
 Return Before,العودة قبل,Employee
 Duration,المدة,Employee
 days,يوم,Employee
-Showing the latest 6 of {0} — click the section title to view all,أحدث 6 من أصل {0} — اضغط على عنوان القسم لعرض الكل,Employee
 Medical Insurance,التأمين الطبي,Employee
 Policy Number,رقم الوثيقة,Employee
 Company,الشركة,Employee

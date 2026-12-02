@@ -444,7 +444,7 @@
   },
   {
    "collapsible": "1",
-   "description": "Do not edit; these values are updated from GOSI.",
+   "description": "",
    "dt": "Employee",
    "fieldname": "section_break_124",
    "fieldtype": "Section Break",

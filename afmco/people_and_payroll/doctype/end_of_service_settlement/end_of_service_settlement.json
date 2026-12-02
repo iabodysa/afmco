@@ -93,7 +93,6 @@
    "options": "Workflow State"
   },
   {
-   "description": "Update the Employee record first: joining date, bank, salary, allowances, leave.",
    "fieldname": "employee_details_section",
    "fieldtype": "Section Break",
    "label": "Employee details"
@@ -268,7 +267,6 @@
    "label": "Total Amount"
   },
   {
-   "description": "Add all advances and fines; enter allowances as negative, reason Other, with proof.",
    "fieldname": "accounting_procedures_section",
    "fieldtype": "Tab Break",
    "label": "Accounting Procedures"
@@ -331,7 +329,6 @@
    "read_only": 1
   },
   {
-   "description": "After review, file the payment request on this form with supporting documents.",
    "fieldname": "hr_procedures_section",
    "fieldtype": "Tab Break",
    "label": "HR Procedures"
@@ -379,13 +376,11 @@
    "fieldtype": "Column Break"
   },
   {
-   "description": "Enter the new sponsor ID or exit visa number, and every step taken.",
    "fieldname": "hr_note",
    "fieldtype": "Small Text",
    "label": "HR note"
   },
   {
-   "description": "Select the replacement employee; if there is none, escalate to management at once.",
    "fieldname": "replacement",
    "fieldtype": "Link",
    "label": "Replacement",
@@ -398,13 +393,11 @@
    "label": "Legal Procedures"
   },
   {
-   "description": "Two months' wage, owed if the employee ends the contract without a valid reason.",
    "fieldname": "penalty_clause",
    "fieldtype": "Currency",
    "label": "Termination Penalty Clause"
   },
   {
-   "description": "One ticket allowance per year of leave deferred with Operations Management approval.",
    "fieldname": "alternative_reward",
    "fieldtype": "Currency",
    "label": "Alternative Reward"
@@ -582,7 +575,7 @@
    "link_fieldname": "tax_invoice_number"
   }
  ],
- "modified": "2026-12-02 02:02:00.000000",
+ "modified": "2026-12-03 00:40:00.000000",
  "module": "People and Payroll",
  "name": "End of Service Settlement",
  "naming_rule": "By \"Naming Series\" field",

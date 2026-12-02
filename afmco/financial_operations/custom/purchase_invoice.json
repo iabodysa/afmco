@@ -27,7 +27,7 @@
    "translatable": "1"
   },
   {
-   "description": "Fill only for a past year, as 4 digits (e.g. 2024).",
+   "description": "",
    "dt": "Purchase Invoice",
    "fieldname": "year",
    "fieldtype": "Int",
