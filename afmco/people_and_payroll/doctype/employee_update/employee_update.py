@@ -40,14 +40,15 @@ class EmployeeUpdate(Document):
 		changes = [
 			(label, target, source)
 			for label, target, source in EMPLOYEE_SYNC_FIELDS
-			if self.get(source) and comparable(employee.get(target)) != comparable(self.get(source))
+			if self.get(source) not in (None, "") and comparable(employee.get(target)) != comparable(self.get(source))
 		]
 		note = "".join(f"{label}: {employee.get(target)} -> {self.get(source)}\n" for label, target, source in changes)
+		values = {target: self.get(source) for _label, target, source in changes}
 		if note:
 			log = {field: self.get(field) for field in LOG_FIELDS}
 			log.update({"modification_date": today(), "modified_by1": frappe.session.user, "note": note})
 			self.append("log", log)
 			self.save()
-		employee.update({target: self.get(source) for _label, target, source in changes})
+		employee.update(values)
 		employee.save()
 		frappe.msgprint(_("Employee updated successfully."))
