@@ -151,7 +151,7 @@
    "module": "People and Payroll",
    "name": "Employee-ajeer_from",
    "options": "Sponsor",
-   "permlevel": "1"
+   "permlevel": "0"
   },
   {
    "dt": "Employee",
