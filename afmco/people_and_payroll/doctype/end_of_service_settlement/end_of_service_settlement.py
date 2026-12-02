@@ -190,6 +190,8 @@ def update_employee_status_for_settlements() -> dict[str, object]:
 
 
 def mark_settlement_paid(name):
+    if frappe.db.get_value("End of Service Settlement", name, "docstatus") == 2:
+        return
     frappe.db.set_value("End of Service Settlement", name, {
         "pr_status": "PR Created",
         "workflow_state": "Paid",
