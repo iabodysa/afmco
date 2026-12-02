@@ -86,7 +86,7 @@ def get_employee_financial_summary(employee, as_of=None, section=None, offset=0)
 	summary = {
 		"as_of": ctx.as_of,
 		"page_size": PAGE_SIZE,
-		"employee": frappe.get_list("Employee", filters={"name": employee}, fields=EMPLOYEE_FIELDS)[0],
+		"employee": employee_card(employee),
 	}
 	for key in SECTIONS:
 		part = build_section(key, ctx)
@@ -94,6 +94,13 @@ def get_employee_financial_summary(employee, as_of=None, section=None, offset=0)
 			summary[key] = part
 	frappe.get_doc("Employee", employee).add_viewed(force=True)
 	return summary
+
+
+def employee_card(employee):
+	card = frappe.get_list("Employee", filters={"name": employee}, fields=EMPLOYEE_FIELDS)[0]
+	if card.department and frappe.has_permission("Department", "read", card.department):
+		card.department = frappe.db.get_value("Department", card.department, "department_name")
+	return card
 
 
 @frappe.whitelist()
@@ -185,7 +192,7 @@ def salary_section(ctx):
 
 def structure(assignment):
 	parts = [
-		["Basic", flt(assignment.base)],
+		["Basic Wage", flt(assignment.base)],
 		["Housing", flt(assignment.housing_allowance) or flt(assignment.housing)],
 		["Transportation", flt(assignment.transportation_allowance)],
 		["Food", flt(assignment.food_allowance)],

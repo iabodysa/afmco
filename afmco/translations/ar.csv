@@ -12714,12 +12714,8 @@ Dues,المستحقات
 Residency & Family,الإقامة والعائلة
 Advance,السلفة,Employee Financial Summary
 Balance,الرصيد
-Estimate,التقدير
-Gross,الإجمالي قبل الاستقطاع
 Joined,تاريخ الالتحاق
 Loans,القروض
-Net,الصافي
-Relieved,تاريخ إنهاء الخدمة
 Unknown section {0},قسم غير معروف {0}
 Supporting Pack,ملف المستندات المؤيدة
 No Journal Entry is linked to this Payment Requisition.,لا يوجد قيد يومية مرتبط بطلب الصرف هذا.
@@ -16561,20 +16557,15 @@ As Of,حتى تاريخ
 Basic Wage,الراتب الأساسي
 Daily Wage,الأجر اليومي
 End of Service,نهاية الخدمة
-End of Service Days,أيام مكافأة نهاية الخدمة
 End of Service Estimate,مكافأة نهاية الخدمة التقديرية
 Installment,القسط
 Loans Balance,رصيد القروض
-Monthly Wage,الراتب الشهري
 Next Installments,الأقساط القادمة
 Open List,فتح القائمة
 Open Loans,القروض القائمة
 Repaid,المسدد
-Service Days,أيام الخدمة
-Service Years,سنوات الخدمة
 Settlements,المخالصات
 Show More,عرض المزيد
-Valid To,تاريخ الانتهاء
 Approved Days,أيام الإجازة المعتمدة
 Days Early,أيام المباشرة المبكرة
 Days Late,أيام التأخر عن المباشرة
@@ -16868,3 +16859,16 @@ Your Passport,بيانات جواز السفر
 Your details are saved,تم حفظ بياناتك
 Relation to You,صلة القرابة
 It takes about two minutes and your details go only to Human Resources.,لن يستغرق الأمر أكثر من دقيقتين، وتصل بياناتك إلى الموارد البشرية فقط.
+Allocated Days,الأيام المستحقة
+Award Days,أيام المكافأة
+Days of Service,أيام الخدمة
+Estimate As Of,التقدير حتى تاريخ
+No Records Yet,لا توجد سجلات
+Number of Advances,عدد السلف
+Total Monthly Salary,إجمالي الراتب الشهري
+Years of Service,سنوات الخدمة
+Left,منتهي الخدمة,Employee Financial Summary
+Leave Balance,رصيد الإجازات,Employee Financial Summary
+Hajj Leave,إجازة الحج,Employee Financial Summary
+Leave Type,نوع الإجازة,Employee Financial Summary
+No Records in These Sections,لا توجد سجلات في هذه الأقسام
