@@ -42,6 +42,8 @@ PAYMENT_REQUISITION = "Payment Requisition"
 APPROVED = "Approved"
 SETTLED_STATES = (APPROVED, "Paid")
 PAID = "Paid"
+REJECTED = "Rejected"
+CLEARANCE = "date_of_last_vacation_clearance"
 UNPAID = "unpaid"
 FINAL_EXIT = "Final Exit"
 SPONSORSHIP_TRANSFER = "Transfer of sponsorship"
@@ -316,18 +318,14 @@ def before_records(doc, choice):
     ):
         return None, set()
     periods = settled_periods(doc)
-    clearance = frappe.db.get_value(
-        "Employee", doc.employee, "date_of_last_vacation_clearance"
-    )
+    cleared = clearance_rule(doc)
     asked = set()
 
     def taken(k, start, end):
         if end >= RECORDS_START:
             return False
         year = frappe._dict(contract_start_date=start, contract_end_date=end)
-        if (clearance and start <= getdate(clearance)) or any(
-            settled_year(year, period) for period in periods
-        ):
+        if cleared(year) or any(settled_year(year, period) for period in periods):
             return True
         asked.add(k)
         return choice == TAKEN
@@ -542,19 +540,78 @@ def overlap_deduction(doc, periods, unpaid):
     }
 
 
+def clearance_rule(doc):
+    clearance = frappe.db.get_value("Employee", doc.employee, CLEARANCE)
+    if not clearance:
+        return lambda row: False
+    own = [
+        period
+        for period in frappe.get_all(
+            PERIOD_DOCTYPE,
+            filters={"parenttype": doc.doctype, "parentfield": "cva", "parent": doc.name},
+            fields=["contract_start_date", "contract_end_date", "status"],
+        )
+        if period.status != PAID
+    ]
+    return lambda row: getdate(row.contract_start_date) <= getdate(clearance) and not any(
+        settled_year(row, period) for period in own
+    )
+
+
+def clears(record):
+    return (
+        record.docstatus < 2
+        and record.workflow_state != REJECTED
+        and (record.docstatus == 1 or record.workflow_state == PAID)
+    )
+
+
+def last_contract_end(names):
+    ends = frappe.get_all(
+        PERIOD_DOCTYPE,
+        filters={"parenttype": ADVANCE_LEAVE_SALARY, "parentfield": "cva", "parent": ["in", names]},
+        pluck="contract_end_date",
+    ) if names else []
+    return max((getdate(end) for end in ends if end), default=None)
+
+
+def sync_last_clearance(doc):
+    own = max((getdate(row.contract_end_date) for row in doc.cva or [] if row.contract_end_date), default=None)
+    if not (doc.employee and own):
+        return
+    current = frappe.db.get_value("Employee", doc.employee, CLEARANCE)
+    current = getdate(current) if current else None
+    before = doc.get_doc_before_save()
+    if clears(doc):
+        if current and current >= own:
+            return
+        value = own
+    elif before and clears(before) and current == own:
+        value = last_contract_end(
+            [
+                record.name
+                for record in frappe.get_all(
+                    ADVANCE_LEAVE_SALARY,
+                    filters={"employee": doc.employee, "name": ["!=", doc.name]},
+                    fields=["name", "docstatus", "workflow_state"],
+                )
+                if clears(record)
+            ]
+        )
+    else:
+        return
+    frappe.db.set_value("Employee", doc.employee, CLEARANCE, value, update_modified=False)
+
+
 def fill_periods(doc):
     RECOMPUTE[doc.doctype](doc)
     rows = build_periods(doc)
     periods = settled_periods(doc) + [row for row in doc.cva or [] if row.status == PAID]
-    clearance = None
-    if doc.doctype == ADVANCE_LEAVE_SALARY:
-        clearance = frappe.db.get_value(
-            "Employee", doc.employee, "date_of_last_vacation_clearance"
-        )
+    cleared = clearance_rule(doc) if doc.doctype == ADVANCE_LEAVE_SALARY else None
     for row in rows:
         current = frappe._dict(row)
         if any(settled_year(current, period) for period in periods) or (
-            clearance and getdate(row["contract_start_date"]) <= getdate(clearance)
+            cleared and cleared(current)
         ):
             row.update(status=PAID, amount3=None)
     doc.set("cva", rows)

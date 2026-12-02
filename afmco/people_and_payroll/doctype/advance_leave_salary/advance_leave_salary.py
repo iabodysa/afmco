@@ -11,6 +11,7 @@ from afmco.people_and_payroll.advance_leave_salary import (
     refuse_settled_employee,
     refuse_unearned_rows,
     refuse_unfinished_contract_year,
+    sync_last_clearance,
 )
 from afmco.people_and_payroll.doctype.temporary_iban.temporary_iban import set_payment_bank
 from afmco.people_and_payroll.employee import validate_not_on_hold
@@ -28,8 +29,15 @@ class AdvanceLeaveSalary(Document):
         if self.workflow_state == APPROVED and self.has_value_changed("workflow_state"):
             refuse_unfinished_contract_year(self)
 
+    def on_update(self):
+        sync_last_clearance(self)
+
     def on_submit(self):
         note_leave_application(self)
 
+    def on_update_after_submit(self):
+        sync_last_clearance(self)
+
     def on_cancel(self):
         note_leave_application(self, cancelled=True)
+        sync_last_clearance(self)
