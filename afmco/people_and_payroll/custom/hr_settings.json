@@ -1,0 +1,17 @@
+{
+ "custom_fields": [
+  {
+   "default": "0",
+   "dt": "HR Settings",
+   "fieldname": "renew_leave_policy_yearly",
+   "fieldtype": "Check",
+   "insert_after": "auto_leave_encashment",
+   "label": "Renew Leave Policy Yearly",
+   "module": "People and Payroll",
+   "name": "HR Settings-renew_leave_policy_yearly"
+  }
+ ],
+ "doctype": "HR Settings",
+ "property_setters": [],
+ "sync_on_migrate": 1
+}

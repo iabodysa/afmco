@@ -16871,3 +16871,6 @@ Leave Type,نوع الإجازة,Employee Financial Summary
 No Records in These Sections,لا توجد سجلات في هذه الأقسام
 Create Assignments,إنشاء التعيينات
 Request via Web Form,طلب عبر نموذج ويب
+Holiday list not assigned,لم تُربط قائمة العطلات بالموظف
+Leave policy renewal failed,تعذّر تجديد سياسة الإجازات
+Renew Leave Policy Yearly,تجديد سياسة الإجازات سنويًا

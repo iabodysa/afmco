@@ -202,6 +202,9 @@ scheduler_events = {
 	"monthly": [
 		"afmco.people_and_payroll.payroll.deactivate_employees_without_salary_slip",
 	],
+	"yearly": [
+		"afmco.people_and_payroll.leave_policy_renewal.renew_on_schedule",
+	],
 }
 
 # Overriding Methods

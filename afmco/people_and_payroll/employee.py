@@ -4,7 +4,10 @@
 import frappe
 from erpnext.setup.doctype.employee.employee import InactiveEmployeeStatusError
 from frappe import _
+from frappe.query_builder import Order
+from frappe.query_builder.functions import Count
 from frappe.utils import add_days, flt, get_first_day, get_link_to_form, get_year_ending, getdate, today
+from hrms.utils.holiday_list import get_holiday_list_for_employee
 
 HOLD_STATUS = "Hold"
 ON_LEAVE_STATUS = "On Leave"
@@ -24,6 +27,7 @@ class AfmcoEmployee:
 
 	def after_insert(self):
 		super().after_insert()
+		run_logged(_("Holiday list not assigned"), self.name, assign_holiday_list, self)
 		if self.date_of_joining and getdate(self.date_of_joining).year >= getdate(today()).year:
 			self.set_up_leave(getdate(self.date_of_joining))
 
@@ -154,3 +158,53 @@ def allocate_hajj_leave(employee, start):
 	)
 	doc.insert()
 	doc.submit()
+
+
+def assign_holiday_list(employee):
+	start = getdate(employee.date_of_joining or today())
+	if get_holiday_list_for_employee(employee.name, raise_exception=False, as_on=start):
+		return
+	chosen = employee.holiday_list and frappe.db.exists(
+		"Holiday List", {"name": employee.holiday_list, "from_date": ["<=", start], "to_date": [">=", start]}
+	)
+	holiday_list = chosen or common_holiday_list(employee.company, start)
+	if not holiday_list:
+		return
+	doc = frappe.get_doc(
+		doctype="Holiday List Assignment",
+		applicable_for="Employee",
+		assigned_to=employee.name,
+		holiday_list=holiday_list,
+		from_date=start,
+	)
+	doc.insert()
+	doc.submit()
+	employee.db_set("holiday_list", holiday_list)
+
+
+def common_holiday_list(company, day):
+	assignment = frappe.qb.DocType("Holiday List Assignment")
+	staff = frappe.qb.DocType("Employee")
+	holiday_list = frappe.qb.DocType("Holiday List")
+	count = Count(assignment.assigned_to).distinct()
+	rows = (
+		frappe.qb.from_(assignment)
+		.join(staff)
+		.on(staff.name == assignment.assigned_to)
+		.join(holiday_list)
+		.on(holiday_list.name == assignment.holiday_list)
+		.select(assignment.holiday_list, count)
+		.where(
+			(assignment.docstatus == 1)
+			& (assignment.applicable_for == "Employee")
+			& (staff.company == company)
+			& staff.status.isin(LEAVE_STATUSES)
+			& (holiday_list.from_date <= day)
+			& (holiday_list.to_date >= day)
+		)
+		.groupby(assignment.holiday_list)
+		.orderby(count, order=Order.desc)
+		.limit(1)
+		.run()
+	)
+	return rows[0][0] if rows else None
