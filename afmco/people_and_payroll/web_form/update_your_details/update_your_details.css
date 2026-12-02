@@ -14,6 +14,10 @@ body {
 body:not(#afm) .page-header,
 body:not(#afm) .web-form-container,
 body:not(#afm) .success-page,
+body:not(#afm) {
+	text-align: start;
+}
+
 body:not(#afm) .web-form-container .form-control {
 	font-family: var(--afm-font);
 }
