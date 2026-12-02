@@ -3,6 +3,6 @@
 frappe.ready(() => {
 	frappe.web_form.after_save = () => {
 		$(".success-title").text(__("Your details are saved"));
-		$(".success-message").text(__("Thank you. Human Resources now has your latest details."));
+		$(".success-message").text(__("Thank you. Your details are saved in your employee file."));
 	};
 });

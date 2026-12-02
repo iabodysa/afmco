@@ -7,7 +7,7 @@
  "include_name_field": 0,
  "is_standard": 1,
  "list_name": "List",
- "modified": "2026-10-05 06:00:00.000000",
+ "modified": "2026-12-02 23:14:00.000000",
  "modified_by": "Administrator",
  "module": "People and Payroll",
  "name": "EOS",
@@ -18,7 +18,7 @@
  "save_on_complete": 0,
  "steps": [
   {
-   "description": "قم بإدخال رقم إقامة الموظف في هذا الحقل لتتمكن من متابعة باقي الخطوات.",
+   "description": "أدخل رقم إقامة الموظف في هذا الحقل لتكمل بقية الخطوات.",
    "fieldname": "employee",
    "fieldtype": "Link",
    "has_next_condition": 0,

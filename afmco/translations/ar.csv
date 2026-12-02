@@ -425,8 +425,8 @@ Please select documents to reject renewal.,يرجى اختيار المستند�
 Please select documents to update Renewal Preference.,يرجى اختيار المستندات لتحديث رغبة التجديد.
 Please select documents to update SADAD number or exemption status.,يرجى اختيار المستندات لتحديث رقم سداد أو حالة الإعفاء.
 Please select documents with status Awaiting Payment.,يرجى اختيار المستندات ذات الحالة بانتظار الدفع.
-Please select only documents with status Awaiting Operations Approval.,يرجى اختيار المستندات ذات الحالة بانتظار موافقة العمليات فقط.
-Please select only documents with status New.,يرجى اختيار المستندات ذات الحالة جديد فقط.
+Please select only documents with status Awaiting Operations Approval.,يرجى اختيار المستندات التي حالتها بانتظار موافقة العمليات دون غيرها.
+Please select only documents with status New.,يرجى اختيار المستندات التي حالتها جديد دون غيرها.
 Please set both Payroll Payable Account and Payment Account.,يرجى تحديد حساب رواتب مستحقة الدفع وحساب الدفع.
 Please set the Payroll Payable Account.,يرجى تحديد حساب رواتب مستحقة الدفع.
 Policy Info,معلومات الوثيقة
@@ -766,7 +766,7 @@ Abdullah Fahad Al-Mutairi Co. Ltd.,شركة عبدالله فهد المطيري
 Complaints email,بريد الشكاوى
 Continue to your workspace,المتابعة إلى مساحة عملك
 Office phone,هاتف المكتب
-This portal is for AFMCO employees only.,هذه البوابة مخصصة لموظفي أفمكو فقط.
+This portal is for AFMCO employees only.,هذه البوابة لموظفي أفمكو دون غيرهم.
 Journal Entry Details,تفاصيل قيد اليومية
 Credit Bank Account,حساب البنك الدائن
 Login to Frappe HR,تسجيل الدخول إلى أفمكو
@@ -833,7 +833,7 @@ Monthly share of half a month's salary for each year of service.,الحصة ال
 Must be 24 characters and start with SA.,يجب أن يتكون من 24 خانة وأن يبدأ بـ SA.
 "If the account is not in your name, explain why.",إذا لم يكن الحساب باسمك، فاذكر السبب.
 "I confirm the data above is correct and accept full responsibility for any error in it, or if the amount is returned, not received, or paid to an account whose beneficiary name does not match the name given.",أقر بصحة البيانات أعلاه وأتحمل المسؤولية كاملة عن أي خطأ فيها، أو في حال إرجاع المبلغ أو عدم استلامه أو تحويله لحساب لا يطابق اسم المستفيد فيه الاسم المذكور.
-Do not edit; these values are updated from GOSI.,لا تعدّل هذه البيانات، يتم تحديثها من التأمينات الاجتماعية.
+Do not edit; these values are updated from GOSI.,لا تعدّل هذه البيانات، فالتأمينات الاجتماعية تحدّثها.
 "Update the Employee record first: joining date, bank, salary, allowances, leave.",حدّث ملف الموظف أولًا: تاريخ المباشرة والبنك والراتب والبدلات والإجازات.
 "Add all advances and fines; enter allowances as negative, reason Other, with proof.","أضف كل السلف والغرامات، وأدخل البدلات بقيمة سالبة مع اختيار السبب ""أخرى"" وإرفاق الإثبات."
 "After review, file the payment request on this form with supporting documents.",بعد المراجعة، ارفع طلب الصرف من هذا النموذج مع المستندات المؤيدة.
@@ -1067,7 +1067,7 @@ Payee,الجهة المستفيدة,Iqama Control
 {0} eligible — {1},{0} مؤهل — {1},Iqama Control
 {0} record(s) may already have an open sibling request,قد يكون لدى {0} سجل طلب مماثل مفتوح مسبقًا,Iqama Control
 "{0} record(s) were not linked to {1} — link them there, do not re-request",{0} سجل لم يربط بـ {1} — اربطه هناك، لا تعد الطلب,Iqama Control
-This request can be cancelled later from the record's Cancel Payment Request action.,يمكن إلغاء هذا الطلب لاحقًا من إجراء إلغاء طلب الصرف الخاص بالسجل.,Iqama Control
+This request can be cancelled later from the record's Cancel Payment Request action.,يمكن إلغاء هذا الطلب لاحقًا من إجراء إلغاء طلب الصرف في السجل.,Iqama Control
 Close,إغلاق,Iqama Control
 Changes duration to {0} and recalculates every fee.,يغيّر المدة إلى {0} ويعيد احتساب كل الرسوم.,Iqama Control
 {0} Employee record(s) still show the old iqama expiry after this renewal,{0} سجل موظف ما زال يعرض تاريخ الإقامة القديم بعد هذا التجديد,Iqama Control
@@ -1133,7 +1133,7 @@ Travel Before,السفر قبل,Employee
 Return Before,العودة قبل,Employee
 Duration,المدة,Employee
 days,يوم,Employee
-Showing the latest 6 of {0} — click the section title to view all,تعرض أحدث 6 من {0} — انقر على عنوان القسم لعرض الكل,Employee
+Showing the latest 6 of {0} — click the section title to view all,أحدث 6 من أصل {0} — اضغط على عنوان القسم لعرض الكل,Employee
 Medical Insurance,التأمين الطبي,Employee
 Policy Number,رقم الوثيقة,Employee
 Company,الشركة,Employee
@@ -1141,7 +1141,7 @@ Start,البداية,Employee
 End,النهاية,Employee
 Dependents,التابعون,Employee
 Name,الاسم,Employee
-Relation,الصلة,Employee
+Relation,صلة القرابة,Employee
 Iqama Expiry,انتهاء الإقامة,Employee
 The employee is already linked to an approved leave policy,الموظف مرتبط مسبقًا بسياسة إجازات معتمدة,Employee
 Please take the necessary steps to renew the Iqama to ensure compliance with residency and labor regulations.,يرجى اتخاذ الإجراءات اللازمة لتجديد الإقامة لضمان الامتثال للوائح العمل والإقامة.,Employee
@@ -1195,7 +1195,7 @@ Abdullah Fahad Al-Mutairi Support Services Company,عبدالله فهد الم�
 "has been paid in advance to ease my personal financial circumstances, without affecting my full right to take my statutory annual leave.",مقدماً، وذلك لتخفيف ظروفي المالية الخاصة، دون أن يمس ذلك حقي الكامل في التمتع بإجازتي السنوية النظامية.,Advance Leave Salary Undertaking
 "I acknowledge that my annual leave starts on ___ / ___ / 2025 AD for ____________ days, and I commit to actually taking the leave according to the schedule approved by the company management.",أقر بأن تاريخ بداية إجازتي السنوية سيكون اعتباراً من ___ / ___ / 2025م، ولمدة ____________ يوماً، وسألتزم بأخذ الإجازة فعلياً حسب الجدولة المعتمدة من إدارة الشركة.,Advance Leave Salary Undertaking
 "I state that the amount paid to me is my annual leave pay in advance, under Article (109) of the Labor Law, and is in no case a compensation in lieu of the leave or a waiver of it.",أوضح أن ما تم دفعه لي هو أجر الإجازة السنوية مقدماً، وفق أحكام المادة (109) من نظام العمل، ولا يعد بأي حال من الأحوال تعويضاً بديلاً عن الإجازة أو تنازلاً عنها.,Advance Leave Salary Undertaking
-"I undertake not to work in any form during the leave (full time, part time or additional assignments), and I understand that any work during the leave requires prior written approval of the company management only, without any additional financial obligation unless agreed in writing.",أتعهد بعدم العمل خلال فترة الإجازة بأي شكل كان (دوام كلي أو جزئي أو تكليفات إضافية)، وأفهم أن أي مزاولة لعمل خلال الإجازة تتم بموافقة مسبقة ومكتوبة من إدارة الشركة فقط، وبدون أي التزامات مالية إضافية ما لم يتم الاتفاق عليها خطياً.,Advance Leave Salary Undertaking
+"I undertake not to work in any form during the leave (full time, part time or additional assignments), and I understand that any work during the leave requires prior written approval of the company management only, without any additional financial obligation unless agreed in writing.",أتعهد بعدم العمل خلال فترة الإجازة بأي شكل كان (دوام كلي أو جزئي أو تكليفات إضافية)، وأعلم أن أي عمل خلال الإجازة لا يكون إلا بموافقة مسبقة ومكتوبة من إدارة الشركة، ودون أي التزامات مالية إضافية ما لم يكن ذلك باتفاق خطي.,Advance Leave Salary Undertaking
 "I acknowledge that the advance payment of leave pay gives me no additional right to claim other amounts for the leave, and I undertake not to submit additional financial claims as work allowance or leave compensation as long as I take my leave on its set date.",أقر بأن دفع أجر الإجازة مقدماً لا يترتب عليه أي حق إضافي لي بالمطالبة بمبالغ أخرى نظير الإجازة، كما أتعهد بعدم تقديم مطالبات مالية إضافية تحت مسمى بدل عمل أو تعويض إجازة طالما التزمت بالاستفادة من إجازتي في موعدها المحدد.,Advance Leave Salary Undertaking
 "I bear full legal and administrative responsibility for the accuracy of this undertaking, and I agree to its keeping in my employment file at the company for reliance when needed.",أتحمل كامل المسؤولية النظامية والإدارية عن صحة هذا التعهد، وأوافق على حفظه في ملفي الوظيفي لدى الشركة للاعتماد عليه عند الحاجة.,Advance Leave Salary Undertaking
 This undertaking was issued on: ___ / ___ / 2025 AD,حرر هذا التعهد بتاريخ: ___ / ___ / 2025م,Advance Leave Salary Undertaking
@@ -1203,7 +1203,7 @@ Full Name:,الاسم الكامل:,Advance Leave Salary Undertaking
 Signature:,التوقيع:,Advance Leave Salary Undertaking
 Mobile Number:,رقم الجوال:,Advance Leave Salary Undertaking
 Procedure Follow-up Record,توثيق متابعة الإجراء,Advance Leave Salary Undertaking
-The direct manager has reviewed and approved the leave.,تم الاطلاع والموافقة على الإجازة من قبل المدير المباشر.,Advance Leave Salary Undertaking
+The direct manager has reviewed and approved the leave.,اطلع المدير المباشر على الإجازة ووافق عليها.,Advance Leave Salary Undertaking
 The leave has been recorded in the Human Resources records.,تم تسجيل الإجازة ضمن سجلات إدارة الموارد البشرية.,Advance Leave Salary Undertaking
 A copy has been sent to Payroll to prepare the payroll based on the advance leave pay.,تم توجيه نسخة لإدارة الرواتب لإعداد مسير الراتب بناء على دفع أجر الإجازة مقدماً.,Advance Leave Salary Undertaking
 Labor Operating Costs Quotation,عرض سعر تكاليف التشغيل العمالية,Labor Operating Costs Quotation
@@ -1211,7 +1211,7 @@ Messrs.,السادة شركة,Labor Operating Costs Quotation
 Date:,التاريخ:,Labor Operating Costs Quotation
 Customer:,العميل:,Labor Operating Costs Quotation
 Quotation No.:,عرض سعر رقم:,Labor Operating Costs Quotation
-"Thank you for your interest in AFMCO Logistics Services. We are pleased to present our quotation for labor operating costs, which includes all contract, benefit and cost details as shown below.",نشكركم على اهتمامكم بشركة أفمكو للخدمات اللوجستية، ويسعدنا تقديم عرض السعر الخاص بتكاليف التشغيل العمالية والذي يتضمن جميع التفاصيل المتعلقة بالعقد والمزايا والتكاليف كما هو موضح أدناه.,Labor Operating Costs Quotation
+"Thank you for your interest in AFMCO Logistics Services. We are pleased to present our quotation for labor operating costs, which includes all contract, benefit and cost details as shown below.",نشكركم على اهتمامكم بشركة أفمكو للخدمات اللوجستية، ويسعدنا أن نقدم لكم عرض سعرنا لتكاليف التشغيل العمالية، ويتضمن جميع تفاصيل العقد والمزايا والتكاليف الموضحة أدناه.,Labor Operating Costs Quotation
 Contract Details,تفاصيل العقد,Labor Operating Costs Quotation
 Contract Start Date,تاريخ بدء العقد,Labor Operating Costs Quotation
 Contract End Date,تاريخ نهاية العقد,Labor Operating Costs Quotation
@@ -1238,7 +1238,7 @@ Cost per Worker,تكلفة العامل الواحد,Labor Operating Costs Quota
 Total Cost Before Tax,إجمالي التكلفة قبل الضريبة,Labor Operating Costs Quotation
 VAT,ضريبة القيمة المضافة,Labor Operating Costs Quotation
 Grand Total Including Tax,الإجمالي الكلي شامل الضريبة,Labor Operating Costs Quotation
-This quotation is valid for 30 days from the issue date. The general contract terms include providing all documents required for employment and following all company policies and procedures.,مدة عرض السعر صالحة لمدة 30 يومًا من تاريخ الإصدار. تتضمن الشروط العامة للعقد توفير جميع المستندات اللازمة للتوظيف واتباع جميع السياسات والإجراءات الخاصة بالشركة.,Labor Operating Costs Quotation
+This quotation is valid for 30 days from the issue date. The general contract terms include providing all documents required for employment and following all company policies and procedures.,يسري عرض السعر 30 يومًا من تاريخ إصداره. تتضمن الشروط العامة للعقد توفير جميع المستندات اللازمة للتوظيف والالتزام بجميع سياسات الشركة وإجراءاتها.,Labor Operating Costs Quotation
 "Thank you for your interest in our services. If you have any questions or additional needs, please do not hesitate to contact us.",نشكركم على اهتمامكم بخدماتنا. إذا كان لديكم أي استفسارات أو احتياجات إضافية، يرجى عدم التردد في الاتصال بنا.,Labor Operating Costs Quotation
 Name:,الاسم:,Labor Operating Costs Quotation
 Signature:,التوقيع:,Labor Operating Costs Quotation
@@ -1284,7 +1284,7 @@ Contract duration: Two Gregorian years.,مدة العقد سنتان ميلاد�
 Includes provision of housing and transportation.,يشمل العرض توفير السكن والمواصلات.,Manpower Quotation
 Does not include equipment or tools.,لا يشمل العرض توفير المعدات أو الأدوات.,Manpower Quotation
 "Implementation avg. 10 days (subject to profession, nationality, & selection).",متوسط مدة التنفيذ 10 أيام، وتعتمد على المهنة والجنسية وآلية الاختيار.,Manpower Quotation
-"To approve, please sign below and return to proceed with contract preparation.",للاعتماد؛ يرجى التوقيع أدناه من قبل المفوض وإعادة الإرسال لإعداد العقد ومباشرة الإجراءات.,Manpower Quotation
+"To approve, please sign below and return to proceed with contract preparation.",للاعتماد، نرجو من المفوض التوقيع أدناه وإعادته إلينا للمضي في إعداد العقد.,Manpower Quotation
 Payment Request,طلب صرف,Payment Request Form
 Beneficiary Information,معلومات المستفيد,Payment Request Form
 Beneficiary Name,اسم المستفيد,Payment Request Form
@@ -1450,7 +1450,7 @@ Back,رجوع,SADAD Bulk
 No lines with credit.,لا توجد بنود دائنة.,SADAD Bulk
 "A payment request exists, or you cannot create one.",يوجد طلب صرف لهذه الدفعة، أو لا تملك صلاحية إنشائه.,SADAD Bulk
 "Only a draft with lines, by a user who may submit.",الاعتماد متاح لدفعة مسودة فيها بنود، ولمن يملك صلاحية الاعتماد.,SADAD Bulk
-Only a draft batch can change.,التعديل متاح للدفعة المسودة فقط.,SADAD Bulk
+Only a draft batch can change.,لا يمكن تعديل الدفعة إلا وهي مسودة.,SADAD Bulk
 Submit batch {0}? Its lines cannot change after this.,هل تعتمد الدفعة {0}؟ لن يمكن تعديل بنودها بعد الاعتماد.,SADAD Bulk
 Create a draft payment request for batch {0}?,هل تنشئ طلب صرف مسودة للدفعة {0}؟,SADAD Bulk
 Create a draft journal entry for batch {0}?,هل تنشئ قيد يومية مسودة للدفعة {0}؟,SADAD Bulk
@@ -1461,15 +1461,15 @@ Batch {0} submitted.,تم اعتماد الدفعة {0}.,SADAD Bulk
 Only a submitted batch whose payment request is submitted and has no journal entry.,متاح لدفعة معتمدة طلب صرفها معتمد وليس لها قيد يومية.,SADAD Bulk
 "Only a submitted batch or one with linked documents, by a user who may cancel it.",متاح لدفعة معتمدة أو لها مستندات مرتبطة، لمن يملك صلاحية إلغائها.,SADAD Bulk
 Cancel batch,إلغاء الدفعة,SADAD Bulk
-"Cancel batch {0}? Its journal entry is cancelled, its draft documents are deleted, and a submitted payment request stays for its own approval.",هل تلغي الدفعة {0}؟ سيلغى قيد اليومية الخاص بها وتحذف مستنداتها المسودة، ويبقى طلب الصرف المعتمد بانتظار الموافقة عليه.,SADAD Bulk
+"Cancel batch {0}? Its journal entry is cancelled, its draft documents are deleted, and a submitted payment request stays for its own approval.",هل تلغي الدفعة {0}؟ سيلغى قيد اليومية المرتبط بها وتحذف مستنداتها المسودة، ويبقى طلب الصرف المعتمد بانتظار الموافقة عليه.,SADAD Bulk
 {0} cancelled,ألغي {0},SADAD Bulk
 {0} deleted,حذف {0},SADAD Bulk
 {0} kept for its own approval,بقي {0} بانتظار الموافقة عليه,SADAD Bulk
 Batch {0} reversed.,تم عكس الدفعة {0}.,SADAD Bulk
 Payment request {0} must be submitted through its approval before its journal entry.,يجب اعتماد طلب الصرف {0} عبر مسار الموافقة قبل إنشاء قيده.,SADAD Bulk
 Payment request {0} already records a journal entry.,طلب الصرف {0} مسجّل له قيد مسبقًا.,SADAD Bulk
-Batch {0} needs exactly one payment request; found {1}.,الدفعة {0} تحتاج طلب صرف واحدًا فقط؛ الموجود {1}.,SADAD Bulk
-Cancel {0} {1} through its workflow.,ألغ {0} {1} عبر سير العمل الخاص به.,SADAD Bulk
+Batch {0} needs exactly one payment request; found {1}.,تحتاج الدفعة {0} إلى طلب صرف واحد بالضبط، والموجود {1}.,SADAD Bulk
+Cancel {0} {1} through its workflow.,ألغ {0} {1} عبر سير عمله.,SADAD Bulk
 Inputs,البيانات,SADAD Bulk
 Preview,معاينة,SADAD Bulk
 "{0} employees, total {1}",{0} موظف، الإجمالي {1},SADAD Bulk
@@ -1536,7 +1536,7 @@ Closing…,جار الإغلاق…
 Could not apply {0},تعذّر تطبيق {0}
 Could not close the task,تعذّر إغلاق المهمة
 Could not load your work center. Please retry.,تعذّر تحميل مركز عملك. أعد المحاولة.
-Count only submitted documents.,احتسب المستندات المعتمدة فقط.
+Count only submitted documents.,احتسب المستندات المعتمدة دون غيرها.
 Document Type,نوع المستند
 Document Types,أنواع المستندات
 Due: {0},الاستحقاق: {0}
@@ -1627,7 +1627,7 @@ Clearance Declaration,إقرار مخالصة
 "I hereby acknowledge my agreement to the above-mentioned entitlements and commit to not contest the company in any capacity in the future, in relation to any entitlements or rights associated with my period of employment at the company, or regarding the receipt of my salaries and legal entitlements.",أقر بموافقتي على المستحقات الموضحة أعلاه، وأتعهد بعدم منازعة الشركة أمام أي جهة كانت مستقبلاً، فيما يتعلق بأي مستحقات أو حقوق خاصة بفترة عملي لدى الشركة أو فيما يتعلق بالحصول على رواتبي ومستحقاتي النظامية. وإنني قد وقعت على هذه المخالصة بمحض إرادتي واختياري الكاملين دون ضغط أو إكراه من أحد وأبرئ ذمة الشركة من أي مطالبة مستقبلية من أي حق من الحقوق المتعلقة بفترة العمل.
 "I, the undersigned: .......................................................................",أنا الموقع أدناه: .......................................................................
 "(..........................) nationality, who works for ..............................................................",(..........................) الجنسية، والذي يعمل لدى ..............................................................
-"In my capacity as (..................................................), hereby acknowledge that I have received all my rights and entitlements from the company until the date of <span class='eos-date-blank'></span>, in accordance with the Saudi Arabian labor laws, the company’s regulations, and the employment contract signed between myself and the company, on the occasion of the termination of our employment relationship.","بصفتي (..................................................)، أقر بموجبه بأنني قد تسلمت جميع حقوقي ومستحقاتي من الشركة حتى تاريخ <span class='eos-date-blank'></span>، وفقاً لأنظمة العمل في المملكة العربية السعودية ولوائح الشركة والعقد الموقع بيني وبين الشركة، بمناسبة انتهاء علاقة العمل بيننا."
+"In my capacity as (..................................................), hereby acknowledge that I have received all my rights and entitlements from the company until the date of <span class='eos-date-blank'></span>, in accordance with the Saudi Arabian labor laws, the company’s regulations, and the employment contract signed between myself and the company, on the occasion of the termination of our employment relationship.",بصفتي (..................................................)، أقر بموجبه بأنني قد تسلمت جميع حقوقي ومستحقاتي من الشركة حتى تاريخ <span class='eos-date-blank'></span>، وفقاً لأنظمة العمل في المملكة العربية السعودية ولوائح الشركة والعقد الموقع بيني وبين الشركة، بمناسبة انتهاء علاقة العمل بيننا.
 "Furthermore, I confirm that I have received all documents and certificates I had previously submitted to the company at the start of my employment or during my service, and I release the company from any and all claims or entitlements related to my employment period or any legal or financial claims.",وأقر بموجب هذا الإقرار بأنني قد استلمت كافة الأوراق والشهادات التي قدمتها للشركة عند بداية العمل أو خلال فترة خدمتي، وأبرئ ذمة الشركة من أي حقوق أو مستحقات قد تكون لي، سواء كانت تلك المستحقات متعلقة بفترة عملي لدى الشركة أو متعلقة بأي مطالبة قانونية أو مالية.
 "I further declare that I have no future rights or claims against the company, and I commit not to pursue any future financial or legal claims against the company.",كما أؤكد أنه ليس لدي أي حقوق مستقبلية تجاه الشركة، وألتزم بعدم الرجوع على الشركة بأي مطالبة مالية أو قانونية مستقبلاً.
 "I also acknowledge that I have signed this declaration of my own free will, without any pressure or coercion, and I release the company from any future obligations or rights.",أقر كذلك أنني قمت بالتوقيع على هذا الإقرار بكامل إرادتي، دون أي ضغوط أو إكراه، وأبرئ ذمة الشركة من أي التزامات أو حقوق مستقبلية.
@@ -1636,7 +1636,7 @@ Employee Details,تفاصيل الموظف
 Document No,رقم المستند
 Total Earnings,إجمالي الاستحقاقات
 Total Deductions,إجمالي الاستقطاعات
-This payslip is confidential and intended for the named employee only.,هذه القسيمة سرية ومخصصة للموظف المذكور فقط.
+This payslip is confidential and intended for the named employee only.,هذه القسيمة سرية، ولا يطلع عليها إلا الموظف المذكور فيها.
 {0} Saudi Riyals only,فقط {0} ريال سعودي لا غير
 {0} Saudi Riyals and {1} Halalas only,فقط {0} ريال سعودي و {1} هللة لا غير
 Assessor Signature,توقيع المقيّم
@@ -9635,8 +9635,9 @@ Email Digest,ملخص البريد الإلكتروني
 Email Digest Settings,إعدادات ملخص البريد الإلكتروني
 Email is required to create a user,البريد الإلكتروني مطلوب لإنشاء مستخدم
 Email is required to create a user.,البريد الإلكتروني مطلوب لإنشاء مستخدم.
-Emergency Contact,جهة اتصال الطوارئ
-Emergency Contact Name,اسم جهة اتصال الطوارئ
+Emergency Contact,جهة الاتصال في الطوارئ
+Emergency Contact Name,اسم جهة الاتصال في الطوارئ
+Emergency Phone,هاتف الطوارئ
 Employee cannot report to himself.,لا يمكن أن يرفع الموظف تقاريره إلى نفسه.
 Employee is required,حقل الموظف إلزامي
 Employee Number,الرقم الوظيفي
@@ -12703,7 +12704,7 @@ Subtotal,إجمالي,Tax Invoice
 This QR code is encoded as per ZATCA e-invoicing requirements,رمز الاستجابة السريعة مرمّز بحسب متطلبات هيئة الزكاة والضريبة والجمارك للفوترة الإلكترونية,Tax Invoice
 Add at least one leave type,أضف نوع إجازة واحدًا على الأقل
 Leave Allocations created: {0},تم إنشاء تخصيصات الإجازات: {0}
-Opening leave allocation is only for active employees,التخصيص الافتتاحي للإجازات متاح للموظفين النشطين فقط
+Opening leave allocation is only for active employees,لا يتاح التخصيص الافتتاحي للإجازات إلا للموظفين النشطين
 Opening leave allocations created: {0},تم إنشاء التخصيصات الافتتاحية للإجازات: {0}
 Opening leave balance for the employee covering the period from the date of joining until the end of the contract year.,رصيد إجازة افتتاحي للموظف يغطي الفترة من تاريخ التعيين حتى نهاية السنة العقدية.
 Leave,الإجازة
@@ -12946,7 +12947,7 @@ Review these points in the attachments,راجع هذه النقاط في الم�
 Attachments match the request,المرفقات مطابقة للطلب
 Verify attachments,تحقق من المرفقات
 Read {0},قُرئت {0}
-Attachments of {0} are not verified.,لا يتم التحقق من مرفقات {0}.
+Attachments of {0} are not verified.,لم يتم التحقق من مرفقات {0}.
 Only an approver at the current workflow step can verify the attachments.,التحقق من المرفقات متاح فقط للمعتمد في مرحلة سير العمل الحالية.
 Attachment readings are not kept for {0}.,لا تُحفظ قراءات المرفقات لـ {0}.
 Attached without a lock: {0},أرفق بدون قفل: {0},
@@ -12970,12 +12971,12 @@ Pages,الصفحات,
 Merged,مدمج,
 Not merged,غير مدمج,
 Journal Entry dossier check failed,فشل التحقق من الطباعة مع المرفقات لقيد اليومية,
-"{0} has {1} pages, expected {2}; the previous print with attachments is kept.","يحتوي {0} على {1} صفحة والمتوقع {2}، وأبقيت الطباعة السابقة مع المرفقات.",
+"{0} has {1} pages, expected {2}; the previous print with attachments is kept.",يحتوي {0} على {1} صفحة والمتوقع {2}، وأبقيت الطباعة السابقة مع المرفقات.,
 Multiple Beneficiaries / Bills (per attachment),أكثر من مستفيد أو رقم سداد (حسب المرفق),
-Payment Requisition {0} is already linked to Journal Entry {1}.,طلب الصرف {0} مربوط من قبل بالقيد {1}.,
+Payment Requisition {0} is already linked to Journal Entry {1}.,سبق ربط طلب الصرف {0} بالقيد {1}.,
 SADAD Biller Code,رمز المفوتر,
 SADAD Bill Number,رقم فاتورة سداد,
-{0} must contain digits only.,يجب أن يحتوي {0} على أرقام فقط.,
+{0} must contain digits only.,يجب ألا يحتوي {0} إلا على أرقام.,
 Invalid SADAD Number,رقم سداد غير صحيح,
 Leave differences settlement: {0},تسوية فروقات الإجازة: {0}
 "<span style=""font-size: 18px;""><b>Masters &amp; Reports</b></span>","<span style=""font-size: 18px;""><b>البيانات الرئيسية والتقارير</b></span>"
@@ -13516,7 +13517,7 @@ Finished good mapping is only allowed for Manufacture and Repack entries,ربط 
 From Date cannot be after As On Date,لا يمكن أن يكون تاريخ البداية بعد تاريخ (كما في)
 "Group the report by Sales Order or by Item, not both.",يتم تجميع التقرير حسب أمر المبيعات أو حسب الصنف، لا كلاهما.
 Hide this line if amount is zero,أخف هذا السطر إذا كان المبلغ صفرًا
-If <b>Enabled</b> - Reconciliation happens on the <b>Advance Payment posting date</b><br>\nIf <b>Disabled</b> - Reconciliation happens on oldest of 2 Dates: <b>Invoice Date</b> or the <b>Advance Payment posting date</b><br>\n,إذا كان <b>مفعّلاً</b> - تتم المطابقة في <b>تاريخ ترحيل الدفعة المقدمة</b><br>\nإذا كان <b>معطّلاً</b> - تتم المطابقة في أقدم تاريخين من: <b>تاريخ الفاتورة</b> أو <b>تاريخ ترحيل الدفعة المقدمة</b><br>
+If <b>Enabled</b> - Reconciliation happens on the <b>Advance Payment posting date</b><br>\nIf <b>Disabled</b> - Reconciliation happens on oldest of 2 Dates: <b>Invoice Date</b> or the <b>Advance Payment posting date</b><br>\n,إذا كان <b>مفعّلاً</b> - تجري المطابقة في <b>تاريخ ترحيل الدفعة المقدمة</b><br>\nإذا كان <b>معطّلاً</b> - تجري المطابقة في أقدم تاريخين من: <b>تاريخ الفاتورة</b> أو <b>تاريخ ترحيل الدفعة المقدمة</b><br>
 "If enabled, formula for <b>Qty to Order</b>: <br>\nRequired Qty (BOM) - <a href=""https://docs.frappe.io/erpnext/user/manual/en/projected-quantity"">Projected Qty</a>. <br> This helps avoid over-ordering.","إذا تم التفعيل، معادلة <b>الكمية المطلوب طلبها</b>: <br>\nالكمية المطلوبة (قائمة المواد) - <a href=""https://docs.frappe.io/erpnext/user/manual/en/projected-quantity"">الكمية المتوقعة</a>. <br> يساعد ذلك على تجنب الطلب الزائد."
 "If enabled, formula for <b>Required Qty</b>: <br>\nRequired Qty (BOM) - <a href=""https://docs.frappe.io/erpnext/user/manual/en/projected-quantity"">Projected Qty</a>. <br> This helps avoid over-ordering.","إذا تم التفعيل، معادلة <b>الكمية المطلوبة</b>: <br>\nالكمية المطلوبة (قائمة المواد) - <a href=""https://docs.frappe.io/erpnext/user/manual/en/projected-quantity"">الكمية المتوقعة</a>. <br> يساعد ذلك على تجنب الطلب الزائد."
 "If enabled, the system will use the inventory account set in the Item Master or Item Group or Brand. Otherwise, it will use the inventory account set in the Warehouse.",في حال تفعيل هذا الخيار، سيستخدم النظام حساب المخزون المحدد في بيانات الصنف الرئيسية أو مجموعة الأصناف أو العلامة التجارية. وإلا، فسيستخدم حساب المخزون المحدد في المستودع.
@@ -15311,7 +15312,7 @@ Bank: {0},البنك: {0}
 Employee ID number (Iqama or national ID),رقم هوية الموظف (الإقامة أو الهوية الوطنية)
 Fields marked * are required.,الحقول المعلَّمة بـ * إلزامية.
 HR reviews the request,تراجع الموارد البشرية الطلب
-How it works,كيف تتم العملية
+How it works,طريقة العمل
 How long should this account be used?,ما مدة استخدام هذا الحساب؟
 I confirm that this information is correct.,أقر بصحة هذه البيانات.
 New IBAN,رقم الآيبان الجديد
@@ -15428,7 +15429,7 @@ Must be fixed before submitting,يجب تصحيحه قبل الاعتماد
 Never paid,لم يُصرف له راتب
 No holiday list covers this payroll period,لا توجد قائمة عطلات تغطي فترة هذا المسير
 No issues found,لا توجد ملاحظات
-"No payroll cost center, books to {0}","لا يوجد مركز تكلفة رواتب، يُقيَّد على {0}"
+"No payroll cost center, books to {0}",لا يوجد مركز تكلفة رواتب، يُقيَّد على {0}
 No salary structure assignment from {0} or earlier,لا يوجد إسناد هيكل راتب يبدأ في {0} أو قبله
 On Hold for no salary in the last {0} months,معلّقون لعدم صرف رواتبهم خلال آخر {0} أشهر
 Only employees on Hold that this payroll would pay can be included: {0},لا يُضم إلا الموظفون المعلّقون الذين يشملهم هذا المسير: {0}
@@ -15437,7 +15438,7 @@ Salary Component {0} has no account for {1},مكون الراتب {0} بلا ح�
 The IBAN certificate file is damaged and cannot be opened. Please attach it again or attach a photo of it.,ملف شهادة الآيبان تالف ولا يمكن فتحه. أرفقه مرة أخرى أو أرفق صورة منه.
 Your CV file is damaged and cannot be opened. Please save it again and upload it.,ملف السيرة الذاتية تالف ولا يمكن فتحه. احفظه مرة أخرى ثم ارفعه.
 The Journal Entry draft uses the first option. Choose another option and the Accounts Bot redrafts it.,مسودة قيد اليومية مبنية على الخيار الأول. اختر خيارًا آخر وسيعيد بوت المحاسبة صياغتها.
-"Choose the customer's Billing Address. B2B invoices need one.",اختر عنوان الفوترة للعميل، ففواتير المنشآت (B2B) تتطلبه.
+Choose the customer's Billing Address. B2B invoices need one.,اختر عنوان الفوترة للعميل، ففواتير المنشآت (B2B) تتطلبه.
 Send answer to Account Bot,إرسال الإجابة إلى بوت المحاسبة
 Only a stopped Accounts Bot request can be answered.,لا يمكن الرد إلا على طلب بوت المحاسبة المتوقف.
 This Accounts Bot question is no longer open. Reload the form.,لم يعد سؤال بوت المحاسبة هذا مفتوحًا. أعد تحميل النموذج.
@@ -15549,7 +15550,7 @@ ID or Iqama numbers,أرقام هوية أو إقامة
 Last modified,آخر تعديل
 Multiple beneficiaries,عدة مستفيدين
 Original text,النص الأصلي
-Paid before,مدفوع من قبل
+Paid before,مدفوع سابقًا
 Path complete,اكتمل المسار
 Pay to the order of,ادفعوا لأمر
 Payment order,أمر صرف
@@ -15799,7 +15800,7 @@ This video will give a quick introduction to [**Stock Entry**](https://docs.erpn
 Stock entry allows you to register the movement of stock for various purposes like transfer, received, issues, repacked, etc. To address issues related to theft and pilferages,  you can always ensure that the movement of goods happens against a document reference Stock Entry in ERPNext.
 
 Let’s get a quick walk-through on the various scenarios covered in Stock Entry by watching [*this video*](https://www.youtube.com/watch?v=Njt107hlY3I).","# إدارة حركات المخزون
-تتيح لك حركة مخزون تسجيل حركة البضاعة لأغراض مختلفة مثل التحويل والاستلام والصرف وإعادة التعبئة وغيرها. وللحد من السرقة والفقد، تأكد دائمًا من أن حركة البضاعة تتم بموجب مستند حركة مخزون في ERPNext.
+تتيح لك حركة مخزون تسجيل حركة البضاعة لأغراض مختلفة مثل التحويل والاستلام والصرف وإعادة التعبئة وغيرها. وللحد من السرقة والفقد، تأكد دائمًا من أن حركة البضاعة تجري بموجب مستند حركة مخزون في ERPNext.
 
 للتعرّف سريعًا على الحالات المختلفة التي تغطيها حركة مخزون، شاهد [*هذا الفيديو*](https://www.youtube.com/watch?v=Njt107hlY3I)."
 "# Navigation in ERPNext
@@ -15811,7 +15812,7 @@ Ease of navigating and browsing around the ERPNext is one of our core strengths.
 
 Assets purchases process if done following the standard Purchase cycle. If capital work in progress is enabled in Asset Category, Asset will be created as soon as Purchase Receipt is created for it. You can quickly create a Purchase Receipt for Asset and see its impact on books of accounts.","# شراء أصل
 
-تتم عملية شراء الأصول وفق دورة الشراء المعتادة. إذا كانت الأعمال الرأسمالية تحت التنفيذ مفعّلة في فئة الأصول، يُنشأ الأصل فور إنشاء سند استلام المشتريات الخاص به. يمكنك إنشاء سند استلام المشتريات للأصل بسرعة ومتابعة أثره على الدفاتر المحاسبية."
+يجري شراء الأصول وفق دورة الشراء المعتادة. إذا كانت الأعمال الرأسمالية تحت التنفيذ مفعّلة في فئة الأصول، ينشئ النظام الأصل فور إنشاء سند استلام المشتريات له. يمكنك إنشاء سند استلام المشتريات للأصل بسرعة ومتابعة أثره على الدفاتر المحاسبية."
 "# Review Stock Settings
 
 In ERPNext, the Stock module’s features are configurable as per your business needs. Stock Settings is the place where you can set your preferences for:
@@ -16604,10 +16605,10 @@ Add Compensatory Leave,إضافة إجازة تعويضية
 Days must be more than zero,يجب أن يكون عدد الأيام أكبر من صفر
 "Leave Adjustment {0}: {1} days requested, {2} days adjusted on the allocation, {3} days posted as negative balance",تسوية الإجازة {0}: المطلوب {1} يوم، والمُسوّى على التخصيص {2} يوم، والمسجَّل رصيدًا سالبًا {3} يوم
 Active,على رأس العمل,Sponsor
-Of {0} on record,من أصل {0} مسجلين,Sponsor
+Of {0} on record,من أصل {0} في السجل,Sponsor
 Saudis,السعوديون,Sponsor
 Saudization {0}%,نسبة التوطين {0}٪,Sponsor
-On leave or suspended,في إجازة أو موقوفون,Sponsor
+On leave or suspended,مجازون أو موقوفون,Sponsor
 On leave {0},إجازة {0},Sponsor
 On hold {0},معلّق {0},Sponsor
 Suspended {0},موقوف {0},Sponsor
@@ -16673,7 +16674,7 @@ Edit bio,تعديل النبذة
 Edit request for {0},تعديل طلب {0}
 Edit return of {0},تعديل إرجاع {0}
 Email copied,نُسخ البريد الإلكتروني
-Emergency contact,جهة اتصال الطوارئ
+Emergency contact,جهة الاتصال في الطوارئ
 Employment,الوظيفة
 Enter a phone number of 7 to 15 digits,أدخل رقم جوال من 7 إلى 15 رقمًا
 Enter a valid email address,أدخل بريدًا إلكترونيًا صحيحًا
@@ -16730,9 +16731,9 @@ On file,محفوظ
 On leave,في إجازة
 "One line about you, at the top of your profile",سطر واحد عنك يظهر أعلى ملفك
 Only you and HR,أنت والموارد البشرية فقط
-Only you and HR see this,يظهر لك وللموارد البشرية فقط
+Only you and HR see this,لا يطلع عليه إلا أنت والموارد البشرية
 Only {0} and HR,{0} والموارد البشرية فقط
-Only {0} and HR see this,يظهر لـ {0} وللموارد البشرية فقط
+Only {0} and HR see this,لا يطلع عليه إلا {0} والموارد البشرية
 Open Employee record,فتح سجل الموظف
 PDF or image. A document you upload for them counts as on file at once.,ملف PDF أو صورة. المستند الذي ترفعه عنه يُحفظ مباشرة.
 PDF or image. HR checks each upload before it counts as on file.,ملف PDF أو صورة. تراجع الموارد البشرية كل ملف قبل حفظه.
@@ -16847,7 +16848,7 @@ Address in your home country,عنوانك في بلدك الأصلي
 Hello {0}. Please review your details and complete anything missing.,مرحبًا {0}، نرجو مراجعة بياناتك واستكمال الناقص منها.
 Please review your details and complete anything missing.,نرجو مراجعة بياناتك واستكمال الناقص منها.
 Save My Details,حفظ بياناتي
-Thank you. Human Resources now has your latest details.,شكرًا لك، وصلت بياناتك المحدّثة إلى الموارد البشرية.
+Thank you. Your details are saved in your employee file.,شكرًا لك، تم حفظ بياناتك في ملفك الوظيفي.
 This link is for you only. Do not share it.,هذا الرابط خاص بك، فلا تشاركه مع أحد.
 Update Your Details,تحديث بياناتك
 Your Address,عنوان السكن
@@ -16855,11 +16856,11 @@ Your Contact Details,بيانات التواصل
 Your Passport,بيانات جواز السفر
 Your details are saved,تم حفظ بياناتك
 Relation to You,صلة القرابة
-It takes about two minutes and your details go only to Human Resources.,لن يستغرق الأمر أكثر من دقيقتين، وتصل بياناتك إلى الموارد البشرية فقط.
+It takes about two minutes. Your details are saved straight to your employee file.,لن يستغرق ذلك أكثر من دقيقتين. تحفظ بياناتك مباشرة في ملفك الوظيفي.
 Allocated Days,الأيام المستحقة
 Award Days,أيام المكافأة
 Days of Service,أيام الخدمة
-Estimate As Of,التقدير حتى تاريخ
+Estimate As Of,تاريخ التقدير
 No Records Yet,لا توجد سجلات
 Number of Advances,عدد السلف
 Total Monthly Salary,إجمالي الراتب الشهري
@@ -16870,8 +16871,8 @@ Hajj Leave,إجازة الحج,Employee Financial Summary
 Leave Type,نوع الإجازة,Employee Financial Summary
 No Records in These Sections,لا توجد سجلات في هذه الأقسام
 Create Assignments,إنشاء التعيينات
-Request via Web Form,طلب عبر نموذج ويب
-Holiday list not assigned,لم تُربط قائمة العطلات بالموظف
+Request via Web Form,طلب عبر نموذج إلكتروني
+Holiday list not assigned,لم يتم ربط قائمة العطلات بالموظف
 Leave policy renewal failed,تعذّر تجديد سياسة الإجازات
 Renew Leave Policy Yearly,تجديد سياسة الإجازات سنويًا
 Unpaid Leave,إجازة دون أجر
