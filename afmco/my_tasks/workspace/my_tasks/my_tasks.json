@@ -47,9 +47,17 @@
    "link_to": "Notification Log",
    "link_type": "DocType",
    "type": "Link"
+  },
+  {
+   "doctype": "Workspace Link",
+   "idx": 6,
+   "label": "Task",
+   "link_to": "Task",
+   "link_type": "DocType",
+   "type": "Link"
   }
  ],
- "modified": "2026-10-07 20:00:00.000000",
+ "modified": "2026-12-02 19:00:00.000000",
  "module": "My Tasks",
  "name": "My Tasks",
  "number_cards": [

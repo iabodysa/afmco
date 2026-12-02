@@ -77,6 +77,19 @@
    "parentfield": "items",
    "parenttype": "Sidebar",
    "type": "Link"
+  },
+  {
+   "child": 1,
+   "collapsible": 1,
+   "doctype": "Sidebar Item",
+   "icon": "clipboard-list",
+   "idx": 7,
+   "label": "Task",
+   "link_to": "Task",
+   "link_type": "DocType",
+   "parentfield": "items",
+   "parenttype": "Sidebar",
+   "type": "Link"
   }
  ],
  "module": "My Tasks",
