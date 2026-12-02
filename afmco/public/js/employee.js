@@ -33,7 +33,7 @@ function add_compensatory_leave(frm) {
 }
 
 function employee_card_id(frm) {
-    return frm.doc.id_number_cf || frm.doc.name;
+    return frm.doc.employee_number || frm.doc.name;
 }
 
 function create_card_image(frm) {

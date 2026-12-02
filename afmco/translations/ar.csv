@@ -65,10 +65,8 @@ Banking Information,المعلومات البنكية
 Basic Details,البيانات الأساسية
 Beneficiary Information,معلومات المستفيد
 Bill Amount,مبلغ الفاتورة
-Black listed,في القائمة السوداء
 Border ID,رقم الحدود
 COMMENTS,التعليقات
-COMMISSION 2,العمولة 2
 Calculate,احسب
 Cannot create Payment Request for document {0} because employee {1} is not Active.,لا يمكن إنشاء طلب صرف للمستند {0} لأن الموظف {1} غير نشط.
 Cash Custody and Petty Expenses Policy,سياسة العهد النقدية والمصروفات النثرية
@@ -163,7 +161,6 @@ Employment Details,تفاصيل التوظيف
 Employment Inactive,خارج العمل
 End Location,موقع النهاية
 End of Service (Months),مكافأة نهاية الخدمة (أشهر)
-Ending Contract (From Qiwa),العقود المنتهية (من قوى)
 Enter Renewal Preference,أدخل رغبة التجديد
 Equipment Costs,تكاليف المعدات
 Error displaying Bank Entry settings:,خطأ في عرض إعدادات القيد البنكي:
@@ -230,7 +227,6 @@ Health Insurance Provider,مزود التأمين الصحي
 Help Desk,مكتب المساعدة
 Helpdesk,مكتب المساعدة
 Helpdesk Reports,تقارير مكتب المساعدة
-Horoob,تغيب عن العمل
 Hourly Rate,أجر الساعة
 Housing Allowance,بدل السكن
 Housing Cost (Months),تكلفة السكن (أشهر)
@@ -475,7 +471,6 @@ Rescheduled,أعيدت جدولته
 Resident Balance,رصيد المقيم
 Restructure Limit % (Overall),حد إعادة الهيكلة % (الإجمالي)
 Return Before,العودة قبل
-Return back to work,العودة إلى العمل
 Returned,مرتجع
 Reverse Charge Applicable,ينطبق الاحتساب العكسي
 SADAD Setup Account,حساب إعدادات سداد
@@ -541,7 +536,6 @@ System User,مستخدم النظام
 Temporary IBAN WPS Run,مسير حماية الأجور لرقم الآيبان المؤقت
 Temporary IBAN,رقم آيبان مؤقت
 WPS Used,مسيرات حماية الأجور المستخدمة
-TRANSFERED TO ANOTHER COMPANY,منقول إلى شركة أخرى
 Tax Code,الرمز الضريبي
 Tax Refund provided to Tourists (AED),الضريبة المستردة للسياح (درهم)
 Tax Withholding Category,فئة ضريبة الاستقطاع
@@ -579,10 +573,8 @@ Travel Before,السفر قبل
 Trip Details,تفاصيل الرحلة
 Trip Locations,مواقع الرحلة
 Trip Notes,ملاحظات الرحلة
-Type IQama,نوع الإقامة
 Types (Arabic),الأنواع (عربي)
 Types (English),الأنواع (إنجليزي)
-UNKNOWN,غير معروف
 Update your IBAN,تحديث رقم الآيبان
 Umm Al Quwain,أم القيوين
 Unable to calculate contract. Check joining date.,تعذر حساب العقد. تحقق من تاريخ المباشرة.
@@ -615,7 +607,6 @@ Visa Type,نوع التأشيرة
 Visa issuance date,تاريخ إصدار التأشيرة
 WORKFLOW HISTORY,سجل سير العمل
 Waiting Sadad,بانتظار السداد
-Waiting To join The Work,بانتظار مباشرة العمل
 Watch Period Post Loan Restructure (In Days),فترة المراقبة بعد إعادة هيكلة القرض (بالأيام)
 WhatsApp Driver,واتساب السائق
 WhatsApp Supplier,واتساب المورد
@@ -633,7 +624,6 @@ approved,موافق عليه
 currency,العملة
 delivery,التوصيل
 employees,الموظفون
-facility closed,المنشأة مغلقة
 iQama Expired,إقامة منتهية
 iQama expiration date,تاريخ انتهاء الإقامة
 iQama issuance date,تاريخ إصدار الإقامة
