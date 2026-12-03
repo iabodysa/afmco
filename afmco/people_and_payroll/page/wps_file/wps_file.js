@@ -215,72 +215,52 @@ class WpsFile {
 			frappe.msgprint(__("Issue the WPS file first", null, "WPS File"));
 			return;
 		}
-		const body = this.email_body();
-		const copy = () =>
-			frappe.utils.copy_to_clipboard(body, __("Email body copied to clipboard", null, "WPS File"));
+		this.email = null;
 		const dialog = new frappe.ui.Dialog({
 			title: __("Email Body", null, "WPS File"),
-			size: "large",
-			fields: [{ fieldtype: "HTML", fieldname: "body" }],
+			size: "extra-large",
+			fields: [
+				{
+					fieldtype: "Link",
+					fieldname: "payment_requisition",
+					label: __("Payment Requisition", null, "WPS File"),
+					options: "Payment Requisition",
+					change: () => this.load_email(dialog),
+				},
+				{ fieldtype: "HTML", fieldname: "body" },
+			],
 			primary_action_label: __("Copy", null, "WPS File"),
-			primary_action: copy,
+			primary_action: () => this.copy_email(),
 		});
-		dialog.fields_dict.body.$wrapper.html(
-			`<pre class="wps-file-email">${frappe.utils.escape_html(body)}</pre>`
-		);
 		dialog.show();
-		copy();
+		this.load_email(dialog);
 	}
 
-	email_body() {
-		const { files, hold, employees_count, total_net_pay } = this.result.groups;
-		const args = this.args();
-		const sar = new Intl.NumberFormat("en-SA", {
-			style: "currency",
-			currency: "SAR",
-			minimumFractionDigits: 2,
+	load_email(dialog) {
+		const args = { ...this.args(), payment_requisition: dialog.get_value("payment_requisition") };
+		frappe.call({ method: `${WPS_API}.email`, type: "GET", args }).then((r) => {
+			this.email = r.message;
+			dialog.fields_dict.body.$wrapper.html(`<div class="wps-file-email">${this.email.html}</div>`);
 		});
-		const bank = this.issued.file_format;
-		const rows = files.map((file) =>
-			[
-				file.labor_office_file_number ? `1 - ${file.labor_office_file_number}` : "N/A",
-				file.corporation_cr || "-",
-				file.employees_count,
-				sar.format(file.total_net_pay),
-			].join(" | ")
-		);
-		const lines = [
-			`Dear ${bank} Representative,`,
-			"",
-			`Please find attached the WPS file for payroll processing (${args.payroll_entry}). Below is a summary of the file:`,
-			"",
-			"MOL No. | CR | Count | Total Amount",
-			...rows,
-			`Grand Total | ${files.length} | ${employees_count} | ${sar.format(total_net_pay)}`,
-			"",
-		];
-		if (hold.employees_count) {
-			lines.push(
-				`Hold Information: ${hold.employees_count} employees (${sar.format(
-					hold.total_net_pay
-				)}) are on hold. Their salary slips are included in the attached file and excluded from the Grand Total above.`,
-				`Attached File Total | ${employees_count + hold.employees_count} | ${sar.format(
-					total_net_pay + hold.total_net_pay
-				)}`,
-				""
-			);
+	}
+
+	copy_email() {
+		if (!this.email) {
+			return;
 		}
-		lines.push(
-			"Files:",
-			...this.issued.filename,
-			"",
-			"Important: Please double-check the totals before uploading to the bank system.",
-			"",
-			`For any bank account updates, please use: ${frappe.urllib.get_full_url("/desk/iban-update")}`,
-			"",
-			"Best regards,",
-			"WPS Payroll Unit"
-		);
-		return lines.join("\n");
+		const { html, text } = this.email;
+		const message = __("Email body copied to clipboard", null, "WPS File");
+		const plain = () => frappe.utils.copy_to_clipboard(text, message);
+		if (!window.ClipboardItem || !navigator.clipboard?.write) {
+			plain();
+			return;
+		}
+		const item = new ClipboardItem({
+			"text/html": new Blob([html], { type: "text/html" }),
+			"text/plain": new Blob([text], { type: "text/plain" }),
+		});
+		navigator.clipboard
+			.write([item])
+			.then(() => frappe.show_alert({ message, indicator: "green" }), plain);
 	}
 }

@@ -11,7 +11,8 @@ from datetime import datetime
 
 import frappe
 from frappe import _
-from frappe.utils import cstr, flt
+from frappe.core.utils import html2text
+from frappe.utils import cstr, flt, get_url, md_to_html
 
 from afmco.people_and_payroll.iban import recorded_swift_codes
 
@@ -29,7 +30,7 @@ FILE_FIELDS = (
 	"other_allowance33",
 	"deduction33",
 )
-NUMBER_FIELDS = ("net_pay", "basic33", "housing33", "other_allowance33", "deduction33")
+NUMBER_FIELDS = ("net_pay", "rounded_total", "basic33", "housing33", "other_allowance33", "deduction33")
 NATIONAL_ID = re.compile(r"^[12][0-9]{9}$")
 BANK_FORMATS = ("NCBK", "SIBC")
 DEFAULT_BANK_FORMAT = BANK_FORMATS[0]
@@ -64,6 +65,9 @@ EMP_HEADERS_SIBC = [
 HOLD_GROUP = "WPS_HOLD_FILE"
 NO_OFFICE_GROUP = "NO_LABOR_OFFICE"
 SLIP_BATCH = 1_000
+PAYROLL_SETTINGS = "Payroll Settings"
+EMAIL_TEMPLATE = "afmco/templates/emails/wps_file_email.html"
+EMAIL_LOGO = "/assets/afmco/images/afmco-logo.png"
 
 
 def check_access():
@@ -86,6 +90,7 @@ def get_slips(company, payroll_entry):
 			"labor_office_file_number",
 			"hold",
 			"end_date",
+			"rounded_total",
 			*FILE_FIELDS,
 		],
 		order_by="name asc",
@@ -162,6 +167,7 @@ def get_file_groups(slips):
 			"corporation_cr": crs.get(office) or "",
 			"employees_count": len(rows),
 			"total_net_pay": flt(sum(row.net_pay for row in rows), 2),
+			"rounded_total": flt(sum(row.rounded_total for row in rows), 2),
 		}
 		for office, rows in grouped.items()
 	]
@@ -169,6 +175,7 @@ def get_file_groups(slips):
 		"files": files,
 		"employees_count": sum(file["employees_count"] for file in files),
 		"total_net_pay": flt(sum(file["total_net_pay"] for file in files), 2),
+		"rounded_total": flt(sum(file["rounded_total"] for file in files), 2),
 		"hold": {"employees_count": len(hold), "total_net_pay": flt(sum(row.net_pay for row in hold), 2)},
 	}
 
@@ -252,6 +259,49 @@ def fetch_submitted_slips(payroll_entry):
 			break
 		start += SLIP_BATCH
 	return results
+
+
+def email_body(company, payroll_entry, payment_requisition=None):
+	groups = get_file_groups(get_slips(company, payroll_entry))
+	html = frappe.render_template(
+		EMAIL_TEMPLATE,
+		{
+			"logo": get_url(EMAIL_LOGO),
+			"payroll_entry": payroll_entry,
+			"payment_requisition": payment_requisition,
+			"files": [
+				{
+					"mol": f"1 - {file['labor_office_file_number']}" if file["labor_office_file_number"] else "N/A",
+					"cr": file["corporation_cr"] or "-",
+					"count": file["employees_count"],
+					"total": f"{file['total_net_pay']:,.2f}",
+					"rounded": f"{file['rounded_total']:,.0f}",
+				}
+				for file in groups["files"]
+			],
+			"grand": {
+				"files": len(groups["files"]),
+				"count": groups["employees_count"],
+				"total": f"{groups['total_net_pay']:,.2f}",
+				"rounded": f"{groups['rounded_total']:,.0f}",
+			},
+			"hold": {
+				"count": groups["hold"]["employees_count"],
+				"total": f"{groups['hold']['total_net_pay']:,.2f}",
+				"file_count": groups["employees_count"] + groups["hold"]["employees_count"],
+				"file_total": f"{groups['total_net_pay'] + groups['hold']['total_net_pay']:,.2f}",
+			},
+			"notes": md_to_html(email_setting("wps_email_notes")),
+			"closing": md_to_html(email_setting("wps_email_closing")),
+		},
+	)
+	return {"html": html, "text": html2text(html)}
+
+
+def email_setting(fieldname):
+	return frappe.db.get_single_value(PAYROLL_SETTINGS, fieldname) or (
+		frappe.get_meta(PAYROLL_SETTINGS).get_field(fieldname).default
+	)
 
 
 def group_by_labor_office(slips):

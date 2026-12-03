@@ -10,6 +10,35 @@
    "module": "People and Payroll",
    "name": "Payroll Settings-hold_after_months",
    "non_negative": 1
+  },
+  {
+   "dt": "Payroll Settings",
+   "fieldname": "wps_email_section",
+   "fieldtype": "Section Break",
+   "insert_after": "hold_after_months",
+   "label": "WPS Email",
+   "module": "People and Payroll",
+   "name": "Payroll Settings-wps_email_section"
+  },
+  {
+   "default": "- Note: Always double-check the totals in the table before uploading to the bank. If there are any discrepancies, please inform us.\n- Please provide us with WPS as soon as they are available.\n- The timesheet or payroll sheet preparer must verify the bank accounts, especially when they are not associated with the employee. The actual beneficiary's name should be clearly stated next to the mentioned bank account. If this requirement is not met, the preparer will assume full responsibility.\n- Having the **[Salary Transfer Authorization Form](https://drive.google.com/file/d/1vt2mNI2caf_pnBNN7Mq8NRiTDPNApnof/view?usp=sharing)** helps protect you from legal liability in case any employee's bank account is not in their own name.\n- Registration in the system is prohibited if the bank account is not in the employee's name.",
+   "dt": "Payroll Settings",
+   "fieldname": "wps_email_notes",
+   "fieldtype": "Markdown Editor",
+   "insert_after": "wps_email_section",
+   "label": "WPS Email Notes",
+   "module": "People and Payroll",
+   "name": "Payroll Settings-wps_email_notes"
+  },
+  {
+   "default": "To update any bank accounts in the future, please use one of the links below:\n\n- Bank Account Update from Within the System: [Internal Bank Account Update Form](https://app.afmco.sa/desk/iban-update/new)\n- Bank Account Update from Outside the System: [External Bank Account Update Form](https://afmco.sa/iban)",
+   "dt": "Payroll Settings",
+   "fieldname": "wps_email_closing",
+   "fieldtype": "Markdown Editor",
+   "insert_after": "wps_email_notes",
+   "label": "WPS Email Closing",
+   "module": "People and Payroll",
+   "name": "Payroll Settings-wps_email_closing"
   }
  ],
  "doctype": "Payroll Settings",

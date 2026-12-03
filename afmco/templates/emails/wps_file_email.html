@@ -1,0 +1,50 @@
+{%- set font = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" -%}
+{%- set cell = "padding:7px 12px;border:1px solid #e5e5e5;font-size:13px;line-height:18px;color:#333333;" -%}
+{%- set head = "padding:8px 12px;border:1px solid #072B1A;background-color:#072B1A;color:#ffffff;font-size:12px;line-height:16px;font-weight:bold;text-align:left;white-space:nowrap;" -%}
+{%- set grand_cell = "padding:8px 12px;border:1px solid #00844E;background-color:#00844E;color:#ffffff;font-size:13px;line-height:18px;font-weight:bold;" -%}
+<div dir="ltr" style="max-width:760px;font-family:{{ font }};font-size:14px;line-height:22px;color:#333333;text-align:left;">
+	<div style="padding:0 0 12px 0;margin:0 0 20px 0;border-bottom:4px solid #00844E;">
+		<img src="{{ logo }}" alt="AFMCO" width="116" height="50" style="display:block;width:116px;height:50px;border:0;">
+	</div>
+	<p style="margin:0 0 12px 0;font-weight:bold;color:#072B1A;">Dear Finance Department,</p>
+	<p style="margin:0 0 12px 0;">Please upload the WPS Payroll files to the Bank according to the details provided.</p>
+	<ul style="margin:0 0 18px 0;padding-left:22px;">
+		<li style="margin:0 0 4px 0;">{% if payment_requisition %}(PR No. <b style="color:#072B1A;">{{ payment_requisition | e }}</b>) {% endif %}Any discrepancy is due to rounding the decimal.</li>
+		<li style="margin:0;">Payroll Entry: <b style="color:#072B1A;">{{ payroll_entry | e }}</b></li>
+	</ul>
+	<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;margin:0 0 18px 0;font-family:{{ font }};">
+		<tr>
+			<th bgcolor="#072B1A" style="{{ head }}">MOL No.</th>
+			<th bgcolor="#072B1A" style="{{ head }}">CR</th>
+			<th bgcolor="#072B1A" style="{{ head }}">Reference #</th>
+			<th bgcolor="#072B1A" style="{{ head }}text-align:right;">Count</th>
+			<th bgcolor="#072B1A" style="{{ head }}text-align:right;">Total Amount</th>
+			<th bgcolor="#072B1A" style="{{ head }}text-align:right;">Rounded</th>
+		</tr>
+		{%- for file in files %}
+		{%- set shade = "background-color:#f7f7f7;" if loop.index is even else "background-color:#ffffff;" %}
+		<tr>
+			<td style="{{ cell }}{{ shade }}white-space:nowrap;">{{ file.mol | e }}</td>
+			<td style="{{ cell }}{{ shade }}">{{ file.cr | e }}</td>
+			<td style="{{ cell }}{{ shade }}"></td>
+			<td style="{{ cell }}{{ shade }}text-align:right;">{{ file.count }}</td>
+			<td style="{{ cell }}{{ shade }}text-align:right;white-space:nowrap;">{{ file.total }}</td>
+			<td style="{{ cell }}{{ shade }}text-align:right;white-space:nowrap;">{{ file.rounded }}</td>
+		</tr>
+		{%- endfor %}
+		<tr>
+			<td bgcolor="#00844E" style="{{ grand_cell }}white-space:nowrap;">Grand Total</td>
+			<td bgcolor="#00844E" style="{{ grand_cell }}">{{ grand.files }}</td>
+			<td bgcolor="#00844E" style="{{ grand_cell }}"></td>
+			<td bgcolor="#00844E" style="{{ grand_cell }}text-align:right;">{{ grand.count }}</td>
+			<td bgcolor="#00844E" style="{{ grand_cell }}text-align:right;white-space:nowrap;">{{ grand.total }}</td>
+			<td bgcolor="#00844E" style="{{ grand_cell }}text-align:right;white-space:nowrap;">{{ grand.rounded }}</td>
+		</tr>
+	</table>
+	{%- if hold.count %}
+	<p style="margin:0 0 4px 0;">Hold Information: {{ hold.count }} employees ({{ hold.total }} SAR) are on hold. Their salary slips are included in the attached file and excluded from the Grand Total above.</p>
+	<p style="margin:0 0 18px 0;font-weight:bold;color:#072B1A;">Attached File Total: {{ hold.file_count }} employees, {{ hold.file_total }} SAR</p>
+	{%- endif %}
+	<div style="margin:0 0 6px 0;">{{ notes }}</div>
+	<div style="padding:14px 0 0 0;border-top:1px solid #ECE6D6;">{{ closing }}</div>
+</div>

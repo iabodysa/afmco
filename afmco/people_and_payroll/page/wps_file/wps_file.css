@@ -92,7 +92,6 @@
 }
 
 .wps-file-email {
-	white-space: pre-wrap;
 	max-height: 60vh;
 	overflow: auto;
 }

@@ -8,6 +8,7 @@ from afmco.people_and_payroll.wps_file import (
 	DEFAULT_BANK_FORMAT,
 	build_file,
 	check_access,
+	email_body,
 	get_file_groups,
 	get_problems,
 	get_slips,
@@ -32,3 +33,9 @@ def download(company, payroll_entry=None, file_format=DEFAULT_BANK_FORMAT):
 			_("Resolve the {0} open checks before issuing the file", context="WPS File").format(len(problems))
 		)
 	return {"files": build_file(slips, file_format)}
+
+
+@frappe.whitelist(methods=["GET"])
+def email(company, payroll_entry=None, payment_requisition=None):
+	check_access()
+	return email_body(company, payroll_entry, payment_requisition)
