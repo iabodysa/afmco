@@ -640,8 +640,8 @@ Confirm,تأكيد,Confirm gravatar deletion prompt
 Delete Gravatar URLs,حذف روابط Gravatar
 Keep Gravatar URLs,الإبقاء على روابط Gravatar
 "Frappe no longer uses Gravatar because it can disclose hashed email addresses to a third-party service. To fully stop this behavior, existing Gravatar image URLs must be deleted.",لم يعد Frappe يستخدم Gravatar لأنه قد يكشف عناوين البريد الإلكتروني المشفرة لطرف ثالث. ولإيقاف ذلك نهائيًا يجب حذف روابط صور Gravatar الحالية.
-"Existing Gravatar URLs may still be stored on User, Contact, and Lead records. Do you want to delete these URLs now?",قد تظل روابط Gravatar الحالية محفوظة في سجلات المستخدمين وجهات الاتصال والعملاء المحتملين. هل تريد حذف هذه الروابط الآن؟
-Existing Gravatar URLs may still be stored on User and Contact records. Do you want to delete these URLs now?,قد تظل روابط Gravatar الحالية محفوظة في سجلات المستخدمين وجهات الاتصال. هل تريد حذف هذه الروابط الآن؟
+"Existing Gravatar URLs may still be stored on User, Contact, and Lead records. Do you want to delete these URLs now?",قد تظل روابط Gravatar الحالية محفوظة في سجلات المستخدمين وجهات الاتصال والعملاء المحتملين. حذف هذه الروابط الآن؟
+Existing Gravatar URLs may still be stored on User and Contact records. Do you want to delete these URLs now?,قد تظل روابط Gravatar الحالية محفوظة في سجلات المستخدمين وجهات الاتصال. حذف هذه الروابط الآن؟
 Gravatar URL deletion has been queued.,أدرج حذف روابط Gravatar في قائمة الانتظار.
 Gravatar URLs will not be deleted.,لن تحذف روابط Gravatar.
 Lending,الإقراض
@@ -2025,7 +2025,7 @@ Redis cache server not running. Please contact Administrator / Tech support,خا
 Server is busy. Please try again in a few seconds.,الخادم مشغول. يرجى المحاولة مرة أخرى بعد بضع ثوان.
 User {0} does not have doctype access via role permission for document {1},لا يملك المستخدم {0} حق الوصول إلى نوع المستند عبر صلاحيات الدور للمستند {1}
 User {0} is disabled. Please contact your System Manager.,المستخدم {0} معطل. يرجى التواصل مع مدير النظام.
-"You can only upload JPG, PNG, GIF, PDF, TXT, CSV or Microsoft documents.",يمكنك فقط رفع ملفات بصيغ JPG، PNG، GIF، PDF، TXT، CSV أو مستندات Microsoft.
+"You can only upload JPG, PNG, GIF, PDF, TXT, CSV or Microsoft documents.",لا يسمح إلا برفع ملفات بصيغ JPG أو PNG أو GIF أو PDF أو TXT أو CSV أو مستندات Microsoft.
 You cannot share `{0}` on {1} `{2}` as you do not have `{0}` permission on `{1}`,لا يمكن مشاركة `{0}` على {1} `{2}` لعدم وجود صلاحية `{0}` على `{1}`
 You do not have enough permissions to complete the action,لا توجد صلاحيات كافية لإتمام هذا الإجراء
 You have been successfully logged out,سجل الخروج بنجاح
@@ -2375,7 +2375,7 @@ Documents that failed to restore,المستندات التي تعذرت استع
 Documents that were already restored,المستندات التي تمت استعادتها مسبقًا
 Domain,النشاط
 Domains HTML,نطاقات HTML
-"Don't encode HTML tags like &lt;script&gt; or just characters like &lt; or &gt;, as they could be intentionally used in this field",لا تقم بتشفير وسوم HTML مثل &lt;script&gt; أو مجرد أحرف مثل &lt; أو &gt;، لأنها قد تستخدم عمدًا في هذا الحقل
+"Don't encode HTML tags like &lt;script&gt; or just characters like &lt; or &gt;, as they could be intentionally used in this field",عدم ترميز وسوم HTML مثل &lt;script&gt; أو الأحرف مثل &lt; أو &gt;، لأنها قد تستخدم عمدا في هذا الحقل
 Download,تنزيل
 Download as CSV,تنزيل بصيغة CSV
 Download Template,تنزيل القالب
@@ -2455,7 +2455,7 @@ Form,نموذج
 Forward,إعادة توجيه
 Generate Keys,إنشاء المفاتيح
 GET,GET
-Get your globally recognized avatar from Gravatar.com,احصل على صورتك الرمزية المعترف بها عالميًا من Gravatar.com
+Get your globally recognized avatar from Gravatar.com,الصورة الرمزية المعترف بها عالميا من موقع Gravatar
 Git Branch,فرع Git
 Group your custom doctypes under modules,جمّع أنواع المستندات المخصصة ضمن الوحدات
 Handlers,المعالجات
@@ -2490,8 +2490,8 @@ If Owner,إذا كان المالك
 "If the user has access to Employee and Report is enabled, they can view Employee-based reports.",إذا كان لدى المستخدم صلاحية الوصول إلى الموظف وكانت صلاحية التقرير مفعّلة، فيمكنه عرض التقارير المبنية على الموظف.
 "If you are updating, please select ""Overwrite"" else existing rows will not be deleted.","عند التحديث، يلزم تحديد ""استبدال""، وإلا لن تحذف الصفوف الموجودة."
 "If you are uploading new records, ""Naming Series"" becomes mandatory, if present.","عند رفع سجلات جديدة، تصبح ""سلسلة الترقيم"" إلزامية إن وجدت."
-"If you are uploading new records, leave the ""name"" (ID) column blank.","إذا كنت ترفع سجلات جديدة، اترك عمود ""name"" (ID) فارغًا."
-"If your data is in HTML, please copy paste the exact HTML code with the tags.",إذا كانت بياناتك بتنسيق HTML، يرجى نسخ رمز HTML ولصقه كما هو مع الوسوم.
+"If you are uploading new records, leave the ""name"" (ID) column blank.",عند رفع سجلات جديدة، يترك عمود المعرف (ID) فارغا.
+"If your data is in HTML, please copy paste the exact HTML code with the tags.",إذا كانت البيانات بتنسيق HTML، يلزم نسخ رمز HTML ولصقه كما هو مع الوسوم.
 Ignore XSS Filter,تجاهل تصفية XSS
 Image Field,حقل الصورة
 Import File Errors and Warnings,أخطاء وتحذيرات ملف الاستيراد
@@ -2625,7 +2625,7 @@ No attachment found for the prepared report,لم يتم العثور على مر
 No Copy,بدون نسخ
 No Permissions set for this criteria.,لم يتم تعيين صلاحيات لهذه المعايير.
 No Permissions Specified,لم يتم تحديد صلاحيات
-No RQ Workers connected. Try restarting the bench.,لا يوجد عمال RQ متصلون. حاول إعادة تشغيل Bench.
+No RQ Workers connected. Try restarting the bench.,لا يوجد عمال RQ متصلون. يلزم إعادة تشغيل Bench.
 No user has the role <strong>{0}</strong>,لا يوجد مستخدم لديه الدور <strong>{0}</strong>
 Non Negative,غير سالب
 Normalized Query,استعلام موحد
@@ -3062,7 +3062,7 @@ Custom Fields cannot be added to core DocTypes.,لا يمكن إضافة الح�
 Customizations Reset,تمت إعادة تعيين التخصيصات
 Customize Child Table,تخصيص الجدول الفرعي
 Customize Form Field,حقل تخصيص النموذج
-"Don't HTML Encode HTML tags like &lt;script&gt; or just characters like &lt; or &gt;, as they could be intentionally used in this field",لا ترمّز وسوم HTML مثل &lt;script&gt; أو الأحرف مثل &lt; أو &gt;، لأنها قد تستخدم عمدًا في هذا الحقل
+"Don't HTML Encode HTML tags like &lt;script&gt; or just characters like &lt; or &gt;, as they could be intentionally used in this field",عدم ترميز وسوم HTML مثل &lt;script&gt; أو الأحرف مثل &lt; أو &gt;، لأنها قد تستخدم عمدا في هذا الحقل
 Enable bulk edit for child table fields in Form view.,تفعيل التعديل الجماعي لحقول الجدول الفرعي في عرض النموذج.
 Export Custom Permissions,تصدير الصلاحيات المخصصة
 Export only customizations assigned to the selected module.<br><span class='text-muted'><strong>Note:</strong> You must set the <em>Module (for export)</em> field on Custom Field and Property Setter records before applying this filter.</span><p class='alert alert-warning'> <strong>Warning:</strong> Customizations from other modules will be excluded.</p>,تصدير التخصيصات المعينة للوحدة المحددة فقط.<br><span class='text-muted'><strong>ملاحظة:</strong> يجب تعيين حقل <em>الوحدة (للتصدير)</em> في سجلات حقل مخصص ومعدّل الخاصية قبل تطبيق عامل التصفية هذا.</span><p class='alert alert-warning'> <strong>تحذير:</strong> سيتم استبعاد التخصيصات من الوحدات الأخرى.</p>
@@ -3083,7 +3083,7 @@ Label Help,تعليمات التسمية
 Link Filters,عوامل تصفية الروابط
 Mandatory Depends On,الإلزام يعتمد على
 Module to Export,الوحدة المراد تصديرها
-Name of the Document Type (DocType) you want this field to be linked to. e.g. Customer,اسم نوع المستند (DocType) الذي تريد ربط هذا الحقل به. مثال: العميل
+Name of the Document Type (DocType) you want this field to be linked to. e.g. Customer,اسم نوع المستند (DocType) المراد ربط هذا الحقل به. مثال: العميل
 No changes to sync,لا توجد تغييرات للمزامنة
 Only standard DocTypes are allowed to be customized from Customize Form.,لا يسمح إلا بتخصيص أنواع المستندات القياسية من تخصيص النموذج.
 Options Help,تعليمات الخيارات
@@ -3117,20 +3117,20 @@ You can't set standard field {0} as virtual,لا يمكن تعيين الحقل 
 You cannot unset 'Read Only' for field {0},لا يمكن إلغاء تعيين 'للقراءة فقط' للحقل {0}
 {0} updated,تم تحديث {0}
 Cannot change field type in {0}: some existing values cannot be converted to the new type,لا يمكن تغيير نوع الحقل في {0}: تعذّر تحويل بعض القيم الحالية إلى النوع الجديد
-Child query fields for '{0}' must be a list or tuple.,يجب أن تكون حقول الاستعلام الفرعي لـ '{0}' قائمة أو Tuple.
+Child query fields for '{0}' must be a list or tuple.,يجب أن تكون حقول الاستعلام الفرعي لـ '{0}' قائمة أو صف مرتب (tuple).
 Error parsing nested filters: {0}. {1},خطأ في تحليل عوامل التصفية المتداخلة: {0}. {1}
 "Expected 'and' or 'or' operator, found: {0}","كان من المتوقع وجود عامل الربط ""و"" أو ""أو""، ولكن عثر على: {0}"
 Fieldname {0} cannot have special characters like {1},لا يمكن أن يحتوي اسم الحقل {0} على أحرف خاصة مثل {1}
-"Fields must be a string, list, tuple, pypika Field, or pypika Function",يجب أن تكون الحقول عبارة عن سلسلة نصية، أو قائمة، أو Tuple، أو حقل pypika، أو دالة pypika
+"Fields must be a string, list, tuple, pypika Field, or pypika Function",يجب أن تكون الحقول عبارة عن سلسلة نصية، أو قائمة، أو صف مرتب (tuple)، أو حقل pypika، أو دالة pypika
 Function {0} requires arguments but none were provided,تتطلب الدالة {0} وسائط، ولكن لم يتم توفير أي منها
 Incompatible Values,قيم غير متوافقة
 Insufficient Permission for {0},صلاحية غير كافية لـ {0}
 Invalid Filter,عامل تصفية غير صالح
-Invalid filter condition: {0}. Expected a list or tuple.,شرط التصفية غير صالح: {0}. كان من المتوقع وجود قائمة أو Tuple.
+Invalid filter condition: {0}. Expected a list or tuple.,شرط التصفية غير صالح: {0}. كان من المتوقع وجود قائمة أو صف مرتب (tuple).
 Invalid simple filter format: {0},تنسيق عامل تصفية بسيط غير صالح: {0}
-Invalid start for filter condition: {0}. Expected a list or tuple.,بداية غير صالحة لشرط التصفية: {0}. كان من المتوقع وجود قائمة أو Tuple.
+Invalid start for filter condition: {0}. Expected a list or tuple.,بداية غير صالحة لشرط التصفية: {0}. كان من المتوقع وجود قائمة أو صف مرتب (tuple).
 Invalid {0} dictionary format,تنسيق قاموس {0} غير صالح
-Nested filters must be provided as a list or tuple.,يجب توفير عوامل التصفية المتداخلة كقائمة أو Tuple.
+Nested filters must be provided as a list or tuple.,يجب توفير عوامل التصفية المتداخلة كقائمة أو صف مرتب (tuple).
 Offset must be a non-negative integer,يجب أن تكون الإزاحة عددًا صحيحًا غير سالب
 Order By must be a string,يجب أن تكون عبارة Order By سلسلة نصية
 Permission Error,خطأ في الصلاحية
@@ -3522,7 +3522,7 @@ Emails Pulled,تم سحب رسائل البريد الإلكتروني
 Enabled email inbox for user {0},تم تمكين صندوق الوارد للمستخدم {0}
 Error in Notification,خطأ في الإشعار
 "Expression, Optional",تعبير، اختياري
-Failed to retrieve the list of IMAP folders from the server. Please ensure the mailbox is accessible and the account has permission to list folders.,تعذر استرداد قائمة مجلدات IMAP من الخادم. تأكد من إمكانية الوصول إلى صندوق البريد ومن أن للحساب صلاحية عرض المجلدات.
+Failed to retrieve the list of IMAP folders from the server. Please ensure the mailbox is accessible and the account has permission to list folders.,تعذر استرداد قائمة مجلدات IMAP من الخادم. يلزم التأكد من إمكانية الوصول إلى صندوق البريد ومن أن للحساب صلاحية عرض المجلدات.
 Filter Meta,البيانات الوصفية للتصفية
 Filters Display,عرض عوامل التصفية
 Filters Editor,محرر عوامل التصفية
@@ -3537,7 +3537,7 @@ Headers must be a dictionary,يجب أن تكون الترويسات قاموس�
 Headline of the in-app notification. Falls back to Subject if left blank. Supports Jinja.,عنوان الإشعار داخل التطبيق. يستخدم الموضوع إذا ترك فارغًا. يدعم Jinja.
 "If enabled, the notification will show up in the notifications dropdown on the top right corner of the navigation bar.",عند التمكين، سيظهر الإشعار في القائمة المنسدلة للإشعارات في الزاوية العلوية اليمنى من شريط التنقل.
 If non standard port (e.g. 587),إذا كان المنفذ غير قياسي (مثل 587)
-"If non standard port (e.g. 587). If on Google Cloud, try port 2525.",إذا كان المنفذ غير قياسي (مثل 587). إذا كنت على Google Cloud، فجرّب المنفذ 2525.
+"If non standard port (e.g. 587). If on Google Cloud, try port 2525.",إذا كان المنفذ غير قياسي (مثل 587). عند الاستضافة على Google Cloud، يمكن تجربة المنفذ 2525.
 "If non-standard port (e.g. POP3: 995/110, IMAP: 993/143)",إذا كان المنفذ غير قياسي (مثل POP3: 995/110، IMAP: 993/143)
 Ignore attachments over this size,تجاهل المرفقات التي يتجاوز حجمها هذا الحد
 Import Subscribers,استيراد المشتركين
@@ -3607,7 +3607,7 @@ Suspend Sending,تعليق الإرسال
 System Notification,إشعار النظام
 To allow more reports update limit in System Settings.,للسماح بمزيد من التقارير، يلزم تعديل الحد في إعدادات النظام.
 To Date Field,"حقل ""إلى تاريخ"""
-"To use Slack Channel, add a <a href=""#List/Slack%20Webhook%20URL/List"">Slack Webhook URL</a>.","لاستخدام قناة Slack، أضف <a href=""#List/Slack%20Webhook%20URL/List"">رابط Slack Webhook</a>."
+"To use Slack Channel, add a <a href=""#List/Slack%20Webhook%20URL/List"">Slack Webhook URL</a>.","لاستخدام قناة Slack، يلزم إضافة <a href=""#List/Slack%20Webhook%20URL/List"">رابط Slack Webhook</a>."
 Trigger Method,طريقة التشغيل
 "Trigger on valid methods like ""before_insert"", ""after_update"", etc (will depend on the DocType selected)","التشغيل عند الطرق الصالحة مثل ""before_insert"" و""after_update"" وغيرها (حسب نوع المستند المحدد)"
 UIDNEXT,UIDNEXT
@@ -3681,7 +3681,7 @@ DocType must be Submittable for the selected Doc Event,يجب أن يكون نو
 Domain is required.,النطاق مطلوب.
 Enable Push Notification Relay,تفعيل تمرير الإشعارات الفورية
 Enable Security,تمكين الأمان
-"Enabling this will register your site on a central relay server to send push notifications for all installed apps through Firebase Cloud Messaging. This server only stores user tokens and error logs, and no messages are saved.",سيؤدي تفعيل هذا إلى تسجيل موقعك على خادم تمرير مركزي لإرسال إشعارات فورية لجميع التطبيقات المثبتة عبر Firebase Cloud Messaging. يخزن هذا الخادم رموز المستخدم وسجلات الأخطاء فقط، ولا تحفظ أي رسائل.
+"Enabling this will register your site on a central relay server to send push notifications for all installed apps through Firebase Cloud Messaging. This server only stores user tokens and error logs, and no messages are saved.",يسجل تفعيل هذا الخيار الموقع على خادم تمرير مركزي لإرسال إشعارات فورية لجميع التطبيقات المثبتة عبر خدمة الإشعارات من Firebase. لا يخزن هذا الخادم إلا رموز المستخدم وسجلات الأخطاء، ولا تحفظ أي رسائل.
 Enter Client Id and Client Secret in Google Settings.,يلزم إدخال معرف العميل والمفتاح السري للعميل في إعدادات Google.
 Event Synced with Google Calendar.,تمت مزامنة الحدث مع تقويم Google.
 Facebook,Facebook
@@ -3756,9 +3756,9 @@ Please enter Access Token URL,يلزم إدخال رابط رمز الوصول
 Please enter Authorize URL,يلزم إدخال رابط التفويض
 Please enter Base URL,يلزم إدخال الرابط الأساسي
 Please enter Client Secret before social login is enabled,يلزم إدخال المفتاح السري للعميل قبل تمكين تسجيل الدخول الاجتماعي
-Please enter OpenID Configuration URL,يرجى إدخال رابط تهيئة OpenID
+Please enter OpenID Configuration URL,يلزم إدخال رابط تهيئة OpenID
 Please enter Redirect URL,يلزم إدخال رابط إعادة التوجيه
-Please Install the ldap3 library via pip to use ldap functionality.,يرجى تثبيت مكتبة ldap3 عبر pip لاستخدام وظائف LDAP.
+Please Install the ldap3 library via pip to use ldap functionality.,يلزم تثبيت مكتبة ldap3 عبر pip لاستخدام وظائف LDAP.
 Policy URI,URI السياسة
 Provider Name,اسم مزود الخدمة
 Pull from Google Calendar,سحب من تقويم Google
@@ -3910,7 +3910,7 @@ chrome,chrome
 Create New,إنشاء جديد
 Custom CSS,CSS مخصص
 Custom HTML,HTML مخصص
-Custom HTML Help,مساعدة الكود المخصص
+Custom HTML Help,مساعدة HTML المخصص
 Edit Custom HTML,تعديل HTML المخصص
 Edit Format,تعديل التنسيق
 Edit Heading,تعديل العنوان الرئيسي
@@ -3944,7 +3944,7 @@ Monospace,Monospace
 Name of the new Print Format,اسم تنسيق الطباعة الجديد
 No Preview,لا توجد معاينة
 No Printer is Available.,لا توجد طابعة متاحة.
-Please attach an image file to set HTML for Letter Head.,يرجى إرفاق ملف صورة لتعيين كود HTML للترويسة.
+Please attach an image file to set HTML for Letter Head.,يلزم إرفاق ملف صورة لتعيين رمز HTML للترويسة.
 Please contact your system manager to install correct version.,يلزم التواصل مع مدير النظام لتثبيت الإصدار الصحيح.
 Please duplicate this to make changes,يلزم إنشاء نسخة لإجراء التغييرات
 Please remove the printer mapping in Printer Settings and try again.,يلزم إزالة مطابقة الطابعة في إعدادات الطابعة وإعادة المحاولة.
@@ -4336,7 +4336,7 @@ Please try again,يلزم إعادة المحاولة
 Portrait,عمودي
 Preparing Report,جار إعداد التقرير
 Prepend the template to the email message,إضافة القالب في بداية رسالة البريد الإلكتروني
-Press Alt Key to trigger additional shortcuts in Menu and Sidebar,اضغط على مفتاح Alt لتشغيل اختصارات إضافية في القائمة والشريط الجانبي
+Press Alt Key to trigger additional shortcuts in Menu and Sidebar,الضغط على مفتاح Alt لتشغيل اختصارات إضافية في القائمة والشريط الجانبي
 Previous,السابق
 Previous,السابق,Go to previous slide
 Previous Document,المستند السابق
@@ -4618,7 +4618,7 @@ Failed to export python type hints,فشل تصدير تلميحات أنواع P
 A word by itself is easy to guess.,الكلمة المنفردة سهلة التخمين.
 All-uppercase is almost as easy to guess as all-lowercase.,الأحرف الكبيرة كلها سهلة التخمين تقريبًا مثل الأحرف الصغيرة كلها.
 Avoid dates and years that are associated with you.,يلزم تجنب التواريخ والسنوات المرتبطة بالمستخدم.
-Avoid sequences like abc or 6543 as they are easy to guess,تجنب التسلسلات مثل abc أو 6543 لأنها سهلة التخمين
+Avoid sequences like abc or 6543 as they are easy to guess,يلزم تجنب تسلسلات الأحرف أو الأرقام المتتالية مثل 6543 لأنها سهلة التخمين
 Avoid years that are associated with you.,يلزم تجنب السنوات المرتبطة بالمستخدم.
 Cannot register an empty XLSX style,لا يمكن تسجيل نمط XLSX فارغ
 Capitalization doesn't help very much.,استخدام الأحرف الكبيرة لا يفيد كثيرًا.
@@ -4650,7 +4650,7 @@ Recent years are easy to guess.,السنوات الأخيرة سهلة التخ�
 "Repeats like ""aaa"" are easy to guess","التكرارات مثل ""aaa"" سهلة التخمين"
 "Repeats like ""abcabcabc"" are only slightly harder to guess than ""abc""","التكرارات مثل ""abcabcabc"" أصعب قليلًا فقط في التخمين من ""abc"""
 Root {0} cannot be deleted,لا يمكن حذف الجذر {0}
-Server Scripts are disabled. Please enable server scripts from bench configuration.,تم تعطيل البرامج النصية للخادم. يرجى تفعيل البرامج النصية للخادم من إعدادات Bench.
+Server Scripts are disabled. Please enable server scripts from bench configuration.,البرامج النصية للخادم معطلة. يلزم تفعيلها من إعدادات Bench.
 Short keyboard patterns are easy to guess,أنماط لوحة المفاتيح القصيرة سهلة التخمين
 Straight rows of keys are easy to guess,صفوف المفاتيح المتتالية سهلة التخمين
 This is a top-10 common password.,هذه من أكثر 10 كلمات مرور شيوعًا.
@@ -7482,7 +7482,7 @@ Unreconcile,إلغاء التسوية
 Unreconciled,غير مسوى
 Unreconciled Transactions,الحركات غير المسواة
 Updating...,جار التحديث...
-"Upload your bank statement file to start the import process. We support CSV, XLSX and PDF files.",ارفع ملف كشف حسابك البنكي لبدء عملية الاستيراد. ندعم ملفات CSV وXLSX وPDF.
+"Upload your bank statement file to start the import process. We support CSV, XLSX and PDF files.",رفع ملف كشف الحساب البنكي لبدء عملية الاستيراد. الصيغ المدعومة: CSV وXLSX وPDF.
 Uploading...,جار الرفع...
 Use Suggestion,استخدام الاقتراح
 View all reconciliation actions taken in this session,عرض جميع إجراءات التسوية المتخذة في هذه الجلسة
@@ -7493,7 +7493,7 @@ View older transactions,عرض الحركات الأقدم
 View transaction,عرض الحركة
 View transactions,عرض الحركات
 Voucher Name,اسم السند
-"We support uploading CSV, XLSX, XLS and PDF files. Please make sure the file contains the correct columns.",ندعم رفع ملفات CSV وXLSX وXLS وPDF. يرجى التأكد من أن الملف يحتوي على الأعمدة الصحيحة.
+"We support uploading CSV, XLSX, XLS and PDF files. Please make sure the file contains the correct columns.",الصيغ المدعومة للرفع: CSV وXLSX وXLS وPDF. يلزم أن يحتوي الملف على الأعمدة الصحيحة.
 We've auto-detected the details of the statement file.,اكتشف النظام تفاصيل ملف كشف الحساب تلقائيا.
 We've found 1 existing transaction in the system that conflicts with the transactions in the statement file. Are you sure you want to proceed with the import?,وجد النظام حركة واحدة موجودة تتعارض مع الحركات الواردة في ملف كشف الحساب. متابعة الاستيراد؟
 We've found 1 transaction in the statement file that will be imported into the system. Please review the details below and click the 'Import' button to proceed.,توجد حركة واحدة في ملف كشف الحساب ستستورد إلى النظام. يلزم مراجعة التفاصيل أدناه ثم النقر على زر 'استيراد' للمتابعة.
@@ -8079,7 +8079,7 @@ Failed to send email for campaign {0} to {1},تعذر إرسال البريد ا
 Fetch Latest Exchange Rate,جلب أحدث سعر صرف
 Frappe CRM,Frappe CRM
 Frappe CRM Allowed User,المستخدم المسموح له في Frappe CRM
-Frappe CRM data synchronization is not enabled on ERPNext. Contact System Manager of ERPNext.,مزامنة بيانات Frappe CRM غير مفعلة في ERPNext. تواصل مع مدير النظام في ERPNext.
+Frappe CRM data synchronization is not enabled on ERPNext. Contact System Manager of ERPNext.,مزامنة بيانات Frappe CRM غير مفعلة في ERPNext. يلزم التواصل مع مدير النظام في ERPNext.
 From Customer,من العميل
 From Time ,من وقت 
 Fulfilled,منفذ
@@ -8140,7 +8140,7 @@ Party User,مستخدم الطرف
 Phone Ext.,رقم التحويلة
 Pipeline By,مسار المبيعات حسب
 Please add a valid Holiday List on Appointment Booking Settings.,يلزم إضافة قائمة عطلات صالحة في إعدادات حجز المواعيد.
-Please add atleast one user on Allowed Users to allow Data Synchronization from Frappe CRM site.,يرجى إضافة مستخدم واحد على الأقل في المستخدمين المسموح لهم للسماح بمزامنة البيانات من موقع Frappe CRM.
+Please add atleast one user on Allowed Users to allow Data Synchronization from Frappe CRM site.,يلزم إضافة مستخدم واحد على الأقل في المستخدمين المسموح لهم للسماح بمزامنة البيانات من موقع Frappe CRM.
 Please fill up the Availability of Slots table to enable Appointment Scheduling.,يلزم تعبئة جدول توفر الفترات لتفعيل جدولة المواعيد.
 Please select a Holiday List to enable Appointment Scheduling.,يلزم اختيار قائمة عطلات لتفعيل جدولة المواعيد.
 Please set a primary email ID for the Contact {0},يلزم تحديد بريد إلكتروني رئيسي لجهة الاتصال {0}
@@ -8174,13 +8174,13 @@ Skype ID,معرّف Skype
 Success Redirect URL,رابط إعادة التوجيه عند النجاح
 The Campaign '{0}' already exists for the {1} '{2}',الحملة '{0}' موجودة بالفعل لـ {1} '{2}'
 The difference between from time and To Time must be a multiple of Appointment,يجب أن يكون الفرق بين من وقت وإلى وقت من مضاعفات مدة الموعد
-"This module is scheduled for deprecation and will be completely removed in version 17, please use <a href=""https://frappe.io/crm"">Frappe CRM</a> instead.","هذه الوحدة مقررة للإيقاف وستزال كليًا في الإصدار 17، يرجى استخدام <a href=""https://frappe.io/crm"">Frappe CRM</a> بدلًا منها."
+"This module is scheduled for deprecation and will be completely removed in version 17, please use <a href=""https://frappe.io/crm"">Frappe CRM</a> instead.","هذه الوحدة مقررة للإيقاف وستزال كليا في الإصدار 17، والبديل هو <a href=""https://frappe.io/crm"">Frappe CRM</a>."
 To Date is mandatory,إلى تاريخ إلزامي
 Unfulfilled,غير منفذ
 Unverified,غير متحقق منه
 Update the modified timestamp on new communications received in Lead & Opportunity.,تحديث الطابع الزمني للتعديل عند ورود مراسلات جديدة في العميل المحتمل والفرصة.
 Update timestamp on new communication,تحديث الطابع الزمني عند ورود مراسلة جديدة
-User not allowed to synchronize data from Frappe CRM on ERPNext. Contact System Manager of ERPNext.,المستخدم غير مسموح له بمزامنة البيانات من Frappe CRM إلى ERPNext. تواصل مع مدير النظام في ERPNext.
+User not allowed to synchronize data from Frappe CRM on ERPNext. Contact System Manager of ERPNext.,المستخدم غير مسموح له بمزامنة البيانات من Frappe CRM إلى ERPNext. يلزم التواصل مع مدير النظام في ERPNext.
 Verification Link Expiry Duration,مدة انتهاء صلاحية رابط التحقق
 Verification Token,الرمز المميز للتحقق
 View Leads,عرض العملاء المحتملين
@@ -8207,7 +8207,7 @@ Plaid Client ID,معرّف العميل في Plaid
 Plaid Environment,بيئة Plaid
 Plaid Secret,المفتاح السري لـ Plaid
 Plaid transactions sync error,خطأ في مزامنة معاملات Plaid
-Please check your Plaid client ID and secret values,يرجى التحقق من معرّف العميل والمفتاح السري في Plaid
+Please check your Plaid client ID and secret values,يلزم التحقق من معرف العميل والمفتاح السري في Plaid
 Reset Plaid Link,إعادة ضبط رابط Plaid
 sandbox,بيئة الاختبار
 There was an error updating Bank Account {} while linking with Plaid.,حدث خطأ أثناء تحديث الحساب البنكي {} أثناء الربط مع Plaid.
@@ -8817,7 +8817,7 @@ Update BOM Cost Automatically,تحديث تكلفة قائمة المواد تل
 Update latest price in all BOMs,تحديث آخر الأسعار في جميع قوائم المواد
 Use Multi-Level BOM,استخدام قائمة مواد متعددة المستويات
 Users can make manufacture entry against Job Cards,يمكن للمستخدمين إنشاء حركة تصنيع مقابل بطاقات العمل
-"Valuation Rate and Manual value this item on its own and deduct that cost from the raw material cost, like the pre-v16 scrap items. % of Component Cost allocates a percentage of the remaining raw material cost.",يقيّم خيارا سعر التقييم واليدوي هذا الصنف بشكل مستقل ويخصمان تكلفته من تكلفة المواد الخام، مثل أصناف الخردة قبل الإصدار v16. ويخصص خيار % من تكلفة المكون نسبة من تكلفة المواد الخام المتبقية.
+"Valuation Rate and Manual value this item on its own and deduct that cost from the raw material cost, like the pre-v16 scrap items. % of Component Cost allocates a percentage of the remaining raw material cost.","يقيم الخياران ""سعر التقييم"" و""يدوي"" هذا الصنف بشكل مستقل ويخصمان تكلفته من تكلفة المواد الخام، مثل أصناف الخردة قبل الإصدار v16. يخصص خيار ""% من تكلفة المكون"" نسبة من تكلفة المواد الخام المتبقية."
 Valuation Type,نوع التقييم
 Variant BOM,قائمة مواد المتغير
 Variant Item,صنف متغير
@@ -10911,7 +10911,7 @@ The selected item cannot have Batch,لا يمكن أن يكون للصنف ال�
 The Serial and Batch Bundle {0} is not valid for this transaction. The 'Type of Transaction' should be 'Outward' instead of 'Inward' in Serial and Batch Bundle {0},حزمة الرقم التسلسلي والتشغيلة {0} غير صالحة لهذه المعاملة. يجب أن يكون 'نوع المعاملة' 'صادر' بدلًا من 'وارد' في حزمة الرقم التسلسلي والتشغيلة {0}
 The serial and batch bundle {0} not linked to {1} {2},حزمة الرقم التسلسلي والتشغيلة {0} غير مرتبطة بـ {1} {2}
 The serial no {0} does not belong to item {1},الرقم التسلسلي {0} لا يتبع الصنف {1}
-"The stock for the item {0} in the {1} warehouse was negative on the {2}. You should create a positive entry {3} before the date {4} and time {5} to post the correct valuation rate. For more details, please read the <a href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-negative-stock'>documentation<a>.",كان رصيد الصنف {0} في المستودع {1} سالبًا في {2}. يجب عليك إنشاء قيد موجب {3} قبل التاريخ {4} والوقت {5} لتسجيل سعر التقييم الصحيح. لمزيد من التفاصيل، يرجى قراءة <a href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-negative-stock'>الوثائق<a>.
+"The stock for the item {0} in the {1} warehouse was negative on the {2}. You should create a positive entry {3} before the date {4} and time {5} to post the correct valuation rate. For more details, please read the <a href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-negative-stock'>documentation<a>.",كان رصيد الصنف {0} في المستودع {1} سالبا في {2}. يلزم إنشاء قيد موجب {3} قبل التاريخ {4} والوقت {5} لتسجيل سعر التقييم الصحيح. لمزيد من التفاصيل: <a href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-negative-stock'>الوثائق<a>.
 "The stock has been reserved for the following Items and Warehouses, un-reserve the same to {0} the Stock Reconciliation: <br /><br /> {1}",المخزون محجوز للأصناف والمستودعات التالية، ويلزم إلغاء حجزه لـ {0} تسوية المخزون: <br /><br /> {1}
 "The task has been enqueued as a background job. In case there is any issue on processing in background, the system will add a comment about the error on this Stock Reconciliation and revert to the Draft stage",أضيفت المهمة إلى قائمة الانتظار كمهمة في الخلفية. في حال وجود أي مشكلة أثناء المعالجة في الخلفية، سيضيف النظام تعليقًا حول الخطأ في تسوية المخزون هذه ويعيدها إلى مرحلة المسودة
 "The task has been enqueued as a background job. In case there is any issue on processing in background, the system will add a comment about the error on this Stock Reconciliation and revert to the Submitted stage",أضيفت المهمة إلى قائمة الانتظار كمهمة في الخلفية. في حال وجود أي مشكلة أثناء المعالجة في الخلفية، سيضيف النظام تعليقًا حول الخطأ في تسوية المخزون هذه ويعيدها إلى مرحلة الاعتماد
@@ -11384,7 +11384,7 @@ Expense Tax,ضريبة المصروف
 File Preview,معاينة الملف
 Geolocation is not supported by your current browser,المتصفح الحالي لا يدعم تحديد الموقع الجغرافي
 Get the app on your device for easy access & a better experience!,تثبيت التطبيق على الجهاز لوصول أسهل وتجربة أفضل!
-Get the app on your iPhone for easy access & a better experience,ثبّت التطبيق على جهاز iPhone لوصول أسهل وتجربة أفضل
+Get the app on your iPhone for easy access & a better experience,تثبيت التطبيق على جهاز iPhone لوصول أسهل وتجربة أفضل
 Go to Login,الانتقال إلى تسجيل الدخول
 Go to Reset Password page,الانتقال إلى صفحة إعادة تعيين كلمة المرور
 "Hey, {0} 👋",مرحبًا، {0} 👋
@@ -11702,7 +11702,7 @@ Employee {0} has already applied for Shift {1}: {2} that overlaps within this pe
 Employee {0} has already applied for {1} between {2} and {3} : {4},سبق أن تقدم الموظف {0} بطلب {1} بين {2} و{3} : {4}
 Employee {0} not found in Training Event Participants.,لم يعثر على الموظف {0} ضمن المشاركين في الدورة التدريبية.
 Employees cannot give feedback to themselves. Use {0} instead: {1},لا يمكن للموظفين تقديم ملاحظات لأنفسهم. استخدم {0} بدلًا من ذلك: {1}
-Employees on Half Day HTML,HTML الموظفين في نصف يوم
+Employees on Half Day HTML,HTML الموظفين المسجلين نصف يوم
 Employees will miss holiday reminders from {} until {}. <br> Do you want to proceed with this change?,لن يتلقى الموظفون تذكيرات العطلات من {} حتى {}. <br> تأكيد المتابعة بهذا التغيير؟
 Employees without Feedback: {0},الموظفون دون ملاحظات: {0}
 Employees without Goals: {0},الموظفون دون أهداف: {0}
@@ -12290,7 +12290,7 @@ Updated the status of Job Offer {0} for the linked Job Applicant {1} to {2},تم
 Updated the status of linked Job Applicant {0} to {1},تم تحديث حالة المتقدم للوظيفة المرتبط {0} إلى {1}
 "You may add additional details, if any, and submit the offer.",يمكن إضافة تفاصيل إضافية إن وجدت، ثم اعتماد العرض.
 Employee Advance Account,حساب سلف الموظفين
-"If you are using loans in salary slips, please install the {0} app from Frappe Cloud Marketplace or GitHub to continue using loan integration with payroll.",إذا كنت تستخدم القروض في قسائم الرواتب، فيرجى تثبيت تطبيق {0} من سوق Frappe Cloud أو GitHub لمواصلة استخدام تكامل القروض مع الرواتب.
+"If you are using loans in salary slips, please install the {0} app from Frappe Cloud Marketplace or GitHub to continue using loan integration with payroll.",عند استخدام القروض في قسائم الرواتب، يلزم تثبيت تطبيق {0} من سوق Frappe Cloud أو GitHub لمواصلة استخدام تكامل القروض مع الرواتب.
 WARNING: Loan Management module has been separated from ERPNext.,تحذير: فصلت وحدة إدارة القروض عن ERPNext.
  Salary slips starting on or after this date will be considered for arrear calculations, تحتسب قسائم الرواتب التي تبدأ في هذا التاريخ أو بعده في احتساب الفروقات
 <b>Base</b> amount has not been set for the following employee(s): {0},لم يحدّد المبلغ <b>الأساسي</b> للموظفين التاليين: {0}
@@ -13520,7 +13520,7 @@ Items must be a list of Item codes,يجب أن تكون الأصناف قائم�
 Later Stock Closing Entry Exists,يوجد قيد إقفال مخزون لاحق
 Link the Serial and Batch Bundles of the raw materials and finished goods first. Serial / batch nos picked on submit can be mapped after the entry is submitted.,يلزم ربط حزم الأرقام التسلسلية والتشغيلات للمواد الخام والمنتجات التامة أولا. يمكن ربط الأرقام التسلسلية / أرقام التشغيلة المحددة عند الاعتماد بعد اعتماد القيد.
 Map Raw Materials to Finished Goods,ربط المواد الخام بالمنتجات التامة
-Mapping must be a dictionary of raw material entries to finished goods,يجب أن يكون الربط قائمة من قيود المواد الخام إلى المنتجات التامة
+Mapping must be a dictionary of raw material entries to finished goods,يجب أن يكون الربط قاموسا (dict) من قيود المواد الخام إلى المنتجات التامة
 Mapping saved,تم حفظ الربط
 Material Request must be submitted to create Work Orders,يجب اعتماد طلب المواد لإنشاء أوامر العمل
 Minimum quantity should be as per Stock UOM\n\n,يجب أن تكون الكمية الأدنى وفقاً لوحدة قياس المخزون
@@ -15328,7 +15328,7 @@ This bank is not available for salary payments yet. Please contact HR.,هذا ا
 "Please check the ID number. If it is correct, please contact HR.",يلزم التأكد من رقم الهوية، وإذا كان صحيحا يلزم التواصل مع الموارد البشرية.
 IBAN certificate from your bank,شهادة الآيبان من البنك
 "PDF, JPG or PNG, up to {0} MB.",PDF أو JPG أو PNG، بحد أقصى {0} ميغابايت.
-"Please attach the IBAN certificate as a PDF, JPG or PNG file.",يرجى إرفاق شهادة الآيبان بصيغة PDF أو JPG أو PNG.
+"Please attach the IBAN certificate as a PDF, JPG or PNG file.",يلزم إرفاق شهادة الآيبان بصيغة PDF أو JPG أو PNG.
 The IBAN certificate file is larger than {0} MB.,حجم ملف شهادة الآيبان يتجاوز {0} ميغابايت.
 Please attach the IBAN certificate from your bank.,يلزم إرفاق شهادة الآيبان من البنك.
 Bot Log,سجل مساعد الرواتب
@@ -15420,7 +15420,7 @@ Salary Component {0} has no account for {1},مكون الراتب {0} بلا ح�
 The IBAN certificate file is damaged and cannot be opened. Please attach it again or attach a photo of it.,ملف شهادة الآيبان تالف ولا يمكن فتحه. يلزم إرفاقه مرة أخرى أو إرفاق صورة منه.
 Your CV file is damaged and cannot be opened. Please save it again and upload it.,ملف السيرة الذاتية تالف ولا يمكن فتحه. يلزم حفظه مرة أخرى ثم رفعه.
 The Journal Entry draft uses the first option. Choose another option and the Accounts Bot redrafts it.,مسودة قيد اليومية مبنية على الخيار الأول. عند اختيار خيار آخر يعيد بوت المحاسبة صياغتها.
-Choose the customer's Billing Address. B2B invoices need one.,اختر عنوان الفوترة للعميل، ففواتير المنشآت (B2B) تتطلبه.
+Choose the customer's Billing Address. B2B invoices need one.,يلزم اختيار عنوان الفوترة للعميل، لأن فواتير المنشآت (B2B) تتطلبه.
 Send answer to Account Bot,إرسال الإجابة إلى بوت المحاسبة
 Only a stopped Accounts Bot request can be answered.,لا يمكن الرد إلا على طلب بوت المحاسبة المتوقف.
 This Accounts Bot question is no longer open. Reload the form.,لم يعد سؤال بوت المحاسبة هذا مفتوحا. يلزم إعادة تحميل النموذج.
@@ -15760,7 +15760,7 @@ With the company, a host of fixed asset accounts are pre-configured. To ensure y
  - Capital Work in progress (CWIP) account
  - Asset Depreciation account (Expense account)","# حسابات الأصول الثابتة
 
-تُهيّأ مع الشركة مجموعة من حسابات الأصول الثابتة مسبقًا. ولضمان أن تنتج معاملات الأصول قيودًا محاسبية صحيحة، يمكنك مراجعة حسابات الأصول التالية وإعدادها حسب متطلبات عملك.
+تهيأ مع الشركة مجموعة من حسابات الأصول الثابتة مسبقا. ولضمان أن تنتج معاملات الأصول قيودا محاسبية صحيحة، يمكن مراجعة حسابات الأصول التالية وإعدادها حسب متطلبات العمل.
  - حسابات الأصول الثابتة (حساب الأصل)
  - الإهلاك المتراكم
  - حساب الأعمال الرأسمالية تحت التنفيذ (CWIP)
@@ -15789,7 +15789,7 @@ Let’s get a quick walk-through on the various scenarios covered in Stock Entry
 
 Ease of navigating and browsing around the ERPNext is one of our core strengths. In the following video, you will learn how to reach a specific feature in ERPNext via module page or AwesomeBar.","# التنقل في ERPNext
 
-سهولة التنقل والتصفح في ERPNext من أهم نقاط قوتنا. ستتعرف في الفيديو التالي على طريقة الوصول إلى ميزة معيّنة في ERPNext من صفحة الوحدة أو من شريط AwesomeBar."
+سهولة التنقل والتصفح في ERPNext من أهم نقاط قوته. يوضح الفيديو التالي طريقة الوصول إلى ميزة معينة في ERPNext من صفحة الوحدة أو من شريط AwesomeBar."
 "# Purchase an Asset
 
 Assets purchases process if done following the standard Purchase cycle. If capital work in progress is enabled in Asset Category, Asset will be created as soon as Purchase Receipt is created for it. You can quickly create a Purchase Receipt for Asset and see its impact on books of accounts.","# شراء أصل
@@ -15838,15 +15838,15 @@ For Tax Accounts that you want to use in the tax templates, go to:
 
 You can read more about these templates in our documentation [here](https://docs.erpnext.com/docs/user/manual/en/selling/sales-taxes-and-charges-template)","# إعداد الضرائب
 
-أي نظام محاسبي متطور، ومنه ERPNext، يحتسب الضرائب تلقائيًا على معاملاتك. وتستند هذه الحسابات إلى قواعد يحددها المستخدم وفق الأنظمة واللوائح المحلية.
+أي نظام محاسبي متطور، ومنه ERPNext، يحتسب الضرائب تلقائيا على المعاملات. تستند هذه الحسابات إلى قواعد يحددها المستخدم وفق الأنظمة واللوائح المحلية.
 
-يتيح ERPNext ذلك من خلال *قوالب الضرائب*. ويمكن استخدام هذه القوالب في أوامر البيع وفواتير المبيعات. ويمكن أيضًا ضبط الرسوم الأخرى التي قد تنطبق على فواتيرك (مثل الشحن والتأمين وغيرها) كضرائب.
+يتيح ERPNext ذلك من خلال *قوالب الضرائب*. يمكن استخدام هذه القوالب في أوامر البيع وفواتير المبيعات. يمكن أيضا ضبط الرسوم الأخرى التي قد تنطبق على الفواتير (مثل الشحن والتأمين وغيرها) كضرائب.
 
-لتحديد حسابات الضرائب التي تريد استخدامها في قوالب الضرائب، انتقل إلى:
+مكان تحديد حسابات الضرائب المستخدمة في قوالب الضرائب:
 
-`> Accounting > Taxes > Sales Taxes and Charges Template`
+`> المحاسبة > الضرائب > قالب الضرائب على المبيعات`
 
-يمكنك قراءة المزيد عن هذه القوالب في التوثيق [هنا](https://docs.erpnext.com/docs/user/manual/en/selling/sales-taxes-and-charges-template)"
+المزيد عن هذه القوالب في التوثيق [هنا](https://docs.erpnext.com/docs/user/manual/en/selling/sales-taxes-and-charges-template)"
 "# Setup Routing
 
 A Routing stores all Operations along with the description, hourly rate, operation time, batch size, etc. Click below to learn how the Routing template can be created, for quick selection in the BOM.","# إعداد التوجيه
@@ -15924,7 +15924,7 @@ ERPNext مصمم لإدارة المبيعات والمشتريات على مس�
 Hr Settings consists of major settings related to Employee Lifecycle, Leave Management, etc. Click on Explore, to explore Hr Settings.","<h3>إعدادات الموارد البشرية</h3>
 
 تضم إعدادات الموارد البشرية أهم الإعدادات المتعلقة بدورة حياة الموظف وإدارة الإجازات وغيرها. يعرض زر استكشاف إعدادات الموارد البشرية."
-"A DocType (Document Type) is used to insert forms in ERPNext. Forms such as Customer, Orders, and Invoices are Doctypes in the backend. You can also create new DocTypes to create new forms in ERPNext as per your business needs.",يُستخدم نوع المستند (DocType) لإضافة النماذج في ERPNext. فالنماذج مثل العميل والطلبات والفواتير هي أنواع مستندات في النظام. ويمكنك أيضًا إنشاء أنواع مستندات جديدة لإضافة نماذج جديدة في ERPNext حسب احتياجات عملك.
+"A DocType (Document Type) is used to insert forms in ERPNext. Forms such as Customer, Orders, and Invoices are Doctypes in the backend. You can also create new DocTypes to create new forms in ERPNext as per your business needs.",يستخدم نوع المستند (DocType) لإضافة النماذج في ERPNext. فالنماذج مثل العميل والطلبات والفواتير هي أنواع مستندات في النظام. يمكن أيضا إنشاء أنواع مستندات جديدة لإضافة نماذج جديدة في ERPNext حسب احتياجات العمل.
 "A Sales Order is a confirmation of an order from your customer. It is also referred to as Proforma Invoice.
 
 Sales Order at the heart of your sales and purchase transactions. Sales Orders are linked in Delivery Note, Sales Invoices, Material Request, and Maintenance transactions. Through Sales Order, you can track fulfillment of the overall deal towards the customer.","أمر البيع تأكيد لطلب من العميل، ويسمى أيضا الفاتورة المبدئية.
@@ -16069,7 +16069,7 @@ Create Training Program,إنشاء برنامج تدريب
 Create Travel Request,إنشاء طلب السفر
 Create Your First Purchase Invoice,إنشاء أول فاتورة مشتريات
 Create Your First Sales Invoice,إنشاء أول فاتورة مبيعات
-Create a BOM (Bill of Material),أنشئ جدول المواد (BOM)
+Create a BOM (Bill of Material),إنشاء جدول المواد (BOM)
 Create a Course,إنشاء مقرر دراسي
 Create a Customer,إنشاء عميل
 Create a Finished Good,إنشاء منتج تام
