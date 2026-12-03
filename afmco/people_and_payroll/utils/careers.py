@@ -8,7 +8,7 @@ from frappe import _
 from frappe.utils import cint, flt, fmt_money, strip_html, validate_email_address, validate_url
 from frappe.utils.html_utils import sanitize_html
 
-from afmco.people_and_payroll.private_upload import insert_private_file
+from afmco.people_and_payroll.utils.private_upload import insert_private_file
 
 MAX_RESUME_BYTES = 5 * 1024 * 1024
 RESUME_SIGNATURES = {

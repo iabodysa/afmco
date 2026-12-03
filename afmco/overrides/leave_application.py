@@ -11,7 +11,7 @@ from frappe.utils.user import get_users_with_role
 from hrms.hr.doctype.leave_application.leave_application import get_employee_leave_approver, get_leave_balance_on
 from hrms.hr.doctype.leave_ledger_entry.leave_ledger_entry import create_leave_ledger_entry
 
-from afmco.people_and_payroll.employee import FULL_TIME, LEAVE_STATUSES, ON_LEAVE_STATUS
+from afmco.overrides.employee import FULL_TIME, LEAVE_STATUSES, ON_LEAVE_STATUS
 
 NO_SHOW_ALERT_ROLE = "HR Manager"
 REJECTION_WINDOW_DAYS = 90

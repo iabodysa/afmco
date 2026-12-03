@@ -1,7 +1,7 @@
 # Copyright (c) 2026, AFMCO and contributors
 # For license information, please see license.txt
 
-from afmco.people_and_payroll.employee import employees_on_hold
+from afmco.overrides.employee import employees_on_hold
 
 
 class AfmcoShiftType:

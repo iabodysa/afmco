@@ -4,7 +4,7 @@
 import frappe
 from frappe import _
 
-from afmco.people_and_payroll.wps_file import (
+from afmco.people_and_payroll.utils.wps_file import (
 	DEFAULT_BANK_FORMAT,
 	build_file,
 	check_access,

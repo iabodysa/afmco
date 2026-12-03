@@ -1,4 +1,4 @@
-{% include "afmco/public/js/leave_application_dashboard.html" %}
+{% include "afmco/public/js/templates/leave_application_dashboard.html" %}
 
 frappe.ui.form.on('Leave Application', {
     setup: function(frm) {

@@ -23,7 +23,7 @@ const BOT_STATUS_COLORS = {
 };
 const CHIP_TONES = { gray: 'plain', blue: 'blue', yellow: 'amber', orange: 'amber', red: 'red', green: 'green' };
 const SHEET_ASSETS = [
-    '/assets/afmco/js/stepper.js',
+    '/assets/afmco/js/utils/stepper.js',
     '/assets/afmco/css/stepper.css',
     '/assets/afmco/css/payment_requisition_summary.css',
     '/assets/afmco/css/client_timesheet.css',

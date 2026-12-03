@@ -14,7 +14,7 @@ from frappe import _
 from frappe.core.utils import html2text
 from frappe.utils import cstr, flt, get_url, md_to_html
 
-from afmco.people_and_payroll.iban import recorded_swift_codes
+from afmco.people_and_payroll.utils.iban import recorded_swift_codes
 
 PAGE = "wps-file"
 FILE_FIELDS = (

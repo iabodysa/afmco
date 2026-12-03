@@ -3,7 +3,7 @@
 import frappe
 from frappe.utils import cint
 
-from afmco.people_and_payroll.leave_policy_renewal import RENEWAL_TIMEOUT, renew
+from afmco.people_and_payroll.utils.leave_policy_renewal import RENEWAL_TIMEOUT, renew
 
 
 @frappe.whitelist(methods=["POST"])

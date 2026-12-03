@@ -4,13 +4,14 @@
 import frappe
 from hrms.payroll.doctype.payroll_entry import payroll_entry
 
-from afmco.people_and_payroll.employee import HOLD_STATUS
-from afmco.people_and_payroll.payroll_entry import (
+from afmco.overrides.employee import HOLD_STATUS
+from afmco.overrides.payroll_entry import (
 	bank_fee_defaults,
 	build_accrual_entry,
 	build_bank_entry,
 	build_employee_wise_entry,
 )
+from afmco.people_and_payroll.utils.payroll_entry import readable_payroll_entry
 
 
 @frappe.whitelist()
@@ -22,12 +23,6 @@ def employee_query(doctype, txt, searchfield, start, page_len, filters):
 		*frappe.get_all("Employee", filters={"status": HOLD_STATUS}, pluck="name"),
 	]
 	return payroll_entry.employee_query(doctype, txt, searchfield, start, page_len, filters)
-
-
-def readable_payroll_entry(name):
-	payroll_entry = frappe.get_doc("Payroll Entry", name)
-	payroll_entry.check_permission("read")
-	return payroll_entry
 
 
 @frappe.whitelist()

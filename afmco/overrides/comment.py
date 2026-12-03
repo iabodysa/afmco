@@ -3,9 +3,7 @@
 
 import frappe
 
-from afmco.financial_operations import accounts_bot_choice
-
-
+from afmco.financial_operations.utils import accounts_bot_choice
 class AfmcoComment:
 	def after_insert(self):
 		super().after_insert()

@@ -7,7 +7,7 @@ from frappe.model.document import Document
 from frappe.utils import getdate, nowdate, validate_iban
 
 from afmco.people_and_payroll.doctype.iban_update.iban_update import validate_saudi_iban
-from afmco.people_and_payroll.iban import (
+from afmco.people_and_payroll.utils.iban import (
 	INTERNATIONAL,
 	get_current_temporary_ibans,
 	is_current,

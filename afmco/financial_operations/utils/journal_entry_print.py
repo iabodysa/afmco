@@ -6,13 +6,13 @@ from frappe import _
 from frappe.translate import print_language
 from frappe.utils import flt, get_fullname, in_words, money_in_words
 
-from afmco.financial_operations.journal_entry_dossier import split
-from afmco.financial_operations.requisition_pack import (
+from afmco.financial_operations.utils.journal_entry_dossier import split
+from afmco.financial_operations.utils.requisition_pack import (
 	IMAGE_EXTENSIONS,
 	JOURNAL_ENTRY,
 	file_extension,
 )
-from afmco.financial_operations.saudi_riyal import riyal_words
+from afmco.financial_operations.utils.saudi_riyal import riyal_words
 
 SUBMIT_CHANGE = '%["docstatus",0,1]%'
 

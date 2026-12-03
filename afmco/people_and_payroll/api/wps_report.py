@@ -3,7 +3,7 @@
 
 import frappe
 
-from afmco.people_and_payroll.wps_file import build_payroll_entry_file
+from afmco.people_and_payroll.utils.wps_file import build_payroll_entry_file
 
 
 @frappe.whitelist()

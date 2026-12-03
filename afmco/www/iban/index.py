@@ -4,8 +4,8 @@
 import frappe
 from frappe import _
 
-from afmco.people_and_payroll.iban import BANK_CODES
-from afmco.people_and_payroll.iban_request import MAX_CERTIFICATE_BYTES
+from afmco.people_and_payroll.utils.iban import BANK_CODES
+from afmco.people_and_payroll.utils.iban_request import MAX_CERTIFICATE_BYTES
 from afmco.www.portal.index import set_site_context
 
 no_cache = 1

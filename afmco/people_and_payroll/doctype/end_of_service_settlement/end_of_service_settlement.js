@@ -28,7 +28,7 @@ frappe.ui.form.on('End of Service Settlement', {
   },
     refresh: function(frm) {
         add_qiwa_calculator_button(frm);
-        frappe.require(["/assets/afmco/js/attachment_check.js", "/assets/afmco/css/attachment_check.css"], () => afmco.attachment_check.render(frm));
+        frappe.require(["/assets/afmco/js/utils/attachment_check.js", "/assets/afmco/css/attachment_check.css"], () => afmco.attachment_check.render(frm));
         renderEOSCalculations(frm);
         showEosCalculationDetails(frm);
         frm.user_confirmed = false;
@@ -85,7 +85,7 @@ frappe.ui.form.on('End of Service Settlement', {
     }
     if (frm.doc.workflow_state === 'Waiting Accountant Approval') {
       frm.add_custom_button(frappe._('Get Advance Leave Salary'), () => {
-        frappe.require('/assets/afmco/js/leave_balance_dialog.js', () => afmco.leave_balance.calculate(frm));
+        frappe.require('/assets/afmco/js/utils/leave_balance_dialog.js', () => afmco.leave_balance.calculate(frm));
       }).addClass('btn-primary');
     }
   },

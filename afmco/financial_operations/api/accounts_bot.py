@@ -6,19 +6,14 @@ from frappe import _
 
 from afmco.approver_check import ai_reading
 from afmco.approver_check.registry import APPROVER_STATES, PAYMENT_REQUISITION
-from afmco.financial_operations import accounts_bot_run
+from afmco.financial_operations.utils import accounts_bot_run
 from afmco.financial_operations.doctype.payment_requisition.payment_requisition import (
 	ACCOUNTS_BOT_ROLE,
 	ACCOUNTS_BOT_VIEWER_ROLES,
 	ACCOUNTS_ROLES,
 	RECEIPT_READ_ROLES,
 )
-
-
-def locked_requisition(name: str):
-	requisition = frappe.get_doc("Payment Requisition", name, for_update=True)
-	requisition.check_permission("read")
-	return requisition
+from afmco.financial_operations.utils.accounts_bot import locked_requisition
 
 
 @frappe.whitelist(methods=["POST"])
@@ -78,4 +73,3 @@ def request_receipt_read(name: str) -> str:
 def fill_payment_fields(name: str, values: dict | str) -> dict:
 	frappe.only_for(ACCOUNTS_BOT_ROLE)
 	return locked_requisition(name).fill_payment_fields(frappe.parse_json(values))
-

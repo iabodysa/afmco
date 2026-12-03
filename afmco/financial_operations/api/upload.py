@@ -4,7 +4,7 @@
 import frappe
 from frappe.handler import upload_file as frappe_upload_file
 
-from afmco.financial_operations.report_export import short_file_name
+from afmco.financial_operations.utils.report_export import short_file_name
 
 
 @frappe.whitelist(allow_guest=True, methods=["POST"])

@@ -7,13 +7,13 @@ import frappe
 from frappe import _
 from frappe.utils import add_days, flt, getdate, today
 
-from afmco.people_and_payroll.employee import (
+from afmco.overrides.employee import (
 	FULL_TIME,
 	LEAVE_STATUSES,
 	annual_leave_policy,
 	assign_first_year_policy,
 )
-from afmco.people_and_payroll.service_calendar import service_span, unpaid_leave
+from afmco.people_and_payroll.utils.service_calendar import service_span, unpaid_leave
 
 RENEWAL_SETTING = "renew_leave_policy_yearly"
 LONG_SERVICE_YEARS = 5

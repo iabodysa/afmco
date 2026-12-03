@@ -4,8 +4,8 @@
 import frappe
 from frappe import _
 
-from afmco.financial_operations import requisition_pack
-from afmco.financial_operations.requisition_pack import JOURNAL_ENTRY, PAYMENT_REQUISITION
+from afmco.financial_operations.utils import requisition_pack
+from afmco.financial_operations.utils.requisition_pack import JOURNAL_ENTRY, PAYMENT_REQUISITION
 
 
 @frappe.whitelist(methods=["POST"])

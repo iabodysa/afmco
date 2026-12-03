@@ -4,7 +4,7 @@
 import frappe
 from hrms.overrides import employee_overview as hrms_overview
 
-from afmco.people_and_payroll.employee_overview import overview, readable, restricted
+from afmco.people_and_payroll.utils.employee_overview import overview, readable, restricted
 
 
 @frappe.whitelist()

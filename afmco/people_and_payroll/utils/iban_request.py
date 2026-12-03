@@ -7,8 +7,8 @@ import frappe
 from frappe import _
 from frappe.utils import cint, getdate, strip_html
 
-from afmco.people_and_payroll.iban import BANK_CODE, CHECKSUM, normalise_account, parse_saudi_iban
-from afmco.people_and_payroll.private_upload import insert_private_file
+from afmco.people_and_payroll.utils.iban import BANK_CODE, CHECKSUM, normalise_account, parse_saudi_iban
+from afmco.people_and_payroll.utils.private_upload import insert_private_file
 
 EMPLOYEE = "Employee"
 ANOTHER_PERSON = "Another person"

@@ -1,16 +1,5 @@
 // Copyright (c) 2026, AFMCO and contributors
 
-const IC_MODULES = [
-	"/assets/afmco/js/iqama_control/ic_i18n.js",
-	"/assets/afmco/js/iqama_control/ic_config.js",
-	"/assets/afmco/js/iqama_control/ic_utils.js",
-	"/assets/afmco/js/iqama_control/ic_store.js",
-	"/assets/afmco/js/iqama_control/ic_actions.js",
-	"/assets/afmco/js/iqama_control/ic_triage.js",
-	"/assets/afmco/js/iqama_control/ic_dashboard.js",
-	"/assets/afmco/js/iqama_control/ic_batch.js",
-];
-
 const IC_FILTER_FIELDS = [
 	"corporation",
 	"project_filter",
@@ -23,16 +12,14 @@ const IC_FILTER_FIELDS = [
 const IC_NARROW_MAX = 1023;
 
 frappe.pages["iqama-control"].on_page_load = function (wrapper) {
-	frappe.require(IC_MODULES, () => {
-		const page = frappe.ui.make_app_page({
-			parent: wrapper,
-			title: t("page_title_long"),
-			single_column: true,
-		});
-
-		const board = new IqamaControl(page);
-		board.setup();
+	const page = frappe.ui.make_app_page({
+		parent: wrapper,
+		title: t("page_title_long"),
+		single_column: true,
 	});
+
+	const board = new IqamaControl(page);
+	board.setup();
 };
 
 class IqamaControl {
@@ -660,3 +647,12 @@ class IqamaControl {
 }
 
 window.IqamaControl = IqamaControl;
+
+{% include "afmco/people_and_payroll/page/iqama_control/ic_i18n.js" %}
+{% include "afmco/people_and_payroll/page/iqama_control/ic_config.js" %}
+{% include "afmco/people_and_payroll/page/iqama_control/ic_utils.js" %}
+{% include "afmco/people_and_payroll/page/iqama_control/ic_store.js" %}
+{% include "afmco/people_and_payroll/page/iqama_control/ic_actions.js" %}
+{% include "afmco/people_and_payroll/page/iqama_control/ic_triage.js" %}
+{% include "afmco/people_and_payroll/page/iqama_control/ic_dashboard.js" %}
+{% include "afmco/people_and_payroll/page/iqama_control/ic_batch.js" %}

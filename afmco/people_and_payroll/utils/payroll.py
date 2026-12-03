@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from collections.abc import Callable, Iterable
 
-from afmco.people_and_payroll.employee import HOLD_STATUS
+from afmco.overrides.employee import HOLD_STATUS
 
 
 EMPLOYEE_DOCTYPE = "Employee"

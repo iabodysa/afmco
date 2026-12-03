@@ -4,7 +4,7 @@
 import frappe
 from frappe.rate_limiter import rate_limit
 
-from afmco.people_and_payroll.careers import MAX_RESUME_BYTES, create_application
+from afmco.people_and_payroll.utils.careers import MAX_RESUME_BYTES, create_application
 
 APPLICATION_FIELDS = (
 	"job_title",

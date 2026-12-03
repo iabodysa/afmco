@@ -10,7 +10,7 @@ from frappe import _
 from frappe.utils import format_date, strip_html, today
 from frappe.utils.jinja_globals import is_rtl
 
-from afmco.desk_host import DESK_HOST
+from afmco.utils.desk_host import DESK_HOST
 
 no_cache = 1
 

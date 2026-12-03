@@ -286,7 +286,7 @@ frappe.ui.form.on('Payment Requisition', {
         renderRemarkExcelDashboard(frm);
         addSystemManagerButtons(frm);
 
-        frappe.require(['/assets/afmco/js/stepper.js', '/assets/afmco/css/stepper.css'], () => renderRequestCards(frm));
+        frappe.require(['/assets/afmco/js/utils/stepper.js', '/assets/afmco/css/stepper.css'], () => renderRequestCards(frm));
         validateAndDisplayBankAccountAlert(frm);
         handleFinancialControllerPermissions(frm);
 
@@ -299,7 +299,7 @@ frappe.ui.form.on('Payment Requisition', {
         addAccountsBotButton(frm);
         showAmountInWords(frm, (frm.doc.__onload || {}).amount_in_words || frm.doc.amount_in_words);
         showPaymentDates(frm);
-        frappe.require(["/assets/afmco/js/attachment_check.js", "/assets/afmco/css/attachment_check.css"], () => afmco.attachment_check.render(frm));
+        frappe.require(["/assets/afmco/js/utils/attachment_check.js", "/assets/afmco/css/attachment_check.css"], () => afmco.attachment_check.render(frm));
         frappe.require("/assets/afmco/css/payment_requisition.css");
         renderSummary(frm);
     },
@@ -356,9 +356,9 @@ frappe.ui.form.on('Payment Requisition', Object.fromEntries([
 
 function renderSummary(frm) {
     frappe.require([
-        '/assets/afmco/js/stepper.js',
+        '/assets/afmco/js/utils/stepper.js',
         '/assets/afmco/css/stepper.css',
-        '/assets/afmco/js/payment_requisition_summary.js',
+        '/assets/afmco/js/utils/payment_requisition_summary.js',
         '/assets/afmco/css/payment_requisition_summary.css'
     ], () => afmco.pr_summary.render(frm));
 }

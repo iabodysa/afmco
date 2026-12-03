@@ -4,7 +4,7 @@
 import frappe
 from frappe import _
 
-from afmco.people_and_payroll.careers import MAX_RESUME_BYTES, get_application_options, get_open_jobs
+from afmco.people_and_payroll.utils.careers import MAX_RESUME_BYTES, get_application_options, get_open_jobs
 from afmco.www.portal.index import set_site_context
 
 no_cache = 1

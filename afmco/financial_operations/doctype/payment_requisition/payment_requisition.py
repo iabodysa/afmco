@@ -12,9 +12,9 @@ from frappe.utils import add_days, escape_html, flt, getdate, money_in_words, no
 from frappe.utils.html_utils import sanitize_html
 
 from afmco.approver_check import ai_reading
-from afmco.financial_operations import accounts_bot_choice, accounts_bot_run
+from afmco.financial_operations.utils import accounts_bot_choice, accounts_bot_run
 from afmco.people_and_payroll.doctype.end_of_service_settlement.end_of_service_settlement import mark_settlement_paid
-from afmco.people_and_payroll.iban import normalise_account, recorded_swift_codes
+from afmco.people_and_payroll.utils.iban import normalise_account, recorded_swift_codes
 
 ACCOUNTS_ROLES = ("Accounts User", "Accounts Manager")
 ACCOUNTS_BOT_VIEWER_ROLES = (*ACCOUNTS_ROLES, "System Manager")

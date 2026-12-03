@@ -2,14 +2,6 @@
 # For license information, please see license.txt
 
 import frappe
-from hrms.payroll.doctype.payroll_entry import payroll_entry
-from afmco.overrides.employee import HOLD_STATUS
-from afmco.overrides.payroll_entry import (
-	bank_fee_defaults,
-	build_accrual_entry,
-	build_bank_entry,
-	build_employee_wise_entry,
-)
 
 
 def readable_payroll_entry(name):

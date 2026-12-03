@@ -13,8 +13,8 @@ from frappe import _
 from frappe.core.api.file import get_max_file_size
 from frappe.utils.pdf import get_pdf
 
-from afmco.financial_operations import requisition_pack
-from afmco.financial_operations.requisition_pack import IMAGE_EXTENSIONS, JOURNAL_ENTRY
+from afmco.financial_operations.utils import requisition_pack
+from afmco.financial_operations.utils.requisition_pack import IMAGE_EXTENSIONS, JOURNAL_ENTRY
 
 PRINT_FORMAT = "Journal Entry Voucher"
 INDEX_TEMPLATE = "afmco/templates/print/journal_entry_dossier_index.html"

@@ -6,10 +6,10 @@ from erpnext.accounts.doctype.journal_entry.journal_entry import get_account_det
 from frappe import _
 from frappe.utils import flt, getdate, today
 
-from afmco.people_and_payroll.employee import employees_on_hold
-from afmco.people_and_payroll.iban import recorded_swift_codes
-from afmco.people_and_payroll.leave_application import employees_not_returned
-from afmco.people_and_payroll.payroll_check import held_employee_rows, payroll_check
+from afmco.overrides.employee import employees_on_hold
+from afmco.people_and_payroll.utils.iban import recorded_swift_codes
+from afmco.overrides.leave_application import employees_not_returned
+from afmco.people_and_payroll.utils.payroll_check import held_employee_rows, payroll_check
 
 
 class AfmcoPayrollEntry:

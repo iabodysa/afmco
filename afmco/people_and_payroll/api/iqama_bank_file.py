@@ -3,7 +3,7 @@
 
 import frappe
 
-from afmco.people_and_payroll.iqama_bank_file import create_with_bank_file
+from afmco.people_and_payroll.utils.iqama_bank_file import create_with_bank_file
 
 
 @frappe.whitelist(methods=["POST"])

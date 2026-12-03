@@ -5,8 +5,7 @@ import frappe
 from frappe import _
 from frappe.utils import cint, get_link_to_form
 
-from afmco.financial_operations import journal_entry_dossier
-
+from afmco.financial_operations.utils import journal_entry_dossier
 DRAFT_LIMIT_FIELD = "afmco_journal_entry_draft_limit"
 DRAFT_LIMIT_EXEMPT_ROLE_FIELD = "afmco_journal_entry_draft_limit_exempt_role"
 SINGLE_ACTIVE_LINK_FIELDS = ("jv_based_on_submitted_si_cf",)
@@ -108,7 +107,7 @@ class AfmcoJournalEntry:
 		if frappe.flags.in_install or frappe.flags.in_migrate:
 			return
 		frappe.enqueue(
-			"afmco.financial_operations.journal_entry_dossier.build",
+			"afmco.financial_operations.utils.journal_entry_dossier.build",
 			queue="long",
 			job_id=f"je-dossier::{self.name}",
 			deduplicate=True,

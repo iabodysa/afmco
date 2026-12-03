@@ -3,8 +3,7 @@
 from __future__ import annotations
 import frappe
 from frappe.model.workflow import get_workflow_name, get_workflow_state_field
-from frappe.utils import add_to_date, get_fullname, now_datetime
-from afmco.people_and_payroll.api.action_inbox import get_pending_actions
+from frappe.utils import add_to_date, now_datetime
 from afmco.people_and_payroll.doctype.action_inbox_settings.action_inbox_settings import SETTINGS, get_int
 
 

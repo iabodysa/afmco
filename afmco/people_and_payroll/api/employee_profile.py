@@ -4,7 +4,7 @@
 import frappe
 from hrms.hr.page.employee_profile import employee_profile as hrms_profile
 
-from afmco.people_and_payroll.employee_profile import without_iban
+from afmco.people_and_payroll.utils.employee_profile import without_iban
 
 
 @frappe.whitelist()

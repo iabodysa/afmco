@@ -1,7 +1,7 @@
 // Copyright (c) 2026, AFMCO and contributors
 // For license information, please see license.txt
 
-import "./salary_slip_table.html";
+import "./templates/salary_slip_table.html";
 
 frappe.provide("afmco.salary_slip_table");
 

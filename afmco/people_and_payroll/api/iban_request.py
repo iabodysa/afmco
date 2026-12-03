@@ -4,7 +4,7 @@
 import frappe
 from frappe.rate_limiter import rate_limit
 
-from afmco.people_and_payroll.iban_request import MAX_CERTIFICATE_BYTES, create_request
+from afmco.people_and_payroll.utils.iban_request import MAX_CERTIFICATE_BYTES, create_request
 
 REQUEST_FIELDS = (
 	"employee_id",

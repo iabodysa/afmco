@@ -4,8 +4,7 @@
 import frappe
 from frappe.utils import cint
 
-from afmco.financial_operations import requisition_journal_entry
-
+from afmco.financial_operations.utils import requisition_journal_entry
 PAYMENT_REQUISITION = "Payment Requisition"
 
 

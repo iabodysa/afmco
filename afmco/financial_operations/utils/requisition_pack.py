@@ -10,8 +10,8 @@ import pikepdf
 from frappe.utils import get_datetime
 from PIL import Image, ImageOps, UnidentifiedImageError
 
-from afmco.financial_operations import excel_lock
-from afmco.financial_operations.report_export import shorten_file_name
+from afmco.financial_operations.utils import excel_lock
+from afmco.financial_operations.utils.report_export import shorten_file_name
 
 PAYMENT_REQUISITION = "Payment Requisition"
 JOURNAL_ENTRY = "Journal Entry"

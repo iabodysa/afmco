@@ -8,8 +8,7 @@ from frappe import _
 from frappe.desk.doctype.notification_log.notification_log import enqueue_create_notification
 from frappe.utils import add_to_date, get_datetime
 
-from afmco.financial_operations import accounts_bot_choice
-
+from afmco.financial_operations.utils import accounts_bot_choice
 PAYMENT_REQUISITION = accounts_bot_choice.PAYMENT_REQUISITION
 DONE_EVENT = "accounts_bot_done"
 SAMPLE_RUNS = 30

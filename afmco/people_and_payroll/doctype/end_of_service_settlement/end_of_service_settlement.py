@@ -7,13 +7,13 @@ from frappe import _
 from frappe.model.document import Document
 
 from afmco.approver_check import ai_reading
-from afmco.people_and_payroll.advance_leave_salary import (
+from afmco.people_and_payroll.utils.advance_leave_salary import (
     follow_status_switch,
     recompute_settlement,
 )
 from afmco.people_and_payroll.doctype.temporary_iban.temporary_iban import set_payment_bank
-from afmco.people_and_payroll.employee import validate_not_on_hold
-from afmco.people_and_payroll.service_calendar import service_span, unpaid_leave
+from afmco.overrides.employee import validate_not_on_hold
+from afmco.people_and_payroll.utils.service_calendar import service_span, unpaid_leave
 
 
 class EndofServiceSettlement(Document):

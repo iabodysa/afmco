@@ -3,7 +3,7 @@
 
 from frappe.model.document import Document
 
-from afmco.people_and_payroll.advance_leave_salary import (
+from afmco.people_and_payroll.utils.advance_leave_salary import (
     APPROVED,
     follow_status_switch,
     note_leave_application,
@@ -14,7 +14,7 @@ from afmco.people_and_payroll.advance_leave_salary import (
     sync_last_clearance,
 )
 from afmco.people_and_payroll.doctype.temporary_iban.temporary_iban import set_payment_bank
-from afmco.people_and_payroll.employee import validate_not_on_hold
+from afmco.overrides.employee import validate_not_on_hold
 
 
 class AdvanceLeaveSalary(Document):

@@ -4,7 +4,7 @@
 import frappe
 
 from afmco.people_and_payroll.doctype.temporary_iban.temporary_iban import get_payment_bank
-from afmco.people_and_payroll.employee import HOLD_STATUS, validate_not_on_hold
+from afmco.overrides.employee import HOLD_STATUS, validate_not_on_hold
 
 ACTIVE_STATUS = "Active"
 RETURN_TO_ACTIVE_SAVEPOINT = "afmco_return_to_active"

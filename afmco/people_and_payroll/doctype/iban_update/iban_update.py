@@ -8,7 +8,7 @@ from frappe import _
 from frappe.model.document import Document
 from frappe.utils import add_days, format_date, getdate, nowdate
 
-from afmco.people_and_payroll.iban import (
+from afmco.people_and_payroll.utils.iban import (
 	BANK_CODES,
 	INTERNATIONAL,
 	bank_country,

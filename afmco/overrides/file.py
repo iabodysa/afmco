@@ -1,7 +1,7 @@
 # Copyright (c) 2026, AFMCO and contributors
 # For license information, please see license.txt
 
-from afmco.financial_operations.report_export import shorten_file_name
+from afmco.financial_operations.utils.report_export import shorten_file_name
 
 PAYMENT_REQUISITION = "Payment Requisition"
 

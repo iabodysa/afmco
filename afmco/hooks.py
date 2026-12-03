@@ -18,11 +18,11 @@ add_to_apps_screen = [
 ]
 
 before_request = [
-	"afmco.desk_host.redirect_desk_to_app_host",
+	"afmco.utils.desk_host.redirect_desk_to_app_host",
 ]
 
 page_renderer = [
-	"afmco.doctype_case_page.DocTypeCaseNotFoundPage",
+	"afmco.overrides.doctype_case_page.DocTypeCaseNotFoundPage",
 ]
 
 app_include_css = "afmco_form_grid.bundle.css"
@@ -49,68 +49,68 @@ website_redirects = [
 ]
 
 doctype_js = {
-	"Additional Salary": "public/js/additional_salary.js",
-	"Employee": "public/js/employee.js",
-	"Employee Checkin": "public/js/employee_checkin.js",
-	"Journal Entry": "public/js/journal_entry.js",
-	"Leave Application": "public/js/leave_application.js",
-	"Loan Application": "public/js/loan_application.js",
-	"Loan Restructure": "public/js/loan_restructure.js",
-	"Payroll Entry": "public/js/payroll_entry.js",
-	"Sales Invoice": "public/js/sales_invoice_form.js",
+	"Additional Salary": "public/js/hrms/additional_salary.js",
+	"Employee": "public/js/erpnext/employee.js",
+	"Employee Checkin": "public/js/hrms/employee_checkin.js",
+	"Journal Entry": "public/js/erpnext/journal_entry.js",
+	"Leave Application": "public/js/hrms/leave_application.js",
+	"Loan Application": "public/js/lending/loan_application.js",
+	"Loan Restructure": "public/js/lending/loan_restructure.js",
+	"Payroll Entry": "public/js/hrms/payroll_entry.js",
+	"Sales Invoice": "public/js/erpnext/sales_invoice_form.js",
 }
 doctype_list_js = {
-	"Employee": "public/js/employee_list.js",
-	"Salary Slip": "public/js/salary_slip_list.js",
+	"Employee": "public/js/erpnext/employee_list.js",
+	"Salary Slip": "public/js/hrms/salary_slip_list.js",
 }
 
 after_install = "afmco.install.after_install"
 
 permission_query_conditions = {
 	"Payment Requisition": "afmco.financial_operations.doctype.payment_requisition.payment_requisition.get_permission_query_conditions",
-	"Workflow Action": "afmco.my_tasks.workflow_action.get_permission_query_conditions",
+	"Workflow Action": "afmco.my_tasks.utils.workflow_action.get_permission_query_conditions",
 }
 
 has_permission = {
-	"File": "afmco.financial_operations.journal_entry_dossier.file_permission",
+	"File": "afmco.financial_operations.utils.journal_entry_dossier.file_permission",
 }
 
 extend_doctype_class = {
-	"Additional Salary": "afmco.people_and_payroll.employee.AfmcoHoldGuard",
-	"Comment": "afmco.financial_operations.comment.AfmcoComment",
-	"Employee": "afmco.people_and_payroll.employee.AfmcoEmployee",
-	"Employee Advance": "afmco.people_and_payroll.employee.AfmcoHoldGuard",
-	"Employee Incentive": "afmco.people_and_payroll.employee.AfmcoHoldGuard",
-	"Expense Claim": "afmco.people_and_payroll.employee.AfmcoHoldGuard",
-	"File": "afmco.financial_operations.file.AfmcoFile",
-	"Flow Agent": "afmco.my_tasks.flow_agent.AfmcoFlowAgent",
-	"Flow Session": "afmco.my_tasks.flow_session.AfmcoFlowSession",
-	"Flow Skill": "afmco.my_tasks.flow_agent.AfmcoFlowSkill",
-	"Journal Entry": "afmco.financial_operations.journal_entry.AfmcoJournalEntry",
-	"Leave Application": "afmco.people_and_payroll.leave_application.AfmcoLeaveApplication",
-	"Leave Encashment": "afmco.people_and_payroll.employee.AfmcoHoldGuard",
-	"Loan": "afmco.people_and_payroll.loan.AfmcoLoan",
-	"Loan Disbursement": "afmco.people_and_payroll.employee.AfmcoHoldGuard",
-	"Payroll Entry": "afmco.people_and_payroll.payroll_entry.AfmcoPayrollEntry",
-	"Prepared Report": "afmco.financial_operations.general_ledger_filter.AfmcoPreparedReport",
-	"Report": "afmco.financial_operations.general_ledger_filter.AfmcoReport",
-	"Retention Bonus": "afmco.people_and_payroll.employee.AfmcoHoldGuard",
-	"Salary Slip": "afmco.people_and_payroll.salary_slip.AfmcoSalarySlip",
-	"Salary Structure Assignment": "afmco.people_and_payroll.salary_structure_assignment.AfmcoSalaryStructureAssignment",
-	"Sales Invoice": "afmco.financial_operations.sales_invoice.AfmcoSalesInvoice",
-	"Shift Type": "afmco.people_and_payroll.shift_type.AfmcoShiftType",
+	"Additional Salary": "afmco.overrides.employee.AfmcoHoldGuard",
+	"Comment": "afmco.overrides.comment.AfmcoComment",
+	"Employee": "afmco.overrides.employee.AfmcoEmployee",
+	"Employee Advance": "afmco.overrides.employee.AfmcoHoldGuard",
+	"Employee Incentive": "afmco.overrides.employee.AfmcoHoldGuard",
+	"Expense Claim": "afmco.overrides.employee.AfmcoHoldGuard",
+	"File": "afmco.overrides.file.AfmcoFile",
+	"Flow Agent": "afmco.overrides.flow_agent.AfmcoFlowAgent",
+	"Flow Session": "afmco.overrides.flow_session.AfmcoFlowSession",
+	"Flow Skill": "afmco.overrides.flow_agent.AfmcoFlowSkill",
+	"Journal Entry": "afmco.overrides.journal_entry.AfmcoJournalEntry",
+	"Leave Application": "afmco.overrides.leave_application.AfmcoLeaveApplication",
+	"Leave Encashment": "afmco.overrides.employee.AfmcoHoldGuard",
+	"Loan": "afmco.overrides.loan.AfmcoLoan",
+	"Loan Disbursement": "afmco.overrides.employee.AfmcoHoldGuard",
+	"Payroll Entry": "afmco.overrides.payroll_entry.AfmcoPayrollEntry",
+	"Prepared Report": "afmco.overrides.general_ledger_filter.AfmcoPreparedReport",
+	"Report": "afmco.overrides.general_ledger_filter.AfmcoReport",
+	"Retention Bonus": "afmco.overrides.employee.AfmcoHoldGuard",
+	"Salary Slip": "afmco.overrides.salary_slip.AfmcoSalarySlip",
+	"Salary Structure Assignment": "afmco.overrides.salary_structure_assignment.AfmcoSalaryStructureAssignment",
+	"Sales Invoice": "afmco.overrides.sales_invoice.AfmcoSalesInvoice",
+	"Shift Type": "afmco.overrides.shift_type.AfmcoShiftType",
 }
 
 scheduler_events = {
 	"cron": {
 		"* * * * *": [
-			"afmco.financial_operations.accounts_bot_choice.republish_open_choices",
+			"afmco.financial_operations.utils.accounts_bot_choice.republish_open_choices",
 		],
 		"0 7 1-15 1,2 *": [
-			"afmco.people_and_payroll.leave_application.cut_unpaid_days",
+			"afmco.overrides.leave_application.cut_unpaid_days",
 		],
 		"0 2 1 1 *": [
-			"afmco.people_and_payroll.leave_policy_renewal.renew_on_schedule",
+			"afmco.people_and_payroll.utils.leave_policy_renewal.renew_on_schedule",
 		],
 	},
 	"daily": [
@@ -118,31 +118,31 @@ scheduler_events = {
 		"afmco.people_and_payroll.doctype.end_of_service_settlement.end_of_service_settlement.update_employee_status_for_settlements",
 		"afmco.people_and_payroll.doctype.iqama_renewal_fee_tracking.iqama_renewal_fee_tracking.check_iqama_renewal_fee",
 		"afmco.people_and_payroll.doctype.iqama_renewal_tracking.iqama_renewal_tracking.check_iqama_renewal",
-		"afmco.people_and_payroll.leave_application.set_employees_on_leave",
+		"afmco.overrides.leave_application.set_employees_on_leave",
 	],
 	"hourly": [
-		"afmco.people_and_payroll.iqama.check_iqama_expiration",
+		"afmco.people_and_payroll.utils.iqama.check_iqama_expiration",
 	],
 	"weekly": [
 		"afmco.people_and_payroll.doctype.end_of_service_settlement.end_of_service_settlement.mark_paid_settlements",
 	],
 	"monthly": [
-		"afmco.people_and_payroll.payroll.deactivate_employees_without_salary_slip",
+		"afmco.people_and_payroll.utils.payroll.deactivate_employees_without_salary_slip",
 	],
 }
 
-after_request = ["afmco.seo.add_robots_header"]
+after_request = ["afmco.utils.seo.add_robots_header"]
 
-pdf_body_html = "afmco.draft_watermark.pdf_body_html"
+pdf_body_html = "afmco.overrides.draft_watermark.pdf_body_html"
 
 jinja = {
 	"methods": [
-		"afmco.financial_operations.asset_label.asset_qr_data_uri",
-		"afmco.financial_operations.saudi_riyal.saudi_riyal_font_face",
-		"afmco.financial_operations.saudi_riyal.currency_mark",
-		"afmco.financial_operations.saudi_riyal.riyal_words",
-		"afmco.financial_operations.journal_entry_print.journal_entry_trail",
-		"afmco.financial_operations.journal_entry_print.money_words",
+		"afmco.financial_operations.utils.asset_label.asset_qr_data_uri",
+		"afmco.financial_operations.utils.saudi_riyal.saudi_riyal_font_face",
+		"afmco.financial_operations.utils.saudi_riyal.currency_mark",
+		"afmco.financial_operations.utils.saudi_riyal.riyal_words",
+		"afmco.financial_operations.utils.journal_entry_print.journal_entry_trail",
+		"afmco.financial_operations.utils.journal_entry_print.money_words",
 	],
 }
 
@@ -169,6 +169,6 @@ override_whitelisted_methods = {
 
 regional_overrides = {
 	"Saudi Arabia": {
-		"erpnext.controllers.taxes_and_totals.update_itemised_tax_data": "afmco.financial_operations.itemised_tax.update_itemised_tax_data",
+		"erpnext.controllers.taxes_and_totals.update_itemised_tax_data": "afmco.financial_operations.utils.itemised_tax.update_itemised_tax_data",
 	},
 }

@@ -781,7 +781,7 @@ frappe.ui.form.on('Advance Leave Salary', {
     }
     if (frm.doc.workflow_state === 'Waiting Accountant Approval') {
             frm.add_custom_button(__('Get Advance Leave Salary'), () => {
-          frappe.require('/assets/afmco/js/leave_balance_dialog.js', () => afmco.leave_balance.calculate(frm));
+          frappe.require('/assets/afmco/js/utils/leave_balance_dialog.js', () => afmco.leave_balance.calculate(frm));
         }).addClass('btn-primary');
 
             frm.add_custom_button(__('Open General Ledger'), function() {

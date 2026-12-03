@@ -34,21 +34,6 @@ from afmco.people_and_payroll.utils.service_calendar import (
     within_advance_window,
     worked_days,
 )
-import frappe
-from frappe import _
-from frappe.utils import cint, getdate, now_datetime
-from afmco.people_and_payroll.utils.advance_leave_salary import (
-    ADVANCE_LEAVE_SALARY,
-    BALANCE,
-    END_OF_SERVICE,
-    EXTEND,
-    NO_EXTENSION,
-    RECOMPUTE,
-    TAKEN,
-    balance_ledger,
-    fill_periods,
-)
-from afmco.people_and_payroll.utils.service_calendar import service_value, unpaid_leave
 
 ADVANCE_LEAVE_SALARY = "Advance Leave Salary"
 END_OF_SERVICE = "End of Service Settlement"

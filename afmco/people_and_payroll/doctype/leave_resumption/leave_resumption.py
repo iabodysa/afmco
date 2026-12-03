@@ -8,8 +8,8 @@ from frappe.utils import add_days, date_diff, getdate, today
 from hrms.hr.doctype.leave_application.leave_application import get_leave_balance_on
 from hrms.hr.utils import get_holiday_dates_for_employee
 
-from afmco.people_and_payroll.employee import ON_LEAVE_STATUS
-from afmco.people_and_payroll.salary_slip import ACTIVE_STATUS
+from afmco.overrides.employee import ON_LEAVE_STATUS
+from afmco.overrides.salary_slip import ACTIVE_STATUS
 
 ON_TIME = "On Time"
 EARLY = "Early"

@@ -2,8 +2,7 @@
 # For license information, please see license.txt
 
 import frappe
-from frappe import _
-from frappe.utils import add_days, cint, flt, getdate, today
+from frappe.utils import add_days, cint, flt, getdate
 from hrms.hr.doctype.leave_application.leave_application import get_leave_balance_on
 from afmco.people_and_payroll.utils.advance_leave_salary import daily_wage, settlement_award
 from afmco.overrides.leave_application import annual_leave_types

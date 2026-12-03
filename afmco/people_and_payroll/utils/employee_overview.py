@@ -6,7 +6,7 @@ from erpnext.selling.doctype.customer.customer_overview import PERIODS, resolve_
 from frappe.utils import cint, getdate, today
 from hrms.overrides import employee_overview as hrms_overview
 
-from afmco.people_and_payroll.leave_application import annual_leave_types
+from afmco.overrides.leave_application import annual_leave_types
 
 
 def hides_fields(doctype):
