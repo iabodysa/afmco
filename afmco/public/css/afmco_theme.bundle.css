@@ -1,0 +1,456 @@
+@font-face {
+	font-family: "afmco-ar";
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url("/assets/afmco/css/fonts/tajawal-400-arabic.woff2") format("woff2");
+	unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF,
+		U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+
+@font-face {
+	font-family: "afmco-ar";
+	font-style: normal;
+	font-weight: 500;
+	font-display: swap;
+	src: url("/assets/afmco/css/fonts/tajawal-500-arabic.woff2") format("woff2");
+	unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF,
+		U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+
+@font-face {
+	font-family: "afmco-ar";
+	font-style: normal;
+	font-weight: 700;
+	font-display: swap;
+	src: url("/assets/afmco/css/fonts/tajawal-700-arabic.woff2") format("woff2");
+	unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0897-08E1, U+08E3-08FF,
+		U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+
+html:root {
+	--font-stack: "afmco-ar", "InterVariable", "Inter", "-apple-system", "BlinkMacSystemFont",
+		"Segoe UI", "Roboto", "Helvetica Neue", sans-serif;
+	--focus-default: var(--focus-green);
+	--focus-outline-default: var(--focus-outline-green);
+	--radius-sm: 3px;
+	--radius: 4px;
+	--radius-md: 6px;
+	--radius-lg: 6px;
+}
+
+html:not([data-theme="dark"]) {
+	--primary: #00844e;
+	--btn-primary: #00844e;
+	--heading-color: #072b1a;
+	--date-active-bg: #00844e;
+	--date-active-text: #ffffff;
+	--desk-sidebar-bg: #f7f5ef;
+	--highlight-color: #eef6f1;
+}
+
+html[data-theme="dark"] {
+	--primary: #3dbe85;
+	--btn-primary: #3dbe85;
+	--checkbox-gradient: linear-gradient(180deg, #3dbe85 -124.51%, #3dbe85 100%);
+}
+
+.es-button:not([data-theme="red"]) {
+	--bt-solid-bg: #00844e;
+	--bt-solid-bg-hover: #00703f;
+	--bt-solid-bg-active: #005c34;
+	--bt-solid-fg: #ffffff;
+}
+
+html[data-theme="dark"] .es-button:not([data-theme="red"]) {
+	--bt-solid-bg: #3dbe85;
+	--bt-solid-bg-hover: #5ccb97;
+	--bt-solid-bg-active: #7ad6aa;
+	--bt-solid-fg: #171717;
+}
+
+.widget,
+.frappe-card {
+	box-shadow: var(--shadow-sm);
+	transition: box-shadow 160ms ease;
+}
+
+.modal-content {
+	box-shadow: var(--shadow-xl);
+}
+
+.es-button,
+.btn {
+	transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease,
+		box-shadow 150ms ease, transform 150ms ease;
+}
+
+.es-button[data-variant="solid"]:hover {
+	box-shadow: var(--shadow-sm);
+}
+
+.es-button:active,
+.btn:active {
+	transform: translateY(1px);
+}
+
+.list-row-container {
+	transition: background-color 120ms ease;
+}
+
+.form-tabs-list .form-tabs .nav-link {
+	transition: color 150ms ease;
+}
+
+.form-tabs-list .form-tabs .nav-link.active {
+	border-bottom-color: var(--primary);
+	box-shadow: inset 0 -1px 0 var(--primary);
+}
+
+.body-sidebar .standard-sidebar-item.active-sidebar .item-anchor {
+	color: var(--primary);
+}
+
+html body.desktop-page .desktop-container > .icons-container {
+	width: 100%;
+	max-width: 560px;
+}
+
+html body.desktop-page .desktop-container > .icons-container > .icons {
+	display: flex;
+	flex-direction: column;
+	gap: 0;
+	background-color: var(--card-bg);
+	border: 1px solid var(--border-color);
+	border-radius: var(--radius-lg);
+	box-shadow: var(--shadow-sm);
+	overflow: hidden;
+}
+
+html body.desktop-page .desktop-container > .icons-container > .icons > .desktop-icon {
+	flex-direction: row;
+	justify-content: flex-start;
+	align-items: center;
+	width: 100%;
+	height: auto;
+	gap: 14px;
+	padding: 11px 16px;
+	border-radius: 0;
+	border-width: 0 0 1px;
+	border-style: solid;
+	border-color: var(--border-color);
+}
+
+html body.desktop-page .desktop-container > .icons-container > .icons > .desktop-icon:last-child {
+	border-bottom-width: 0;
+}
+
+html body.desktop-page .desktop-container > .icons-container > .icons > .desktop-icon:hover {
+	background-color: var(--highlight-color);
+}
+
+html body.desktop-page .desktop-container > .icons-container > .icons > .desktop-icon .icon-link::after {
+	border-radius: 0;
+}
+
+html body.desktop-page .desktop-container > .icons-container > .icons > .desktop-icon > .icon-caption {
+	flex-direction: row;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	height: auto;
+	min-width: 0;
+	text-align: start;
+}
+
+html body.desktop-page .desktop-container > .icons-container > .icons > .desktop-icon .icon-title {
+	min-width: 0;
+}
+
+.afmco-progress {
+	position: fixed;
+	inset-inline: 0;
+	top: 0;
+	z-index: 1100;
+	height: 3px;
+	background-color: var(--primary);
+	transform: scaleX(0);
+	transform-origin: var(--afmco-progress-origin, left);
+	opacity: 0;
+	pointer-events: none;
+}
+
+html[dir="rtl"] .afmco-progress {
+	--afmco-progress-origin: right;
+}
+
+.afmco-progress.is-running {
+	opacity: 1;
+	animation: afmco-progress-run 1.6s ease-out forwards;
+}
+
+.afmco-progress.is-done {
+	animation: afmco-progress-done 300ms ease-out forwards;
+}
+
+@keyframes afmco-progress-run {
+	0% {
+		transform: scaleX(0);
+	}
+	60% {
+		transform: scaleX(0.72);
+	}
+	100% {
+		transform: scaleX(0.86);
+	}
+}
+
+@keyframes afmco-progress-done {
+	0% {
+		transform: scaleX(0.86);
+		opacity: 1;
+	}
+	60% {
+		transform: scaleX(1);
+		opacity: 1;
+	}
+	100% {
+		transform: scaleX(1);
+		opacity: 0;
+	}
+}
+
+.number-widget-box .number.afmco-counting {
+	position: relative;
+	font-variant-numeric: tabular-nums;
+}
+
+.afmco-count-twin {
+	color: transparent;
+}
+
+.afmco-count-run {
+	position: absolute;
+	inset-inline-start: 0;
+	top: 0;
+}
+
+.afmco-ripple-host {
+	position: relative;
+}
+
+.afmco-ripple {
+	position: absolute;
+	inset: 0;
+	overflow: hidden;
+	border-radius: inherit;
+	pointer-events: none;
+}
+
+.afmco-ripple > span {
+	position: absolute;
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	background-color: currentColor;
+	opacity: 0.28;
+	transform: scale(0);
+	animation: afmco-ripple 500ms ease-out forwards;
+}
+
+@keyframes afmco-ripple {
+	to {
+		transform: scale(14);
+		opacity: 0;
+	}
+}
+
+input[type="checkbox"]:checked {
+	animation: afmco-check 220ms ease-out;
+}
+
+@keyframes afmco-check {
+	from {
+		background-size: 0% auto, 100% auto;
+	}
+}
+
+.page-head {
+	transition: box-shadow 150ms ease;
+}
+
+body.afmco-scrolled .page-head {
+	box-shadow: 0 2px 8px rgba(7, 43, 26, 0.14);
+}
+
+html[data-theme="dark"] body.afmco-scrolled .page-head {
+	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+}
+
+.es-button.afmco-saved {
+	position: relative;
+	color: transparent;
+}
+
+.es-button.afmco-saved > * {
+	visibility: hidden;
+}
+
+.es-button.afmco-saved::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	margin: auto;
+	width: 16px;
+	height: 16px;
+	background-color: var(--bt-solid-fg, #ffffff);
+	-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E")
+		center / contain no-repeat;
+	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E")
+		center / contain no-repeat;
+	animation: afmco-saved-draw 300ms ease-out both;
+}
+
+@keyframes afmco-saved-draw {
+	from {
+		clip-path: inset(0 100% 0 0);
+	}
+	to {
+		clip-path: inset(0 0 0 0);
+	}
+}
+
+body .es-toast {
+	animation: afmco-toast-in 280ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+body .es-toast--out,
+body .es-toast.out {
+	animation: afmco-toast-out 220ms ease-in forwards;
+}
+
+@keyframes afmco-toast-in {
+	from {
+		opacity: 0;
+		transform: translateY(14px);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
+}
+
+@keyframes afmco-toast-out {
+	to {
+		opacity: 0;
+		transform: translateY(10px);
+	}
+}
+
+.no-result .rounded-full.bg-surface-gray-2 {
+	background-color: #ece6d6;
+	color: #00844e;
+}
+
+html[data-theme="dark"] .no-result .rounded-full.bg-surface-gray-2 {
+	background-color: rgba(61, 190, 133, 0.14);
+	color: #3dbe85;
+}
+
+.list-row-container.afmco-row-flash {
+	animation: afmco-row-flash 1.4s ease-out;
+}
+
+@keyframes afmco-row-flash {
+	0%,
+	25% {
+		background-color: #eef6f1;
+	}
+	100% {
+		background-color: transparent;
+	}
+}
+
+html[data-theme="dark"] .list-row-container.afmco-row-flash {
+	animation-name: afmco-row-flash-dark;
+}
+
+@keyframes afmco-row-flash-dark {
+	0%,
+	25% {
+		background-color: #1b2e25;
+	}
+	100% {
+		background-color: transparent;
+	}
+}
+
+html[data-theme="dark"] .widget,
+html[data-theme="dark"] .frappe-card {
+	background-color: #15251d;
+	border-color: #2a3f34;
+	box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), var(--shadow-sm);
+}
+
+html[data-theme="dark"] .modal-content {
+	--modal-bg: #1b2e25;
+	background-color: #1b2e25;
+	box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 0 0 1px #33503f, var(--shadow-xl);
+}
+
+html[data-theme="dark"] .dropdown-menu {
+	background-color: #1b2e25;
+	box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 0 0 1px #33503f, var(--shadow-lg);
+}
+
+html.afmco-theme-fade,
+html.afmco-theme-fade * {
+	transition: background-color 350ms ease, color 350ms ease, border-color 350ms ease !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.es-button,
+	.btn,
+	.widget,
+	.frappe-card,
+	.list-row-container,
+	.form-tabs-list .form-tabs .nav-link,
+	.page-head {
+		transition: none;
+	}
+	.es-button:active,
+	.btn:active {
+		transform: none;
+	}
+	.afmco-progress.is-running {
+		animation: none;
+		transform: scaleX(1);
+	}
+	.afmco-progress.is-done {
+		animation: none;
+		opacity: 0;
+	}
+	.afmco-ripple,
+	input[type="checkbox"]:checked,
+	.es-button.afmco-saved::after,
+	body .es-toast,
+	body .es-toast--out,
+	body .es-toast.out,
+	.list-row-container.afmco-row-flash {
+		animation: none;
+	}
+	body .es-toast--out,
+	body .es-toast.out {
+		opacity: 0;
+	}
+	.list-row-container.afmco-row-flash {
+		background-color: #eef6f1;
+	}
+	html[data-theme="dark"] .list-row-container.afmco-row-flash {
+		background-color: #1b2e25;
+	}
+	html.afmco-theme-fade,
+	html.afmco-theme-fade * {
+		transition: none !important;
+	}
+}

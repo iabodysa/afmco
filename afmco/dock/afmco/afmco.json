@@ -7,18 +7,18 @@
   {
    "added": 0,
    "hidden": 0,
-   "icon": "users",
-   "link_to": "People and Payroll",
-   "link_type": "Sidebar",
-   "title": "People and Payroll"
-  },
-  {
-   "added": 0,
-   "hidden": 0,
    "icon": "list-todo",
    "link_to": "My Tasks",
    "link_type": "Sidebar",
    "title": "My Tasks"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "users",
+   "link_to": "People and Payroll",
+   "link_type": "Sidebar",
+   "title": "People and Payroll"
   },
   {
    "added": 0,
