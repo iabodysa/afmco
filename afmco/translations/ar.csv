@@ -830,7 +830,7 @@ Monthly share of half a month's salary for each year of service.,الحصة ال
 Must be 24 characters and start with SA.,يجب أن يتكون من 24 خانة وأن يبدأ بـ SA.
 "If the account is not in your name, explain why.",يلزم ذكر السبب إذا لم يكن الحساب باسم مقدم الطلب.
 "I confirm the data above is correct and accept full responsibility for any error in it, or if the amount is returned, not received, or paid to an account whose beneficiary name does not match the name given.",إقرار بصحة البيانات أعلاه وتحمل المسؤولية كاملة عن أي خطأ فيها، أو في حال إرجاع المبلغ أو عدم استلامه أو تحويله إلى حساب لا يطابق اسم المستفيد فيه الاسم المذكور.
-"Save, print with the Petty Cash Format, sign, then attach the signed form here.",احفظ النموذج واطبعه بصيغة Petty Cash Format، ثم وقّعه وأرفقه هنا.
+"Save, print with the Petty Cash Format, sign, then attach the signed form here.",حفظ النموذج، ثم طباعته بصيغة الطباعة Petty Cash Format، ثم توقيعه وإرفاق النموذج الموقع هنا.
 Enter up to 12 hours; hours above 8 are charged as overtime at 1.5 times the hourly rate.,الحد الأقصى 12 ساعة، وما زاد على 8 ساعات يحسب عملا إضافيا بمرة ونصف أجر الساعة.
 One-time costs are spread over 24 months in the monthly cost.,التكاليف لمرة واحدة توزّع على 24 شهرًا في التكلفة الشهرية.
 Company bank account the petty cash is paid from.,حساب الشركة البنكي الذي تدفع منه العهدة.
@@ -2405,7 +2405,7 @@ Enabled Scheduler,تم تفعيل الجدولة
 Enabling this will submit documents in background,سيؤدي تفعيل هذا الخيار إلى اعتماد المستندات في الخلفية
 Ended At,انتهى في
 "Enter default value fields (keys) and values. If you add multiple values for a field, the first one will be picked. These defaults are also used to set ""match"" permission rules. To see list of fields, go to ""Customize Form"".","إدخال حقول القيم الافتراضية (المفاتيح) والقيم. عند إضافة عدة قيم لحقل، تختار القيمة الأولى. تستخدم هذه القيم الافتراضية أيضا لضبط قواعد صلاحية ""المطابقة"". تعرض قائمة الحقول في ""تخصيص النموذج""."
-"Enter static url parameters here (Eg. sender=ERPNext, username=ERPNext, password=1234 etc.)",أدخل معلمات الرابط الثابتة هنا (مثلًا sender=ERPNext، username=ERPNext، password=1234 إلخ)
+"Enter static url parameters here (Eg. sender=ERPNext, username=ERPNext, password=1234 etc.)",إدخال معلمات الرابط الثابتة هنا (مثلا sender=ERPNext، username=ERPNext، password=1234 إلخ)
 Enter url parameter for message,إدخال معلمة الرابط للرسالة
 Enter url parameter for receiver nos,إدخال معلمة الرابط لأرقام المستلمين
 Everyone,الجميع
@@ -2627,7 +2627,7 @@ No RQ Workers connected. Try restarting the bench.,لا يوجد عمال RQ م�
 No user has the role <strong>{0}</strong>,لا يوجد مستخدم لديه الدور <strong>{0}</strong>
 Non Negative,غير سالب
 Normalized Query,استعلام موحد
-Not in Developer Mode! Set in site_config.json or make 'Custom' DocType.,لست في وضع المطور! فعّله في site_config.json أو حدّد خيار 'مخصص' في نوع المستند.
+Not in Developer Mode! Set in site_config.json or make 'Custom' DocType.,وضع المطور غير مفعل. يلزم تفعيله في site_config.json أو جعل نوع المستند 'مخصصا'.
 Not Nullable,لا يقبل القيمة الفارغة
 Not Seen,لم تتم المشاهدة
 Note: Etc timezones have their signs reversed.,ملاحظة: المناطق الزمنية Etc إشاراتها معكوسة.
@@ -2713,7 +2713,7 @@ Proceed,متابعة
 Profile,ملف تعريف
 Profile updated successfully.,تم تحديث ملف التعريف بنجاح.
 Property,خاصية
-"Provide a list of allowed Doctypes for file uploads. Each line should contain one allowed Doctype. If unset, uploads to all doctypes are allowed. Example: <br>User<br>Item<br>Quotation",أدخل قائمة بأنواع المستندات المسموح برفع الملفات إليها. يجب أن يحتوي كل سطر على نوع مستند واحد مسموح به. إذا ترك فارغًا، يسمح بالرفع إلى جميع أنواع المستندات. مثال: <br>User<br>Item<br>Quotation
+"Provide a list of allowed Doctypes for file uploads. Each line should contain one allowed Doctype. If unset, uploads to all doctypes are allowed. Example: <br>User<br>Item<br>Quotation",قائمة أنواع المستندات المسموح برفع الملفات إليها. يحتوي كل سطر على نوع مستند واحد مسموح به. إذا ترك فارغا، يسمح بالرفع إلى جميع أنواع المستندات. مثال: <br>User<br>Item<br>Quotation
 Provider,مزود الخدمة
 Published,تم النشر
 PUT,PUT
@@ -3245,7 +3245,7 @@ Expire Notification On,انتهاء الإشعار في
 Fail,فشل
 Failed Jobs,المهام الفاشلة
 Fetching default Global Search documents.,جار جلب مستندات البحث الشامل الافتراضية.
-"Field ""value"" is mandatory. Please specify value to be updated","حقل ""value"" إلزامي. يرجى تحديد القيمة المراد تحديثها"
+"Field ""value"" is mandatory. Please specify value to be updated","حقل ""value"" إلزامي. يلزم تحديد القيمة المراد تحديثها"
 File backup is ready,النسخة الاحتياطية للملفات جاهزة
 Filter Name,اسم عامل التصفية
 Filters Configuration,تهيئة عوامل التصفية
@@ -3273,7 +3273,7 @@ Group By field is required to create a dashboard chart,حقل تجميع حسب 
 Group By Type,نوع التجميع
 Handled Emails,رسائل البريد الإلكتروني المعالجة
 Has Next Condition,يوجد شرط تال
-"Help: To link to another record in the system, use ""/desk/note/[Note Name]"" as the Link URL. (don't use ""http://"")","مساعدة: للربط بسجل آخر في النظام، استخدم ""/desk/note/[اسم الملاحظة]"" كعنوان URL للرابط. (لا تستخدم ""http://"")"
+"Help: To link to another record in the system, use ""/desk/note/[Note Name]"" as the Link URL. (don't use ""http://"")","مساعدة: للربط بسجل آخر في النظام، يستخدم ""/desk/note/[اسم الملاحظة]"" كعنوان URL للرابط. (دون ""http://"")"
 High,مرتفع
 "If set, only user with these roles can access this chart. If not set, DocType or Report permissions will be used.",في حال التعيين، لن يتمكن من الوصول إلى هذا المخطط إلا المستخدمون الذين يملكون هذه الأدوار. أما في حال عدم التعيين، فسيتم استخدام صلاحيات نوع المستند أو التقرير.
 Interval,الفاصل الزمني
@@ -3837,14 +3837,14 @@ Cannot use {0} in order/group by,لا يمكن استخدام {0} في التر�
 Could not find {0},تعذر العثور على {0}
 Error: Value missing for {0}: {1},خطأ: قيمة مفقودة لـ {0}: {1}
 "Failed to import virtual doctype {}, is controller file present?",فشل استيراد نوع المستند الظاهري {}، هل ملف المتحكم موجود؟
-Fields must be a list or tuple when as_list is enabled,يجب أن تكون الحقول قائمة أو Tuple عند تفعيل as_list
+Fields must be a list or tuple when as_list is enabled,يجب أن تكون الحقول قائمة أو صف مرتب (tuple) عند تفعيل as_list
 Illegal Document Status for {0},حالة مستند غير مسموح بها لـ {0}
 Illegal SQL Query,استعلام SQL غير مسموح به
 Incomplete Virtual Doctype Implementation,تنفيذ غير مكتمل لنوع المستند الظاهري
 Incorrect value in row {0}:,قيمة غير صحيحة في الصف {0}:
 Incorrect value:,قيمة غير صحيحة:
 Invalid naming series {}: dot (.) missing,سلسلة ترقيم غير صالحة {}: النقطة (.) مفقودة
-Invalid naming series {}: dot (.) missing before the numeric placeholders. Kindly use a format like <b>ABCD.#####</b>.,سلسلة ترقيم غير صالحة {}: النقطة (.) مفقودة قبل العناصر النائبة الرقمية. يرجى استخدام تنسيق مثل <b>ABCD.#####</b>.
+Invalid naming series {}: dot (.) missing before the numeric placeholders. Kindly use a format like <b>ABCD.#####</b>.,سلسلة ترقيم غير صالحة {}: النقطة (.) مفقودة قبل العناصر النائبة الرقمية. يلزم استخدام تنسيق مثل <b>ABCD.#####</b>.
 Invalid Naming Series: {},سلسلة ترقيم غير صالحة: {}
 Last Updated On,آخر تحديث في
 Liked By,أعجب به
@@ -4559,7 +4559,7 @@ Click the button below to sign in to your account. This link will expire in {0} 
 Complete your registration,إكمال التسجيل
 Connection Success,تم الاتصال بنجاح
 Create Account,إنشاء حساب
-Ctrl+Enter to add comment,اضغط Ctrl+Enter لإضافة تعليق
+Ctrl+Enter to add comment,Ctrl+Enter لإضافة تعليق
 Daily Event Digest is sent for Calendar Events where reminders are set.,يتم إرسال ملخص الأحداث اليومي لأحداث التقويم المحدد لها تذكير.
 Dear,عزيزي
 Download Data,تنزيل البيانات
@@ -6140,7 +6140,7 @@ Please enter parent cost center,يلزم إدخال مركز التكلفة ال
 Please enter Reference date,يلزم إدخال تاريخ المرجع
 Please enter Root Type for account- {0},يلزم إدخال النوع الرئيسي للحساب - {0}
 Please import accounts against parent company or enable {} in company master.,يلزم استيراد الحسابات مقابل الشركة الأم أو تفعيل {} في البيانات الرئيسية للشركة.
-Please make sure the file you are using has 'Parent Account' column present in the header.,يرجى التأكد من وجود عمود 'Parent Account' في رأس الملف الذي تستخدمه.
+Please make sure the file you are using has 'Parent Account' column present in the header.,يلزم التأكد من وجود عمود 'Parent Account' في رأس الملف المستخدم.
 Please mention '{0}' in Company: {1},يلزم تحديد '{0}' في الشركة: {1}
 Please review the {0} configuration and complete any required financial setup activities.,يلزم مراجعة تهيئة {0} وإكمال أنشطة الإعداد المالي المطلوبة.
 Please save before proceeding.,يلزم الحفظ قبل المتابعة.
@@ -6458,7 +6458,7 @@ Row {0}: Update Stock must be checked for item {1} because it is against Pick Li
 Row {0}: {1},الصف {0}: {1},Financial Report Template
 Row {0}: {1} account already applied for Accounting Dimension {2},الصف {0}: الحساب {1} مطبق مسبقًا على البعد المحاسبي {2}
 Rows with Same Account heads will be merged on Ledger,سيتم دمج الصفوف ذات الحساب نفسه في دفتر الأستاذ
-Rows: {0} have 'Payment Entry' as reference_type. This should not be set manually.,الصفوف: {0} تحتوي على 'سند دفع' في reference_type. لا ينبغي تعيين ذلك يدوياً.
+Rows: {0} have 'Payment Entry' as reference_type. This should not be set manually.,الصفوف: {0} تحتوي على 'سند القبض والدفع' في reference_type. لا ينبغي تعيين ذلك يدويا.
 Rule Applied,القاعدة المطبقة
 Sales Expenses,مصروفات البيع
 Sales Incoming Rate,سعر الوارد للمبيعات
@@ -7449,7 +7449,7 @@ This transaction has been reconciled with the following document(s):,سوّيت 
 This will automatically run transaction matching rules on unreconciled transactions every hour.,سيشغّل هذا قواعد مطابقة الحركات تلقائيًا على الحركات غير المسواة كل ساعة.
 This will be auto-populated if not set.,ستتم تعبئته تلقائيًا إذا لم يعيّن.
 "This will just suggest creating a new entry, and will not automatically create it.",سيقترح هذا إنشاء قيد جديد فقط، ولن ينشئه تلقائيًا.
-"To select more than one transaction at a time, press and hold the shift key.",لتحديد أكثر من حركة في الوقت نفسه، اضغط مع الاستمرار على مفتاح Shift.
+"To select more than one transaction at a time, press and hold the shift key.",لتحديد أكثر من حركة في الوقت نفسه، يلزم الضغط مع الاستمرار على مفتاح Shift.
 Total Amount,المبلغ الإجمالي
 Total Credit,إجمالي الدائن
 Total Credits,إجمالي الدائن
@@ -7503,7 +7503,7 @@ Within 2 days,خلال يومين
 Within 3 days,خلال 3 أيام
 Within 4 days,خلال 4 أيام
 Within 5 days,خلال 5 أيام
-You can also add credit or debit values to pre-fill - these support both static values (like 200) or formulas (like transaction_amount * 0.25).,يمكنك أيضًا إضافة قيم دائنة أو مدينة للتعبئة المسبقة - وتدعم هذه القيم الثابتة (مثل 200) أو الصيغ (مثل transaction_amount * 0.25).
+You can also add credit or debit values to pre-fill - these support both static values (like 200) or formulas (like transaction_amount * 0.25).,يمكن أيضا إضافة قيم دائنة أو مدينة للتعبئة المسبقة، وتدعم القيم الثابتة (مثل 200) أو الصيغ (مثل transaction_amount * 0.25).
 You can reset the clearing dates of these entries here.,يمكن إعادة تعيين تواريخ المقاصة لهذه القيود هنا.
 You can set up the rule to split the transaction across multiple accounts.,يمكن إعداد القاعدة لتقسيم الحركة على حسابات متعددة.
 You have not added any bank accounts to your company.,لا توجد حسابات بنكية مضافة إلى الشركة.
@@ -8860,7 +8860,7 @@ You cannot change the rate if BOM is mentioned against any Item.,لا يمكن �
 "{0}, complete the operation {1} before the operation {2}.",{0}: يجب إكمال العملية {1} قبل العملية {2}.
 All Departments,كل الأقسام
 All Territories,جميع المناطق البيعية
-"SMS Settings.allowed_roles not found. Update the Frappe Framework app to a version that includes this field, then re-run bench migrate.",الحقل SMS Settings.allowed_roles غير موجود. حدّث تطبيق Frappe Framework إلى إصدار يتضمن هذا الحقل، ثم أعد تشغيل bench migrate.
+"SMS Settings.allowed_roles not found. Update the Frappe Framework app to a version that includes this field, then re-run bench migrate.",الحقل SMS Settings.allowed_roles غير موجود. يلزم تحديث تطبيق Frappe Framework إلى إصدار يتضمن هذا الحقل ثم إعادة تشغيل bench migrate.
 Your order is out for delivery!,الطلب في الطريق للتسليم!
 Website Attribute,سمة الموقع الإلكتروني
 Website Filter Field,حقل تصفية الموقع الإلكتروني
@@ -10089,7 +10089,7 @@ Batch No {0} is linked with Item {1} which has serial no. Please scan serial no 
 "Batch No {0} is not present in the original {1} {2}, hence you can't return it against the {1} {2}",رقم التشغيلة {0} غير موجود في {1} {2} الأصلي، ولا يمكن إرجاعه مقابل {1} {2}
 Batch Nos are created successfully,تم إنشاء أرقام التشغيلات بنجاح
 Batch Number Series,سلسلة أرقام التشغيلة
-Batch number will be auto-created in format AAAA.00001 if not specified in transactions. Leave blank to always enter batch numbers manually.,سينشأ رقم التشغيلة تلقائيًا بالتنسيق AAAA.00001 إذا لم يحدّد في المعاملات. اتركه فارغًا لإدخال أرقام التشغيلات يدويًا دائمًا.
+Batch number will be auto-created in format AAAA.00001 if not specified in transactions. Leave blank to always enter batch numbers manually.,سينشأ رقم التشغيلة تلقائيا بالتنسيق AAAA.00001 إذا لم يحدد في المعاملات. يترك فارغا لإدخال أرقام التشغيلات يدويا دائما.
 Batch number will be created based on expiry date. Expiry dates can be set in the Batch master.,سينشأ رقم التشغيلة بناء على تاريخ الانتهاء. يمكن ضبط تواريخ انتهاء الصلاحية في بيانات التشغيلة الرئيسية.
 Batch Qty,كمية التشغيلة
 Batch Qty updated successfully,تم تحديث كمية التشغيلة بنجاح
@@ -10243,7 +10243,7 @@ End Transit,إنهاء النقل
 Enter the Item Code that this customer uses at their end. This will be shown in Sales Orders for the customer's reference.,رمز الصنف الذي يستخدمه هذا العميل لديه. يظهر في أوامر البيع كمرجع للعميل.
 ERPNext will make a stock ledger entry for each transaction of this item. Keep unchecked for non-stock or service items.,سينشئ ERPNext قيد دفتر أستاذ المخزون لكل معاملة على هذا الصنف. يترك غير محدد للأصناف غير المخزنية أو الخدمية.
 Error while reposting item valuation,حدث خطأ أثناء إعادة ترحيل تقييم الصنف
-"Example: ABCD.#####. If series is set and Batch No is not mentioned in transactions, then automatic batch number will be created based on this series. If you always want to explicitly mention Batch No for this item, leave this blank. Note: this setting will take priority over the Naming Series Prefix in Stock Settings.",مثال: ABCD.#####. إذا ضبطت السلسلة ولم يذكر رقم التشغيلة في المعاملات، فسينشأ رقم التشغيلة تلقائيًا بناء على هذه السلسلة. إذا كنت تريد دائمًا ذكر رقم التشغيلة لهذا الصنف صراحة، فاترك هذا الحقل فارغًا. ملاحظة: لهذا الإعداد الأولوية على بادئة سلسلة الترقيم في إعدادات المخزون.
+"Example: ABCD.#####. If series is set and Batch No is not mentioned in transactions, then automatic batch number will be created based on this series. If you always want to explicitly mention Batch No for this item, leave this blank. Note: this setting will take priority over the Naming Series Prefix in Stock Settings.",مثال: ABCD.#####. عند ضبط السلسلة وعدم ذكر رقم التشغيلة في المعاملات، ينشأ رقم التشغيلة تلقائيا بناء على هذه السلسلة. عند الحاجة إلى ذكر رقم التشغيلة لهذا الصنف صراحة دائما، يترك هذا الحقل فارغا. ملاحظة: لهذا الإعداد الأولوية على بادئة سلسلة الترقيم في إعدادات المخزون.
 Excess Disassembly,تفكيك زائد
 Excess Material Transfer,نقل مواد زائد
 Excise Invoice,فاتورة الضريبة الانتقائية
@@ -10613,7 +10613,7 @@ Purchase Voucher No,رقم سند الشراء
 Purchase Voucher Type,نوع سند الشراء
 Purpose must be one of {0},يجب أن يكون الغرض أحد {0}
 Putaway Rule already exists for Item {0} in Warehouse {1}.,توجد قاعدة تخزين مسبقًا للصنف {0} في المستودع {1}.
-Python expression evaluated on the server. Use doc.fieldname for the row and parent.fieldname for the parent document. When it evaluates to true the dimension becomes mandatory. Example: doc.t_warehouse and doc.qty > 0,تعبير Python يقيّم على الخادم. استخدم doc.fieldname للصف وparent.fieldname للمستند الرئيسي. عندما تكون نتيجته صحيحة يصبح البعد إلزاميًا. مثال: doc.t_warehouse and doc.qty > 0
+Python expression evaluated on the server. Use doc.fieldname for the row and parent.fieldname for the parent document. When it evaluates to true the dimension becomes mandatory. Example: doc.t_warehouse and doc.qty > 0,تعبير Python يقيم على الخادم. يستخدم doc.fieldname للصف وparent.fieldname للمستند الرئيسي. عندما تكون نتيجته صحيحة يصبح البعد إلزاميا. مثال: doc.t_warehouse and doc.qty > 0
 Qty (in Stock UOM),الكمية (بوحدة قياس المخزون)
 Qty of Finished Goods Item,كمية صنف المنتج التام
 Qty of Finished Goods Item should be greater than 0.,يجب أن تكون كمية صنف المنتج التام أكبر من صفر.
@@ -10932,7 +10932,7 @@ This Item is a Variant of {0} (Template).,هذا الصنف متغير من {0} 
 This option can be checked to edit the 'Posting Date' and 'Posting Time' fields.,"يمكن تحديد هذا الخيار لتعديل حقلي ""تاريخ الترحيل"" و""وقت الترحيل""."
 This option is useful if you want to ensure a constant supply of raw materials/products and avoid shortage. A Material Request will be raised automatically when stock reached the re-order level defined in the Item form.,يفيد هذا الخيار عند الحاجة إلى ضمان توريد مستمر للمواد الخام/المنتجات وتجنب العجز. سينشأ طلب مواد تلقائيا عند وصول المخزون إلى حد إعادة الطلب المحدد في نموذج الصنف.
 This supplier will be auto-selected in new purchase transactions,سيحدد هذا المورد تلقائيًا في معاملات الشراء الجديدة
-"This will be appended to the Item Code of the variant. For example, if your abbreviation is ""SM"", and the item code is ""T-SHIRT"", the item code of the variant will be ""T-SHIRT-SM""","سيلحق هذا برمز الصنف للمتغير. على سبيل المثال، إذا كان اختصارك ""SM"" ورمز الصنف ""T-SHIRT""، فسيكون رمز الصنف للمتغير ""T-SHIRT-SM"""
+"This will be appended to the Item Code of the variant. For example, if your abbreviation is ""SM"", and the item code is ""T-SHIRT"", the item code of the variant will be ""T-SHIRT-SM""","سيلحق هذا برمز الصنف للمتغير. على سبيل المثال، إذا كان الاختصار ""SM"" ورمز الصنف ""T-SHIRT""، فسيكون رمز الصنف للمتغير ""T-SHIRT-SM"""
 This will be applied if no naming series is configured in Item master,سيطبّق هذا إذا لم تضبط سلسلة ترقيم في البيانات الرئيسية للصنف
 This will update the warehouse and status of Serial Nos counted in {0} to match the stock ledger. Continue?,سيحدّث هذا المستودع وحالة الأرقام التسلسلية المحسوبة في {0} لتطابق دفتر أستاذ المخزون. هل تريد المتابعة؟
 "To merge, following properties must be same for both items",للدمج، يجب أن تكون الخصائص التالية متطابقة في كلا الصنفين
@@ -16409,7 +16409,7 @@ Sending some of the work to a supplier? See [Subcontracting](https://docs.frappe
 "The steps your team follows, so it is done the same way every time. See [Quality Management](https://docs.frappe.io/erpnext/user/manual/en/quality-management).",الخطوات التي يتبعها الفريق لإنجاز العمل بالطريقة نفسها في كل مرة. المرجع: [إدارة الجودة](https://docs.frappe.io/erpnext/user/manual/en/quality-management).
 "The tasks to finish when someone joins, reused for every new hire. See [Employee Onboarding](https://docs.frappe.io/hr/employee-onboarding).",المهام التي يجب إنجازها عند انضمام موظف، وتُستخدم لكل موظف جديد. راجع [إعداد الموظف](https://docs.frappe.io/hr/employee-onboarding).
 The tax rate for each range of income. See [Income Tax Slab](https://docs.frappe.io/hr/income-tax-slab).,نسبة الضريبة لكل شريحة دخل. راجع [شرائح ضريبة الدخل](https://docs.frappe.io/hr/income-tax-slab).
-The taxes that fill in on every invoice. We added your country's where we had them; check the rates match what you charge. Purchase taxes live in [Purchase Taxes and Charges Template](/desk/purchase-taxes-and-charges-template). See [Setting Up Taxes](https://docs.frappe.io/erpnext/user/manual/en/setting-up-taxes).,الضرائب التي تُعبّأ تلقائيًا في كل فاتورة. أضفنا ضرائب بلدك متى توفرت لدينا؛ فتحقق من أن النسب تطابق ما تحتسبه. وتجد ضرائب المشتريات في [قالب الضرائب على المشتريات](/desk/purchase-taxes-and-charges-template). راجع [إعداد الضرائب](https://docs.frappe.io/erpnext/user/manual/en/setting-up-taxes).
+The taxes that fill in on every invoice. We added your country's where we had them; check the rates match what you charge. Purchase taxes live in [Purchase Taxes and Charges Template](/desk/purchase-taxes-and-charges-template). See [Setting Up Taxes](https://docs.frappe.io/erpnext/user/manual/en/setting-up-taxes).,الضرائب التي تعبأ تلقائيا في كل فاتورة. أضيفت ضرائب البلد متى توفرت، ويلزم التحقق من مطابقة النسب للمحتسب فعليا. توجد ضرائب المشتريات في [قالب الضرائب على المشتريات](/desk/purchase-taxes-and-charges-template). المرجع: [إعداد الضرائب](https://docs.frappe.io/erpnext/user/manual/en/setting-up-taxes).
 The terms you offer the applicant. Submit it once they accept. See [Job Offer](https://docs.frappe.io/hr/job-offer).,الشروط المعروضة على المتقدم، ويعتمد العرض بعد موافقته. المرجع: [عرض عمل](https://docs.frappe.io/hr/job-offer).
 The weekly offs and public holidays your employees get. See [Holiday List](https://docs.frappe.io/hr/holiday-list).,أيام الراحة الأسبوعية والعطلات الرسمية للموظفين. المرجع: [قائمة العطلات](https://docs.frappe.io/hr/holiday-list).
 Trace every posting,تتبّع كل قيد
