@@ -10,8 +10,8 @@ class AfmcoFile:
 	def before_insert(self):
 		if self.attached_to_doctype == PAYMENT_REQUISITION and not self.file_url:
 			self.is_private = 1
-		super().before_insert()
 		shorten_file_name(self)
+		super().before_insert()
 
 	def validate(self):
 		previous = self.get_doc_before_save()
