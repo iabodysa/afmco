@@ -39,7 +39,6 @@ from afmco.financial_operations.utils.sadad import (
 
 PAYMENT_REQUEST = "Payment Requisition"
 JOURNAL_ENTRY = "Journal Entry"
-JOURNAL_ENTRY_ACCOUNT = "Journal Entry Account"
 GROUP_SERIES = "SADAD-B-.YYYY.-"
 PAYMENT_REQUEST_SERIES = "PR-.YYYY.-"
 TYPE_PLACEHOLDER = "--- Select ---"
@@ -185,18 +184,6 @@ def get_batch(name):
 		group["missing_account"] = not group["bank_account"] or any(
 			not s["account"] for s in group["segments"]
 		)
-	legacy = frappe.get_all(
-		JOURNAL_ENTRY_ACCOUNT,
-		filters={"parenttype": GROUP, "parent": doc.name},
-		fields=[
-			"parentfield",
-			"account",
-			"cost_center",
-			"debit_in_account_currency",
-			"credit_in_account_currency",
-		],
-		order_by="idx asc",
-	)
 	payment_requests = _linked(
 		PAYMENT_REQUEST, "tax_invoice_number", [doc.name], ["workflow_state", "jv_status"]
 	)
@@ -218,7 +205,6 @@ def get_batch(name):
 		"credit": credit,
 		"balanced": debit == credit,
 		"groups": list(groups.values()),
-		"legacy": legacy,
 		"payment_requests": prs,
 		"journal_entries": jes,
 		"state": _state(doc.docstatus, prs, jes),

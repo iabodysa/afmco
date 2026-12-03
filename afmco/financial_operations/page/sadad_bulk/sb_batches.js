@@ -171,7 +171,6 @@ class SadadBatchesView {
 			}
 			<h5 class="sb-subhead">${sb_esc(sb_t("lines"))}</h5>
 			${this.groups_html(batch)}
-			${this.legacy_html(batch.legacy)}
 		`;
 	}
 
@@ -222,26 +221,5 @@ class SadadBatchesView {
 				</tr></thead>
 				<tbody>${rows}</tbody>
 			</table></div>`;
-	}
-
-	legacy_html(legacy) {
-		if (!legacy || !legacy.length) {
-			return "";
-		}
-		const rows = legacy
-			.map(
-				(row) => `<tr><td>${sb_esc(row.account)}</td><td>${sb_esc(row.cost_center)}</td>
-				<td class="sb-num"><bdi dir="ltr">${sb_money(row.debit_in_account_currency)}</bdi></td>
-				<td class="sb-num"><bdi dir="ltr">${sb_money(row.credit_in_account_currency)}</bdi></td></tr>`
-			)
-			.join("");
-		return `
-			<details class="sb-legacy"><summary>${sb_esc(sb_t("legacy_jv"))} (${legacy.length})</summary>
-				<div class="sb-table-wrap"><table class="table table-sm sb-table">
-					<thead><tr><th>${sb_esc(sb_t("account"))}</th><th>${sb_esc(sb_t("cost_center"))}</th>
-					<th class="sb-num">${sb_esc(sb_t("debit"))}</th><th class="sb-num">${sb_esc(sb_t("credit"))}</th></tr></thead>
-					<tbody>${rows}</tbody>
-				</table></div>
-			</details>`;
 	}
 }

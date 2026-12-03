@@ -1410,7 +1410,6 @@ Period,المدة,SADAD Bulk
 Debit by year,المدين حسب السنة,SADAD Bulk
 Debit,مدين,SADAD Bulk
 Credit,دائن,SADAD Bulk
-Account,الحساب,SADAD Bulk
 Issues,المشكلات,SADAD Bulk
 SADAD invoice number,رقم فاتورة سداد,SADAD Bulk
 Bank payment date,تاريخ الدفع البنكي,SADAD Bulk
@@ -1420,7 +1419,6 @@ No access,لا توجد صلاحية,SADAD Bulk
 Debit equals credit,المدين يساوي الدائن,SADAD Bulk
 Debit does not equal credit,المدين لا يساوي الدائن,SADAD Bulk
 Missing account,الحساب غير محدد,SADAD Bulk
-Legacy JV preview,معاينة القيد القديم,SADAD Bulk
 Payment requests,طلبات الصرف,SADAD Bulk
 Journal entries,قيود اليومية,SADAD Bulk
 None,لا يوجد,SADAD Bulk
