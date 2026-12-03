@@ -23,9 +23,9 @@ class SadadComposeView {
 			steps
 				.map(
 					(key, index) =>
-						`<li class="sb-step" aria-current="${index === active}"><span class="sb-num">${
+						`<li class="sb-step" aria-current="${index === active}"><bdi class="sb-num" dir="ltr">${
 							index + 1
-						}</span> ${sb_esc(sb_t(key))}</li>`
+						}</bdi> ${sb_esc(sb_t(key))}</li>`
 				)
 				.join("")
 		);
@@ -136,7 +136,7 @@ class SadadComposeView {
 			.find((item) => String(item.period) === String(compose.period));
 		this.$el
 			.find(".sb-fee")
-			.html(row ? `${sb_esc(sb_t("fee_amount"))}: <span class="sb-num">${sb_money(row.amounts)}</span>` : "");
+			.html(row ? `${sb_esc(sb_t("fee_amount"))}: <bdi class="sb-num" dir="ltr">${sb_money(row.amounts)}</bdi>` : "");
 	}
 
 	async preview() {
@@ -167,14 +167,14 @@ class SadadComposeView {
 					<td>${group.debits
 						.map(
 							(line) =>
-								`<div class="sb-seg-line"><span class="sb-num">${sb_esc(line.year)}</span>
-								<span class="sb-num">${sb_money(line.debit)}</span>
+								`<div class="sb-seg-line"><bdi class="sb-num" dir="ltr">${sb_esc(line.year)}</bdi>
+								<bdi class="sb-num" dir="ltr">${sb_money(line.debit)}</bdi>
 								<span class="${line.account ? "text-muted" : "text-danger"}">${sb_esc(
 									line.account || sb_t("missing_account")
 								)}</span></div>`
 						)
 						.join("")}</td>
-					<td class="sb-num">${sb_money(group.credit)}</td>
+					<td class="sb-num"><bdi dir="ltr">${sb_money(group.credit)}</bdi></td>
 					<td>${this.issues_html(by_employee[group.line.employee])}</td>
 				</tr>`
 			)
@@ -190,7 +190,7 @@ class SadadComposeView {
 		const $body = this.$el.find(".sb-compose-body").html(`
 			<div class="sb-facts">
 				<span>${sb_esc(__(preview.setup.type))} · ${sb_esc(preview.setup.types_arabic)}</span>
-				<span class="sb-num">${sb_esc(sb_date(preview.start))} – ${sb_esc(sb_date(preview.end))}</span>
+				<bdi class="sb-num" dir="ltr">${sb_esc(sb_date(preview.start))} – ${sb_esc(sb_date(preview.end))}</bdi>
 				<span>${sb_esc(sb_t("preview_summary", preview.employees, sb_money(preview.total)))}</span>
 			</div>
 			<div class="sb-table-wrap"><table class="table table-sm sb-table">

@@ -95,7 +95,7 @@ class SadadBatchesView {
 						)} ${row.employees}</span>
 					</span>
 					<span class="sb-row-side">
-						<span class="sb-num">${sb_money(row.total_amount)}</span>
+						<bdi class="sb-num" dir="ltr">${sb_money(row.total_amount)}</bdi>
 						${sb_chip(row.state)}
 					</span>
 				</button>`
@@ -150,8 +150,8 @@ class SadadBatchesView {
 				<h4>${sb_esc(batch.name)} ${sb_chip(batch.state)}</h4>
 				<div class="sb-facts">
 					<span><span class="text-muted">${sb_esc(sb_t("col_created"))}:</span> ${sb_esc(sb_date(batch.creation))}</span>
-					<span><span class="text-muted">${sb_esc(sb_t("debit"))}:</span> <span class="sb-num">${sb_money(batch.debit)}</span></span>
-					<span><span class="text-muted">${sb_esc(sb_t("credit"))}:</span> <span class="sb-num">${sb_money(batch.credit)}</span></span>
+					<span><span class="text-muted">${sb_esc(sb_t("debit"))}:</span> <bdi class="sb-num" dir="ltr">${sb_money(batch.debit)}</bdi></span>
+					<span><span class="text-muted">${sb_esc(sb_t("credit"))}:</span> <bdi class="sb-num" dir="ltr">${sb_money(batch.credit)}</bdi></span>
 					<span class="${batch.balanced ? "text-success" : "text-danger"}">${sb_esc(
 						sb_t(batch.balanced ? "balanced" : "unbalanced")
 					)}</span>
@@ -184,8 +184,8 @@ class SadadBatchesView {
 				const segments = group.segments
 					.map(
 						(segment) =>
-							`<div class="sb-seg-line"><span class="sb-num">${sb_esc(segment.year)}</span>
-							<span class="sb-num">${sb_money(segment.debit)}</span>
+							`<div class="sb-seg-line"><bdi class="sb-num" dir="ltr">${sb_esc(segment.year)}</bdi>
+							<bdi class="sb-num" dir="ltr">${sb_money(segment.debit)}</bdi>
 							<span class="${segment.account ? "text-muted" : "text-danger"}">${sb_esc(
 								segment.account || sb_t("missing_account")
 							)}</span></div>`
@@ -201,7 +201,7 @@ class SadadBatchesView {
 						)}</div></td>
 						<td>${sb_esc(group.cost_center)}</td>
 						<td>${segments}</td>
-						<td class="sb-num">${sb_money(group.credit)}</td>
+						<td class="sb-num"><bdi dir="ltr">${sb_money(group.credit)}</bdi></td>
 						<td>${
 							batch.actions.edit
 								? `<button type="button" class="btn btn-xs btn-default" data-action="remove"
@@ -231,8 +231,8 @@ class SadadBatchesView {
 		const rows = legacy
 			.map(
 				(row) => `<tr><td>${sb_esc(row.account)}</td><td>${sb_esc(row.cost_center)}</td>
-				<td class="sb-num">${sb_money(row.debit_in_account_currency)}</td>
-				<td class="sb-num">${sb_money(row.credit_in_account_currency)}</td></tr>`
+				<td class="sb-num"><bdi dir="ltr">${sb_money(row.debit_in_account_currency)}</bdi></td>
+				<td class="sb-num"><bdi dir="ltr">${sb_money(row.credit_in_account_currency)}</bdi></td></tr>`
 			)
 			.join("");
 		return `

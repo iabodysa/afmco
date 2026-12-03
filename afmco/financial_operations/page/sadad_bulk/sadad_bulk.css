@@ -215,8 +215,6 @@
 
 .sb-num {
 	font-variant-numeric: tabular-nums;
-	direction: ltr;
-	unicode-bidi: isolate;
 }
 
 .sb-more {
@@ -329,8 +327,8 @@
 	white-space: nowrap;
 }
 
-.sb-root[dir="rtl"] .sb-table th.sb-num,
-.sb-root[dir="rtl"] .sb-table td.sb-num {
+[dir="rtl"] .sb-root .sb-table th.sb-num,
+[dir="rtl"] .sb-root .sb-table td.sb-num {
 	text-align: left;
 }
 
@@ -362,7 +360,7 @@
 	overflow-wrap: break-word;
 }
 
-.sb-root[dir="rtl"] .sb-seg-line > span:last-child {
+[dir="rtl"] .sb-root .sb-seg-line > span:last-child {
 	text-align: right;
 }
 
@@ -505,7 +503,7 @@
 	text-align: start;
 }
 
-.sb-root[dir="rtl"] .sb-tile-value {
+[dir="rtl"] .sb-root .sb-tile-value {
 	text-align: right;
 }
 

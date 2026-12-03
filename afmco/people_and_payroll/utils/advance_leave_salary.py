@@ -14,7 +14,7 @@ from frappe.utils import (
     today,
 )
 
-from afmco.people_and_payroll.service_calendar import (
+from afmco.people_and_payroll.utils.service_calendar import (
     ABSENT,
     DEBIT,
     ONE_DAY,
@@ -34,6 +34,21 @@ from afmco.people_and_payroll.service_calendar import (
     within_advance_window,
     worked_days,
 )
+import frappe
+from frappe import _
+from frappe.utils import cint, getdate, now_datetime
+from afmco.people_and_payroll.utils.advance_leave_salary import (
+    ADVANCE_LEAVE_SALARY,
+    BALANCE,
+    END_OF_SERVICE,
+    EXTEND,
+    NO_EXTENSION,
+    RECOMPUTE,
+    TAKEN,
+    balance_ledger,
+    fill_periods,
+)
+from afmco.people_and_payroll.utils.service_calendar import service_value, unpaid_leave
 
 ADVANCE_LEAVE_SALARY = "Advance Leave Salary"
 END_OF_SERVICE = "End of Service Settlement"
@@ -709,3 +724,38 @@ def refuse_unearned_rows(doc):
                     f"{earned:g}",
                 )
             )
+
+
+def leave_document(doctype, name, permission):
+    if doctype not in RECOMPUTE:
+        frappe.throw(_("Not permitted"), frappe.PermissionError)
+    doc = frappe.get_doc(doctype, name)
+    doc.check_permission(permission)
+    return doc
+
+
+def remembered_choice(doc):
+    for doctype in (ADVANCE_LEAVE_SALARY, END_OF_SERVICE):
+        for row in frappe.get_all(
+            doctype,
+            filters={
+                "employee": doc.employee,
+                "docstatus": 1,
+                "name": ["!=", doc.name],
+                "before_2024_leave": ["in", [TAKEN, BALANCE]],
+            },
+            fields=["name", "before_2024_leave"],
+            order_by="creation desc",
+            limit=1,
+        ):
+            return row
+    return None
+
+
+def chosen(doc, before_2024):
+    if before_2024 in (TAKEN, BALANCE):
+        return before_2024, None
+    if doc.before_2024_leave:
+        return doc.before_2024_leave, None
+    row = remembered_choice(doc)
+    return (row.before_2024_leave, row.name) if row else (None, None)

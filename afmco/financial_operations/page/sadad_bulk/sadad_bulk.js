@@ -1,27 +1,14 @@
 // Copyright (c) 2026, AFMCO and contributors
 
-const SB_MODULES = [
-	"/assets/afmco/js/sadad_bulk/sb_i18n.js",
-	"/assets/afmco/js/sadad_bulk/sb_config.js",
-	"/assets/afmco/js/sadad_bulk/sb_utils.js",
-	"/assets/afmco/js/sadad_bulk/sb_store.js",
-	"/assets/afmco/js/sadad_bulk/sb_actions.js",
-	"/assets/afmco/js/sadad_bulk/sb_batches.js",
-	"/assets/afmco/js/sadad_bulk/sb_compose.js",
-	"/assets/afmco/js/sadad_bulk/sb_overview.js",
-];
-
 frappe.pages["sadad-bulk"].on_page_load = function (wrapper) {
-	frappe.require(SB_MODULES, () => {
-		const page = frappe.ui.make_app_page({
-			parent: wrapper,
-			title: sb_t("page_title"),
-			single_column: true,
-		});
-		const app = new SadadBulkApp(page);
-		app.setup();
-		wrapper.sadad_bulk = app;
+	const page = frappe.ui.make_app_page({
+		parent: wrapper,
+		title: sb_t("page_title"),
+		single_column: true,
 	});
+	const app = new SadadBulkApp(page);
+	app.setup();
+	wrapper.sadad_bulk = app;
 };
 
 frappe.pages["sadad-bulk"].on_page_show = function (wrapper) {
@@ -43,7 +30,7 @@ class SadadBulkApp {
 	}
 
 	setup() {
-		this.$root = $(`<div class="sb-root" dir="${SB_IS_RTL ? "rtl" : "ltr"}"></div>`).appendTo(
+		this.$root = $(`<div class="sb-root"></div>`).appendTo(
 			this.page.main
 		);
 		this.$head = $(`<div class="sb-head"></div>`).appendTo(this.$root);
@@ -84,3 +71,12 @@ class SadadBulkApp {
 		}
 	}
 }
+
+{% include "afmco/financial_operations/page/sadad_bulk/sb_i18n.js" %}
+{% include "afmco/financial_operations/page/sadad_bulk/sb_config.js" %}
+{% include "afmco/financial_operations/page/sadad_bulk/sb_utils.js" %}
+{% include "afmco/financial_operations/page/sadad_bulk/sb_store.js" %}
+{% include "afmco/financial_operations/page/sadad_bulk/sb_actions.js" %}
+{% include "afmco/financial_operations/page/sadad_bulk/sb_batches.js" %}
+{% include "afmco/financial_operations/page/sadad_bulk/sb_compose.js" %}
+{% include "afmco/financial_operations/page/sadad_bulk/sb_overview.js" %}

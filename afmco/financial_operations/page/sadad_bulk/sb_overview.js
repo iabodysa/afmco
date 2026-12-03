@@ -12,7 +12,7 @@ class SadadOverviewView {
 		const data = await this.store.load_overview();
 		const tile = (key, value) =>
 			`<div class="sb-tile"><div class="sb-tile-label">${sb_esc(sb_t(key))}</div>
-			<div class="sb-tile-value sb-num">${value === null ? sb_esc(sb_t("no_access")) : value}</div></div>`;
+			<div class="sb-tile-value sb-num">${value === null ? sb_esc(sb_t("no_access")) : `<bdi dir="ltr">${value}</bdi>`}</div></div>`;
 		const queue =
 			data.queue === null
 				? `<div class="sb-empty text-muted">${sb_esc(sb_t("no_access"))}</div>`
@@ -22,7 +22,7 @@ class SadadOverviewView {
 							(row) => `<button type="button" class="sb-row" data-name="${sb_esc(row.name)}">
 								<span class="sb-row-main"><strong>${sb_esc(row.name)}</strong>
 								<span class="text-muted">${sb_esc(sb_date(row.creation))}</span></span>
-								<span class="sb-row-side sb-num">${sb_money(row.total_amount)}</span>
+								<span class="sb-row-side"><bdi class="sb-num" dir="ltr">${sb_money(row.total_amount)}</bdi></span>
 							</button>`
 						)
 						.join("")}</div>`
