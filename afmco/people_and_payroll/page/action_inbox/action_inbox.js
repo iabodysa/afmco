@@ -9,7 +9,6 @@ frappe.pages['action-inbox'].on_page_load = function (wrapper) {
 	wrapper.action_inbox = new ActionInbox(page);
 };
 
-// Cards shown per section before the Show all button
 const AI_VISIBLE = 12;
 
 class ActionInbox {

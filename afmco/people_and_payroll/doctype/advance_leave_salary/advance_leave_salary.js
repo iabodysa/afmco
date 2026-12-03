@@ -1,4 +1,3 @@
-// --- NEW ICONS OBJECT ---
 const dashboard_icons = {
     plane: `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"></path></svg>`,
     invoice: `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>`,
@@ -11,10 +10,6 @@ const dashboard_icons = {
     arrowRight: `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>`,
     externalLink: `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>`,
 };
-
-/* ---------------------------------- */
-/* Vacation History Dashboard        */
-/* ---------------------------------- */
 
 async function renderVacationDashboard_old(employee, excludeDocname) {
     const containerId = 'vacation-history-dashboard';
@@ -87,9 +82,6 @@ function structureVacationData(settled) {
 }
 
 
-/* ---------------------------------- */
-/* Payment Request Dashboard          */
-/* ---------------------------------- */
 async function renderPaymentRequestDashboard_old(docname, pr_status) {
     const containerId = "payment-requests-dashboard";
     const oldDashboard = document.getElementById(containerId);
@@ -123,10 +115,6 @@ async function fetchPaymentRequests(docname) {
     }
 }
 
-
-/* ---------------------------------- */
-/* --- Dashboard UI Generation ---    */
-/* ---------------------------------- */
 
 function getDocumentStatus_old(doc) {
     let statusLabel, badgeClass, icon;
@@ -198,7 +186,7 @@ function createVacationDashboard_old(rows) {
         <div class="vacation-documents">
             ${Object.keys(groupedDocs).map(docName => {
                 const doc = groupedDocs[docName];
-                const { icon } = getDocumentStatus({ workflow_state: doc.status, docstatus: 0 }); // pass dummy docstatus
+                const { icon } = getDocumentStatus({ workflow_state: doc.status, docstatus: 0 });
                 return `
                 <details class="vd-document-section">
                     <summary class="vd-summary">
@@ -338,9 +326,6 @@ function enableVacationSorting_old() {
     };
 }
 
-/* ---------------------------------- */
-/* --- Main Form Event Handler ---    */
-/* ---------------------------------- */
 function fmt(value) {
     if (!value) return __('SAR', null, 'Advance Leave Salary') + ' 0.00';
     return `${__('SAR', null, 'Advance Leave Salary')} ${parseFloat(value).toLocaleString('en-US', {

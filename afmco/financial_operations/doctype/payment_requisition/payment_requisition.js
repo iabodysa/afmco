@@ -9,9 +9,6 @@ frappe.ui.form.on('Payment Requisition', {
 	},
 });
 
-/** Client script for Payment Requisition. */
-
-// Shared helpers ---------------------------------------------------------------
 const user_language = frappe.boot.user.language || 'en';
 const isRTL = user_language === 'ar';
 const JOURNAL_ENTRY_PAYMENT_TYPES = Object.freeze(['EOS', 'Advance Leave Salary', 'SADAD Payment']);
@@ -72,7 +69,6 @@ function getAfmcoSectionCollapsed(sectionKey, collapsedByDefault) {
         if (storedState === 'collapsed') return true;
         if (storedState === 'expanded') return false;
     } catch (error) {
-        // Keep the default when storage is unavailable.
     }
 
     return Boolean(collapsedByDefault);
@@ -85,7 +81,6 @@ function saveAfmcoSectionCollapsed(sectionKey, collapsed) {
             collapsed ? 'collapsed' : 'expanded'
         );
     } catch (error) {
-        // The dashboard remains usable when storage is unavailable.
     }
 }
 
@@ -126,7 +121,6 @@ function getAfmcoDashboardContainer(frm) {
             const $dashboard = firstElement($root.find('.form-dashboard'));
             if ($dashboard) return $dashboard;
         } catch (error) {
-            // Skip malformed roots and continue to the next scoped candidate.
         }
     }
 
@@ -271,7 +265,6 @@ function bindAfmcoDashboardEvents() {
         });
 }
 
-// Form events ------------------------------------------------------------------
 frappe.ui.form.on('Payment Requisition', {
 
     on_hide(frm) {
@@ -385,7 +378,6 @@ function showPaymentDates(frm) {
     );
 }
 
-// Journal Entry creation -------------------------------------------------------
 function addCreateJVButton(frm) {
     const buttonLabel = __('Create JV');
     frm.remove_custom_button(buttonLabel);
@@ -765,7 +757,6 @@ function createJournalEntryDraft(frm, values) {
     });
 }
 
-// Alerts and bank-account validation ------------------------------------------
 function validateAndDisplayBankAccountAlert(frm) {
     const fieldWrapper = frm.get_field('account_no')?.$wrapper;
 
@@ -915,7 +906,6 @@ function displayPaymentApproverPermissions(frm) {
     }
 }
 
-// Account audit dashboard ------------------------------------------------------
 function addPreviousRecordsButton(frm) {
     const buttonLabel = __('Check Account Transactions');
     const allowedRoles = ['Auditor', 'General Manager', 'Projects Manager'];
@@ -1437,7 +1427,6 @@ function handleMarkAsUrgent(frm) {
     dialog.show();
 }
 
-// System Manager tools and imported-data dashboard ----------------------------
 function addSystemManagerButtons(frm) {
     const buttonLabel = __('Show Changes');
     frm.remove_custom_button(buttonLabel);
@@ -1535,7 +1524,6 @@ function createChangesTable(versionData) {
     return build_afmco_table(headers, tableContent);
 }
 
-// Remark parsing and dashboards -----------------------------------------------
 function splitTabularCells(line, isPipeTable) {
     const delimiter = isPipeTable ? '|' : '\t';
     const cells = String(line).split(delimiter);
@@ -1657,7 +1645,7 @@ function parseRepeatedBlocksToTable(text) {
         return headers.map(h => block[h] || '');
     });
 
-    return { title: 'Employee Data Records', headers, rows };
+    return { title: __('Employee Data Records'), headers, rows };
 }
 
 function parseKeyValueRemarkText(text) {

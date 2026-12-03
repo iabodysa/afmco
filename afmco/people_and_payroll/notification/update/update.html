@@ -5,22 +5,22 @@
                 <table role="presentation" style="max-width: 600px; width: 100%; background-color: white; border: 1px solid #d1d8dd; border-radius: 8px;">
                     <tr>
                         <td style="background-color: #00824E; color: white; text-align: center; padding: 30px 20px; border-radius: 8px 8px 0 0;">
-                            <h2 style="margin: 0; font-size: 24px; font-weight: 600;">IBAN Update Request</h2>
-                            <p style="margin: 10px 0 0; font-size: 14px; color: #c9f3dd;">An important IBAN update request requires your review</p>
+                            <h2 style="margin: 0; font-size: 24px; font-weight: 600;">{{ _("IBAN Update Request") }}</h2>
+                            <p style="margin: 10px 0 0; font-size: 14px; color: #c9f3dd;">{{ _("An important IBAN update request requires your review") }}</p>
                         </td>
                     </tr>
                     <tr>
                         <td style="padding: 30px;">
-                            <h4 style="font-size: 20px; color: #00824E; margin-bottom: 20px;">Request Details</h4>
+                            <h4 style="font-size: 20px; color: #00824E; margin-bottom: 20px;">{{ _("Request Details") }}</h4>
                             <table role="presentation" style="width: 100%; border-collapse: collapse; margin-bottom: 20px;">
                                 {% for label, value in [
-                                    ("Full Name", doc.full_name),
-                                    ("Employee", doc.employee),
-                                    ("Phone Number", doc.phone_no),
-                                    ("Project", doc.project),
-                                    ("IBAN", doc.iban),
-                                    ("Account Holder Name", doc.account_holder_name),
-                                    ("Bank Name", doc.bank_name),
+                                    (_("Full Name"), doc.full_name),
+                                    (_("Employee"), doc.employee),
+                                    (_("Phone Number"), doc.phone_no),
+                                    (_("Project"), doc.project),
+                                    (_("IBAN"), doc.iban),
+                                    (_("Account Holder Name"), doc.account_holder_name),
+                                    (_("Bank Name"), doc.bank_name),
                                 ] if value %}
                                 <tr>
                                     <td style="padding: 10px 0; font-size: 16px; font-weight: bold;">{{ label }}:</td>
@@ -30,31 +30,31 @@
                             </table>
                             {% if doc.note %}
                             <div style="padding: 15px; background-color: #f1f3f5; border-radius: 8px; font-size: 16px;">
-                                <h5 style="margin-top: 0; font-size: 18px; color: #343a40;">Comments</h5>
+                                <h5 style="margin-top: 0; font-size: 18px; color: #343a40;">{{ _("Comments") }}</h5>
                                 <p style="margin: 10px 0;">{{ doc.note }}</p>
                             </div>
                             {% endif %}
                             <div style="text-align: center; margin-top: 30px;">
-                                <a href="{{ frappe.utils.get_url_to_form(doc.doctype, doc.name) }}" style="display: inline-block; background-color: #00824E; color: white; padding: 12px 20px; border-radius: 4px; text-decoration: none; font-weight: bold;">Review Request</a>
+                                <a href="{{ frappe.utils.get_url_to_form(doc.doctype, doc.name) }}" style="display: inline-block; background-color: #00824E; color: white; padding: 12px 20px; border-radius: 4px; text-decoration: none; font-weight: bold;">{{ _("Review Request") }}</a>
                             </div>
                         </td>
                     </tr>
                     <tr>
                         <td style="background-color: #00824E; color: white; text-align: center; padding: 20px; border-radius: 0 0 8px 8px;">
                             <p style="color: #DDDDDD; font-size: 14px; margin-bottom: 10px;">
-                                This message and its attachments are intended solely for the designated recipient(s) and may contain confidential information. If you are not the intended recipient, please delete it immediately.
+                                {{ _("This message and its attachments are intended solely for the designated recipient(s) and may contain confidential information.") }} {{ _("If you are not the intended recipient, please delete it immediately.") }}
                             </p>
                             <p style="color: #DDDDDD; font-size: 14px;">
-                                All rights reserved © AFMCO Ltd. for Logistics Services, 2024.
+                                {{ _("All rights reserved © AFMCO Ltd. for Logistics Services, 2024.") }}
                             </p>
                             <p style="color: #DDDDDD; font-size: 14px;">
-                                Phone: 920018678 | Website: <a href="http://www.afmcoltd.com" style="color: #DDDDDD; text-decoration: underline;">www.afmcoltd.com</a>
+                                {{ _("Phone") }}: 920018678 | {{ _("Website") }}: <a href="http://www.afmcoltd.com" style="color: #DDDDDD; text-decoration: underline;">www.afmcoltd.com</a>
                             </p>
                         </td>
                     </tr>
                 </table>
                 <div style="text-align: left; padding: 10px 20px;">
-                    <img src="http://afmco.sa/files/Logo-01.png" alt="AFMCO Logo" style="max-width: 80px; opacity: 0.8;">
+                    <img src="{{ frappe.utils.get_url("/assets/afmco/images/afmco-logo.png") }}" alt="AFMCO Logo" style="max-width: 80px; opacity: 0.8;">
                 </div>
             </td>
         </tr>

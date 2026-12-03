@@ -29,7 +29,6 @@ def _attach_transitions(workflow_actions: list) -> None:
 
 
 def _active_states() -> dict[str, list[str]]:
-	# Only the document types and states Action Inbox Settings lists as awaiting action
 	active = {}
 	for row in frappe.get_cached_doc(SETTINGS).document_types:
 		states = [s.strip() for s in (row.active_states or "").splitlines() if s.strip()]

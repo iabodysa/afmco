@@ -407,7 +407,6 @@ Please enter a valid Saudi mobile number,يرجى إدخال رقم جوال س�
 Please enter a valid Saudi mobile number.,يرجى إدخال رقم جوال سعودي صالح.
 Please enter a valid cell number with at least 9 digits.,يرجى إدخال رقم جوال صالح لا يقل عن 9 أرقام.
 Please enter supplier mobile number before sending,يرجى إدخال رقم جوال المورد قبل الإرسال
-Please fill out all required fields.,يرجى تعبئة جميع الحقول المطلوبة.
 Please fill the field: {0},يرجى تعبئة الحقل: {0}
 Please fill the required fields: {0},يرجى تعبئة الحقول المطلوبة: {0}
 Please select Bank Fees Account and VAT Account if applying fees.,يرجى اختيار حساب الرسوم البنكية وحساب ضريبة القيمة المضافة عند تطبيق الرسوم.
@@ -1725,8 +1724,6 @@ Policy Acknowledged,تم الإقرار
 "<div style=""margin-top:8px; padding:10px 12px; background:#ecfeff; border:1px solid #bae6fd; border-radius:8px; color:#0c4a6e;"">","<div style=""margin-top:8px; padding:10px 12px; background:#ecfeff; border:1px solid #bae6fd; border-radius:8px; color:#0c4a6e;"">"
 "<div style=""padding:14px;"">","<div style=""padding:14px;"">"
 "<div style=""text-align:center; margin-top:14px;"">","<div style=""text-align:center; margin-top:14px;"">"
-"<img src=""http://afmco.sa/files/Logo-01.png"" alt=""AFMCO""","<img src=""http://afmco.sa/files/Logo-01.png"" alt=""AFMCO"""
-"<img src=""http://afmco.sa/files/Logo-01.png"" alt=""AFMCO"" style=""max-width:70px; opacity:.9;"">","<img src=""http://afmco.sa/files/Logo-01.png"" alt=""AFMCO"" style=""max-width:70px; opacity:.9;"">"
 "<p style=""margin:6px 0 0; font-size:11px; color:#6b7280;"">AFMCO Operations System</p>","<p style=""margin:6px 0 0; font-size:11px; color:#6b7280;"">نظام عمليات AFMCO</p>"
 "<table style=""width:100%; border-collapse:collapse;"">","<table style=""width:100%; border-collapse:collapse;"">"
 "<td style=""padding:10px 14px; color:#6b7280; font-size:12px;"">Dropoff</td>","<td style=""padding:10px 14px; color:#6b7280; font-size:12px;"">التسليم</td>"
@@ -1915,7 +1912,6 @@ Please note that this document is pending approval from the {0}. Ensure all requ
 Please select a valid payment type from the dropdown list.,يرجى اختيار نوع دفع صحيح من القائمة.
 Please verify the Bank Payment Date for year allocation.,يرجى التحقق من تاريخ الدفع البنكي لتوزيع المبلغ على السنوات.
 Please verify the accuracy of the IBAN to avoid errors during banking transactions.,يرجى التحقق من صحة رقم الآيبان لتجنب الأخطاء أثناء العمليات البنكية.
-Postion,المسمى الوظيفي
 Preparing Journal Entry...,جار تجهيز قيد اليومية...
 Previous Transactions,الحركات السابقة
 Previous Transactions Total,إجمالي الحركات السابقة
@@ -1959,7 +1955,6 @@ Salary Per Day,الراتب اليومي
 Salary Register WPS,سجل رواتب حماية الأجور
 Show Archive,عرض الأرشيف
 Showing the latest {0} of {1} transfers. Totals include all records.,عرض آخر {0} من أصل {1} تحويلاً. الإجماليات تشمل جميع السجلات.
-Staff No,الرقم الوظيفي
 StartDate,تاريخ البداية
 Supplier Name in Arabic,اسم المورد بالعربية
 TCZB,TCZB
@@ -16909,3 +16904,43 @@ Workflow Error,خطأ في سير العمل
 WPS Email,بريد حماية الأجور
 WPS Email Notes,ملاحظات بريد حماية الأجور
 WPS Email Closing,خاتمة بريد حماية الأجور
+Triage,الفرز,Iqama Control
+Ops approval,موافقة العمليات,Iqama Control
+Awaiting payment,بانتظار السداد,Iqama Control
+Already expired,منتهية الصلاحية,Iqama Control
+Over a year,أكثر من سنة,Iqama Control
+6-12 months,من 6 إلى 12 شهراً,Iqama Control
+3-6 months,من 3 إلى 6 أشهر,Iqama Control
+Under 3 months,أقل من 3 أشهر,Iqama Control
+Expiring soon,تنتهي قريباً,Iqama Control
+Later,الفترة اللاحقة,Iqama Control
+Everything,الكل,Iqama Control
+7 days,7 أيام,Iqama Control
+Send for operations approval,إرسال لموافقة العمليات,Iqama Control
+Resume Renewal,استئناف التجديد,Iqama Control
+Confirm Renewal,تأكيد التجديد,Iqama Control
+Cancel Payment Request,إلغاء طلب الدفع,Iqama Control
+Resolve Issue,حل المشكلة,Iqama Control
+Reopen Request,إعادة فتح الطلب,Iqama Control
+Confirm Legal Approval,تأكيد الموافقة القانونية,Iqama Control
+Stop Renewal,إيقاف التجديد,Iqama Control
+Enter End of Service Reward Details,إدخال بيانات مكافأة نهاية الخدمة
+Enter Advance Leave Salary Details,إدخال بيانات راتب الإجازة المقدم
+Last Working Day,آخر يوم عمل
+Vacation Start Date,تاريخ بدء الإجازة
+A new Payment Request has been created.,تم إنشاء طلب دفع جديد.
+Submitting {0} Salary Slips...,يجري اعتماد {0} من قسائم الرواتب...
+Creating Journal Entry for {0} Salary Slips...,يجري إنشاء قيد اليومية لـ {0} من قسائم الرواتب...
+Employee Data Records,سجلات بيانات الموظف
+AFMCO Operations System,نظام عمليات أفمكو
+IBAN Update Request,طلب تحديث الآيبان
+An important IBAN update request requires your review,طلب مهم لتحديث الآيبان بانتظار المراجعة
+Request Details,تفاصيل الطلب
+Review Request,مراجعة الطلب
+"All rights reserved © AFMCO Ltd. for Logistics Services, 2024.",جميع الحقوق محفوظة © شركة أفمكو المحدودة للخدمات اللوجستية، 2024.
+Training & Communication,التدريب والتواصل
+Date when the L&D assessment was conducted,تاريخ إجراء تقييم التعلم والتطوير
+Overall L&D assessment status,الحالة العامة لتقييم التعلم والتطوير
+This message and its attachments are intended solely for the designated recipient(s) and may contain confidential information.,هذه الرسالة ومرفقاتها مخصصة للمستلم المحدد فقط وقد تتضمن معلومات سرية.
+"If you are not the intended recipient, please delete it immediately.",في حال وصول هذه الرسالة إلى غير المستلم المقصود، يجب حذفها فوراً.
+"<b>Purpose</b><br>This policy aims to establish controls and procedures for issuing and liquidating cash custody and petty expenses within the company, with the objective of preserving the company's funds and ensuring their rational and effective use.<br><br><b>Responsibilities</b><br>Finance Manager: Responsible for creating and implementing this policy and monitoring compliance of all relevant parties.<br>Cash Disbursement Officer: Responsible for disbursing funds in accordance with this policy and ensuring the availability of all required documents.<br>The Applicant: Responsible for liquidating cash custody and returning any surplus to the company.<br><br><b>Definitions</b><br>Cash Custody: An amount of money granted to an employee or a group of employees to carry out specific tasks on behalf of the company.<br>Petty Expenses: Small and varied expenses related to the company's daily activities.<br>Invoices: Documents supporting the issuance of funds from cash custody.<br><br><b>Terms</b><br>Source: The invoice must be issued by a licensed company or commercial entity in Saudi Arabia.<br>Basic Contents:<br>Name of the company or commercial entity.<br>Tax Identification Number.<br>Address of the company or commercial entity.<br>Date of the invoice.<br>Invoice number.<br>Description of the goods or services purchased.<br>Total price of the goods or services.<br>Certification: The invoice must be stamped by the company or commercial entity.<br>Barcode: The invoice must contain a barcode that can be verified through the electronic invoice reader application accredited by the Zakat and Income Authority.<br>Electronic Verification: Barcode verification is possible using official applications available on Google Play and App Store.<br>For Google Play: https://play.google.com/store/apps/details?id=com.gazt.egazt<br>For App Store: https://apps.apple.com/sa/app/zatca/id1517289036<br>These terms aim to ensure transparency and compliance with the tax regulations in Saudi Arabia.<br><br><b>Tax Information of the Company</b><br>Company Name: Abdullah Fahad Al-Mutairi for Support Services.<br>Tax Number: 301173179500003.<br><br><b>Procedures</b><br>Issuing Funds:<br><br>The Cash Disbursement Officer submits a request for cash custody issuance to the Finance Manager, stating the purpose of the funds and the requested amount.<br>The Finance Manager reviews the cash custody issuance request, ensuring all required conditions are met.<br>If the cash custody request is approved, the Finance Manager approves the issuance request.<br>No cash custody request exceeding (10,000) Riyals per month will be accepted without written approval from the General Manager.<br>No new cash custody amount will be disbursed if the previous amount has not been liquidated.<br><br>Disbursing Funds:<br><br>The Cash Disbursement Officer submits a payment request using the same form, and the requested amount is transferred.<br>The Cash Disbursement Officer keeps a copy of the cash custody issuance order and supporting documents.<br><br>Liquidating Cash Custody:<br><br>The Cash Custody Liquidator submits supporting documents to the Finance Manager, proving the issuance of funds from cash custody.<br>The Finance Manager reviews the supporting documents, ensuring all required conditions are met.<br>If all required conditions are met, the Finance Manager proceeds with liquidating the cash custody.<br>Invoices must be in PDF format, and no invoice in the form of a photo or screensh.<br>It is required for the liquidation of cash custody to bring the original invoices to match them with the electronic copies (PDF).<br>If the cash custody applicant is outside the main office area of the company, the liquidation of electronically sent invoices is permitted. However, the applicant is required to send the original invoices via mail or other approved means. <br>It is essential to preserve the paper invoices and ensure their integrity to avoid any damage that might obscure the information recorded on them.<br><br><b>Obligations</b><br>Commitment to Disbursing Funds for the Specified Purpose:<br><br>The Cash Disbursement Officer must disburse the funds from cash custody for the specified purpose.<br>If funds from cash custody are disbursed for another purpose, the Cash Disbursement Officer is financially responsible for the disbursed funds.<br>Commitment to including the company's tax information in the invoice.<br>Commitment to Disbursing Funds at a Competitive Price:<br><br>The Cash Disbursement Officer must obtain a competitive price for the goods or services purchased from the cash custody.<br>If a competitive price is not obtained, the Cash Disbursement Officer is financially responsible for the price difference.<br>Penalties:<br><br>In the event of a violation of any provisions of this policy, appropriate disciplinary actions will be taken against the offending employee, in accordance with Saudi labor law.","<b>الغرض</b><br>تهدف هذه السياسة إلى وضع ضوابط وإجراءات صرف العهد النقدية والمصروفات النثرية وتصفيتها داخل الشركة، بهدف المحافظة على أموال الشركة وضمان استخدامها استخداماً رشيداً وفعالاً.<br><br><b>المسؤوليات</b><br>المدير المالي: مسؤول عن إعداد هذه السياسة وتطبيقها ومتابعة التزام جميع الأطراف المعنية بها.<br>مسؤول صرف النقدية: مسؤول عن صرف الأموال وفق هذه السياسة والتأكد من توفر جميع المستندات المطلوبة.<br>مقدم الطلب: مسؤول عن تصفية العهدة النقدية وإعادة أي فائض إلى الشركة.<br><br><b>التعريفات</b><br>العهدة النقدية: مبلغ مالي يمنح لموظف أو لمجموعة من الموظفين لتنفيذ مهام محددة نيابة عن الشركة.<br>المصروفات النثرية: مصروفات صغيرة ومتنوعة تتعلق بالأنشطة اليومية للشركة.<br>الفواتير: المستندات المؤيدة لصرف الأموال من العهدة النقدية.<br><br><b>الشروط</b><br>المصدر: يجب أن تصدر الفاتورة عن شركة أو منشأة تجارية مرخصة في المملكة العربية السعودية.<br>البيانات الأساسية:<br>اسم الشركة أو المنشأة التجارية.<br>الرقم الضريبي.<br>عنوان الشركة أو المنشأة التجارية.<br>تاريخ الفاتورة.<br>رقم الفاتورة.<br>وصف السلع أو الخدمات المشتراة.<br>إجمالي سعر السلع أو الخدمات.<br>التصديق: يجب أن تكون الفاتورة مختومة بختم الشركة أو المنشأة التجارية.<br>الباركود: يجب أن تحتوي الفاتورة على باركود يمكن التحقق منه عبر تطبيق قارئ الفواتير الإلكترونية المعتمد من هيئة الزكاة والدخل.<br>التحقق الإلكتروني: يمكن التحقق من الباركود باستخدام التطبيقات الرسمية المتاحة على متجري قوقل بلاي وآب ستور.<br>على متجر قوقل بلاي: https://play.google.com/store/apps/details?id=com.gazt.egazt<br>على متجر آب ستور: https://apps.apple.com/sa/app/zatca/id1517289036<br>تهدف هذه الشروط إلى ضمان الشفافية والالتزام بالأنظمة الضريبية في المملكة العربية السعودية.<br><br><b>المعلومات الضريبية للشركة</b><br>اسم الشركة: عبدالله فهد المطيري للخدمات المساندة.<br>الرقم الضريبي: 301173179500003.<br><br><b>الإجراءات</b><br>إصدار الأموال:<br><br>يرفع مسؤول صرف النقدية طلب إصدار عهدة نقدية إلى المدير المالي، موضحاً الغرض من الأموال والمبلغ المطلوب.<br>يراجع المدير المالي طلب إصدار العهدة النقدية ويتأكد من استيفاء جميع الشروط المطلوبة.<br>عند قبول طلب العهدة النقدية، يعتمد المدير المالي طلب الإصدار.<br>لا يقبل أي طلب عهدة نقدية يتجاوز (10,000) ريال شهرياً دون موافقة كتابية من المدير العام.<br>لا تصرف عهدة نقدية جديدة ما لم تتم تصفية العهدة السابقة.<br><br>صرف الأموال:<br><br>يرفع مسؤول صرف النقدية طلب دفع باستخدام النموذج نفسه، ويحوّل المبلغ المطلوب.<br>يحتفظ مسؤول صرف النقدية بنسخة من أمر إصدار العهدة النقدية والمستندات المؤيدة.<br><br>تصفية العهدة النقدية:<br><br>يقدم مسؤول تصفية العهدة النقدية إلى المدير المالي المستندات المؤيدة التي تثبت صرف الأموال من العهدة النقدية.<br>يراجع المدير المالي المستندات المؤيدة ويتأكد من استيفاء جميع الشروط المطلوبة.<br>عند استيفاء جميع الشروط المطلوبة، يباشر المدير المالي تصفية العهدة النقدية.<br>يجب أن تكون الفواتير بصيغة بي دي إف، ولا تقبل أي فاتورة في صورة فوتوغرافية أو لقطة شاشة.<br>يشترط لتصفية العهدة النقدية إحضار الفواتير الأصلية لمطابقتها مع النسخ الإلكترونية (بي دي إف).<br>إذا كان مقدم طلب العهدة النقدية خارج نطاق المقر الرئيسي للشركة، فتقبل تصفية الفواتير المرسلة إلكترونياً، على أن يرسل مقدم الطلب الفواتير الأصلية بالبريد أو بأي وسيلة معتمدة أخرى. <br>يجب حفظ الفواتير الورقية والمحافظة على سلامتها لتجنب أي تلف قد يطمس البيانات المدونة عليها.<br><br><b>الالتزامات</b><br>الالتزام بصرف الأموال للغرض المحدد:<br><br>يجب على مسؤول صرف النقدية صرف أموال العهدة النقدية للغرض المحدد.<br>في حال صرف أموال العهدة النقدية لغرض آخر، يتحمل مسؤول صرف النقدية المسؤولية المالية عن المبالغ المصروفة.<br>الالتزام بتضمين المعلومات الضريبية للشركة في الفاتورة.<br>الالتزام بصرف الأموال بسعر تنافسي:<br><br>يجب على مسؤول صرف النقدية الحصول على سعر تنافسي للسلع أو الخدمات المشتراة من العهدة النقدية.<br>في حال عدم الحصول على سعر تنافسي، يتحمل مسؤول صرف النقدية المسؤولية المالية عن فرق السعر.<br>الجزاءات:<br><br>في حال مخالفة أي من أحكام هذه السياسة، تتخذ الإجراءات التأديبية المناسبة بحق الموظف المخالف وفقًا لنظام العمل السعودي."

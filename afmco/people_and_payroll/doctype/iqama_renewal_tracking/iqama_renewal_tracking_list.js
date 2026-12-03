@@ -27,19 +27,16 @@ frappe.listview_settings['Iqama Renewal Tracking'] = {
             }
             copy_to_clipboard_as_markdown(selected_docs);
         });
-        // Approve Renewal button
         listview.page.add_inner_button(__('Approve Renewal'), function() {
             let selected_docs = listview.get_checked_items();
             if (selected_docs.length === 0) {
                 frappe.msgprint(__('Please select documents to approve renewal.'));
                 return;
             }
-        
-            // Filter out documents that do not have status New
+
             let invalid_docs = selected_docs.filter(doc => doc.status !== 'New');
             let valid_docs = selected_docs.filter(doc => doc.status === 'New');
-        
-            // Notify user if there are any invalid documents
+
             if (invalid_docs.length > 0) {
                 frappe.msgprint(__('Please select only documents with status New.'));
                 return;
@@ -58,7 +55,6 @@ frappe.listview_settings['Iqama Renewal Tracking'] = {
                 listview.refresh();
             })(valid_docs, 'Awaiting Operations Approval');
         }, __("Tools"));
-        // Reject Renewal button
         listview.page.add_inner_button(__('Reject Renewal'), function() {
             let selected_docs = listview.get_checked_items();
             if (selected_docs.length === 0) {
@@ -79,18 +75,15 @@ frappe.listview_settings['Iqama Renewal Tracking'] = {
                 listview.refresh();
             })(selected_docs, 'Rejected');
         }, __("Tools"));
-        // Update Renewal Preference button
         listview.page.add_inner_button(__('Update Renewal Preference'), function() {
             let selected_docs = listview.get_checked_items();
             if (selected_docs.length === 0) {
                 frappe.msgprint(__('Please select documents to update Renewal Preference.'));
                 return;
             }
-    // Filter out documents that do not have status Awaiting Operations Approval
     let invalid_docs = selected_docs.filter(doc => doc.status !== 'Awaiting Operations Approval');
     let valid_docs = selected_docs.filter(doc => doc.status === 'Awaiting Operations Approval');
 
-        // Notify user if there are any invalid documents
         if (invalid_docs.length > 0) {
             frappe.msgprint(__('Please select only documents with status Awaiting Operations Approval.'));
             return;
@@ -136,8 +129,7 @@ frappe.listview_settings['Iqama Renewal Tracking'] = {
                 for (const doc of valid_docs) {
                     try {
                         let frm = await frappe.db.get_doc('Iqama Renewal Tracking', doc.name);
-    
-                        // Update renewal preference and related fields
+
                         await frappe.db.set_value('Iqama Renewal Tracking', doc.name, 'renewal_preference', values.renewal_preference);
                         if (values.renewal_preference === 'Yes') {
                             await frappe.db.set_value('Iqama Renewal Tracking', doc.name, 'renewal_duration', values.renewal_duration);
@@ -146,7 +138,6 @@ frappe.listview_settings['Iqama Renewal Tracking'] = {
                             await frappe.db.set_value('Iqama Renewal Tracking', doc.name, 'reason_of_not_renew', values.reason_of_not_renew);
                             await frappe.db.set_value('Iqama Renewal Tracking', doc.name, 'status', 'Rejected');
                         }
-                        // Calculate fees and update related fields
                         let iqama_fee = 0;
                         let work_permit_fee = 0;
                         let months = 0;
@@ -207,8 +198,7 @@ frappe.listview_settings['Iqama Renewal Tracking'] = {
     
                             let total = iqama_fee + work_permit_fee + (frm.traffic_violation_balance || 0);
                             await frappe.db.set_value('Iqama Renewal Tracking', doc.name, 'total_amount', total.toFixed(2));
-    
-                            // Update Muqeem Balance After Renewal and Refundable Balance fields
+
                             let renewal_amount = iqama_fee;
                             let muqeem_balance = frm.muqeem_balance || 0;
     
@@ -234,7 +224,6 @@ frappe.listview_settings['Iqama Renewal Tracking'] = {
             __('Update')
         );
     }, __("Tools"));
-        // Update SADAD Number and Exemption Status button
         listview.page.add_inner_button(__('Update SADAD Number'), function() {
             let selected_docs = listview.get_checked_items();
                 if (selected_docs.length === 0) {
@@ -260,17 +249,13 @@ frappe.listview_settings['Iqama Renewal Tracking'] = {
                         (async function update_sadad_and_exemption(docs, sadad_number, exempt_compensation) {
                             for (const doc of docs) {
                                 try {
-                                    // Fetch the document to get the current values
                                     let iqama_doc = await frappe.db.get_doc('Iqama Renewal Tracking', doc.name);
-                                    
-                                    // Update SADAD number
+
                                     await frappe.db.set_value('Iqama Renewal Tracking', doc.name, 'sadad_invoice', sadad_number);
-                                    
-                                    // Update exemption status
+
                                     let new_status = exempt_compensation ? 1 : 0;
                                     await frappe.db.set_value('Iqama Renewal Tracking', doc.name, 'exempt_compensation', new_status);
-            
-                                    // Check and update renewal duration and work permit fee if exempted
+
                                     if (new_status) {
                                         if (iqama_doc.renewal_duration !== '1 year') {
                                             frappe.msgprint(__('Duration must be 1 year for exempted cases.'));
@@ -292,26 +277,22 @@ frappe.listview_settings['Iqama Renewal Tracking'] = {
                     __('Update')
                 );
             }, __("Tools"));
-        // Create Payment Request button
         listview.page.add_inner_button(__('Create Payment Request'), function() {
             let selected_docs = listview.get_checked_items();
             if (selected_docs.length === 0) {
                 frappe.msgprint(__('Please select documents to create payment request.'));
                 return;
             }
-        
-            // Filter out documents with iqama_renewal_issue = 1
+
             let excluded_docs = selected_docs.filter(doc => doc.iqama_renewal_issue == 1);
             let valid_docs = selected_docs.filter(doc => doc.iqama_renewal_issue != 1);
-        
-            // Notify user about excluded documents
+
             if (excluded_docs.length > 0) {
                 excluded_docs.forEach(doc => {
                     frappe.msgprint(__('Employee {0} excluded due to renewal issue.', [doc.employee_name]));
                 });
             }
-        
-            // Filter out documents that do not have status Awaiting Payment
+
             valid_docs = valid_docs.filter(doc => doc.status === 'Awaiting Payment');
             if (valid_docs.length === 0) {
                 frappe.msgprint(__('Please select documents with status Awaiting Payment.'));
@@ -342,16 +323,7 @@ frappe.listview_settings['Iqama Renewal Tracking'] = {
                         let successList = [];
                         let remarks = '';
                         let total_amount = 0;
-        
-                        // Filter documents based on payment type and pr_status
-        /*               docs = docs.filter(doc => {
-                            if ((payment_type === 'PR Created for Work Cards' && (doc.pr_status === 'PR Created for Work Cards' || doc.pr_status === 'PR Created for Both Work Cards and Iqama Renewal')) ||
-                                (payment_type === 'PR Created for Iqama Renewal' && (doc.pr_status === 'PR Created for Iqama Renewal' || doc.pr_status === 'PR Created for Both Work Cards and Iqama Renewal'))) {
-                                frappe.msgprint(__('Payment Request already created for document {0} for employee {1}.', [doc.name, doc.employee_name]));
-                                return false;
-                            }
-                            return true;
-                        }); */
+
                         docs = docs.filter(doc => {
                             const already_created = (
                                 (payment_type === 'PR Created for Work Cards' &&
@@ -364,8 +336,7 @@ frappe.listview_settings['Iqama Renewal Tracking'] = {
                                 frappe.msgprint(__('Payment Request already created for document {0} for employee {1}.', [doc.name, doc.employee_name]));
                                 return false;
                             }
-                        
-                           // if (doc.employee_status !== 'Active') {
+
                             if (doc.employee_status !== 'Active') {
                                 frappe.msgprint(__('Cannot create Payment Request for document {0} because employee {1} is not Active.', [doc.name, doc.employee_name]));
                                 return false;
@@ -374,19 +345,16 @@ frappe.listview_settings['Iqama Renewal Tracking'] = {
                             return true;
                         });
 
-        
-                        // Process each document
+
                         for (const doc of docs) {
                             try {
                                 let frm = await frappe.db.get_doc('Iqama Renewal Tracking', doc.name);
-        
-                                // Check if SADAD invoice is missing for PR Created for Work Cards
+
                                 if (payment_type === 'PR Created for Work Cards' && !frm.sadad_invoice) {
                                     frappe.msgprint(__('Document {0} for employee {1} has no SADAD number. Please try again after adding the SADAD number.', [frm.name, frm.employee_name]));
                                     continue;
                                 }
-        
-                                // Collect document details for remarks
+
                                 if (frm.employee) remarks += `Employee: ${frm.employee}\n`;
                                 if (frm.employee_name) remarks += `Employee Name: ${frm.employee_name}\n`;
                                 if (frm.iqama_expiration_date) remarks += `Iqama Expiration Date: ${frm.iqama_expiration_date}\n`;
@@ -395,8 +363,7 @@ frappe.listview_settings['Iqama Renewal Tracking'] = {
                                 if (frm.cost_center) remarks += `Cost Center: ${frm.cost_center}\n`;
                                 if (frm.department) remarks += `Department: ${frm.department}\n`;
                                 if (frm.corporation) remarks += `Corporation: ${frm.corporation}\n`;
-        
-                                // Add specific remarks and update total amount based on payment type
+
                                 if (payment_type === 'PR Created for Work Cards') {
                                     if (frm.sadad_invoice) remarks += `SADAD Invoice: ${frm.sadad_invoice}\n`;
                                     if (frm.work_permit_fee) {
@@ -420,11 +387,9 @@ frappe.listview_settings['Iqama Renewal Tracking'] = {
                         }
         
                         if (successList.length > 0) {
-                            // Create a new Expense Request
-                            //const paymentRequest = frappe.model.get_new_doc('Payment Requisition');
-                            let paymentRequest = frappe.model.get_new_doc('Payment Requisition'); // new
+                            let paymentRequest = frappe.model.get_new_doc('Payment Requisition');
                             paymentRequest.beneficiary_name = payment_type === 'PR Created for Work Cards' ? 'وزارة الموارد البشرية (مكتب العمل)' : 'خدمات المقيمين وزارة الداخلية';
-                            paymentRequest.amount = total_amount;  // Total amount calculated from all documents
+                            paymentRequest.amount = total_amount;
                             paymentRequest.project = 'الادارة رئيسي - Head Office - AF';
                             paymentRequest.cost_center = 'الادارة رئيسي - Head Office - AF';
                             paymentRequest.jv_status = 'JV Not Created';
@@ -432,11 +397,9 @@ frappe.listview_settings['Iqama Renewal Tracking'] = {
                             paymentRequest.mode_of_payment = 'SADAD Payment';
                             paymentRequest.remark = remarks;
                             paymentRequest.multiple_beneficiaries = 1;
-                            paymentRequest.payment_approver = 'Human Resources - الموارد البشرية';  //new
+                            paymentRequest.payment_approver = 'Human Resources - الموارد البشرية';
         
                             try {
-                                // Redirect to the new Expense Request form
-                                //frappe.set_route('Form', paymentRequest.doctype, paymentRequest.name);
                                 paymentRequest = await frappe.xcall('afmco.people_and_payroll.api.iqama_bank_file.create_payment_requisition', {
                                     payment_requisition: paymentRequest,
                                     payment_type: payment_type,
@@ -444,9 +407,7 @@ frappe.listview_settings['Iqama Renewal Tracking'] = {
                                 });
 
                                 await frappe.model.set_value(paymentRequest.doctype, paymentRequest.name, 'remark', paymentRequest.remark);
-                                //frappe.msgprint(messages.pr_created[lang]);
-        
-                                // Update the status and PR status for each document
+
                                 for (const name of successList) {
                                     let frm = await frappe.db.get_doc('Iqama Renewal Tracking', name);
                                     let new_pr_status = '';
@@ -491,7 +452,6 @@ frappe.listview_settings['Iqama Renewal Tracking'] = {
                 __('Create')
             );
         }, __("Tools"));
-        // Confirm Payment button
         listview.page.add_inner_button(__('Confirm Payment'), function() {
     let selected_docs = listview.get_checked_items();
     if (selected_docs.length === 0) {
@@ -499,16 +459,14 @@ frappe.listview_settings['Iqama Renewal Tracking'] = {
         return;
     }
 
-    // Filter out documents that do not have status Awaiting Payment
     let valid_docs = selected_docs.filter(doc => doc.status === 'Awaiting Payment');
     if (valid_docs.length === 0) {
         frappe.msgprint(__('Please select documents with status Awaiting Payment.'));
         return;
     }
 
-    // Update status to Awaiting Renewal
     (async function update_status(docs) {
-        const new_status = 'Awaiting Renewal';  // Define the new status here
+        const new_status = 'Awaiting Renewal';
         for (const doc of docs) {
             try {
                 await frappe.db.set_value('Iqama Renewal Tracking', doc.name, 'status', new_status);
@@ -525,7 +483,6 @@ frappe.listview_settings['Iqama Renewal Tracking'] = {
 };
 
 function copy_to_clipboard_as_markdown(docs) {
-    // Create the table header
     let html_data = `<table border="1" style="border-collapse: collapse; width: 100%;">`;
     html_data += `<thead>
                     <tr>
@@ -539,7 +496,6 @@ function copy_to_clipboard_as_markdown(docs) {
                   </thead>`;
     html_data += `<tbody>`;
 
-    // Create the table rows
     docs.forEach(doc => {
         html_data += `<tr>
                         <td>${doc.employee_name || ''}</td>
@@ -553,19 +509,16 @@ function copy_to_clipboard_as_markdown(docs) {
 
     html_data += `</tbody></table>`;
 
-    // Create a temporary element to hold the HTML
     let tempElement = document.createElement('div');
     tempElement.innerHTML = html_data;
     document.body.appendChild(tempElement);
 
-    // Copy the HTML to the clipboard
     let range = document.createRange();
     range.selectNode(tempElement);
-    window.getSelection().removeAllRanges();  // Clear current selection
-    window.getSelection().addRange(range);    // Select the text
+    window.getSelection().removeAllRanges();
+    window.getSelection().addRange(range);
 
     try {
-        // Copy the selection to clipboard
         let successful = document.execCommand('copy');
         if (successful) {
             frappe.msgprint(__('Data copied to clipboard.'));
@@ -577,9 +530,8 @@ function copy_to_clipboard_as_markdown(docs) {
         frappe.msgprint(__('Failed to copy data to clipboard.'));
     }
 
-    // Cleanup
     document.body.removeChild(tempElement);
-    window.getSelection().removeAllRanges(); // Deselect the text
+    window.getSelection().removeAllRanges();
 }
 
 async function add_dashboard(listview) {

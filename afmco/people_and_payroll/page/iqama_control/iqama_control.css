@@ -1,19 +1,5 @@
 /* Copyright (c) 2026, AFMCO and contributors */
 
-/* Three views share one header. Triage is rail, list and detail side by side; the dashboard
-   is tiles and charts; batch is a step rail over a picker and an outcome pane. Logical
-   properties throughout, because the site runs in Arabic. */
-
-/* ---- header ----------------------------------------------------- */
-
-/* R8-B item 2: the mobile detail overlay (.ic-page .ic-triage .ic-detail,
-   position:fixed, z-index:5, defined under @media (max-width:1023px)) sat in
-   a stacking context ranked ABOVE this header. .ic-head-menu-list's own
-   z-index:10 never reached that comparison — it is a descendant of .ic-head,
-   so it only competes inside .ic-head's context, and the WHOLE context was
-   capped at 4. Raising the cap past the overlay's 5 is what lets the menu
-   stay reachable while the panel is open; the menu's local z-index:10 is
-   unchanged and still orders it above its own siblings. */
 .ic-head {
     position: sticky;
     inset-block-start: var(--navbar-height, 48px);
@@ -63,8 +49,6 @@
     margin-inline-start: auto;
     font-variant-numeric: tabular-nums;
 }
-
-/* ---- triage ----------------------------------------------------- */
 
 .ic-triage {
     display: grid;
@@ -136,8 +120,6 @@
 .ic-dot--all {
     background: var(--text-color);
 }
-
-/* ---- the record list -------------------------------------------- */
 
 .ic-list {
     border: 1px solid var(--border-color);
@@ -256,8 +238,6 @@
     font-weight: 700;
 }
 
-/* ---- the record detail ------------------------------------------ */
-
 .ic-detail {
     border: 1px solid var(--border-color);
     border-radius: var(--border-radius-md, 8px);
@@ -329,8 +309,6 @@
     font-style: italic;
 }
 
-/* ---- history ---------------------------------------------------- */
-
 .ic-history {
     padding-block-start: var(--padding-sm, 10px);
     border-block-start: 1px solid var(--border-color);
@@ -379,8 +357,6 @@
     font-size: var(--text-sm, 13px);
 }
 
-/* ---- the action bar --------------------------------------------- */
-
 .ic-actionbar {
     position: sticky;
     inset-block-end: 0;
@@ -393,8 +369,6 @@
     border-block-start: 1px solid var(--border-color);
     background: var(--card-bg);
 }
-
-/* ---- chips ------------------------------------------------------ */
 
 .ic-chip {
     display: inline-flex;
@@ -442,8 +416,6 @@
     color: var(--text-color);
 }
 
-/* ---- flags ------------------------------------------------------ */
-
 .ic-flags {
     display: flex;
     flex-wrap: wrap;
@@ -476,8 +448,6 @@
     color: var(--green-600);
     background: var(--green-100);
 }
-
-/* ---- shared ----------------------------------------------------- */
 
 .ic-num {
     text-align: end;
@@ -522,13 +492,6 @@
     margin-block-end: var(--margin-sm, 10px);
 }
 
-/* ==========================================================================
-   Figma — CHOSEN DIRECTION, one page three views.
-   Tokens are raw literals in the design file: it binds no Figma variables,
-   so the names below are this page's own. Everything past this point is the
-   header band and the surfaces the design puts controls in.
-   ========================================================================== */
-
 .ic-page {
 	--ic-font: "Inter", var(--font-stack, sans-serif);
 
@@ -564,7 +527,6 @@
 	--ic-shadow-raised: 0 1px 3px 0 rgba(0, 0, 0, 0.12);
 }
 
-/* The design carries no framework title bar. */
 .ic-page .page-head {
 	display: none;
 }
@@ -577,8 +539,6 @@
 	background: transparent;
 }
 
-/* --- header band ------------------------------------------------------- */
-
 .ic-head {
 	display: flex;
 	align-items: center;
@@ -590,11 +550,6 @@
 	border-block-end: 1px solid var(--ic-line-head);
 	font-family: var(--ic-font);
 	overflow: clip;
-	/* B6: overflow:clip guards the nowrap flex row's inline axis so a long
-	   brand/count string can never push the page width. .ic-head-menu-list
-	   opens as an absolute child below this box, on the block axis — clamping
-	   the clip edge open by this margin (bounded by the menu's own overflow
-	   extent, never further) keeps the inline guard while the dropdown paints. */
 	overflow-clip-margin: 280px;
 }
 
@@ -606,24 +561,18 @@
 	white-space: nowrap;
 }
 
-/* One either side of the switcher, equal grow: this is what centres it
-   between the brand and the right-hand block. */
 .ic-head-gap {
 	flex: 1 0 0;
 	min-inline-size: 1px;
 	block-size: 1px;
 }
 
-/* The live tally the design has no slot for. Kept, and folded under the
-   header rather than dropped. */
 .ic-head-count {
 	flex: 0 0 100%;
 	order: 9;
 	font-size: 9px;
 	color: var(--ic-text-faint);
 }
-
-/* --- view switcher ----------------------------------------------------- */
 
 .ic-seg {
 	display: flex;
@@ -657,8 +606,6 @@
 	font-weight: 600;
 	color: var(--ic-text-strong);
 }
-
-/* --- action bar -------------------------------------------------------- */
 
 .ic-actionbar {
 	display: flex;
@@ -698,8 +645,6 @@
 	color: var(--ic-text-on-dark);
 }
 
-/* --- relocated filter form --------------------------------------------- */
-
 .ic-filters {
 	display: flex;
 	flex-wrap: wrap;
@@ -729,38 +674,22 @@
 	color: var(--ic-text-body);
 }
 
-/* ===== view: triage (from tools/design/css/triage.css) ===== */
-
-/* ==========================================================================
-   VIEW 1 — Triage.
-   Concatenated onto iqama_control.css, so every rule here is scoped under
-   .ic-triage and wins on order, not on weight. The tokens the shared block
-   already defines are reused; the ones the design needs and it does not carry
-   are declared below on .ic-page beside them.
-   ========================================================================== */
-
 .ic-page {
-	/* Surfaces the shared block has no name for. */
 	--ic-surface-detail: #fbfbfb;
 	--ic-surface-selected: #e6e6e6;
 	--ic-surface-row-on: #f0f0f0;
 
-	/* Text steps the shared block has no name for. */
 	--ic-text-rail: #4d4d4d;
 	--ic-text-section: #6b6b6b;
 
-	/* Placeholder fills darker than --ic-fill-placeholder. */
 	--ic-fill-strong: #d9d9d9;
 	--ic-fill-bar: #e0e0e0;
 
-	/* Radii the shared block has no name for. */
 	--ic-radius-line: 2px;
 	--ic-radius-bar: 3px;
 	--ic-radius-rail: 5px;
 	--ic-radius-input: 6px;
 
-	/* View 1 carries no page-level band, so it sets its own inline padding:
-	   12 in the rail and the list, 28 in the detail column. */
 	--ic-pad-col: 12px;
 	--ic-pad-detail: 28px;
 }
@@ -772,8 +701,6 @@
 	box-sizing: border-box;
 }
 
-/* --- body: three columns, no gap ---------------------------------------- */
-
 .ic-triage {
 	display: flex;
 	align-items: stretch;
@@ -782,8 +709,6 @@
 	font-family: var(--ic-font);
 	overflow: clip;
 }
-
-/* --- 210 rail ----------------------------------------------------------- */
 
 .ic-triage .ic-rail {
 	display: flex;
@@ -850,16 +775,6 @@
 	color: var(--ic-text-faint);
 }
 
-/* R27: the rail-filters host is now the one layout owner for both children
-   (.ic-filterbar and .ic-filters/page_form, appended in that order by
-   _place_filters(), iqama_control.js:524-525) instead of the two block-
-   stacking with whatever spacing each brought on its own. container-type
-   lets the filter block self-adapt to whichever slot it docks into (see the
-   @container rule below) independent of the outer .ic-narrow view-width
-   switch, which keeps deciding rail-vs-bar dock (css:4004). Breakpoint is
-   the rail track's own declared width, .ic-triage's grid-template-columns
-   first column, css:71 (`210px minmax(260px,1fr) minmax(320px,1.3fr)`) —
-   not a guessed pixel value. */
 .ic-triage .ic-rail-filters {
 	display: flex;
 	flex-direction: column;
@@ -904,8 +819,6 @@
 	border-radius: var(--ic-radius-input);
 }
 
-/* --- 340 list ----------------------------------------------------------- */
-
 .ic-triage .ic-list {
 	display: flex;
 	flex: 0 0 340px;
@@ -916,9 +829,6 @@
 	overflow: hidden;
 }
 
-/* The 52px band the design fills with a single search rect; that rect is
-   worn by the live risk filter. The employee-number search runs in its own
-   band below the list head (.ic-list-search, near the file's tail). */
 .ic-triage .ic-list-head {
 	display: flex;
 	flex: 0 0 52px;
@@ -974,9 +884,6 @@
 
 .ic-triage .ic-bands .ic-chip.is-held {
 	background: var(--ic-surface-selected);
-	/* R22-2: .ic-choice-btn.is-on (this row's own sort toggle, css:2486)
-	   reads pressed via box-shadow; this chip read pressed via a background
-	   tint alone, a weaker signal for the same on/off idiom beside it. */
 	box-shadow: var(--ic-shadow-raised);
 	font-weight: 600;
 }
@@ -991,8 +898,6 @@
 	overflow-y: auto;
 }
 
-/* A 50px row. No rule between rows: the design separates by whitespace and by
-   the tint on the selected row alone. */
 .ic-triage .ic-row {
 	display: flex;
 	align-items: center;
@@ -1014,9 +919,6 @@
 	outline-offset: -2px;
 }
 
-/* Geometry only. The bar's fill stays with the .ic-row--<urgency> rules in the
-   shared sheet, because in a live list the bar carries days-left, not
-   selection; the row tint carries selection instead. */
 .ic-triage .ic-row-bar {
 	flex: 0 0 6px;
 	inline-size: 6px;
@@ -1024,8 +926,6 @@
 	border-radius: var(--ic-radius-bar);
 }
 
-/* The design draws no checkbox in view 1. Selection, the x shortcut and batch
-   payment all read it, so it is kept and sized down to the row's ramp. */
 .ic-triage .ic-row-check {
 	flex: 0 0 14px;
 	inline-size: 14px;
@@ -1041,9 +941,6 @@
 	min-inline-size: 0;
 }
 
-/* The 9px wireframe bar. Weight and colour are lowered below by the
-   .ic-row-employee rule near the file's tail, so the employee number — the
-   row's declared title — outweighs this subtitle rather than the reverse. */
 .ic-triage .ic-row-name {
 	font-size: 11px;
 	font-weight: 500;
@@ -1054,7 +951,6 @@
 	text-overflow: ellipsis;
 }
 
-/* The 7px wireframe bar. */
 .ic-triage .ic-row-org {
 	font-size: 9px;
 	font-weight: 400;
@@ -1065,7 +961,6 @@
 	text-overflow: ellipsis;
 }
 
-/* The 44x14 pill. Its colour stays with the .ic-days--<urgency> rules. */
 .ic-triage .ic-row-days {
 	display: inline-flex;
 	flex: 0 0 auto;
@@ -1096,8 +991,6 @@
 	color: var(--ic-text-faint);
 }
 
-/* --- 730 detail column -------------------------------------------------- */
-
 .ic-triage .ic-detail {
 	display: flex;
 	flex: 1 1 0;
@@ -1105,14 +998,9 @@
 	flex-direction: column;
 	background: var(--ic-surface-detail);
 	overflow: clip;
-	/* R21-A: query container for the action bar's own width tier (:4010-ish,
-	   @container below) — its inline-size here comes only from fixed grid
-	   tracks (css:1084, css:3548), never from its own children, so this adds
-	   no reflow of the column itself. */
 	container-type: inline-size;
 }
 
-/* Band 1 — the 84 title band, the only white in the column. */
 .ic-triage .ic-detail-title {
 	display: flex;
 	flex: 0 0 auto;
@@ -1171,8 +1059,6 @@
 	text-overflow: ellipsis;
 }
 
-/* The three chips the design puts under the title. Backgrounds are left to
-   .indicator-pill and .ic-band--* so the status and nitaqat colours survive. */
 .ic-triage .ic-detail-chips {
 	display: flex;
 	flex-wrap: wrap;
@@ -1195,21 +1081,16 @@
 	line-height: 1;
 }
 
-/* The nitaqat chip wears .ic-band--* for its own fill, so the neutral track
-   fill is held back from any chip that carries a band. */
 .ic-triage .ic-detail-chips .ic-chip--static:not([class*="ic-band--"]) {
 	background: var(--ic-surface-track);
 }
 
-/* Bands 2 and 3 share one scroller so the action bar stays on screen when a
-   lens runs past the ten slots the design draws. */
 .ic-triage .ic-detail-scroll {
 	flex: 1 1 auto;
 	min-block-size: 0;
 	overflow-y: auto;
 }
 
-/* Band 2 — the 250 field grid: five rows, two equal columns, ten slots. */
 .ic-triage .ic-detail-fields {
 	display: grid;
 	grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1229,14 +1110,12 @@
 	padding-block: 9px;
 }
 
-/* The 70x7 label bar. */
 .ic-triage .ic-field-label {
 	font-size: 9px;
 	line-height: 1;
 	color: var(--ic-text-faint);
 }
 
-/* The 11px value bar. */
 .ic-triage .ic-field-value {
 	font-size: 11px;
 	line-height: 1.2;
@@ -1269,7 +1148,6 @@
 	line-height: 1;
 }
 
-/* Band 3 — the 94 History band. */
 .ic-triage .ic-history {
 	display: flex;
 	flex-direction: column;
@@ -1338,14 +1216,12 @@
 	color: var(--ic-text-faint);
 }
 
-/* Band 4 — the 1px rule. */
 .ic-triage .ic-detail-rule {
 	flex: 0 0 1px;
 	block-size: 1px;
 	background: var(--ic-surface);
 }
 
-/* Band 5 — the action bar, the page shell's one bar, moved in here. */
 .ic-triage .ic-actionbar {
 	flex: 0 0 auto;
 	flex-wrap: wrap;
@@ -1369,9 +1245,6 @@
 	cursor: not-allowed;
 }
 
-/* The design carries one dark button per bar and it is the workflow action,
-   which sits inside the row slot. The shell's Refresh is a direct child of the
-   bar, so it reads as a secondary here. */
 .ic-triage .ic-actionbar > .ic-btn--primary {
 	background: var(--ic-surface-button);
 	font-weight: 400;
@@ -1385,17 +1258,6 @@
 	color: var(--ic-text-faint);
 }
 
-/* ===== view: dashboard (from tools/design/css/dashboard.css) ===== */
-/* ==========================================================================
-   VIEW 2 — Dashboard body. Concatenated onto iqama_control.css, so it may
-   only add: every token name it does not declare here comes from the
-   "Figma — CHOSEN DIRECTION" block at the tail of that file.
-
-   Band arithmetic from the design: 65 header + 120 kpi + 192 charts +
-   299 table. Page inline padding is 24 on every band.
-   ========================================================================== */
-
-/* Colours the design uses that the shared token block does not carry. */
 .ic-page {
 	--ic-surface-canvas: #f6f6f6;
 	--ic-surface-head: #fafafa;
@@ -1415,21 +1277,14 @@
 	min-block-size: 100%;
 	background: var(--ic-surface-canvas);
 	font-family: var(--ic-font);
-	/* R21-A: query container for the KPI/chart wrap tier below (@container,
-	   css:~1740) — a block element already filling .ic-view's own width, so
-	   this changes no size of the board itself. */
 	container-type: inline-size;
 }
 
-/* Every band below is sized to the pixel, so the padding has to sit inside
-   the declared size rather than outside it. */
 .ic-board *,
 .ic-board *::before,
 .ic-board *::after {
 	box-sizing: border-box;
 }
-
-/* --- band 1, the KPI strip --------------------------------------------- */
 
 .ic-kpi {
 	display: flex;
@@ -1478,16 +1333,9 @@
 	text-align: start;
 }
 
-/* The urgency signal the tile strip carried before. _paint_kpi only ever
-   emits ic-kpi-card--${tile.risk}, and "expired" is the sole risk key in
-   IC_TILES, so --critical and --soon below never matched a rendered tile;
-   the muted retrofit (:3252+) migrated every other consumer off --red-600
-   but missed this one, leaving it the one saturated colour on the page. */
 .ic-kpi-card--expired .ic-kpi-value {
 	color: var(--ic-critical);
 }
-
-/* --- band 2, the chart cards ------------------------------------------- */
 
 .ic-charts {
 	display: flex;
@@ -1529,12 +1377,9 @@
 	color: var(--ic-text-section);
 }
 
-/* The shared empty state is built for a full panel; these cards are 172. */
 .ic-chart-card .ic-empty {
 	padding-block: 24px;
 }
-
-/* --- the donut and its legend ------------------------------------------- */
 
 .ic-share-list {
 	display: flex;
@@ -1577,8 +1422,6 @@
 	background: var(--ic-ramp-4);
 }
 
-/* The 300 card leaves 134 for the legend, which one line cannot hold both
-   the status name and its count in. They stack instead. */
 .ic-share-text {
 	display: flex;
 	flex: 1 1 0;
@@ -1602,15 +1445,11 @@
 	text-align: start;
 }
 
-/* --- band 3, the table -------------------------------------------------- */
-
 .ic-today {
 	padding-block: 14px 20px;
 	padding-inline: var(--ic-pad-inline);
 }
 
-/* 37 header + 6 rows of 38 is the design's 265. The view keeps rendering up
-   to IC_TABLE_ROWS, so the card grows past it rather than hiding a row. */
 .ic-today-card {
 	display: flex;
 	flex-direction: column;
@@ -1667,8 +1506,6 @@
 	flex-direction: column;
 }
 
-/* No zebra and no rule between rows: whitespace and the header do the
-   separating, which is what the design asks for. */
 .ic-today-row {
 	display: flex;
 	align-items: center;
@@ -1769,11 +1606,6 @@
 	color: var(--ic-text-on-dark);
 }
 
-/* The design is one 1280 artboard with no narrow variant. Below the width its
-   five KPI cards and two chart cards were measured at, they wrap rather than
-   crush. Reads the board's own inline size (container-type on .ic-board,
-   css:1383) so it agrees with the element-width signal the rest of the page
-   uses instead of the viewport. */
 @container (max-width: 1100px) {
 	.ic-kpi,
 	.ic-charts {
@@ -1791,45 +1623,24 @@
 	}
 }
 
-/* ===== view: batch (from tools/design/css/batch.css) ===== */
-
-/* ==========================================================================
-   VIEW 3 — Batch. Figma node 9:309.
-   Three bands: a 56px stepper, then a 699 body that sinks behind one card and
-   a 300 rail. This file is concatenated after iqama_control.css, so it reuses
-   that file's token block and adds only the literals it does not already name.
-   ========================================================================== */
-
 .ic-page {
-	/* Zebra tint on the first of every pair of batch rows. */
 	--ic-surface-row-alt: #fcfcfc;
-	/* The view-3 action bar sits a shade under the card white. */
 	--ic-surface-bar: #fbfbfb;
-	/* The darker chip the design puts on an unchecked row. */
 	--ic-fill-strong: #d6d6d6;
-	/* The view-3 primary is one step darker than the view-1 primary. */
 	--ic-accent-strong: #383838;
-	/* The current stepper label. */
 	--ic-text-current: #333333;
 	--ic-radius-sub: 6px;
 }
 
-/* The design stacks its bands edge to edge. */
 .ic-batch {
 	display: flex;
 	flex-direction: column;
 	gap: 0;
 	font-family: var(--ic-font);
-	/* R21-A: query container for the body/rail wrap tier below (@container,
-	   css:~2189) — a block element already filling .ic-view's own width, so
-	   this changes no size of the batch column itself. */
 	container-type: inline-size;
 }
 
 
-
-/* Five of these between the six steps; they carry all the spacing. */
-/* --- band 2: body ------------------------------------------------------- */
 
 .ic-b-body {
 	display: flex;
@@ -1840,9 +1651,6 @@
 	background: var(--ic-surface-sunk);
 }
 
-/* At the design's 1280 this resolves to its 916: 1280 − 48 padding − 16 gap
-   − 300 rail. Grown rather than pinned, so a wider desk page does not leave a
-   dead strip beside the rail. */
 .ic-b-card {
 	display: flex;
 	flex: 1 1 0;
@@ -1853,8 +1661,6 @@
 	background: var(--ic-surface);
 	overflow: clip;
 }
-
-/* --- card 1: the question, 87px ---------------------------------------- */
 
 .ic-b-ask {
 	display: flex;
@@ -1880,13 +1686,6 @@
 	color: var(--ic-text-muted);
 }
 
-/* --- card 2: the filter strip, 38px ------------------------------------ */
-
-/* This view's [data-ic-filters] host. Every view declares its own — the rail in
-   triage, the strip here, the board filter bar in the dashboard — because the
-   header is no longer a fallback. _place_filters() appends the relocated
-   framework form last, so order puts the risk chips first, the real controls
-   next and the count hard right whatever the DOM order is. */
 .ic-b-strip {
 	display: flex;
 	flex-wrap: wrap;
@@ -1909,16 +1708,6 @@
 	font-size: 10px;
 	color: var(--ic-text-muted);
 }
-
-/* R9-E cleanup (PHASE-R9-D-RESULT.md DROPPED): ic_batch.js no longer calls
-   _render_bands($strip) — edit:1 of round 9D cut that layer entirely (H-12)
-   — so .ic-bands/.ic-chip never render inside .ic-b-strip any more. The base
-   .ic-bands/.ic-chip rules (:440, and this file's earlier un-scoped block)
-   stay untouched: .ic-bands still renders on the triage screen through its
-   own _render_bands call. Only the .ic-b-strip-scoped copies were dead; they
-   are removed here, not the shared rule. */
-
-/* --- card 3: the rows, 44px each --------------------------------------- */
 
 .ic-b-rows {
 	display: flex;
@@ -1963,7 +1752,6 @@
 	cursor: pointer;
 }
 
-/* Alternating, first row tinted. */
 .ic-b-row:nth-child(odd) {
 	background: var(--ic-surface-row-alt);
 }
@@ -1990,7 +1778,6 @@
 	overflow: hidden;
 }
 
-/* The design's 9px bar is the primary line of the row. */
 .ic-b-name {
 	flex: 0 0 160px;
 	inline-size: 160px;
@@ -2002,7 +1789,6 @@
 	text-overflow: ellipsis;
 }
 
-/* And its 7px bar is the secondary one. */
 .ic-b-detail {
 	display: flex;
 	flex: 1 1 0;
@@ -2056,21 +1842,14 @@
 	text-align: center;
 }
 
-/* The page css colours every urgency but "clear"; its neutral is scoped here so
-   the other four keep the colours view 1 gives them. */
 .ic-batch .ic-b-out.ic-days--clear {
 	color: var(--ic-text-body);
 }
 
-/* The design darkens the outcome chip on the one unchecked row. */
 .ic-b-row:not(.is-checked) .ic-b-out {
 	background: var(--ic-fill-strong);
 }
 
-/* --- card 4: the action bar, 67px -------------------------------------- */
-
-/* Split: Back hard left, the spacer, then the destructive transitions with the
-   primary last. Bounded to the card, never the page, never the viewport. */
 .ic-b-bar {
 	display: flex;
 	flex: 0 0 auto;
@@ -2101,8 +1880,6 @@
 	background: var(--ic-accent-strong);
 }
 
-/* --- the right rail, 300 fixed ----------------------------------------- */
-
 .ic-b-rail {
 	display: flex;
 	flex: 0 0 300px;
@@ -2129,8 +1906,6 @@
 	color: var(--ic-text-body);
 }
 
-/* The shared empty state is sized for a full column; inside a rail card it is
-   one quiet line. */
 .ic-b-rail-card .ic-empty {
 	padding: 0;
 	font-size: 10px;
@@ -2202,8 +1977,6 @@
 	color: var(--ic-text-faint);
 }
 
-/* --- states the design does not draw ------------------------------------ */
-
 .ic-b-flagged:focus-visible,
 .ic-b-bar .ic-btn:focus-visible {
 	outline: 2px solid var(--ic-accent);
@@ -2214,10 +1987,6 @@
 	background: var(--ic-surface-field);
 }
 
-/* The file carries no narrow artboard; below the 1280 it was drawn at, the rail
-   drops under the card rather than crushing it. Reads .ic-batch's own inline
-   size (container-type on .ic-batch, css:1782) instead of the viewport, so
-   it agrees with the page's other element-width tiers. */
 @container (max-width: 1100px) {
 	.ic-b-body {
 		flex-wrap: wrap;
@@ -2228,8 +1997,6 @@
 		inline-size: auto;
 	}
 }
-
-/* --- header menu, the home of the actions the hidden page head used to carry - */
 
 .ic-head-menu {
 	position: relative;
@@ -2269,21 +2036,11 @@
 	background: var(--ic-surface-button);
 }
 
-/* The page body is the only scroller; the header band stays put. */
 .ic-view {
 	display: block;
 	overflow: auto;
 }
 
-/* --------------------------------------------------------------------------
-   Live-page corrections. Three faults seen on the real desk that the design
-   file cannot show: the desk container caps the page width, the framework's
-   filter form arrives wearing bootstrap grid classes, and real history text
-   is far longer than the design's placeholder bars.
-   -------------------------------------------------------------------------- */
-
-/* 1. The design is a full-bleed page. The desk wraps a page in a centred,
-   width-capped container, which is what makes this one look small. */
 .ic-page .page-body,
 .ic-page .page-body > .container,
 .ic-page .layout-main,
@@ -2306,9 +2063,6 @@
 	min-block-size: 0;
 }
 
-/* 2. The filter form is `page-form row` and each control is `col-md-2`, so
-   bootstrap gives it negative row margins and locks every field to one sixth
-   of the width. Both have to be undone before the pill styling can land. */
 .ic-filters.row {
 	margin-inline: 0;
 }
@@ -2356,8 +2110,6 @@
 	white-space: nowrap;
 }
 
-/* The framework leaves these behind on every control; the design has no room
-   for them and one of them renders the literal word "undefined". */
 .ic-filters .tooltip-content,
 .ic-filters .help-box,
 .ic-filters .placeholder {
@@ -2368,9 +2120,6 @@
 	inset-inline-end: 6px;
 }
 
-/* 3. Real history text runs to a full sentence in two languages, where the
-   design drew a 7px bar. Give the row a grid so the long middle column can
-   wrap and break instead of pushing the timestamp and the author out. */
 .ic-history-item {
 	display: grid;
 	grid-template-columns: max-content minmax(0, 1fr) max-content;
@@ -2402,22 +2151,16 @@
 	text-align: end;
 }
 
-/* Nothing on this page may push the body sideways. */
 .ic-page .ic-view,
 .ic-page .ic-view * {
 	max-inline-size: 100%;
 }
 
-/* The artboard is 820 tall, so the triage body was pinned to the 755 left
-   under the header. A real page fills the viewport instead. */
 .ic-page .ic-triage {
 	block-size: auto;
 	min-block-size: calc(100vh - 125px);
 }
 
-/* The artboard drew the desk navbar's own search and avatar inside the page
-   header. The real navbar already carries both, so the page header keeps only
-   the brand, the switcher, the tally and the menu, and never wraps. */
 .ic-head {
 	flex-wrap: nowrap;
 }
@@ -2451,12 +2194,6 @@
 .ic-head-more:hover {
 	background: var(--ic-surface-button);
 }
-
-/* --------------------------------------------------------------------------
-   Filters as buttons. A dropdown hides its options and costs a click to read
-   them; a row of buttons shows the whole choice and its current answer at a
-   glance, which is what this queue needs.
-   -------------------------------------------------------------------------- */
 
 .ic-filterbar {
 	display: flex;
@@ -2515,11 +2252,6 @@
 	box-shadow: none;
 }
 
-/* The project filter: one pill (.ic-choice-btn + this trigger class) that
-   opens a floating panel below it. Panel geometry copies .ic-head-menu-list;
-   the value list copies .ic-head-menu-item. Fully logical properties, so the
-   RTL page needs no [dir="rtl"] override here (unlike .ic-drawer's translateX
-   above, this panel never flips axis). */
 .ic-project-cascade {
 	position: relative;
 }
@@ -2562,9 +2294,6 @@
 	margin-block-end: 8px;
 }
 
-/* K-04: wears the same pill treatment .ic-choice-btn gives every other
-   filter control, instead of a bare text link, so it reads as one of the
-   page's own controls rather than a browser default button. */
 .ic-project-cascade-back {
 	block-size: 26px;
 	padding-block: 0;
@@ -2636,7 +2365,6 @@
 	cursor: not-allowed;
 }
 
-/* Folded by default, and never a nine-control wall when opened. */
 .ic-filters[hidden] {
 	display: none !important;
 }
@@ -2645,15 +2373,7 @@
 	padding-block-start: 0;
 }
 
-/* --------------------------------------------------------------------------
-   Dashboard corrections. The artboard drew every chart as a grey wireframe
-   and pinned every band to an exact pixel height. Both were built literally:
-   the result reads as one grey block, and real labels and six-figure counts
-   overflow the fixed heights and are clipped out of sight.
-   -------------------------------------------------------------------------- */
-
 .ic-page {
-	/* A chart is read by its colours. The grey ramp was placeholder art. */
 	--ic-ramp-1: #2f5fd0;
 	--ic-ramp-2: #e0912f;
 	--ic-ramp-3: #2f9e63;
@@ -2661,8 +2381,6 @@
 	--ic-fill-bar: #5b83d6;
 }
 
-/* Nothing on this page is allowed to hide content behind a fixed height.
-   The class names here are the ones the dashboard module actually emits. */
 .ic-page .ic-kpi,
 .ic-page .ic-kpi-card,
 .ic-page .ic-charts,
@@ -2701,7 +2419,6 @@
 	flex: 0 1 300px;
 }
 
-/* A six-figure count must never be trimmed to fit the artboard's box. */
 .ic-page .ic-kpi-value,
 .ic-page .ic-kpi-label,
 .ic-page .ic-share-name,
@@ -2719,9 +2436,6 @@
 	min-inline-size: 0;
 }
 
-/* Numbers and Latin identifiers inside Arabic flow. A SADAD number must read
-   left to right inside an RTL row, and stacked amounts must align on the digit
-   rather than on the glyph. */
 .ic-num,
 .ic-latn {
 	direction: ltr;
@@ -2729,20 +2443,6 @@
 	font-variant-numeric: tabular-nums;
 }
 
-/* ==========================================================================
-   PHASE 1 AND 2 CORRECTIONS
-   Appended at the tail on purpose: this sheet is a merge of four files and the
-   rules above were written against the artboard. At equal specificity the last
-   rule wins, so every correction below beats the artboard rule it names
-   without that rule having to be edited out of the file it came from.
-   ========================================================================== */
-
-/* --- D-01 the header tally is never trimmed ------------------------------- */
-
-/* "7129 open" was shrinking to "7…" because the tally was allowed to give up
-   its width to the switcher beside it. It is the one number the page always
-   shows, so it gives up nothing; the two flex spacers either side of the
-   switcher are what absorb a narrow viewport. */
 .ic-head-count {
 	flex: 0 0 auto;
 	overflow: visible;
@@ -2760,8 +2460,6 @@
 	min-inline-size: 0;
 }
 
-/* No filter surface may be pulled above the top of the view it belongs to.
-   The bar that overlapped the sticky header did it with a negative offset. */
 .ic-view .ic-filterbar,
 .ic-view .ic-filters,
 .ic-view [data-ic-filters] {
@@ -2770,23 +2468,13 @@
 	inset-block-start: auto;
 }
 
-/* --- D-03 the rail fits its longest status ------------------------------- */
-
-/* The artboard measured the rail at 210 against placeholder bars. "Awaiting
-   Operations Approval" is 300 wide on one line, so the rail was hiding 90px of
-   every long status name. The row becomes a grid so the label may take two
-   lines while the dot and the count keep their own tracks. */
 .ic-page .ic-triage {
-	/* The three columns each clip or scroll themselves, so the row does not
-	   need to clip on their behalf — and while it did, it clipped the rail. */
 	overflow: visible;
 }
 
 .ic-triage .ic-rail {
 	flex: 0 0 clamp(232px, 18vw, 280px);
 	inline-size: clamp(232px, 18vw, 280px);
-	/* Paired with overflow-y: auto this computes to auto rather than visible,
-	   which is the intent: never hidden. */
 	overflow-x: visible;
 }
 
@@ -2817,16 +2505,11 @@
 	font-variant-numeric: tabular-nums;
 }
 
-/* --- D-02 every action on the detail bar is reachable --------------------- */
-
-/* The column clipped instead of scrolling, so 301px of the action bar sat
-   outside it with no way to reach it. */
 .ic-triage .ic-detail {
 	overflow-y: auto;
 	overflow-x: hidden;
 }
 
-/* Its own stacking context, and below the header's z-index 4. */
 .ic-triage .ic-actionbar {
 	position: sticky;
 	inset-block-end: 0;
@@ -2859,8 +2542,6 @@
 	min-inline-size: 0;
 }
 
-/* --- one dropdown mechanism, two homes ------------------------------------ */
-
 .ic-actionbar-menu,
 .ic-bulk-menu {
 	position: relative;
@@ -2868,7 +2549,6 @@
 	flex: 0 0 auto;
 }
 
-/* A bar sits at the foot of its column, so its menu opens upward. */
 .ic-drop-list {
 	inset-block-start: auto;
 	inset-block-end: calc(100% + 6px);
@@ -2886,8 +2566,6 @@
 	cursor: not-allowed;
 }
 
-/* --- D-06 selection in triage --------------------------------------------- */
-
 .ic-triage .ic-list-all {
 	flex: 0 0 auto;
 	inline-size: 13px;
@@ -2896,7 +2574,6 @@
 	cursor: pointer;
 }
 
-/* Appears on the first selection and stays at the foot of the record column. */
 .ic-triage .ic-bulk {
 	position: sticky;
 	inset-block-end: 0;
@@ -2922,8 +2599,6 @@
 	margin-inline-start: auto;
 }
 
-/* --- D-08 one status filter at every width -------------------------------- */
-
 .ic-status-select {
 	inline-size: 100%;
 	max-inline-size: 260px;
@@ -2938,22 +2613,11 @@
 	color: var(--ic-text-body);
 }
 
-/* Above the breakpoint the rail rows are the status filter, so the rail's copy
-   of the select is not rendered. The dashboard's copy has no rail to defer to
-   and stays visible at every width. */
 .ic-rail-select {
 	display: none;
 }
 
-/* R9-C H-09/H-10: the dashboard's filter band is dead. ic_dashboard.js
-   declares no [data-ic-filters] host any more — the sketch (9:203) draws no
-   filter control on this view, and the shell's own documented behaviour for
-   a host-less view is to carry no filter surface (iqama_control.js:361). */
-
 @media (max-width: 1023px) {
-	/* The rail has no room to stand beside two columns, so it takes the row
-	   above them and shows one select in place of ten rows. The
-	   [data-ic-filters] host stays in the DOM at every width. */
 	.ic-page .ic-triage {
 		flex-wrap: wrap;
 	}
@@ -2983,40 +2647,16 @@
 
 	}
 
-/* ==========================================================================
-   PHASE 4, 5 AND 6 CORRECTIONS
-   Appended at the tail for the same reason PHASE 1 and 2 were: this sheet is a
-   merge of four files, the rules above it were written against a 1280 artboard,
-   and at equal specificity the last rule wins. Every rule below therefore
-   carries the .ic-page prefix so it outranks the artboard rule it replaces
-   without that rule having to be cut out of the file it came from.
-
-   Placeholder art is not spec: every fixed block-size the artboard drew is
-   answered here with min-block-size, so real Arabic labels and six-figure
-   counts grow the box instead of being clipped by it.
-   ========================================================================== */
-
-/* --------------------------------------------------------------------------
-   A11Y-01  TYPE RAMP AND GREY RAMP
-   Sixteen text elements sat under 4.5:1 and twelve under 12px, some at 8px.
-   Three type steps and three greys replace every ad-hoc value.
-   -------------------------------------------------------------------------- */
-
 .ic-page {
-	/* Three steps. Nothing on this page is smaller than --ic-label. */
-	--ic-text: 15px; /* primary content */
-	--ic-text-2: 13px; /* secondary data */
-	--ic-label: 11px; /* uppercase labels and meta */
-	--ic-title: 20px; /* the one thing per surface that is the subject */
+	--ic-text: 15px;
+	--ic-text-2: 13px;
+	--ic-label: 11px;
+	--ic-title: 20px;
 
-	/* Three greys. --ic-fg-3 is decoration only and never carries text. */
-	--ic-fg: #1f1f1f; /* >= 7:1 on every surface this page paints */
-	--ic-fg-2: #4a4a4a; /* >= 4.5:1 on every surface this page paints */
-	--ic-fg-3: #8a8a8a; /* >= 3:1, rules and dividers only */
+	--ic-fg: #1f1f1f;
+	--ic-fg-2: #4a4a4a;
+	--ic-fg-3: #8a8a8a;
 
-	/* Every older token now resolves to one of the three, so a rule written
-	   against --ic-text-faint at 2.69:1 lands on a compliant colour without
-	   that rule having to be found and edited. */
 	--ic-text-brand: var(--ic-fg);
 	--ic-text-strong: var(--ic-fg);
 	--ic-text-title: var(--ic-fg);
@@ -3028,17 +2668,12 @@
 	--ic-text-section: var(--ic-fg-2);
 }
 
-/* Arabic takes one step larger than its Latin sibling at every step: the dots
-   under ب ت ث and the diacritics above them are the whole letter, and they are
-   gone by 11px. */
 .ic-rtl .ic-page {
 	--ic-text: 16px;
 	--ic-text-2: 14px;
 	--ic-label: 12px;
 	--ic-title: 21px;
 }
-
-/* --- the twelve elements that were below 12px, and every 9px sibling ------- */
 
 .ic-page .ic-head-count,
 .ic-page .ic-triage .ic-rail-count,
@@ -3110,8 +2745,6 @@
 	color: var(--ic-fg);
 }
 
-/* The two avatars that rendered at 8px. D-19 also puts a whole Arabic word in
-   them, so they are sized by their content and not by the artboard's square. */
 .ic-page .ic-triage .ic-detail-head .avatar-frame,
 .ic-page .ic-today-face,
 .ic-page .ic-b-avatar {
@@ -3119,41 +2752,20 @@
 	color: var(--ic-fg);
 }
 
-/* The framework leaves this control hint inside the relocated filter form and
-   it renders at 12px against 1.69:1. It is already display:none there; this is
-   the rule that keeps any other copy of it legible. */
 .ic-page .tooltip-content {
 	font-size: var(--ic-label);
 	color: var(--ic-fg);
 }
 
-/* --ic-fg-3 is a rule, never a word. */
 .ic-page .ic-detail-rule {
 	background: var(--ic-fg-3);
 }
-
-/* --------------------------------------------------------------------------
-   A11Y-02 AND OWNER NOTE.1  FOUR SEMANTIC TONES, LOW CHROMA
-   Ten decorative colours — two of them the same blue — carried the status and
-   nothing else did, so the rail was unreadable without colour discrimination
-   and the chart shouted over a page built out of greys.
-
-   Four tones replace them. Each is a muted, low-chroma neighbour of the
-   surface greys rather than a saturated hue, and each is paired with a second
-   channel: the rail dot changes SHAPE as well as fill, and every pill, chip and
-   flag carries its own text.
-   -------------------------------------------------------------------------- */
 
 .ic-page {
 	--ic-critical: #8c3a3a;
 	--ic-critical-bg: #f2e6e6;
 	--ic-critical-line: #d9bcbc;
 
-	/* K-23: expired and critical are different urgencies — one still has a
-	   week to act, the other has been overdue since anywhere up to 1420
-	   days — and the retrofit above merged both onto --ic-critical. This
-	   revives the red-600/red-400 split the artboard-era rule (css:214-218)
-	   drew before the merge, at the retrofit's own muted saturation. */
 	--ic-critical-strong: #6b2626;
 	--ic-critical-strong-bg: #ecd9d9;
 
@@ -3183,8 +2795,6 @@
 	color: var(--ic-neutral);
 }
 
-/* --- the status pill ------------------------------------------------------ */
-
 .ic-page .indicator-pill[class*="ic-pill--"] {
 	border: 1px solid transparent;
 	font-weight: 600;
@@ -3211,9 +2821,6 @@
 	color: var(--ic-neutral);
 }
 
-/* --- the rail dot: fill AND shape ----------------------------------------- */
-
-/* The dot's track widens to hold the rotated one without clipping it. */
 .ic-page .ic-triage .ic-rail-row {
 	grid-template-columns: 12px 1fr auto;
 }
@@ -3225,13 +2832,11 @@
 	border: 0;
 }
 
-/* critical — a square, the only right-angled mark on the rail */
 .ic-page .ic-dot--critical {
 	background: var(--ic-critical);
 	border-radius: 1px;
 }
 
-/* attention — the same square turned 45 degrees */
 .ic-page .ic-dot--attention {
 	background: var(--ic-attention);
 	border-radius: 1px;
@@ -3240,13 +2845,11 @@
 	transform: rotate(45deg);
 }
 
-/* done — a filled circle */
 .ic-page .ic-dot--done {
 	background: var(--ic-done);
 	border-radius: 50%;
 }
 
-/* waiting on someone else — an open ring, empty at its centre */
 .ic-page .ic-dot--neutral {
 	background: transparent;
 	border: 2px solid var(--ic-neutral);
@@ -3257,8 +2860,6 @@
 	background: var(--ic-fg);
 	border-radius: 50%;
 }
-
-/* --- urgency: the row bar, the days badge, the risk chips ----------------- */
 
 .ic-page .ic-row--expired .ic-row-bar {
 	background: var(--ic-critical-strong);
@@ -3320,8 +2921,6 @@
 	font-weight: 600;
 }
 
-/* --- flags ---------------------------------------------------------------- */
-
 .ic-page .ic-flag {
 	background: var(--ic-neutral-bg);
 	color: var(--ic-neutral);
@@ -3339,8 +2938,6 @@
 	color: var(--ic-done);
 }
 
-/* The nitaqat bands are the government's own four names. They keep their
-   identity and lose their saturation, like everything else here. */
 .ic-page .ic-band--red {
 	background: var(--ic-critical-bg);
 	color: var(--ic-critical);
@@ -3365,12 +2962,6 @@
 	font-style: normal;
 }
 
-/* --- the chart, owner note.1 --------------------------------------------- */
-
-/* The ramp shipped at #2f5fd0 / #e0912f / #2f9e63 / #cf4b4b — four fully
-   saturated hues on a page whose every other surface is a grey. These four sit
-   beside the greys instead, and they separate by LIGHTNESS as well as by hue,
-   so the donut still reads when the colour does not. */
 .ic-page {
 	--ic-ramp-1: #4a5b70;
 	--ic-ramp-2: #7d8a99;
@@ -3378,13 +2969,6 @@
 	--ic-ramp-4: #cbd0d6;
 	--ic-fill-bar: #6b7a8c;
 }
-
-/* --------------------------------------------------------------------------
-   LAYOUT-01  THE DETAIL COLUMN READS IN DECISION ORDER
-   Name, chips, a 2x2 fee grid, flags, a long history, then the buttons — the
-   least actionable block held the most space and the decision was under it.
-   The first four bands are now fixed and the last two share the scroller.
-   -------------------------------------------------------------------------- */
 
 .ic-page .ic-triage .ic-detail-fixed {
 	display: flex;
@@ -3394,7 +2978,6 @@
 	border-block-end: 1px solid var(--ic-line);
 }
 
-/* Band 1 — nav */
 .ic-page .ic-triage .ic-detail-nav {
 	display: flex;
 	align-items: center;
@@ -3435,8 +3018,6 @@
 	cursor: not-allowed;
 }
 
-/* Only the overlay needs a way back. Above the breakpoint the list is beside
-   the column and Back would be a button that does nothing a click does not. */
 .ic-page .ic-detail-back {
 	display: none;
 	flex: 0 0 auto;
@@ -3451,7 +3032,6 @@
 	color: var(--ic-fg);
 }
 
-/* Band 2 — identity. The name is the largest thing in the column. */
 .ic-page .ic-triage .ic-detail-title {
 	gap: 10px;
 	min-block-size: 0;
@@ -3488,8 +3068,6 @@
 	overflow: hidden;
 }
 
-/* Bands 3 and 4 — the decision and the money. Two equal tracks each, so the
-   blocking reason and the expiry sit side by side and neither crowds an edge. */
 .ic-page .ic-decision,
 .ic-page .ic-money {
 	display: grid;
@@ -3539,7 +3117,6 @@
 	border-inline-start: 3px solid var(--ic-critical);
 }
 
-/* The amount due is the number the operator is about to authorise. */
 .ic-page .ic-money-value {
 	font-size: var(--ic-title);
 	font-weight: 700;
@@ -3569,8 +3146,6 @@
 	font-weight: 600;
 }
 
-/* Band 5 — the field grid. The artboard pinned it at 250 tall and two columns;
-   a lens with twelve slots and an Arabic label needs neither. */
 .ic-page .ic-triage .ic-detail-fields {
 	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
 	min-block-size: 0;
@@ -3578,7 +3153,6 @@
 	row-gap: 2px;
 }
 
-/* Band 6 — history, folded. */
 .ic-page .ic-triage .ic-history {
 	padding-block: 12px;
 	padding-inline: var(--ic-pad-detail);
@@ -3598,7 +3172,6 @@
 	overflow: visible;
 }
 
-/* D-18: one header per person, then that person's run of events under it. */
 .ic-page .ic-history-by {
 	display: flex;
 	align-items: center;
@@ -3608,12 +3181,6 @@
 
 .ic-page .ic-history-by .avatar,
 .ic-page .ic-history-by .avatar-frame {
-	/* R22-4: was inline-size/block-size:auto with only a MIN, which is how
-	   this box stretched into an oval under a whole-word fallback (ic_utils.js
-	   ic_first_name()). The frame now only ever holds two initials
-	   (ic_triage.js _avatar_initials()), so it is fixed on every edge, the
-	   same equal-on-every-edge shape the 72px detail-head frame already
-	   proves (css:4873). */
 	inline-size: 20px;
 	min-inline-size: 20px;
 	max-inline-size: 20px;
@@ -3647,43 +3214,6 @@
 
 
 
-/* R11-Q: ic_batch.js now toggles is-loaded (count > 0) on all 7 stage
-   cards, not just the intervention one (R11-L); until this rule the other
-   6 carried the signal but nothing painted it. Attention tone, not
-   critical -- that tone stays reserved for the intervention card's legal
-   deadline (R11-H). Same 3-class specificity as .is-on directly below, so
-   this block MUST stay above it in source: on a card that is both loaded
-   and selected, the later rule wins the border/background tie and must be
-   .is-on, or a selected card would read as merely "has records". */
-
-
-
-
-/* T3: the count is the one thing that grows when its card is the active
-   filter; every unselected card, loaded or not, reads at body size. */
-
-
-/* T3/T4: the one card that is not a stage. Unselected and empty it reads as
-   quietly as any other card; unselected with rows waiting (.is-loaded, set by
-   ic_batch.js only when count > 0) or selected (.is-on) it takes the critical
-   tone. It spans two tracks either way, because a record inside it is waiting
-   on a person and nothing else on the page says so. */
-
-
-
-
-
-
-/* The stepper's own furniture is gone with the model it drew. */
-
-/* --------------------------------------------------------------------------
-   DISTRIBUTION
-   Every band on this page was built as a flex row with its content packed
-   against the start edge, because the artboard drew it at exactly 1280. At any
-   other width the content crowded one edge and left a hole at the other. Each
-   band below either spreads its children across the row or lays them on a grid
-   whose tracks share the width.
-   -------------------------------------------------------------------------- */
 
 .ic-page .ic-kpi {
 	display: grid;
@@ -3785,8 +3315,6 @@
 	min-block-size: 40px;
 }
 
-/* The rail's saved views sit at the top; the relocated filter form is pushed to
-   the foot of the column instead of hanging under the last status row. */
 .ic-page .ic-triage .ic-rail {
 	justify-content: flex-start;
 }
@@ -3810,9 +3338,6 @@
 	text-transform: uppercase;
 }
 
-/* F-06: the fixed 28px row plus overflow-x:auto hid two of five band chips
-   under the rows below it. Wrapping to a second line keeps every chip on
-   screen and hit-testable instead of scrolling them off past the row edge. */
 .ic-page .ic-triage .ic-bands {
 	flex-wrap: wrap;
 	row-gap: 4px;
@@ -3823,7 +3348,6 @@
 	margin-inline-start: auto;
 }
 
-/* D-19: an avatar holding a whole Arabic first name is an oval, not a square. */
 .ic-page .ic-avatar--word,
 .ic-page .ic-avatar--word .avatar-frame {
 	inline-size: auto;
@@ -3838,13 +3362,6 @@
 	text-overflow: ellipsis;
 }
 
-/* --------------------------------------------------------------------------
-   D-04  THE MEDIA QUERIES THE SHEET HAD NONE OF
-   A scan of this file for .ic-* rules inside @media returned an empty set, and
-   that is the root of both D-02 and D-03: the three-column triage body was
-   drawn once at 1280 and held at every width.
-   -------------------------------------------------------------------------- */
-
 .ic-page .ic-triage {
 	display: grid;
 	gap: 0;
@@ -3854,40 +3371,21 @@
 	overflow: visible;
 }
 
-/* Under grid the three columns are tracks, so their own flex bases and fixed
-   inline sizes have to stand down or they fight the track that holds them. */
 .ic-page .ic-triage > .ic-rail,
 .ic-page .ic-triage > .ic-list,
 .ic-page .ic-triage > .ic-detail {
 	inline-size: auto;
 	min-inline-size: 0;
 	max-inline-size: none;
-	/* A grid item defaults to min-content in the block axis, which stops the
-	   list body and the detail scroller from ever scrolling. */
 	min-block-size: 0;
 }
 
-/* >= 1024 — three columns. B7/B9: the rail used to fall back to a full-width
-   row (grid-column:1/-1) with the real list swapped for a <select> between
-   1024 and 1279, which orphaned .ic-rail at a stale block-size once its list
-   child went display:none (the grid row was still sized to the rail's old
-   flex-wrap:row content). Shrinking the column floors below lets three real
-   tracks fit down to 1024px instead of collapsing, so the rail stays a normal
-   grid column sized to its own visible content at every width in this range. */
 @media (min-width: 1024px) {
 	.ic-page .ic-triage {
 		grid-template-columns: minmax(200px, 240px) minmax(300px, 0.6fr) minmax(420px, 1fr);
 	}
 }
 
-/* < 1024 element inline-size — one column, and the detail column becomes a
-   full overlay so it never renders under the 520px its content needs.
-   R18-A: was a viewport @media (max-width:1023px). Rewritten to key off
-   .ic-narrow — the class iqama_control.js's ResizeObserver already toggles
-   on .ic-view at this same 1023 number, measuring the VIEW's own inline
-   size. A desk sidebar that narrows the view without narrowing the browser
-   viewport now collapses this layout too, instead of the view sitting
-   narrow with a stale wide layout underneath it. */
 .ic-page .ic-view.ic-narrow .ic-triage {
 	grid-template-columns: 1fr;
 }
@@ -3926,7 +3424,6 @@
 	overflow-y: auto;
 }
 
-/* An overlay with no record in it would cover the list it was opened from. */
 .ic-page .ic-view.ic-narrow .ic-triage .ic-detail--empty {
 	display: none;
 }
@@ -3937,11 +3434,6 @@
 }
 
 
-/* The action bar needs 560px for two actions and the More menu. Below that it
-   wraps to a second line rather than pushing a button off the edge. Reads the
-   detail column's own inline size (container-type on .ic-detail, css:1075)
-   instead of the viewport, so a column narrowed by the desk sidebar wraps
-   even while the browser viewport stays wide. */
 @container (max-width: 620px) {
 	.ic-page .ic-triage .ic-actionbar,
 	.ic-page .ic-triage .ic-actionbar-row {
@@ -3953,20 +3445,10 @@
 	}
 }
 
-/* The undo affordance inside the rejection toast. */
 .ic-page .ic-undo,
 .desk-alert .ic-undo {
 	margin-block-start: 6px;
 }
-
-/* --------------------------------------------------------------------------
-   THE ARTBOARD'S FIXED HEIGHTS, ONCE THE TYPE RAMP RAISED THE FLOOR
-   Every box below was drawn at an exact pixel height against a placeholder bar
-   and against 8, 9 and 10px text. At 11, 13 and 15px — and one step larger
-   again in Arabic — the same text no longer fits, and a fixed block-size does
-   not fail loudly: it clips the descender or hides the second line.
-   Each one becomes a minimum. Nothing here is made shorter.
-   -------------------------------------------------------------------------- */
 
 .ic-page .ic-head,
 .ic-page .ic-seg,
@@ -4044,7 +3526,6 @@
 	min-block-size: 50px;
 }
 
-/* Geometry, not text: the 3px bar down the start edge of a row stretches. */
 .ic-page .ic-triage .ic-row-bar {
 	align-self: stretch;
 	min-block-size: 30px;
@@ -4057,8 +3538,6 @@
 	min-inline-size: 13px;
 }
 
-/* A pill drawn 14px tall cannot hold 11px text with a descender, and 12px
-   Arabic with a ي under the baseline needs more again. */
 .ic-page .ic-triage .ic-row-days,
 .ic-page .ic-triage .ic-detail-chips .indicator-pill,
 .ic-page .ic-triage .ic-detail-chips .ic-chip,
@@ -4120,20 +3599,9 @@
 	min-inline-size: 8px;
 }
 
-/* Flags sit beside the field grid, not inside it (ic_triage.js:_paint_detail),
-   so a value never prints as both a field and a flag in one container. */
 .ic-page .ic-triage .ic-detail-fields + .ic-flags {
 	padding-block: 8px 0;
 }
-
-/* --------------------------------------------------------------------------
-   LAYOUT-01, LAST: exactly ONE scroller in the detail column.
-   The PHASE 1-2 correction put overflow-y:auto on the column itself, and that
-   was right while every band sat in one flow. It is wrong now: bands 1 to 4
-   carry the decision, and a column that scrolls as a whole lets the blocking
-   reason and the amount due leave the screen, which is the criterion this
-   phase is judged on. The column clips; bands 5 and 6 scroll inside it.
-   -------------------------------------------------------------------------- */
 
 .ic-page .ic-triage .ic-detail {
 	display: flex;
@@ -4148,11 +3616,6 @@
 	overflow-x: hidden;
 }
 
-/* The overlay is not a column inside a row; it is the whole viewport, and there
-   the outer box is the scroller. Declared after the rule above so it wins.
-   R18-A: kept on the exact same .ic-narrow selector as the collapse above —
-   this scroll fix only makes sense while that overlay is the active layout,
-   so the two must never be able to disagree about when they fire. */
 .ic-page .ic-view.ic-narrow .ic-triage .ic-detail {
 	overflow-y: auto;
 	overflow-x: hidden;
@@ -4161,26 +3624,6 @@
 .ic-page .ic-view.ic-narrow .ic-triage .ic-detail-scroll {
 	overflow-y: visible;
 }
-
-/* ==========================================================================
-   PHASE 7, 8 AND 9 CORRECTIONS
-   Appended at the tail for the same reason every earlier phase was: this sheet
-   is a merge, and at equal specificity the last rule wins. Nothing above is
-   edited; every rule here carries the .ic-page prefix.
-
-   Placeholder art is not spec. Every box below is sized with min-block-size,
-   so an Arabic bucket label or a six-figure count grows it instead of being
-   clipped by it.
-   ========================================================================== */
-
-/* --------------------------------------------------------------------------
-   D-10  THE STATUS RAMP RUNS TO NINE
-   The donut drew four statuses. The stacked bar draws every status the
-   population holds, so the ramp needs nine steps and a tenth for the gathered
-   "Other" slice. They stay in the muted family owner note.1 asked for and
-   separate by LIGHTNESS as well as by hue, so the bar still reads in a
-   greyscale screenshot.
-   -------------------------------------------------------------------------- */
 
 .ic-page {
 	--ic-ramp-5: #6d7f92;
@@ -4224,8 +3667,6 @@
 .ic-page .ic-share-key--9 { background: var(--ic-ramp-9); }
 .ic-page .ic-share-key--other { background: var(--ic-ramp-other); }
 
-/* The legend row is a button now, because a slice opens the list it stands
-   for. It must not look like one until it is reached. */
 .ic-page .ic-share-text {
 	appearance: none;
 	border: 0;
@@ -4246,12 +3687,6 @@
 .ic-page .ic-chart-card--share .ic-share-list {
 	margin-block-start: 10px;
 }
-
-/* --------------------------------------------------------------------------
-   D-11  OVERDUE DISTRIBUTION
-   The bucket names are words, so the bars run horizontally and the label sits
-   on the same line as its own bar rather than under a 12th of the plot.
-   -------------------------------------------------------------------------- */
 
 .ic-page .ic-hbars {
 	display: flex;
@@ -4330,24 +3765,12 @@
 	color: var(--ic-fg);
 }
 
-/* --------------------------------------------------------------------------
-   D-12  NO BAR WITHOUT A DECLARED MAXIMUM
-   The 4px rule under each tile was filled to the largest of the five tiles,
-   which is a denominator nothing on screen names. The tile prints its share of
-   the population instead, and the population is a number the header and the
-   rail both already show.
-   -------------------------------------------------------------------------- */
-
 .ic-page .ic-kpi-share {
 	display: block;
 	font-size: var(--ic-label);
 	line-height: 15px;
 	color: var(--ic-fg-2);
 }
-
-/* --------------------------------------------------------------------------
-   D-05  THE LIST DRAWS A PAGE AT A TIME
-   -------------------------------------------------------------------------- */
 
 .ic-page .ic-list-foot,
 .ic-page .ic-b-foot {
@@ -4371,10 +3794,6 @@
 .ic-page .ic-list-more {
 	margin-inline-start: auto;
 }
-
-/* --------------------------------------------------------------------------
-   D-27  AN EMPTY STATE CARRIES ITS WAY OUT
-   -------------------------------------------------------------------------- */
 
 .ic-page .ic-empty {
 	display: flex;
@@ -4402,12 +3821,6 @@
 	cursor: pointer;
 }
 
-/* --------------------------------------------------------------------------
-   owner note.6  A FETCH DOES NOT BLANK THE BOARD
-   The view keeps standing while the answer is in flight and only dims, so the
-   operator's place on the page survives a filter change.
-   -------------------------------------------------------------------------- */
-
 .ic-page .ic-view.is-loading {
 	opacity: 0.62;
 }
@@ -4419,8 +3832,6 @@
 	margin-inline-start: 8px;
 }
 
-/* A11Y-01: every element this phase adds is at or above the 11px floor, and
-   Arabic takes the one step larger its siblings take. */
 .ic-rtl .ic-page .ic-hbar-label,
 .ic-rtl .ic-page .ic-hbar-value,
 .ic-rtl .ic-page .ic-kpi-share,
@@ -4431,10 +3842,6 @@
 	line-height: 17px;
 }
 
-/* A11Y-02: an overdue bucket reached from the chart becomes a chip in the list
-   band, so it needs the same shape channel the four risk chips carry. The four
-   past buckets are all overdue and wear the expired mark; the two forward ones
-   wear the mark of the band they sit in. */
 .ic-page .ic-chip--over_year::before,
 .ic-page .ic-chip--half_year::before,
 .ic-page .ic-chip--quarter::before,
@@ -4454,29 +3861,12 @@
 	border: 2px solid var(--ic-neutral);
 }
 
-/* --------------------------------------------------------------------------
-   ROUND 4, PHASE 2  HIDDEN AND OVERLAPPING ELEMENTS
-   -------------------------------------------------------------------------- */
-
-/* F-07: .ic-detail was capped at 78vh by the artboard rule and never grew to
-   the grid row's real height, so .ic-detail-scroll had far less room than the
-   column offered and the action bar cut the last fields and history in half. */
 .ic-page .ic-triage .ic-detail {
 	block-size: 100%;
 	max-block-size: none;
-	/* B13: the pre-grid single-column build set .ic-detail (iqama_control.css:266)
-	   position:sticky with inset-block-start:60px. Nothing in the grid layout
-	   ever reset position for this selector, so that offset still applies here
-	   and sticks the column 60px from the scroll top — under the ~113px the
-	   sticky header (48px navbar + ~65px band) actually occupies, clipping the
-	   column's own top under the header once the page scrolls. Grid placement
-	   supplies this column's position; it does not need to be sticky at all. */
 	position: static;
 }
 
-/* F-09: a single nowrap+ellipsis line clipped the Arabic history text from its
-   start. Two lines with the ellipsis on the second keep the record readable;
-   the full line still needs a title= attribute wired on the element itself. */
 .ic-page .ic-triage .ic-history-what {
 	white-space: normal;
 	display: -webkit-box;
@@ -4509,9 +3899,6 @@
 	color: var(--ic-text-strong);
 }
 
-/* The arrow character is chosen at the JS call site off IC_IS_RTL, not fixed
-   by the browser's bidi mirroring (U+2192 is not on that list); this rule
-   only sets spacing, never a direction. */
 .ic-page .ic-triage .ic-history-arrow {
 	margin-inline: 4px;
 	color: var(--ic-fg-2);
@@ -4591,10 +3978,6 @@
 	font-variant-numeric: tabular-nums;
 }
 
-/* Below the rail's own breakpoint it degrades to the same .ic-rail-select
-   dropdown Triage already builds (page/iqama_control/iqama_control.css:3042
-   sets it display:none by default) — it must never simply vanish, because it
-   carries the page's one status control. */
 @media (max-width: 1023px) {
 	.ic-rail-host > .ic-rail {
 		flex: 1 1 100%;
@@ -4614,20 +3997,10 @@
 	}
 }
 
-/* F-20: the undated bucket's chart bar had no fill rule and rendered with no
-   background at all. It is not an urgency band, so it takes a plain grey off
-   the board's own ramp rather than the critical/attention colours the other
-   bars carry. */
 .ic-page .ic-hbar-fill--none {
 	background: var(--ic-ramp-3);
 }
 
-/* R4-P3 F-13: one label system for every relocated filter host and for the
-   page's own status field, so identity does not depend on which view a
-   control landed in. The triage selector ties :3161's 4-class specificity
-   (.ic-page .ic-triage .ic-filters .control-label) and wins on source order
-   for font-size and color; the other three have no competing page rule to
-   beat. */
 .ic-page .ic-triage .ic-rail-filters .control-label,
 .ic-page .ic-b-strip .control-label,
 .ic-page .ic-status-field .control-label,
@@ -4641,31 +4014,10 @@
 	color: var(--ic-fg-2, var(--ic-text-faint));
 }
 
-/* F-13: the folded-filters toggle separates to the edge opposite the scope
-   group instead of sitting inside it. */
 .ic-filterbar .ic-more {
 	margin-inline-start: auto;
 }
 
-/* --------------------------------------------------------------------------
-   R8-B ITEM 1 — band chips reachable and clickable
-   Owner-confirmed live: the six band chips render UNDER the list rows; the
-   only part showing through was one held chip's small rotated marker
-   (the "gold diamond"). ic_triage.js:366 appends .ic-bands INSIDE
-   .ic-list-head (not as a sibling row), so the audit's literal "3-row grid"
-   does not match the real markup — this keeps the true nesting and makes
-   every box in it grow instead of clip or overlap:
-     .ic-list (flex column)
-       .ic-list-head (flex row: title, bands, count) — auto height, wraps
-       .ic-list-body — flex:1, its own scroll, never fixed against the head
-   Appended last so it wins any specificity tie against an earlier definition
-   of the same selector layered earlier in this file (:940 fixes list-head at
-   a hard 52px and :956 caps .ic-bands at a hard 28px with overflow-x:auto —
-   both already partly answered by :3972/:3989's block-size:auto, this block
-   restates and closes the remaining gap so the fix does not depend on which
-   of those wins the cascade). is-held (ic_triage.js:381) is the chip's own
-   pressed state; once every chip is on screen the operator can see and
-   toggle it directly, so no held band stays invisible or unreachable. */
 .ic-page .ic-triage .ic-list {
 	display: flex;
 	flex-direction: column;
@@ -4680,18 +4032,6 @@
 	overflow: visible;
 }
 
-/* R8-B item 1, live-DOM correction: a DOM read on the deployed page found
-   every chip's own getBoundingClientRect() at ZERO, not merely covered — so
-   the row was not just clipped, it was collapsing to no content-box height,
-   the classic nested-flex intrinsic-sizing collapse (a min-block-size:0 a few
-   levels up, at .ic-page .ic-triage > .ic-list :4059, removes the
-   content-based auto-minimum a flex/grid item would otherwise get, and
-   nothing below it was independently floored). block-size/min-block-size on
-   THIS element only fixes .ic-bands' own box; it cannot fix a chip whose box
-   collapsed for the same reason one level deeper. Both this rule and the one
-   below now set an explicit min-block-size directly on the box that has to
-   stay non-zero, which — per CSS sizing (used size = max(min, size)) — holds
-   regardless of what any ancestor's min-block-size:0 does upstream. */
 .ic-page .ic-triage .ic-bands {
 	flex-wrap: wrap;
 	row-gap: 4px;
@@ -4716,21 +4056,6 @@
 	overflow-y: auto;
 }
 
-/* --------------------------------------------------------------------------
-   R8-B ITEM 7 — the "other filters" panel, one grid and one control height
-   .ic-triage .ic-filters (:903) capped every text/link/date/select field at a
-   uniform 26px row via `input:not([type="checkbox"])` (:920), which by
-   naming what it excludes left the two Check fields (only_with_sadad,
-   include_settled) on the browser's native checkbox box — a different
-   height, no shared row shape, no shared gap with the fields around them.
-   This gives the panel one grid track and gives the checkbox row the same
-   26px shape and label treatment as every other control, closing that gap
-   without touching the fields :920 already sizes correctly. Frappe's Check
-   control wraps its input in a ".checkbox" element; the :has() clause is a
-   DOM-structure-agnostic fallback for a build where that wrapper class is
-   named differently — UNVERIFIED-WITHOUT-A-BROWSER against the exact
-   installed control markup, kept safe because it changes nothing if it
-   matches nothing. */
 .ic-page .ic-triage .ic-filters {
 	display: grid;
 	grid-template-columns: 1fr;
@@ -4761,27 +4086,6 @@
 	flex: 0 0 auto;
 }
 
-/* ==========================================================================
-   R9-E — integration pass, hand-offs from PHASE-R9-A-RESULT.md and
-   PHASE-R9-D-RESULT.md (both marked needs_file:iqama_control.css) plus the
-   H-07/H-08 filter-panel fix this round owns directly. Appended at the end
-   of the file on purpose: this sheet redefines the same selectors at several
-   specificities and depths (see file header warning), and the safest way to
-   win a rule already set upstream, without hunting every earlier definition,
-   is to match or exceed its specificity and let source order settle any tie.
-   Each block below names the earlier rule(s) it has to outrank.
-   ========================================================================== */
-
-/* --- H-01: the employee photo is a portrait, not a hero image ----------
-   Outranks :3588 (.ic-page .ic-triage .ic-detail-head .avatar, .avatar-frame
-   — 4-class specificity, sets inline-size/block-size:auto with only a 28px
-   MIN, so the box was free to grow to the image's own intrinsic size, which
-   is the enormous-photo bug H-01 names) by matching its 4-class specificity
-   and landing later in source order. .avatar-large is frappe's own avatar
-   size class (not defined in this file at all — it ships from the framework
-   core sheet), so it is capped here too, scoped to this one detail head, so
-   it never fights this rule's own size. 72px sits mid the 64-96px range the
-   hand-off gives. */
 .ic-page .ic-triage .ic-detail-head .avatar-frame,
 .ic-page .ic-triage .ic-detail-head .avatar-large {
 	inline-size: 72px;
@@ -4794,9 +4098,6 @@
 	border-radius: var(--ic-radius-rail);
 }
 
-/* R21-B2: the photo <img> (ic_triage.js:_avatar) fills its .avatar-frame
-   above and takes the frame's own radius by inherit, so a radius change
-   there needs no matching value here. */
 .ic-page .ic-triage .ic-detail-head .avatar-frame-img {
 	inline-size: 100%;
 	block-size: 100%;
@@ -4804,30 +4105,10 @@
 	border-radius: inherit;
 }
 
-/* --- H-03: the duplicate row gets a non-text marker ---------------------
-   .ic-row (:182) is the only other rule that touches this box; nothing else
-   in the file sets border-inline-start on .ic-row, so no earlier rule has to
-   be out-specificity'd, only added to. Reuses --ic-critical, the same tone
-   token the held/flagged chip states already read (:3421 .ic-chip.is-held),
-   so a duplicate reads as the same order of "look at this" as a flag does,
-   without a third text line on the row (ic_triage.js now toggles this class
-   instead of printing one — see PHASE-R9-A-RESULT.md). */
 .ic-page .ic-triage .ic-row.is-duplicate {
 	border-inline-start: 3px solid var(--ic-critical);
 }
 
-/* --- H-04: the identity grid — one .ic-field per row, own label+value --
-   .ic-detail-id-grid did not exist before this round; no earlier rule to
-   outrank. .ic-field itself (:311) already lays a label+value pair out as a
-   flex row, so the grid only has to stack that repeated row with the page's
-   own spacing token. .ic-field--num is new too: PHASE-R9-A-RESULT.md's claim
-   that it is "reused from the existing lens grid" does not hold — this file
-   carries zero prior definitions of .ic-field--num (verified: `grep -in
-   "field--num"` before this block returns nothing) — so this is the first
-   rule for it, not a reuse. Numbers (employee number, employer file number)
-   stay LTR and isolated even though the page itself is RTL, which is a
-   direction/unicode-bidi rule, not a left/right physical property, so it
-   does not conflict with the page's logical-properties requirement. */
 .ic-page .ic-triage .ic-detail-id-grid {
 	display: flex;
 	flex-direction: column;
@@ -4840,12 +4121,6 @@
 	font-variant-numeric: tabular-nums;
 }
 
-/* K-03: .ic-list-search had no wrapper rule at all anywhere in the sheet —
-   only the input inside it (H-05, below) was ever styled — so the band ran
-   flush against the card's own 1px border with no block padding, out of
-   line with .ic-list-head's 12px inset above it and the rows below. Late
-   block on purpose: an earlier placement would fall behind :948, :3955,
-   :4223 and :4895, all of which redeclare .ic-triage geometry after it. */
 .ic-page .ic-triage .ic-list-search {
 	display: flex;
 	align-items: center;
@@ -4877,13 +4152,6 @@
 	color: var(--ic-fg, var(--ic-text-strong));
 }
 
-/* --- H-05: the employee-number search styled with the page's own tokens -
-   .ic-list-search-input did not exist before this round; no earlier rule to
-   outrank. border-color/radius/padding/focus all read the same tokens the
-   rest of the page's inputs read (--ic-line, --ic-radius-input,
-   --ic-surface-field, --ic-accent), and the focus ring copies the shape
-   .ic-triage .ic-row:focus-visible already uses at :1034 so the same "this
-   is focused" language repeats across the screen. */
 .ic-page .ic-triage .ic-list-search-input {
 	flex: 1 1 auto;
 	min-inline-size: 0;
@@ -4902,40 +4170,14 @@
 	outline-offset: -2px;
 }
 
-/* --- H-07/H-08: the folded filter panel — one control height, one gap,
-   one label treatment, and the icons that carry no meaning removed --------
-   R8-B item 7 (:4954 in the pre-R9-E file) already gave this panel one grid
-   column, an 8px gap, and matched the checkbox row's height to the 26px
-   every other control already had — those hold and are not repeated here.
-   What was still missing: Frappe's Link control (frappe/public/js/frappe/
-   form/controls/link.js, installed source read at
-   apps/frappe/frappe/public/js/frappe/form/controls/link.js:14-22) renders
-   TWO icons per Link field inside .link-btn — .btn-clear (meaningful here:
-   it empties the filter) and .btn-open (an "open this record" arrow, which
-   in a FILTER field carries no meaning — the operator is narrowing a list,
-   not navigating to a Corporation or Department document). This hides only
-   .btn-open, scoped to this one panel, so the clear affordance and every
-   Link field outside the filter panel are untouched. .ic-field-hidden is the
-   utility class _place_filters() (iqama_control.js) now toggles per view and
-   for the employee field on every view (H-08's cut, see ACCEPT). */
 .ic-page .ic-triage .ic-filters .btn-open {
 	display: none;
 }
 
 .ic-page .ic-filters .ic-field-hidden {
-	/* !important: this sheet redefines display on .form-group[class*="col-"]
-	   and .frappe-control at several specificities (:2539, :4199 among them)
-	   for the shared page_form; a per-view hide has to win against all of
-	   them at once rather than chase each one, since this file's own header
-	   warns the same selector is redefined at several depths. */
 	display: none !important;
 }
 
-/* --- D handoff 1: the batch strip reads as one 38px row, not a wrap -----
-   Outranks :3928 (.ic-page .ic-b-strip, 2-class specificity, sets
-   flex-wrap:wrap) by matching its specificity and landing later in source
-   order; :4301's later .ic-page .ic-b-strip only sets min-block-size, so it
-   does not contest flex-wrap and is left alone. */
 .ic-page .ic-b-strip {
 	flex-wrap: nowrap;
 	gap: 10px;
@@ -4945,12 +4187,6 @@
 	margin-inline-start: auto;
 }
 
-/* --- D handoff 2: the batch rail's new "queue after this step" card -----
-   New classes (ic_batch.js _outcome_queue, edit:3 of round 9D), no prior
-   rule to outrank. Mirrors the other rail card rows' 10px type scale
-   (.ic-b-rail-title, :2309) and puts the count at the far edge the same way
-   .ic-b-checked does in the strip above, so "value pinned opposite its
-   label" reads as one convention across the screen, not two. */
 .ic-page .ic-b-queue-list {
 	list-style: none;
 	margin: 0;
@@ -4979,40 +4215,9 @@
 	color: var(--ic-text-strong);
 }
 
-/* --- D handoff 3: 3rd rail card height, re-checked, no rule needed ------
-   .ic-b-rail's own gap:14 stack (:2290) and .ic-b-rail-card's own padding
-   (:2298) are unconditional — they do not count how many .ic-b-rail-card
-   children are present, so a 3rd card fits the same way a 2nd one did. No
-   new shell rule required; recorded here so this hand-off is not silently
-   skipped. SOURCE-verified only: real 3-card total height against the
-   sketch's 110px is UNVERIFIABLE-WITHOUT-A-BROWSER. */
-
-/* ROUND 10-B: the action drawer. Replaces frappe.confirm/frappe.prompt for
-   every action _run_action() and _create_pr() open (ic_actions.js) except
-   "preference", which keeps its framework dialog for its conditional
-   fields (see the comment beside IC_FRAMEWORK_DIALOG_ACTIONS there).
-   Fixed to the viewport rather than to a DOM ancestor, so it slides in
-   beside the record instead of covering it; the scrim behind it stays
-   fully transparent for the same reason and exists only to close the
-   drawer on an outside click. `dir` is set on the drawer element itself in
-   JS (IC_DIR), so the one physical-axis rule below — the slide transform,
-   which has no logical equivalent in CSS — keys off that attribute rather
-   than assuming an ancestor already carries it. */
 .ic-drawer-scrim {
 	position: fixed;
 	inset: 0;
-	/* R22-5: .ic-drawer/.ic-drawer-scrim mount on this.page.main
-	   (ic_actions.js _ensure_drawer()), a sibling of .ic-triage/.ic-board/
-	   .ic-batch, never their descendant, so the container-type ancestors
-	   (.ic-detail/.ic-board/.ic-batch, css:1086/1395/1801 -- container-type
-	   implies containment, which does create a stacking context) are not the
-	   trap: this pair sits outside all three. Nothing between page.main and
-	   here sets position+z-index, a transform, a filter or opacity<1 either,
-	   so no local stacking context traps them. That leaves a plain z-index
-	   VALUE too low against Frappe's own fixed page chrome (the top bar, the
-	   sync tools), so it is raised past Bootstrap's own modal tier
-	   (.modal-backdrop:1040/.modal:1050 -- the scale Frappe desk's chrome is
-	   built on) instead of piled onto the untouched 40/41. */
 	z-index: 1040;
 	background: transparent;
 	display: none;
@@ -5035,7 +4240,7 @@
 	transform: translateX(100%);
 	transition: transform 0.22s ease;
 }
-.ic-drawer[dir="rtl"] {
+.ic-drawer:dir(rtl) {
 	transform: translateX(-100%);
 }
 .ic-drawer.ic-drawer--open {
@@ -5088,13 +4293,6 @@
 	color: var(--ic-text-body);
 }
 
-/* CHEQUE steps 1-5 (BRIEF SECTION F): .ic-drawer-html is the raw-HTML band
-   host ic_actions.js already builds (_ensure_drawer:769) but never styled —
-   the front and back faces rendered as unstyled table/p/ul markup until
-   now. flex:1 1 auto + overflow-y:auto mirrors .ic-drawer-fields below so a
-   40-row eligible list scrolls inside the fixed-height panel instead of
-   escaping it; min-block-size:0 is required for a flex column child to
-   shrink below its content height. */
 .ic-drawer-html {
 	flex: 1 1 auto;
 	min-block-size: 0;
@@ -5107,19 +4305,9 @@
 	font-size: var(--ic-text-2, 13px);
 	color: var(--ic-text-body);
 }
-/* the cheque flow passes fields:null, so .ic-drawer-fields renders and
-   stays in the DOM with zero children; without this it still claims an
-   equal flex-grow share of the drawer's leftover height beside
-   .ic-drawer-html above, halving the room the eligible-row table gets.
-   :has() already has two precedents in this sheet (css:5142, css:5580) for
-   reading JS-driven DOM state without a JS change. */
 .ic-drawer:has(.ic-drawer-html:not(:empty)) .ic-drawer-fields:empty {
 	flex: 0 1 auto;
 }
-/* SECTION F step 8: the cheque's own confirm/close button reads at the
-   drawer's text scale, not the base .ic-btn 11px fallback (K-25) — scoped
-   to only the moment .ic-drawer-html carries content, so every other
-   drawer action's confirm button is untouched. */
 .ic-drawer:has(.ic-drawer-html:not(:empty)) .ic-drawer-confirm {
 	font-size: var(--ic-text-2, 13px);
 }
@@ -5132,10 +4320,6 @@
 	color: var(--ic-accent);
 }
 
-/* SECTION F step 8: the cheque is a money surface — no band below drops
-   under var(--ic-label), and the payee line plus the total both read at or
-   above the drawer's own --ic-text-2/--ic-title, never the .ic-btn 11px
-   literal. */
 .ic-pr-payee {
 	font-size: var(--ic-text-2, 13px);
 }
@@ -5206,14 +4390,6 @@
 	color: var(--ic-text-muted);
 }
 
-/* SECTION F step 6: MOTION. Every direct child of .ic-drawer-html is a
-   freshly-inserted node on each _open_drawer call (_open_drawer:892 does
-   .empty() then .html(opts.html)) — both the front face's first paint and
-   its swap to the back face on insert-resolve re-create these children, so
-   a plain CSS animation (which always plays on an element's insertion,
-   unlike a transition) fires at both moments with no JS class hook needed.
-   One transform+fade, 180ms; no @keyframes existed before this file; no 3D
-   turn. */
 @keyframes ic-pr-face-in {
 	from {
 		opacity: 0;
@@ -5301,28 +4477,12 @@ textarea.ic-drawer-field-input {
 	}
 }
 
-/* K-29: at >=1280 the drawer's fixed 420px floats over the inline-end edge
-   of the 3-column grid (css:4127), which is exactly where the detail column
-   sits, hiding the very record a single-record action is confirming. Below
-   1280 the drawer already goes full-width over a single-column layout, so
-   there is no separate record view left to protect. :has() already has a
-   precedent in this sheet (the .checkbox fallback above); it lets the
-   detail column reserve the drawer's own width from itself, without the
-   drawer agent's JS having to toggle a class anywhere but on .ic-drawer
-   itself, which it already does. */
 @media (min-width: 1280px) {
 	.ic-page:has(.ic-drawer.ic-drawer--open) .ic-triage .ic-detail {
 		padding-inline-end: min(420px, 92vw);
 	}
 }
 
-/* K-39: no @media (prefers-reduced-motion: reduce) block existed anywhere in
-   the sheet. The drawer's slide is the only motion today; .ic-cheque is
-   reserved so the payment-request flip this round adds does not have to
-   reopen this guard a second time. SECTION F step 6 landed the flip as
-   .ic-drawer-html > *'s ic-pr-face-in animation (css:5497) instead of a
-   class the reserved .ic-cheque selector would match — .ic-cheque is kept
-   here rather than deleted (T6) and the real selector is added beside it. */
 @media (prefers-reduced-motion: reduce) {
 	.ic-drawer {
 		transition: none;
@@ -5334,9 +4494,6 @@ textarea.ic-drawer-field-input {
 	}
 }
 
-/* K-15: _pick_primary can return the destructive action as the only legal
-   one, which otherwise wears the same dark .ic-btn--primary an approval
-   does. This reads as refusal rather than approval wherever it lands. */
 .ic-page .ic-btn--danger {
 	border: 1px solid var(--ic-critical-line);
 	background: var(--ic-critical-bg);
@@ -5348,10 +4505,6 @@ textarea.ic-drawer-field-input {
 	color: var(--ic-text-on-dark);
 }
 
-/* K-24: ic_triage.js's own H-03 comment declares the employee number the
-   row's title; it rendered as plain body text while .ic-row-name below it
-   read bolder and darker, inverting the scan order the code itself
-   declares. .ic-row-name's own weight is lowered beside its early rule. */
 .ic-page .ic-triage .ic-row-employee {
 	font-weight: 700;
 	color: var(--ic-fg);
@@ -5577,12 +4730,6 @@ textarea.ic-drawer-field-input {
 	display: none;
 }
 
-/* B3-collision guard: .ic-narrow is now also toggled by iqama_control.js
-   onto .ic-view (the page's own view container) to compact the chrome below
-   1023px. This block predates that and was written for an unrelated narrow
-   chip widget with its own head/chip/label/value parts below. Excluding
-   .ic-view here keeps that widget's rule alive for whatever emits it while
-   stopping it from hijacking the view container's display. */
 .ic-narrow:not(.ic-view) {
 	display: flex;
 	flex-wrap: wrap;

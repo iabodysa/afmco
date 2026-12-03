@@ -5,15 +5,8 @@ const IC_RTL_LANGS = ["ar", "he", "fa", "ur"];
 const IC_RAW_LANG = (frappe.boot && frappe.boot.lang) || navigator.language || "en";
 const IC_LANG = String(IC_RAW_LANG).split("-")[0].toLowerCase();
 const IC_IS_RTL = IC_RTL_LANGS.includes(IC_LANG);
-const IC_DIR = IC_IS_RTL ? "rtl" : "ltr";
-// The "what happens next" and history rows join an action to its resulting
-// status with an arrow between two Arabic runs. A fixed glyph reads backwards
-// once the runs around it flow right-to-left, so the glyph itself flips with
-// direction the same way IC_DIR does, from this one source.
 const IC_FLOW_ARROW = IC_IS_RTL ? "←" : "→";
 
-// Latin digits everywhere. Operations staff read every upstream system — Qiwa,
-// SADAD, the spreadsheet — in Latin digits and transcribe between them.
 const IC_DATA_LOCALE = IC_IS_RTL ? "ar-SA-u-nu-latn" : "en";
 
 const IC_STR = {
@@ -194,19 +187,6 @@ const IC_STR = {
 	employee_expiry_still: __("still shows {0}", null, "Iqama Control"),
 };
 
-// Labels that reach the view inside a variable rather than as a literal: the
-// DocType's own status values, the payment-request flags it writes, and the
-// English labels the config tables carry. Keyed by the exact English value.
-// English display overrides. Every other English label falls through
-// ic_label()'s own String(value) fallback (mechanism note at the top of
-// this file), which is exact for everything except the five entries
-// below — the stored DocType status value is kept exactly as written
-// (K-36 owner ruling, round 11), only what the operator SEES changes.
-// "Awaiting payment" (IC_TILES, ic_config.js) is a second, differently
-// cased rendering of the same "Awaiting Payment" status on the dashboard
-// KPI tile; it is mapped here too so that tile does not go on showing the
-// old wording while every rail row, filter option, chip and list cell
-// switches to the new one.
 const IC_LABEL_EN = {
 	"Awaiting Operations Approval": "Pending Operations Approval",
 	"Waiting for Legal Approval": "Pending Legal Approval",
@@ -234,55 +214,19 @@ function ic_label(value) {
 	return (!IC_IS_RTL && IC_LABEL_EN[value]) || __(String(value), null, "Iqama Control");
 }
 
-// Latin digits in Arabic flow. Intl with a bare "ar-SA" emits the Arabic-Indic
-// digit set, which does not match Qiwa, SADAD or the spreadsheet the operator
-// reads beside this page. The -u-nu-latn extension forces the Latin set.
 const IC_NUM_FORMAT = new Intl.NumberFormat(IC_DATA_LOCALE);
 
 function ic_count(value) {
 	return IC_NUM_FORMAT.format(cint(value));
 }
 
-// D-09: a count the page has not obtained yet, or whose query failed, is not a
-// zero. Every renderer of a server count reads it through here, so a number
-// nobody measured never appears as one somebody did.
 function ic_count_or_wait(value) {
 	return value === null || value === undefined ? "\u2014" : ic_count(value);
 }
 
-// ── D-14 and D-15: one formatter per thing this page renders ─────────────────
-//
-// Nothing below concatenates a date or an amount by hand and nothing renders
-// seconds. Three facts from the installed framework decide the shape:
-//
-//  1. frappe.boot.time_zone is an OBJECT, {system, user} — not a string
-//     (apps/frappe/frappe/public/js/frappe/utils/datetime.js,
-//     convert_to_user_tz). Intl's timeZone option wants a string, so the user
-//     zone is read off that object and only ever used as a name.
-//  2. The database holds every datetime in the SYSTEM zone. The framework's
-//     convert_to_user_tz() does the zone arithmetic with moment-timezone and
-//     answers a wall clock in the USER zone, so this page never repeats it.
-//     frappe.datetime.now_datetime() is already a USER-zone wall clock.
-//  3. A wall clock is not an instant. Each one is turned into an instant by
-//     reading its fields as UTC, and every formatter here renders in UTC, so
-//     the same wall clock comes back with no second shift.
-//
-// A bare "ar-SA" resolves to BOTH the Umm al-Qura calendar and the
-// Arabic-Indic digit set, so the Gregorian formatter names its calendar and
-// every locale here names -nu-latn. That is I18N-04 in one place.
-
-// No zone name is held here on purpose. The brief's snippet reads
-// frappe.boot.time_zone straight into Intl's timeZone option, and that option
-// wants a string where frappe.boot.time_zone is an object — it would throw a
-// RangeError out of every formatter on this page. The zone is applied by
-// convert_to_user_tz() instead, and these formatters render in UTC so they do
-// not apply it a second time.
 const IC_GREG_LOCALE = IC_IS_RTL ? "ar-SA-u-ca-gregory-nu-latn" : "en";
 const IC_HIJRI_LOCALE = IC_IS_RTL ? "ar-SA-u-ca-islamic-umalqura-nu-latn" : "en-u-ca-islamic-umalqura";
 
-// A browser that rejects a Unicode extension throws RangeError out of the
-// constructor, which would take the whole module down at load. Every formatter
-// is built through here so a rejected locale costs its own formatting only.
 function ic_date_format(locale, options) {
 	try {
 		return new Intl.DateTimeFormat(locale, options);
@@ -311,25 +255,6 @@ const IC_REL = (function () {
 	}
 })();
 
-// One rendering of an amount for the whole page. The detail panel wrote the
-// symbol before the number and the dashboard wrote it after, because each
-// reached for a different helper; both now reach for this one.
-//
-// R8-B item 5: Intl's own {style:"currency", currency:"SAR"} was measured
-// against this exact locale (node -e with Intl.NumberFormat("ar-SA-u-nu-latn",
-// {style:"currency", currency:"SAR", ...}).format(1234.5)) and returns
-// "‏1,234.50 ر.س.‏" — a RIGHT-TO-LEFT MARK (U+200F)
-// wrapped around the whole string, and the ICU Arabic abbreviation for SAR is
-// itself "ر.س." (r-dot-s-dot), which is where the trailing dot the
-// owner saw comes from. Neither is a rendering accident this page can isolate
-// away with CSS alone, because both are inside the formatted string. The
-// digits are formatted through Intl exactly as before (decimal style, 2
-// fixed places, Latin numerals from IC_DATA_LOCALE's -u-nu-latn), then any
-// stray bidi control character is stripped, then ONE fixed, dot-free symbol
-// is appended on the same side ICU used (after the amount in Arabic, before
-// it in English) so every call site — list, detail panel, dashboard — that
-// already calls ic_money()/IC_FMT_SAR.format() keeps doing so unchanged and
-// gets byte-identical output for the same amount.
 const IC_FMT_SAR_DIGITS = (function () {
 	const options = { minimumFractionDigits: 2, maximumFractionDigits: 2 };
 	try {
@@ -339,11 +264,6 @@ const IC_FMT_SAR_DIGITS = (function () {
 	}
 })();
 
-// U+200E LEFT-TO-RIGHT MARK, U+200F RIGHT-TO-LEFT MARK, U+061C ARABIC LETTER
-// MARK — the three invisible bidi controls Intl's currency style is free to
-// emit around the symbol. None carries meaning once the symbol is fixed text.
-// Written as escapes, not the literal characters, so no invisible byte sits
-// in this source file.
 const IC_BIDI_MARKS = /[\u200e\u200f\u061c]/g;
 
 const IC_SAR_SYMBOL = __("SAR", null, "Iqama Control");
@@ -371,9 +291,6 @@ function ic_instant(value) {
 	return Number.isNaN(at) ? null : new Date(at);
 }
 
-// A Date field carries no time and therefore no zone: it is the same day in
-// every zone and must not be shifted. Only a value carrying a clock is passed
-// through the framework's zone conversion.
 function ic_user_instant(value) {
 	const text = String(value === null || value === undefined ? "" : value);
 	if (text.indexOf(" ") < 0 && text.indexOf("T") < 0) return ic_instant(text);
@@ -428,9 +345,6 @@ const IC_REL_STEPS = [
 	{ unit: "minute", ms: 60000 },
 ];
 
-// "12 days ago" with the full timestamp kept for the title attribute. Both
-// sides of the subtraction are the same kind of value — a user-zone wall clock
-// read as UTC — so the gap is the real one.
 function ic_since(value) {
 	const at = ic_user_instant(value);
 	if (!at) return "";

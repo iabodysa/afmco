@@ -36,7 +36,7 @@ Loan Request Details:
 `;
 
                             frappe.set_route('Form', paymentRequest.doctype, paymentRequest.name);
-                            frappe.msgprint('A new Payment Request has been created.');
+                            frappe.msgprint(__('A new Payment Request has been created.'));
                         } else {
                             frappe.msgprint(__('Failed to retrieve the bank account number and cost center for the applicant.'));
                         }

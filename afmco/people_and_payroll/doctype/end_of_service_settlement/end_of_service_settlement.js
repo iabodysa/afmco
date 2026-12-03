@@ -1,7 +1,6 @@
 frappe.ui.form.on('End of Service Settlement', {
     
     onload(frm) {
-      //  frm.tour.init({ tour_name: 'EOS' }).then(() => frm.tour.start());
     },
   before_save: function(frm) {
       ['salary_per_day', 'duration_of_service', 'dos_years', 'cva_total','total_eos', 'deductions', 'amount'].forEach(field => {
@@ -22,7 +21,6 @@ frappe.ui.form.on('End of Service Settlement', {
     requiredFields.forEach((field) => {
       if (!frm.doc[field]) {
         frappe.validated = false;
-        //frappe.msgprint(__('Please fill out all required fields.'));
         frappe.msgprint(__('Please fill the field: {0}', [frappe.meta.get_label(frm.doc.doctype, field, frm.doc.name)]));
       }
     });

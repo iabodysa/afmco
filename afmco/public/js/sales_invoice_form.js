@@ -1,11 +1,9 @@
 frappe.ui.form.on('Sales Invoice', {
     validate: function(frm) {
-        // Skip validation for Credit Notes - ERPNext flips signs automatically
         if (frm.doc.is_return) {
             return;
         }
-        
-        // Original validation for regular invoices only
+
         let has_negative = false;
         if (frm.doc.items) {
             frm.doc.items.forEach(item => {

@@ -2,7 +2,6 @@ frappe.listview_settings['Payment Requisition'] = {
     add_fields: ["if_it__urgent"],
 
     onload: function(listview) {
-        // Add button using official Frappe Page API
         let btn = listview.page.add_inner_button(__('Show Archive'), function() {
             frappe.call({
                 method: "toggle_archive_view",
@@ -12,18 +11,15 @@ frappe.listview_settings['Payment Requisition'] = {
                     if (r.message) {
                         let is_shown = r.message.show_archive;
 
-                        // Toggle button text and standard Frappe UI classes
                         btn.text(is_shown ? __('Hide Archive') : __('Show Archive'));
                         btn.toggleClass('btn-warning', is_shown);
                         btn.toggleClass('btn-default', !is_shown);
 
-                        // Official Frappe alert toast
                         frappe.show_alert({
                             message: is_shown ? __("Archived records displayed") : __("Archived records hidden"),
                             indicator: is_shown ? "green" : "orange"
                         });
 
-                        // Standard Frappe ListView reset and refresh
                         listview.start = 0;
                         listview.refresh();
                     }
@@ -31,7 +27,6 @@ frappe.listview_settings['Payment Requisition'] = {
             });
         });
 
-        // Set default style class
         btn.addClass('btn-default');
 
         if (frappe.user.has_role('Accountant')) {

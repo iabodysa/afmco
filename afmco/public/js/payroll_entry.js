@@ -340,7 +340,7 @@ async function submit_salary_slips_and_create_journal_entry(frm) {
             return;
         }
 
-        frappe.show_alert({ message: `Submitting ${salary_slips.length} Salary Slips...`, indicator: 'orange' });
+        frappe.show_alert({ message: __('Submitting {0} Salary Slips...', [salary_slips.length]), indicator: 'orange' });
 
         for (let slip of salary_slips) {
             try {
@@ -407,7 +407,7 @@ async function fetch_all_salary_slips(frm) {
 
 async function create_employee_wise_journal_entry(frm, salary_slips) {
     try {
-        frappe.show_alert({ message: `Creating Journal Entry for ${salary_slips.length} Salary Slips...`, indicator: 'orange' });
+        frappe.show_alert({ message: __('Creating Journal Entry for {0} Salary Slips...', [salary_slips.length]), indicator: 'orange' });
 
         const insert_response = await frappe.call({
             method: 'afmco.people_and_payroll.api.payroll_entry.make_employee_wise_journal_entry',

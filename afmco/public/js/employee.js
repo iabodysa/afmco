@@ -58,51 +58,41 @@ function create_card_image(frm) {
     let canvas = document.createElement('canvas');
     let ctx = canvas.getContext('2d');
 
-    // Professional ID card dimensions
     canvas.width = 420;
     canvas.height = 660;
 
-    // Background - clean white
     ctx.fillStyle = '#F8F5EE';
     ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-    // Draw geometric pattern background
     drawGeometricPattern(ctx);
 
-    // Main card area with rounded corners
     ctx.fillStyle = '#ffffff';
     roundedRect(ctx, 30, 30, 360, 600, 20);
     ctx.fill();
 
-    // Header accent bar
     ctx.fillStyle = '#ffffff';
     roundedRect(ctx, 30, 30, 360, 120, [20, 20, 0, 0]);
     ctx.fill();
 
-    // Add green accent stripe at bottom of header
     ctx.fillStyle = '#00844E';
     ctx.fillRect(30, 140, 360, 10);
 
-    // Load and draw elements
     let logoImg = new Image();
     logoImg.crossOrigin = 'anonymous';
     logoImg.onload = function() {
-        // Logo on white background
         ctx.drawImage(logoImg, 160, 55, 100, 50);
         continueCardCreation();
     };
     logoImg.onerror = function() {
-        // Company name if no logo
         ctx.fillStyle = '#072B1A';
         ctx.font = 'bold 24px Arial';
         ctx.textAlign = 'center';
         ctx.fillText('COMPANY', 210, 85);
         continueCardCreation();
     };
-    logoImg.src = frappe.urllib.get_full_url('/files/Logo-01.png');
+    logoImg.src = frappe.urllib.get_full_url('/assets/afmco/images/afmco-logo.png');
 
     function continueCardCreation() {
-        // Employee photo section
         let employeeImg = new Image();
         employeeImg.crossOrigin = 'anonymous';
         employeeImg.onload = function() {
@@ -122,7 +112,6 @@ function drawGeometricPattern(ctx) {
     ctx.lineWidth = 1;
     ctx.globalAlpha = 0.3;
 
-    // Hexagonal pattern in background
     for(let y = 0; y < 660; y += 60) {
         for(let x = 0; x < 420; x += 52) {
             let offsetX = (y / 60) % 2 === 0 ? 0 : 26;
@@ -146,18 +135,15 @@ function drawHexagon(ctx, x, y, size) {
 }
 
 function drawModernLayout(ctx, img, frm) {
-    // Circular photo frame
     let photoX = 210;
     let photoY = 250;
     let photoRadius = 80;
 
-    // Photo background circle
     ctx.fillStyle = '#00844E';
     ctx.beginPath();
     ctx.arc(photoX, photoY, photoRadius + 5, 0, Math.PI * 2);
     ctx.fill();
 
-    // White border
     ctx.fillStyle = '#ffffff';
     ctx.beginPath();
     ctx.arc(photoX, photoY, photoRadius + 2, 0, Math.PI * 2);
@@ -182,19 +168,16 @@ function drawModernLayout(ctx, img, frm) {
         ctx.fillText('Photo', photoX, photoY + 5);
     }
 
-    // Employee name
     ctx.fillStyle = '#072B1A';
     ctx.font = 'bold 28px Arial';
     ctx.textAlign = 'center';
     let name = frm.doc.employee_name || 'Employee Name';
     ctx.fillText(name.toUpperCase(), 210, 370);
 
-    // Designation
     ctx.font = '20px Arial';
     ctx.fillStyle = '#00844E';
     ctx.fillText(frm.doc.designation || 'Position', 210, 400);
 
-    // Divider line
     ctx.strokeStyle = '#dddddd';
     ctx.lineWidth = 2;
     ctx.beginPath();
@@ -202,15 +185,12 @@ function drawModernLayout(ctx, img, frm) {
     ctx.lineTo(360, 430);
     ctx.stroke();
 
-    // ID Number only
     drawInfoCard(ctx, 60, 460, 'ID NUMBER', employee_card_id(frm), '#072B1A');
 
-    // Footer section
     ctx.fillStyle = '#072B1A';
     roundedRect(ctx, 30, 560, 360, 70, [0, 0, 20, 20]);
     ctx.fill();
 
-    // Footer text
     ctx.fillStyle = '#60d297';
     ctx.font = '12px Arial';
     ctx.textAlign = 'center';
@@ -219,18 +199,15 @@ function drawModernLayout(ctx, img, frm) {
 }
 
 function drawInfoCard(ctx, x, y, label, value, color) {
-    // Label
     ctx.fillStyle = '#000000';
     ctx.font = '12px Arial';
     ctx.textAlign = 'left';
     ctx.fillText(label, x, y);
 
-    // Value box
     ctx.fillStyle = '#dddddd';
     roundedRect(ctx, x, y + 10, 300, 50, 8);
     ctx.fill();
 
-    // Value text
     ctx.fillStyle = '#072B1A';
     ctx.font = 'bold 24px Arial';
     ctx.textAlign = 'center';
@@ -238,7 +215,6 @@ function drawInfoCard(ctx, x, y, label, value, color) {
 }
 
 function drawQRPattern(ctx, x, y, size) {
-    // Simple QR code pattern
     ctx.fillStyle = '#000000';
     let cellSize = size / 7;
     for(let i = 0; i < 7; i++) {

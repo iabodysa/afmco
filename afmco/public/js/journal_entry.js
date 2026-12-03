@@ -8,7 +8,6 @@ frappe.ui.form.on('Journal Entry', {
         er_status(frm);
         je_attachments(frm);
         je_dossier_button(frm);
-        // Don't load details automatically to improve performance
     }
 });
 
@@ -55,8 +54,7 @@ function er_status(frm) {
         `;
         frm.dashboard.set_headline(html);
         frm.dashboard.show();
-        
-        // Add click handler for the button
+
         setTimeout(() => {
             $('#er-fetch-details-btn').off('click').on('click', function(e) {
                 e.preventDefault();
@@ -89,14 +87,12 @@ function er_remove_section(frm) {
 }
 
 function er_details(frm) {
-    // Remove existing section
     er_remove_section(frm);
     
     if (!frm.doc.expense_request_cf) {
         return;
     }
 
-    // Create Frappe-style collapsible section
     const wrapper = $(`
         <div class="row form-section card-section visible-section">
             <div class="section-head collapsible">
@@ -122,19 +118,16 @@ function er_details(frm) {
             </div>
         </div>
     `);
-    
-    // Insert after dashboard (at the beginning of the form)
+
     const dashboard = frm.$wrapper.find('.form-dashboard');
     if (dashboard.length) {
         wrapper.insertAfter(dashboard);
     } else {
-        // Fallback: insert at the beginning of form layout
         wrapper.insertBefore(frm.$wrapper.find('.form-section:first'));
     }
     
     frm.er_details_wrapper = wrapper;
-    
-    // Add collapse toggle functionality
+
     wrapper.find('.section-head').on('click', function() {
         const $head = $(this);
         const $body = wrapper.find('.section-body');
@@ -150,15 +143,13 @@ function er_details(frm) {
             $indicator.attr('href', '#es-line-down');
         }
     });
-    
-    // Load data
+
     frappe.db.get_list(DT_CM, {
         filters: { reference_doctype: DT_ER, reference_name: frm.doc.expense_request_cf },
         fields: ['comment_type', 'content', 'owner', 'creation', 'comment_by'],
         order_by: 'creation asc'
     }).then(rows => {
         er_fill(wrapper.find('.er-details-content'), rows);
-        // Auto-expand section after loading
         wrapper.find('.section-body').removeClass('hide');
         wrapper.find('.section-head').removeClass('collapsed');
         wrapper.find('use').attr('href', '#es-line-up');
@@ -170,19 +161,13 @@ function er_details(frm) {
         frappe.show_alert({ message: __('Failed to load details'), indicator: 'red' });
     });
 }
-/**
- * This function creates the main professional, collapsible card container for the details.
- * It is responsible for the overall structure and calls er_fill to populate the content.
- */
 function er_details(frm) {
-    // Remove existing section to prevent duplicates
     er_remove_section(frm);
     
     if (!frm.doc.expense_request_cf) {
         return;
     }
 
-    // Create a modern, card-style collapsible section
     const wrapper = $(`
         <div class="form-section card-section frappe-card" style="margin-bottom: 20px; border: 1px solid #d1d8dd; border-radius: 6px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);">
             
@@ -203,8 +188,7 @@ function er_details(frm) {
             
         </div>
     `);
-    
-    // Insert the new section after the dashboard
+
     const dashboard = frm.$wrapper.find('.form-dashboard');
     if (dashboard.length) {
         wrapper.insertAfter(dashboard);
@@ -213,8 +197,7 @@ function er_details(frm) {
     }
     
     frm.er_details_wrapper = wrapper;
-    
-    // Add collapse toggle functionality
+
     wrapper.find('.section-head').on('click', function() {
         const $body = wrapper.find('.section-body');
         const $indicator = wrapper.find('.collapse-indicator use');
@@ -227,16 +210,14 @@ function er_details(frm) {
             $indicator.attr('href', '#icon-chevron-up');
         }
     });
-    
-    // Load data into the section
+
     frappe.db.get_list('Comment', {
         filters: { reference_doctype: 'Payment Requisition', reference_name: frm.doc.expense_request_cf },
         fields: ['comment_type', 'content', 'owner', 'creation', 'comment_by'],
         order_by: 'creation asc'
     }).then(rows => {
         er_fill(wrapper.find('.er-details-content'), rows);
-        
-        // Auto-expand section after details are loaded successfully
+
         if (wrapper.find('.section-body').hasClass('hide')) {
             wrapper.find('.section-head').trigger('click');
         }
@@ -251,17 +232,12 @@ function er_details(frm) {
 }
 
 
-/**
- * This function populates the container with the workflow timeline and comments.
- * It is responsible for rendering the actual content.
- */
 function er_fill($container, rows) {
     const appr = rows.filter(x => x.comment_type === 'Workflow');
     const comm = rows.filter(x => x.comment_type === 'Comment');
 
     let html = `<div class="row">`;
 
-    // ## WORKFLOW TIMELINE SECTION ##
     html += `
         <div class="col-md-6">
             <h6 class="text-muted uppercase" style="font-size: 11px; letter-spacing: 0.5px; margin-bottom: 25px;">
@@ -271,7 +247,6 @@ function er_fill($container, rows) {
             <div class="timeline-container" style="position: relative;">`;
 
     if (appr.length) {
-        // The vertical timeline bar
         html += `<div style="position: absolute; left: 15px; top: 5px; width: 2px; height: calc(100% - 20px); background-color: #e2e8f0;"></div>`;
 
         appr.forEach((x, idx) => {
@@ -282,20 +257,20 @@ function er_fill($container, rows) {
             
             let actionText = __('updated the status');
             let icon = 'icon-play';
-            let color = '#475569'; // Gray
+            let color = '#475569';
 
             if (txt.toLowerCase().includes('reject')) {
                 actionText = __('rejected');
                 icon = 'icon-close';
-                color = '#dc3545'; // Red
+                color = '#dc3545';
             } else if (idx === 0) {
                 actionText = __('submitted');
                 icon = 'icon-arrow-up';
-                color = '#0d6efd'; // Blue
+                color = '#0d6efd';
             } else {
                  actionText = __('approved');
                  icon = 'icon-check';
-                 color = '#198754'; // Green
+                 color = '#198754';
             }
 
             html += `
@@ -319,9 +294,8 @@ function er_fill($container, rows) {
         html += `<div class="text-center text-muted p-4" style="background-color: #f8f9fa; border-radius: 6px;">${__('No workflow history available')}</div>`;
     }
 
-    html += `</div></div>`; // End Workflow Column
+    html += `</div></div>`;
 
-    // ## COMMENTS SECTION ##
     html += `
         <div class="col-md-6">
             <h6 class="text-muted uppercase" style="font-size: 11px; letter-spacing: 0.5px; margin-bottom: 25px;">
@@ -361,15 +335,14 @@ function er_fill($container, rows) {
         html += `<div class="text-center text-muted p-4" style="background-color: #f8f9fa; border-radius: 6px;">${__('No comments yet')}</div>`;
     }
     
-    html += `</div></div>`; // End Comments Column
+    html += `</div></div>`;
 
-    html += `</div>`; // End Row
+    html += `</div>`;
 
     $container.removeClass('text-muted').html(html);
 }
 
 
-// Attachments of the entry and its Payment Requisition, shown beside the form in a split view
 const JE_IMAGE_EXT = ['png', 'jpg', 'jpeg', 'gif', 'webp', 'bmp'];
 
 function je_attachments(frm) {

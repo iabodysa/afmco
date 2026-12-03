@@ -1,6 +1,6 @@
 <div style="font-family:Arial,Helvetica,sans-serif; max-width:420px; margin:0 auto; background:#ffffff; border:1px solid #e5e7eb; border-radius:12px; overflow:hidden;">
   <div style="background:#16a34a; padding:16px; text-align:center;">
-    <img src="http://afmco.sa/files/Logo-01.png" alt="AFMCO"
+    <img src="{{ frappe.utils.get_url("/assets/afmco/images/afmco-logo.png") }}" alt="AFMCO"
      style="max-width:90px; display:block; margin:0 auto 6px; filter:brightness(0) invert(1) contrast(110%);">
      <div style="color:#ffffff; font-weight:700; font-size:16px;">Employee Transfer Request</div>
     <div style="color:#d1fae5; font-size:12px; margin-top:2px;">{{ doc.trip_title or doc.name }}</div>
@@ -102,7 +102,7 @@
   </div>
 
   <div style="background:#f9fafb; padding:12px; text-align:center; border-top:1px solid #e5e7eb;">
-    <img src="http://afmco.sa/files/Logo-01.png" alt="AFMCO" style="max-width:70px; opacity:.9;">
+    <img src="{{ frappe.utils.get_url("/assets/afmco/images/afmco-logo.png") }}" alt="AFMCO" style="max-width:70px; opacity:.9;">
     <p style="margin:6px 0 0; font-size:11px; color:#6b7280;">AFMCO Operations System</p>
   </div>
 </div>
