@@ -1370,7 +1370,7 @@ async function addPayrollEntryButtons(frm, payrollEntry) {
         payroll_entry: payrollEntry
     });
     if (frm.doc.tax_invoice_number !== payrollEntry) return;
-    const group = __('Payroll Entry');
+    const group = __('Payroll Entry', null, 'Payment Requisition');
     const openEntry = () => frappe.set_route('Form', 'Payroll Entry', payrollEntry);
     frm.add_custom_button(__('Open Payroll Entry'), openEntry, group);
     if (actions.includes('print')) {
