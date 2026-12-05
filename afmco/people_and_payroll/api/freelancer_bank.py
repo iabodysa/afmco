@@ -9,7 +9,7 @@ from afmco.people_and_payroll.utils.iban import BANK_FIELDS, can_edit_freelancer
 
 
 @frappe.whitelist(methods=["POST"])
-def update_freelancer_bank(employee: str, iban: str) -> None:
+def update_freelancer_bank(employee: str, iban: str, iban_holder_name: str | None = None) -> None:
     doc = frappe.get_doc("Employee", employee)
     if not can_edit_freelancer_bank(doc):
         frappe.throw(_("Not permitted"), frappe.PermissionError)
@@ -17,7 +17,16 @@ def update_freelancer_bank(employee: str, iban: str) -> None:
     bank_name = validate_saudi_iban(iban)
     previous = doc.bank_ac_no
     doc.flags.ignore_permlevel_for_fields = BANK_FIELDS
-    doc.update({"iban": iban, "bank_ac_no": iban, "bank_name": bank_name})
+    doc.update(
+        {
+            "iban": iban,
+            "bank_ac_no": iban,
+            "bank_name": bank_name,
+            "iban_holder_name": iban_holder_name or doc.iban_holder_name,
+            "swift_code": None,
+            "bank_country": None,
+        }
+    )
     doc.save()
     doc.add_comment(
         "Comment",

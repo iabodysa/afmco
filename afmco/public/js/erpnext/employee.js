@@ -18,8 +18,11 @@ frappe.ui.form.on('Employee', {
 
 function edit_freelancer_bank(frm) {
     frappe.prompt(
-        [{ fieldname: 'iban', fieldtype: 'Data', label: __('IBAN'), reqd: 1, default: frm.doc.bank_ac_no }],
-        ({ iban }) => frappe.xcall('afmco.people_and_payroll.api.freelancer_bank.update_freelancer_bank', { employee: frm.doc.name, iban })
+        [
+            { fieldname: 'iban', fieldtype: 'Data', label: __('IBAN'), reqd: 1, default: frm.doc.bank_ac_no },
+            { fieldname: 'iban_holder_name', fieldtype: 'Data', label: __('Account Holder Name'), default: frm.doc.iban_holder_name }
+        ],
+        ({ iban, iban_holder_name }) => frappe.xcall('afmco.people_and_payroll.api.freelancer_bank.update_freelancer_bank', { employee: frm.doc.name, iban, iban_holder_name })
             .then(() => frm.reload_doc()),
         __('Edit Bank Details'),
         __('Save')
