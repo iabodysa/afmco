@@ -1,0 +1,17 @@
+{
+ "custom_fields": [
+  {
+   "dt": "Department",
+   "fieldname": "ticket_allowance",
+   "fieldtype": "Currency",
+   "insert_after": "parent_department",
+   "label": "Ticket Allowance",
+   "module": "People and Payroll",
+   "name": "Department-ticket_allowance",
+   "non_negative": 1
+  }
+ ],
+ "doctype": "Department",
+ "property_setters": [],
+ "sync_on_migrate": 1
+}

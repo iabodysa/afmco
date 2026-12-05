@@ -12,6 +12,7 @@ from afmco.people_and_payroll.utils.advance_leave_salary import (
     NO_EXTENSION,
     balance_ledger,
     fill_periods,
+    ticket_allowance_for,
 )
 from afmco.people_and_payroll.utils.service_calendar import service_value, unpaid_leave
 from afmco.people_and_payroll.utils.advance_leave_salary import chosen, leave_document
@@ -99,8 +100,18 @@ def end_of_service_years(start: str, end: str, employee: str | None = None) -> f
 
 @frappe.whitelist(methods=["GET"])
 def payment_account(doctype: str, employee: str) -> str | None:
+    require_employee_access(doctype, employee)
+    return get_payment_bank(employee, nowdate()).account_no
+
+
+@frappe.whitelist(methods=["GET"])
+def ticket_allowance(doctype: str, employee: str) -> float:
+    require_employee_access(doctype, employee)
+    return ticket_allowance_for(employee)
+
+
+def require_employee_access(doctype, employee):
     if doctype not in PAYMENT_DOCTYPES:
         frappe.throw(_("Not permitted"), frappe.PermissionError)
     frappe.has_permission(doctype, "create", throw=True)
     frappe.has_permission("Employee", "read", employee, throw=True)
-    return get_payment_bank(employee, nowdate()).account_no

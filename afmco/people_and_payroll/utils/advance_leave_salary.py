@@ -47,7 +47,6 @@ CLEARANCE = "date_of_last_vacation_clearance"
 UNPAID = "unpaid"
 FINAL_EXIT = "Final Exit"
 SPONSORSHIP_TRANSFER = "Transfer of sponsorship"
-FINAL_EXIT_TICKET_ALLOWANCE = 600
 DRIFT_DAYS = 7
 OTHER_CLAIM = "Other"
 EXTEND = "Extend"
@@ -173,10 +172,24 @@ def settlement_days(reason, service, stored):
     return stored
 
 
+def ticket_allowance_for(employee):
+    if not employee:
+        return 0
+    branch, department = frappe.db.get_value("Employee", employee, ["branch", "department"]) or (None, None)
+    for doctype, name in (("Branch", branch), ("Department", department)):
+        value = flt(frappe.db.get_value(doctype, name, "ticket_allowance")) if name else 0
+        if value > 0:
+            return value
+    return 0
+
+
 def settlement_ticket_allowance(doc):
     if doc.ticket_allowance_confirmed or doc.docstatus == 1:
         return
-    doc.ticket_allowance = FINAL_EXIT_TICKET_ALLOWANCE if doc.term == FINAL_EXIT else 0
+    if doc.term != FINAL_EXIT:
+        doc.ticket_allowance = 0
+    elif not flt(doc.ticket_allowance):
+        doc.ticket_allowance = ticket_allowance_for(doc.employee)
 
 
 def recompute_settlement(doc):
@@ -224,7 +237,7 @@ def recompute_settlement(doc):
 def default_ticket_allowance(doc):
     if flt(doc.ticket_allowance):
         return
-    doc.ticket_allowance = flt(frappe.db.get_value("Branch", doc.branch, "ticket_allowance")) if doc.branch else 0
+    doc.ticket_allowance = ticket_allowance_for(doc.employee)
 
 
 def recompute_advance(doc):

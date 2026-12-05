@@ -7,7 +7,9 @@ frappe.ui.form.on('End of Service Settlement', {
       frappe.xcall('afmco.people_and_payroll.api.advance_leave_salary.payment_account', { doctype: frm.doctype, employee: frm.doc.employee }, 'GET')
         .then((account_no) => frm.set_value('account_no', account_no));
     }
+    fill_ticket_allowance(frm);
   },
+  term: fill_ticket_allowance,
   before_save: function(frm) {
       ['salary_per_day', 'duration_of_service', 'dos_years', 'cva_total','total_eos', 'deductions', 'amount'].forEach(field => {
       frm.set_df_property(field, 'read_only', 0);
@@ -128,6 +130,15 @@ async function check_service_period(frm) {
       }
     );
   }
+}
+function fill_ticket_allowance(frm) {
+    if (frm.doc.ticket_allowance_confirmed) return;
+    if (frm.doc.term !== 'Final Exit' || !frm.doc.employee) {
+        frm.set_value('ticket_allowance', 0);
+        return;
+    }
+    frappe.xcall('afmco.people_and_payroll.api.advance_leave_salary.ticket_allowance', { doctype: frm.doctype, employee: frm.doc.employee }, 'GET')
+        .then((value) => frm.set_value('ticket_allowance', value));
 }
 function adjust_ticket_allowance(frm) {
     if(frm.doc.__islocal || !frm.doc.ticket_allowance_confirmed) {
