@@ -16083,7 +16083,7 @@ Create and Send Quotation,إنشاء عرض سعر وإرساله
 Create first Purchase Order,إنشاء أول أمر شراء
 Create your first Quotation,إنشاء أول عرض سعر
 Create your first Sales Order,إنشاء أول أمر بيع
-Creates salary slips for everyone in a period and books the salary. See [Payroll Entry](https://docs.frappe.io/hr/payroll-entry).,ينشئ قسائم الرواتب لجميع الموظفين خلال الفترة ويقيّد الرواتب. راجع [إدخال الرواتب](https://docs.frappe.io/hr/payroll-entry).
+Creates salary slips for everyone in a period and books the salary. See [Payroll Entry](https://docs.frappe.io/hr/payroll-entry).,ينشئ قسائم الرواتب لجميع الموظفين خلال الفترة ويقيّد الرواتب. راجع [مسير الرواتب](https://docs.frappe.io/hr/payroll-entry).
 Custom Document Types,أنواع المستندات المخصصة
 "Custom Field, Custom Doctype, Naming Series, Role Permission, Workflow, Print Formats, Reports",حقل مخصص، نوع مستند مخصص، سلسلة الترقيم، صلاحيات الأدوار، سير العمل، تنسيقات الطباعة، التقارير
 Customization onboarding is all done!,اكتمل إعداد التخصيص!
