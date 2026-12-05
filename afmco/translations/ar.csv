@@ -645,7 +645,7 @@ Existing Gravatar URLs may still be stored on User and Contact records. Do you w
 Gravatar URL deletion has been queued.,أدرج حذف روابط Gravatar في قائمة الانتظار.
 Gravatar URLs will not be deleted.,لن تحذف روابط Gravatar.
 Lending,الإقراض
-Frappe HR,برنامج الموارد البشرية
+Frappe HR,الموارد البشرية
 Invoicing,الفوترة
 Accounts Setup,إعداد الحسابات
 HR Setup,إعداد الموارد البشرية
@@ -16936,7 +16936,7 @@ This message and its attachments are intended solely for the designated recipien
 "<b>Purpose</b><br>This policy aims to establish controls and procedures for issuing and liquidating cash custody and petty expenses within the company, with the objective of preserving the company's funds and ensuring their rational and effective use.<br><br><b>Responsibilities</b><br>Finance Manager: Responsible for creating and implementing this policy and monitoring compliance of all relevant parties.<br>Cash Disbursement Officer: Responsible for disbursing funds in accordance with this policy and ensuring the availability of all required documents.<br>The Applicant: Responsible for liquidating cash custody and returning any surplus to the company.<br><br><b>Definitions</b><br>Cash Custody: An amount of money granted to an employee or a group of employees to carry out specific tasks on behalf of the company.<br>Petty Expenses: Small and varied expenses related to the company's daily activities.<br>Invoices: Documents supporting the issuance of funds from cash custody.<br><br><b>Terms</b><br>Source: The invoice must be issued by a licensed company or commercial entity in Saudi Arabia.<br>Basic Contents:<br>Name of the company or commercial entity.<br>Tax Identification Number.<br>Address of the company or commercial entity.<br>Date of the invoice.<br>Invoice number.<br>Description of the goods or services purchased.<br>Total price of the goods or services.<br>Certification: The invoice must be stamped by the company or commercial entity.<br>Barcode: The invoice must contain a barcode that can be verified through the electronic invoice reader application accredited by the Zakat and Income Authority.<br>Electronic Verification: Barcode verification is possible using official applications available on Google Play and App Store.<br>For Google Play: https://play.google.com/store/apps/details?id=com.gazt.egazt<br>For App Store: https://apps.apple.com/sa/app/zatca/id1517289036<br>These terms aim to ensure transparency and compliance with the tax regulations in Saudi Arabia.<br><br><b>Tax Information of the Company</b><br>Company Name: Abdullah Fahad Al-Mutairi for Support Services.<br>Tax Number: 301173179500003.<br><br><b>Procedures</b><br>Issuing Funds:<br><br>The Cash Disbursement Officer submits a request for cash custody issuance to the Finance Manager, stating the purpose of the funds and the requested amount.<br>The Finance Manager reviews the cash custody issuance request, ensuring all required conditions are met.<br>If the cash custody request is approved, the Finance Manager approves the issuance request.<br>No cash custody request exceeding (10,000) Riyals per month will be accepted without written approval from the General Manager.<br>No new cash custody amount will be disbursed if the previous amount has not been liquidated.<br><br>Disbursing Funds:<br><br>The Cash Disbursement Officer submits a payment request using the same form, and the requested amount is transferred.<br>The Cash Disbursement Officer keeps a copy of the cash custody issuance order and supporting documents.<br><br>Liquidating Cash Custody:<br><br>The Cash Custody Liquidator submits supporting documents to the Finance Manager, proving the issuance of funds from cash custody.<br>The Finance Manager reviews the supporting documents, ensuring all required conditions are met.<br>If all required conditions are met, the Finance Manager proceeds with liquidating the cash custody.<br>Invoices must be in PDF format, and no invoice in the form of a photo or screensh.<br>It is required for the liquidation of cash custody to bring the original invoices to match them with the electronic copies (PDF).<br>If the cash custody applicant is outside the main office area of the company, the liquidation of electronically sent invoices is permitted. However, the applicant is required to send the original invoices via mail or other approved means. <br>It is essential to preserve the paper invoices and ensure their integrity to avoid any damage that might obscure the information recorded on them.<br><br><b>Obligations</b><br>Commitment to Disbursing Funds for the Specified Purpose:<br><br>The Cash Disbursement Officer must disburse the funds from cash custody for the specified purpose.<br>If funds from cash custody are disbursed for another purpose, the Cash Disbursement Officer is financially responsible for the disbursed funds.<br>Commitment to including the company's tax information in the invoice.<br>Commitment to Disbursing Funds at a Competitive Price:<br><br>The Cash Disbursement Officer must obtain a competitive price for the goods or services purchased from the cash custody.<br>If a competitive price is not obtained, the Cash Disbursement Officer is financially responsible for the price difference.<br>Penalties:<br><br>In the event of a violation of any provisions of this policy, appropriate disciplinary actions will be taken against the offending employee, in accordance with Saudi labor law.","<b>الغرض</b><br>تهدف هذه السياسة إلى وضع ضوابط وإجراءات صرف العهد النقدية والمصروفات النثرية وتصفيتها داخل الشركة، بهدف المحافظة على أموال الشركة وضمان استخدامها استخداماً رشيداً وفعالاً.<br><br><b>المسؤوليات</b><br>المدير المالي: مسؤول عن إعداد هذه السياسة وتطبيقها ومتابعة التزام جميع الأطراف المعنية بها.<br>مسؤول صرف النقدية: مسؤول عن صرف الأموال وفق هذه السياسة والتأكد من توفر جميع المستندات المطلوبة.<br>مقدم الطلب: مسؤول عن تصفية العهدة النقدية وإعادة أي فائض إلى الشركة.<br><br><b>التعريفات</b><br>العهدة النقدية: مبلغ مالي يمنح لموظف أو لمجموعة من الموظفين لتنفيذ مهام محددة نيابة عن الشركة.<br>المصروفات النثرية: مصروفات صغيرة ومتنوعة تتعلق بالأنشطة اليومية للشركة.<br>الفواتير: المستندات المؤيدة لصرف الأموال من العهدة النقدية.<br><br><b>الشروط</b><br>المصدر: يجب أن تصدر الفاتورة عن شركة أو منشأة تجارية مرخصة في المملكة العربية السعودية.<br>البيانات الأساسية:<br>اسم الشركة أو المنشأة التجارية.<br>الرقم الضريبي.<br>عنوان الشركة أو المنشأة التجارية.<br>تاريخ الفاتورة.<br>رقم الفاتورة.<br>وصف السلع أو الخدمات المشتراة.<br>إجمالي سعر السلع أو الخدمات.<br>التصديق: يجب أن تكون الفاتورة مختومة بختم الشركة أو المنشأة التجارية.<br>الباركود: يجب أن تحتوي الفاتورة على باركود يمكن التحقق منه عبر تطبيق قارئ الفواتير الإلكترونية المعتمد من هيئة الزكاة والدخل.<br>التحقق الإلكتروني: يمكن التحقق من الباركود باستخدام التطبيقات الرسمية المتاحة على متجري قوقل بلاي وآب ستور.<br>على متجر قوقل بلاي: https://play.google.com/store/apps/details?id=com.gazt.egazt<br>على متجر آب ستور: https://apps.apple.com/sa/app/zatca/id1517289036<br>تهدف هذه الشروط إلى ضمان الشفافية والالتزام بالأنظمة الضريبية في المملكة العربية السعودية.<br><br><b>المعلومات الضريبية للشركة</b><br>اسم الشركة: عبدالله فهد المطيري للخدمات المساندة.<br>الرقم الضريبي: 301173179500003.<br><br><b>الإجراءات</b><br>إصدار الأموال:<br><br>يرفع مسؤول صرف النقدية طلب إصدار عهدة نقدية إلى المدير المالي، موضحاً الغرض من الأموال والمبلغ المطلوب.<br>يراجع المدير المالي طلب إصدار العهدة النقدية ويتأكد من استيفاء جميع الشروط المطلوبة.<br>عند قبول طلب العهدة النقدية، يعتمد المدير المالي طلب الإصدار.<br>لا يقبل أي طلب عهدة نقدية يتجاوز (10,000) ريال شهرياً دون موافقة كتابية من المدير العام.<br>لا تصرف عهدة نقدية جديدة ما لم تتم تصفية العهدة السابقة.<br><br>صرف الأموال:<br><br>يرفع مسؤول صرف النقدية طلب دفع باستخدام النموذج نفسه، ويحوّل المبلغ المطلوب.<br>يحتفظ مسؤول صرف النقدية بنسخة من أمر إصدار العهدة النقدية والمستندات المؤيدة.<br><br>تصفية العهدة النقدية:<br><br>يقدم مسؤول تصفية العهدة النقدية إلى المدير المالي المستندات المؤيدة التي تثبت صرف الأموال من العهدة النقدية.<br>يراجع المدير المالي المستندات المؤيدة ويتأكد من استيفاء جميع الشروط المطلوبة.<br>عند استيفاء جميع الشروط المطلوبة، يباشر المدير المالي تصفية العهدة النقدية.<br>يجب أن تكون الفواتير بصيغة بي دي إف، ولا تقبل أي فاتورة في صورة فوتوغرافية أو لقطة شاشة.<br>يشترط لتصفية العهدة النقدية إحضار الفواتير الأصلية لمطابقتها مع النسخ الإلكترونية (بي دي إف).<br>إذا كان مقدم طلب العهدة النقدية خارج نطاق المقر الرئيسي للشركة، فتقبل تصفية الفواتير المرسلة إلكترونياً، على أن يرسل مقدم الطلب الفواتير الأصلية بالبريد أو بأي وسيلة معتمدة أخرى. <br>يجب حفظ الفواتير الورقية والمحافظة على سلامتها لتجنب أي تلف قد يطمس البيانات المدونة عليها.<br><br><b>الالتزامات</b><br>الالتزام بصرف الأموال للغرض المحدد:<br><br>يجب على مسؤول صرف النقدية صرف أموال العهدة النقدية للغرض المحدد.<br>في حال صرف أموال العهدة النقدية لغرض آخر، يتحمل مسؤول صرف النقدية المسؤولية المالية عن المبالغ المصروفة.<br>الالتزام بتضمين المعلومات الضريبية للشركة في الفاتورة.<br>الالتزام بصرف الأموال بسعر تنافسي:<br><br>يجب على مسؤول صرف النقدية الحصول على سعر تنافسي للسلع أو الخدمات المشتراة من العهدة النقدية.<br>في حال عدم الحصول على سعر تنافسي، يتحمل مسؤول صرف النقدية المسؤولية المالية عن فرق السعر.<br>الجزاءات:<br><br>في حال مخالفة أي من أحكام هذه السياسة، تتخذ الإجراءات التأديبية المناسبة بحق الموظف المخالف وفقًا لنظام العمل السعودي."
 Announcements,الإعلانات
 My Notifications,إشعاراتي
-"Loan installment {0}: {1}",قسط السلفة {0}: {1}
+Loan installment {0}: {1},قسط السلفة {0}: {1}
 Edit Bank Details,تعديل البيانات البنكية
 Freelancer Bank Details,البيانات البنكية لموظفي العمل الحر
 Freelancer Bank Editor,مستخدم تعديل البيانات البنكية لموظفي العمل الحر
@@ -16944,7 +16944,7 @@ Freelancer bank details updated.,تم تحديث البيانات البنكية
 New account:,الحساب الجديد:
 Previous account:,الحساب السابق:
 Users Who Edit Freelancer Bank Details,المستخدمون المخوّلون بتعديل البيانات البنكية لموظفي العمل الحر
-"{0} has draft Salary Slips: {1}. Submit or cancel them before creating the Bank Entry.",يحتوي {0} على قسائم رواتب في وضع المسودة عددها {1}. يلزم اعتمادها أو إلغاؤها قبل إنشاء القيد البنكي.
+{0} has draft Salary Slips: {1}. Submit or cancel them before creating the Bank Entry.,يحتوي {0} على قسائم رواتب في وضع المسودة عددها {1}. يلزم اعتمادها أو إلغاؤها قبل إنشاء القيد البنكي.
 Read access is missing for {0} of the {1} submitted Salary Slips of {2}.,لا تتوفر صلاحية قراءة {0} من قسائم الرواتب المعتمدة في {2} وعددها {1}.
 WPS Salary File {0} - {1} employees,ملف رواتب حماية الأجور {0} - عدد الموظفين {1}
 Service & Salary Info,معلومات الخدمة والراتب
@@ -16957,3 +16957,732 @@ Branch IDs,معرّفات الفرع,Branch
 Type Name,اسم النوع,Additional Seller IDs
 Type Code,رمز النوع,Additional Seller IDs
 Human Resources,الموارد البشرية,Branch
+No New Notifications,لا توجد إشعارات جديدة
+Recurring Period,فترة التكرار
+Base,الراتب الأساسي,Salary Structure Assignment
+From Date,تاريخ السريان,Salary Structure Assignment
+Department,القسم,Salary Structure Assignment
+Variable,بدل الزيادة,Salary Structure Assignment
+COMMISSION,البدل الآخر,Salary Structure Assignment
+Leave Encashment Amount Per Day,أجر يوم الإجازة,Salary Structure Assignment
+Department,القسم,Payroll Entry
+Payroll Frequency,دورة صرف الرواتب,Payroll Entry
+Validate Attendance,التحقق من الحضور,Payroll Entry
+Payment Entry,بيانات الدفع,Payroll Entry
+Bank Account,الحساب البنكي,Payroll Entry
+Error Message,رسالة الخطأ,Payroll Entry
+Department,القسم,Additional Salary
+Payroll Date,تاريخ مسير الرواتب,Additional Salary
+Is Recurring,التكرار الشهري,Additional Salary
+Disabled,الإيقاف,Additional Salary
+Payroll Cost This Month,تكلفة الرواتب للشهر الجاري
+Net Pay This Month,صافي الرواتب للشهر الجاري
+Employees Paid This Month,الموظفون المصروفة رواتبهم للشهر الجاري
+Additional Earnings This Month,المستحقات الإضافية للشهر الجاري
+Additional Deductions This Month,الاستقطاعات الإضافية للشهر الجاري
+Loan Repayments This Month,سداد القروض للشهر الجاري
+Monthly Net Pay,صافي الرواتب الشهري
+Monthly Deductions,الاستقطاعات الشهرية
+Payroll Cost by Department This Month,تكلفة الرواتب حسب القسم للشهر الجاري
+Additional Salary by Component This Month,الرواتب الإضافية حسب المكون للشهر الجاري
+Total Declaration Submitted,إجمالي الإقرارات المقدمة
+Total Salary Structure,إجمالي هياكل الرواتب
+Total Incentive Given(Last month),إجمالي الحوافز المصروفة (الشهر الماضي)
+Total Outgoing Salary(Last month),إجمالي الرواتب الصادرة (الشهر الماضي)
+Designation Wise Salary(Last Month),الرواتب حسب المسمى الوظيفي (الشهر الماضي)
+Department Wise Salary(Last Month),الرواتب حسب القسم (الشهر الماضي)
+Tax Exemption Proofs (This Year),إثباتات الإعفاء الضريبي (العام الجاري)
+Benefit Claims (This Month),مطالبات المزايا (الشهر الجاري)
+Benefit Claims,مطالبات المزايا
+No data yet,لا توجد بيانات بعد
+This card has not been built,لم يتم إنشاء هذه البطاقة
+This chart has not been built,لم يتم إنشاء هذا المخطط
+This chart couldn't load,لم يتم تحميل هذا المخطط
+Its assets are missing. Build the app that ships it.,ملفاته غير موجودة، ويلزم بناء التطبيق الذي يوفره.
+You don't have access to anything on this dashboard,لا توجد صلاحية وصول إلى أي عنصر في تقارير ذكاء الأعمال هذه
+Ask your administrator for access to its reports or document types.,يلزم طلب صلاحية الوصول إلى تقاريرها أو أنواع مستنداتها من مسؤول النظام.
+Dashboard List,قائمة تقارير ذكاء الأعمال
+No dashboard named {0},لا توجد تقارير ذكاء أعمال باسم {0}
+"Check the link, or open one from the dashboard list.",يلزم التحقق من الرابط أو الفتح من قائمة تقارير ذكاء الأعمال.
+Absent Deduction,خصم الغياب
+Assignment Allowance - AFMCO,بدل تكليف - إدارة
+Assignment Allowance - OP,بدل تكليف - تشغيل
+Balance Salary - AFMCO,رصيد راتب - إدارة
+Balance Salary - OP,رصيد راتب - تشغيل
+Basic - AFMCO,الراتب الأساسي - إدارة
+Basic AFMCO Test,راتب أساسي تجريبي
+Basic OP,الراتب الأساسي - تشغيل
+Basic - VIP,الراتب الأساسي - كبار الموظفين
+Bonus - AFMCO,مكافأة - إدارة
+Bonus - Courier,مكافأة - مندوب توصيل
+Bounce worker,مكافأة - عمال
+Car Rent Deduction,خصم إيجار سيارة
+Commission - AFMCO,عمولة - إدارة
+Commission - OP,عمولة - تشغيل
+Fuel Deduction,خصم وقود
+Foreman,مشرف عمال
+GOSI - Company Contribution,التأمينات - حصة الشركة
+GOSI - Employer Contribution,التأمينات - حصة صاحب العمل
+Housing,بدل سكن
+Housing - AFMCO,بدل سكن - إدارة
+Housing Head Office,بدل سكن - المركز الرئيسي
+Housing - VIP,بدل سكن - كبار الموظفين
+Incentive - AFMCO,حافز - إدارة
+Incentive - OP,حافز - تشغيل
+Income Tax,ضريبة الدخل
+Increase Allowance,بدل زيادة
+Increment Allowance,بدل علاوة
+Night shift Allowance,بدل وردية ليلية
+Other Allowance - AFMCO,بدلات أخرى - إدارة
+Overtime - AFMCO,عمل إضافي - إدارة
+OVER TIME - Workers,عمل إضافي - عمال
+Penalty Deduction,خصم جزاء
+Per Delivery Bonus,مكافأة لكل توصيلة
+Salary increase - Workers,زيادة راتب - عمال
+Transportation - AFMCO,بدل مواصلات - إدارة
+Transportation Allowance Head Officce,بدل مواصلات - المركز الرئيسي
+Transportation - VIP,بدل مواصلات - كبار الموظفين
+Vacation Allowance - OP,بدل إجازة - تشغيل
+ADIL M,عادل م
+Abs Light,ضوء نظام منع انغلاق المكابح,Vehicle Inspection
+Abs Light Image,صورة ضوء نظام منع انغلاق المكابح,Vehicle Inspection
+Accepted Job Applicants,المتقدمون للوظائف المقبولون
+Accepted Stock Value Difference,فرق قيمة المخزون المقبول,Period Closing Voucher
+Access,الوصول,Flow Agent
+Access,الوصول,Flow Model
+Accounts Payable Ageing,أعمار الذمم الدائنة
+Accounts Receivable Ageing,أعمار الذمم المدينة
+Accounts and Transaction Details,تفاصيل الحسابات والمعاملة,Payment Entry
+Action Owner,مسؤول الإجراء,Project Incident Log
+Actions & Follow-up,الإجراءات والمتابعة,Project Incident Log
+Active Employees,الموظفون على رأس العمل
+Active Loans,القروض النشطة
+Additional Terms,الشروط الإضافية,Job Offer
+Address Latitude,خط عرض العنوان,Employee Checkin
+Address Longitude,خط طول العنوان,Employee Checkin
+Address in Arabic,العنوان بالعربية,Address
+Airbag Light,ضوء الوسادة الهوائية,Vehicle Inspection
+Airbag Light Image,صورة ضوء الوسادة الهوائية,Vehicle Inspection
+Ajeer End,انتهاء أجير
+Allow Leave Application After (Calendar Days),السماح بطلب الإجازة بعد (أيام تقويمية),Leave Type
+Allow credit-note without original invoice in the system,السماح بالإشعار الدائن دون فاتورة أصلية في النظام,Company
+Allow multi-currency invoices against single party account,السماح بفواتير متعددة العملات مقابل حساب طرف واحد,Accounts Settings
+Alternative Rewards Summary,ملخص المكافآت البديلة
+Applicant-to-Hire Percentage,النسبة المئوية للتعيين من المتقدمين
+Application Web Form Route,مسار نموذج الويب للتقديم,Job Opening
+Appraisals (This Year),تقييمات الأداء (هذا العام)
+Approval Mode,نمط الموافقة,Flow Session
+Approval Seq,تسلسل الموافقة,Flow Run
+Approved Claims (This Month),المطالبات الموافق عليها (هذا الشهر)
+Assign Employee,إسناد الموظف,SIM
+Assignment Starts From,تاريخ بدء الإسناد,Holiday List Assignment
+Async GL Reversal Start Date,تاريخ بدء العكس غير المتزامن لقيود دفتر الأستاذ,Company
+Attach QR code doctype,إرفاق رمز الاستجابة السريعة بالمستند,Company
+Attach XML with QR code,إرفاق ملف XML مع رمز الاستجابة السريعة,Company
+Attach XML with invoice,إرفاق ملف XML مع الفاتورة,Company
+Attach a copy of the contract,إرفاق نسخة من العقد,SIM Card
+Attach e_invoice send status with invoice,إرفاق حالة إرسال الفاتورة الإلكترونية مع الفاتورة,Company
+Attachments & References,المرفقات والمراجع,Project Incident Log
+Auto Create PDF-A3,الإنشاء التلقائي لملف PDF-A3,Company
+Auto Creation of  PDF-A3,الإنشاء التلقائي لملف PDF-A3,Company
+Auto Sync,المزامنة التلقائية,Flow Knowledge Source
+Available to All Agents,متاحة لجميع الوكلاء,Flow Skill
+Average Commission Rate,متوسط نسبة العمولة
+B2C,البيع للمستهلك,Sales Invoice
+Back Glass,الزجاج الخلفي,Vehicle Inspection
+Back Glass Image,صورة الزجاج الخلفي,Vehicle Inspection
+Background submission End Time,وقت نهاية الإرسال في الخلفية,Company
+Background submission End Time ( Session-2 ),وقت نهاية الإرسال في الخلفية (الجلسة 2),Company
+Background submission Start Time,وقت بداية الإرسال في الخلفية,Company
+Background submission Start Time ( Session-2 ),وقت بداية الإرسال في الخلفية (الجلسة 2),Company
+Backward Lights,الأضواء الخلفية,Vehicle Inspection
+Backward Lights Image,صورة الأضواء الخلفية,Vehicle Inspection
+Basic Auth from CSID,المصادقة الأساسية من معرف ختم التشفير,Company
+Battery Light,ضوء البطارية,Vehicle Inspection
+Battery Light Image,صورة ضوء البطارية,Vehicle Inspection
+Boarding Status,حالة الإعداد الأولي,Employee Onboarding
+Body Damage,أضرار الهيكل,Vehicle Inspection
+Break And Hazard Lights,أضواء المكابح والتحذير,Vehicle Inspection
+Break And Hazard Lights Image,صورة أضواء المكابح والتحذير,Vehicle Inspection
+Building Number,رقم المبنى,Address
+Bumper Image,صورة الصدام,Vehicle Inspection
+CEO DASHBOARD,تقارير ذكاء الأعمال للرئيس التنفيذي
+COMMISSION 2,العمولة 2,Employee
+CPU,وحدة المعالجة المركزية,Laptop
+CRC,شهادة السجل التجاري,Company
+CRC Registration Details,تفاصيل التسجيل في السجل التجاري,Company
+CSR Config,تهيئة طلب توقيع الشهادة,Company
+CSR Data,بيانات طلب توقيع الشهادة,Company
+CTC,التكلفة على الشركة,Salary Slip
+CTC Break-up,تفصيل التكلفة على الشركة,Job Offer
+Calculate Component Amount From,احتساب مبلغ المكون من,Job Offer
+Call Available,توفر الاتصال,SIM
+Call Not Available,عدم توفر الاتصال,SIM
+Cancellation Request,طلب الإلغاء
+Car Status,حالة السيارة,Vehicle
+Car Type,نوع السيارة,Fuel Calculator
+Car exhaust smoke,دخان عادم السيارة,Vehicle Inspection
+Car exhaust smoke  Image,صورة دخان عادم السيارة,Vehicle Inspection
+Car statues Type,نوع حالة السيارة
+Category-wise Asset Value,قيمة الأصول حسب الفئة
+Check Compliance,فحص الامتثال,Company
+Check Engine Light,ضوء فحص المحرك,Vehicle Inspection
+Check Engine Light Image,صورة ضوء فحص المحرك,Vehicle Inspection
+Chunk Count,عدد المقاطع,Flow Knowledge Source
+Chunk Overlap,تداخل المقاطع,Flow Knowledge Settings
+Chunk Overlap,تداخل المقاطع,Flow Knowledge Source
+Chunk Size,حجم المقطع,Flow Knowledge Settings
+Chunk Size,حجم المقطع,Flow Knowledge Source
+Chunking,التقسيم إلى مقاطع,Flow Knowledge Settings
+Chunking,التقسيم إلى مقاطع,Flow Knowledge Source
+City of work,مدينة العمل,Fuel Increase Request
+Claims by Type,المطالبات حسب النوع
+Closed Loans,القروض المغلقة
+Company name in Arabic,اسم الشركة بالعربية,Company
+Compensation,التعويضات,Job Offer
+Compliance CSID Generation,إنشاء معرف ختم التشفير للامتثال,Company
+Compliance request id,معرف طلب الامتثال,Company
+Comprehensive iQama Renewal Operations Dashboard,تقارير ذكاء الأعمال الشاملة لعمليات تجديد الإقامة
+Conside Cost-Center as branch. ( If checked- Need to add Branch CRN and Address in Cost Center ),معاملة مركز التكلفة كفرع. (عند التفعيل يلزم إضافة رقم السجل التجاري للفرع وعنوانه في مركز التكلفة),Company
+Consolidate Loan GL Monthly,التوحيد الشهري لقيود دفتر الأستاذ للقروض,Company
+Consumption Factor KM/Liter,معامل الاستهلاك كيلومتر/لتر,Fuel Calculator
+Content Fields,حقول المحتوى,Flow Knowledge Source
+Context Window,نافذة السياق,Flow Model
+Contract Number,رقم العقد,Custodies
+Contracting company,الشركة المتعاقد معها,SIM Card
+Conversations,المحادثات
+Convert at Reporting Date Exchange Rate,التحويل بسعر الصرف في تاريخ التقرير
+Coolant Temperature Light,ضوء حرارة سائل التبريد,Vehicle Inspection
+Coolant Temperature Light Image,صورة ضوء حرارة سائل التبريد,Vehicle Inspection
+Costing Details,تفاصيل احتساب التكلفة,Travel Request
+Create CSR,إنشاء طلب توقيع الشهادة,Company
+Create CSR Configuration,إنشاء تهيئة طلب توقيع الشهادة,Company
+Credit Note Reason(Instruction Note),سبب الإشعار الدائن (ملاحظة التعليمات),Sales Invoice
+Cron Expression,تعبير Cron,Flow Trigger
+Current City,المدينة الحالية,Employee Transfer Request
+Current Employer,جهة العمل الحالية,Employee Referral
+Current Housing Supervisor Mobile,جوال مشرف السكن الحالي,Employee Transfer Request
+Current Odometer Value,القراءة الحالية لعداد المسافة,Vehicle Inspection
+Current Odometer value,القراءة الحالية لعداد المسافة,Fuel Calculator
+Current Odometer value,القراءة الحالية لعداد المسافة,Vehicle Log
+Current odo Meter,عداد المسافة الحالي,Vehicle Transfer
+Custodies details,تفاصيل العهد,Custodies
+Custody Transfer Log,سجل نقل العهدة,Custodies
+Customer ID Number for ZATCA,رقم هوية العميل لهيئة الزكاة والضريبة والجمارك,Customer
+Customer ID Type for ZATCA,نوع هوية العميل لهيئة الزكاة والضريبة والجمارك,Customer
+Customer Name Arabic,اسم العميل بالعربية,Customer
+Daily Deliveries,التسليمات اليومية
+Dashboard Image,صورة لوحة العدادات,Vehicle Inspection
+Dashboard Lights,أضواء لوحة العدادات,Vehicle Inspection
+Date Cleared,تاريخ التصفية,Custodies
+Date Received,تاريخ الاستلام,Custodies
+Date of purchase,تاريخ الشراء,Laptop
+Date of purchase,تاريخ الشراء,Mobile Phone
+Days Past Due Threshold For Auto Write Off,حد أيام التأخر عن الاستحقاق للشطب التلقائي,Company
+Default Work In Progress Warehouse,مستودع الإنتاج تحت التشغيل الافتراضي,Company
+Definition,التعريف,Flow Tool
+Delinquent Limit % (Overall),حد التعثر % (الإجمالي),Company
+Department Wise Employee Count,عدد الموظفين حسب القسم
+Department wise Expense Claims,مطالبات المصروفات حسب القسم
+Department wise Timesheet Hours,ساعات العمل المسجلة حسب القسم
+Depreciation date,تاريخ الإهلاك,Laptop
+Depreciation date,تاريخ الإهلاك,Mobile Phone
+Description (LLM-facing),الوصف (الموجه إلى النموذج اللغوي الكبير),Flow Tool
+Designation Wise Employee Count,عدد الموظفين حسب المسمى الوظيفي
+Designation Wise Openings,الشواغر حسب المسمى الوظيفي
+Destination City,المدينة المنقول إليها,Employee Transfer Request
+Detailed Description,الوصف التفصيلي,Project Incident Log
+Details and OTP,التفاصيل ورمز التحقق لمرة واحدة,Company
+Devices details,تفاصيل الأجهزة,Laptop
+Devices details,تفاصيل الأجهزة,Mobile Phone
+Disable,معطّل,Account
+Display ZATCA response on the screen ( Untick for silent submission ),عرض استجابة هيئة الزكاة والضريبة والجمارك على الشاشة (إلغاء التحديد للإرسال دون عرض),Company
+Distance Inside The Rout,المسافة داخل المسار,Fuel Calculator
+Distance To Rout,المسافة إلى المسار,Fuel Calculator
+Door Image,صورة الباب,Vehicle Inspection
+Driver,السائق
+Driver,السائق,Employee Transfer Request
+Driver Details,تفاصيل السائق,Petrol Chips
+Driver Details,تفاصيل السائق,Vehicle
+Driver Iqama,إقامة السائق,Petrol Chips
+Driver Seat & Floor Image,صورة مقعد السائق والأرضية,Vehicle Inspection
+Driver Seat Floor,أرضية مقعد السائق,Vehicle Inspection
+EMAD 2,عماد 2
+EOS Transactions Summary,ملخص معاملات مكافأة نهاية الخدمة
+Early Exit (This Month),الخروج المبكر (هذا الشهر)
+Emad Report,تقرير عماد
+Embedding Dimension,أبعاد التضمين,Flow Knowledge Settings
+Embedding Model,نموذج التضمين,Flow Knowledge Settings
+Embedding model,نموذج التضمين,Flow Model
+Emirate,الإمارة,Address
+Employee Advance Status,حالة سلفة الموظف
+Employee Company,شركة الموظف,Holiday List Assignment
+Employee Exits (This Year),حالات إنهاء خدمة الموظفين (هذا العام)
+Employee Lifecycle,دورة حياة الموظف
+Employee Responsible,الموظف المسؤول,Employee Grievance
+Employee Transfer Request,طلب نقل الموظف
+Employees Joining (This Quarter),الموظفون المباشرون للعمل (هذا الربع)
+Employees Relieving (This Quarter),الموظفون المنتهية خدماتهم (هذا الربع)
+Employees by Age,الموظفون حسب العمر
+Employees by Branch,الموظفون حسب الفرع
+Employees by Grade,الموظفون حسب الدرجة
+Employees by Type,الموظفون حسب النوع
+Employment Policy,سياسة التوظيف,Job Offer
+Enable Loan Accounting,تفعيل محاسبة القروض,Company
+Enable Multi-Currency Expense Claims,تفعيل مطالبات المصروفات متعددة العملات,HR Settings
+Enable async reversal of GL for future demand and accruals,تفعيل العكس غير المتزامن لقيود دفتر الأستاذ للمطالبات والاستحقاقات المستقبلية,Company
+End of term or mutual agreement,انتهاء مدة العقد أو باتفاق الطرفين
+Expense Claims (This Month),مطالبات المصروفات (هذا الشهر)
+Expense Request Dashboard,تقارير ذكاء الأعمال لطلبات المصروف
+Expenses Settings,إعدادات المصروفات,HR Settings
+Extends Contract Year,تمديد سنة العقد,Leave Type
+Extra Amount( Not More Than 15 SAR),المبلغ الإضافي (بحد أقصى 15 ريال سعودي),Fuel Increase Request
+Extra Params,المعلمات الإضافية,Flow Model
+Failed Scheduled Jobs,المهام المجدولة الفاشلة
+Feedback Comment,تعليق التقييم,Flow Run
+Final  CSID  Generation,إنشاء معرف ختم التشفير النهائي,Company
+Final Auth CSID,مصادقة معرف ختم التشفير النهائي,Company
+Financial Impact,الأثر المالي,Project Incident Log
+Financial Impact & Evaluation,الأثر المالي والتقييم,Project Incident Log
+Financial Summary,الملخص المالي
+Fire Extinguisher,طفاية الحريق,Vehicle Inspection
+Fire Extinguisher Imgage,صورة طفاية الحريق,Vehicle Inspection
+Fleet Procedures,إجراءات الأسطول,Employee Transfer Request
+Flow Agent,وكيل Flow
+Flow Knowledge Base,قاعدة معرفة Flow
+Flow Knowledge Settings,إعدادات معرفة Flow
+Flow Knowledge Source,مصدر معرفة Flow
+Flow Model,نموذج Flow
+Flow Provider,مزود خدمة Flow
+Flow Run,تشغيل Flow
+Flow Server Run,تشغيل خادم Flow,Flow Run
+Flow Session,جلسة Flow
+Flow Skill,مهارة Flow
+Flow Tool,أداة Flow
+Flow Trigger,مشغّل Flow
+Follow-up Date,تاريخ المتابعة,Project Incident Log
+For Designation,المسمى الوظيفي المرشح له,Employee Referral
+Formula/Amount,الصيغة/المبلغ
+Frequently Bought HTML,عرض الأصناف الأكثر شراء,Customer
+Frequently Bought HTML,عرض الأصناف الأكثر شراء,Supplier
+Front Lights,الأضواء الأمامية,Vehicle Inspection
+Front Lights Image,صورة الأضواء الأمامية,Vehicle Inspection
+Fuel,الوقود
+Fuel Calculator,حاسبة الوقود
+Fuel Increase Request,طلب زيادة الوقود
+Fuel Increase Request,طلب زيادة الوقود,Fuel Increase Request
+Fuel Rate,سعر الوقود,Fuel Calculator
+Fuel Types,أنواع الوقود,Petrol Chips
+Function Name,اسم الدالة,Flow Tool
+Gender Diversity Ratio,نسبة التنوع بين الجنسين
+General Access,الوصول العام,Flow Session
+General Ledger Afmco,دفتر الأستاذ العام لأفمكو
+Generate Compliance CSID,إنشاء معرف ختم التشفير للامتثال,Company
+Generate Final CSIDs,إنشاء معرفات ختم التشفير النهائية,Company
+Goals In Progress,الأهداف قيد التنفيذ
+Guest Token,رمز الزائر,Flow Session
+Has Financial Impact,وجود أثر مالي,Project Incident Log
+Health Insurance Date,تاريخ التأمين الصحي,Employee
+Hiring vs Attrition Count,عدد التعيينات مقابل حالات ترك العمل
+Holiday List End,تاريخ نهاية قائمة العطلات,Holiday List Assignment
+Holiday List Start,تاريخ بداية قائمة العطلات,Holiday List Assignment
+Holidays in this month,عطلات هذا الشهر
+Hood,غطاء المحرك,Vehicle Inspection
+Hood Image,صورة غطاء المحرك,Vehicle Inspection
+Human Resource,الموارد البشرية
+"If Invoice still in Draft status, submit and send to ZATCA( Applicable for B2C/POS Invoice only )",اعتماد الفاتورة وإرسالها إلى هيئة الزكاة والضريبة والجمارك إذا كانت لا تزال مسودة (لفواتير البيع للمستهلك ونقاط البيع فقط),Company
+Import Path,مسار الاستيراد,Flow Tool
+Incident Log,سجل الحوادث
+Include Shift Attendance Without Checkins,تضمين حضور الورديات دون بصمات
+Incoming Bills (Purchase Invoice),الفواتير الواردة (فاتورة المشتريات)
+Increase Reason,سبب الزيادة,Fuel Increase Request
+Increase Reason(Optional),سبب الزيادة (اختياري),Fuel Increase Request
+Indexing,الفهرسة,Flow Knowledge Source
+Input,المدخلات,Flow Run
+Input → Output,المدخلات والمخرجات,Flow Run
+Inside Roof,السقف الداخلي,Vehicle Inspection
+Inside Roof image,صورة السقف الداخلي,Vehicle Inspection
+Inspection By,القائم بالفحص,Vehicle Inspection
+Install Date,تاريخ التركيب,Petrol Chips
+Installment Skip Approver,المخول بالموافقة على تخطي القسط,Loan
+Interface Bumpers,صدامات الواجهة,Vehicle Inspection
+Interior,المقصورة الداخلية,Vehicle Inspection
+Internet Available,توفر الإنترنت,SIM
+Internet not Available,عدم توفر الإنترنت,SIM
+Interview Type Name,اسم نوع المقابلة,Interview Type
+Invoiced Amount (Excl. Tax),المبلغ المفوتر (غير شامل الضريبة)
+Iqama Id,رقم الإقامة,Fuel Increase Request
+Iqama Renewal Tracking Report,تقرير متابعة تجديد الإقامة
+Is Invoice generated,تم إنشاء الفاتورة,Loan Repayment
+Issue Time Odo,قراءة عداد المسافة وقت التسليم,Vehicle Transfer
+Iterations,التكرارات,Flow Run
+Job Applicant Pipeline,مسار المتقدمين للوظائف
+Job Applicants by Country,المتقدمون للوظائف حسب الدولة
+Job Application Frequency,تكرار طلبات التوظيف
+Job Application Status,حالة طلب التوظيف
+Job Offer Acceptance Rate,معدل قبول العرض الوظيفي
+Job Offer Status,حالة العرض الوظيفي
+Job Offers (This Month),العروض الوظيفية (هذا الشهر)
+Jomah,جمعة
+KRA,مجال النتائج الرئيسي,Goal
+KRAs,مجالات النتائج الرئيسية,Appraisal
+KRAs,مجالات النتائج الرئيسية,Appraisal Template
+KSA E-Invoicing XML,ملف XML للفوترة الإلكترونية في المملكة,Sales Invoice
+Keys & Certificate For ZATCA,المفاتيح والشهادة لهيئة الزكاة والضريبة والجمارك,Company
+Knowledge,المعرفة
+Knowledge,المعرفة,Flow Agent
+Knowledge Bases,قواعد المعرفة,Flow Agent
+Laptop,الحاسب المحمول
+Laptop Details,تفاصيل الحاسب المحمول,Laptop
+Laptop Details,تفاصيل الحاسب المحمول,Mobile Phone
+Last Fired At,تاريخ آخر تشغيل,Flow Trigger
+Last Odometer Value,آخر قراءة لعداد المسافة,Fuel Calculator
+Last Odometer Value,آخر قراءة لعداد المسافة,Vehicle Log
+Last Quarter Paid Expense Request Amount by Project,مبلغ طلبات المصروف المدفوعة في الربع الماضي حسب المشروع
+Last Synced At,تاريخ آخر مزامنة,Flow Knowledge Source
+Last Synced Seq,تسلسل آخر مزامنة,Flow Session
+Late Entry (This Month),التأخر في الحضور (هذا الشهر)
+Leave & Holidays,الإجازات والعطلات,Job Offer
+Leave Applications by Type,طلبات الإجازة حسب النوع
+Leave Policy Name,اسم سياسة الإجازة,Leave Policy
+Leave Settings,إعدادات الإجازة,HR Settings
+Leave for optional holiday,إجازة العطلة الاختيارية,Leave Type
+Leave(s) Allocated,الإجازات المخصصة
+Left Back Door Inside,الباب الخلفي الأيسر من الداخل,Vehicle Inspection
+Left Back Door Inside Image,صورة الباب الخلفي الأيسر من الداخل,Vehicle Inspection
+Left Back Wheel,العجلة الخلفية اليسرى,Vehicle Inspection
+Left Back Wheel Image,صورة العجلة الخلفية اليسرى,Vehicle Inspection
+Left Door Image,صورة الباب الأيسر,Vehicle Inspection
+Left Doors,الأبواب اليسرى,Vehicle Inspection
+Left Front Door Inside,الباب الأمامي الأيسر من الداخل,Vehicle Inspection
+Left Front Door Inside Image,صورة الباب الأمامي الأيسر من الداخل,Vehicle Inspection
+Left Front Wheel,العجلة الأمامية اليسرى,Vehicle Inspection
+Left Front Wheel Image,صورة العجلة الأمامية اليسرى,Vehicle Inspection
+Left Mirror,المرآة اليسرى,Vehicle Inspection
+Left Mirror Image,صورة المرآة اليسرى,Vehicle Inspection
+Letter Body,نص الرسالة,Appointment Letter
+Letter Body,نص الرسالة,Appointment Letter Template
+Letter Date,تاريخ الرسالة,Appointment Letter
+Letterhead,رأس الرسالة,Company
+Lights,الأضواء,Vehicle Inspection
+Loan Accrual Frequency,تكرار استحقاق القرض,Company
+Loan Deductions Summary,ملخص استقطاعات القروض
+Loan GL Consolidation Start Date,تاريخ بدء توحيد قيود القروض في دفتر الأستاذ العام,Company
+Location-wise Asset Value,قيمة الأصول حسب الموقع
+Lone type,نوع القرض
+Lug Wrench,مفتاح فك العجلات,Vehicle Inspection
+Lug Wrench Image,صورة مفتاح فك العجلات,Vehicle Inspection
+MPS,جدول الإنتاج الرئيسي,Purchase Order
+Main Project,المشروع الرئيسي,Employee
+Max Iterations,الحد الأقصى للتكرارات,Flow Agent
+Mobile Image,صورة الجوال,Laptop
+Mobile Image,صورة الجوال,Mobile Phone
+Mobile Phone,الهاتف الجوال
+Mobile number,رقم الجوال,Employee Grievance
+Model ID,معرف النموذج,Flow Model
+Model Number,رقم الطراز,Mobile Phone
+Modified consumption Factor KM/Liter,معامل الاستهلاك المعدل (كم/لتر),Fuel Calculator
+Monthly Average EOS Values Chart,مخطط متوسط قيم نهاية الخدمة الشهرية
+Monthly EOS Expense Requests Count,عدد طلبات مصروفات نهاية الخدمة الشهرية
+Monthly Paid Expense Request Amount,مبلغ طلبات المصروف المدفوعة شهريا
+Monthly Paid Vacation Allowance Requests Count,عدد طلبات بدل الإجازة المدفوعة شهريا
+My Location,الموقع الحالي,Address
+My Location,الموقع الحالي,Employee Checkin
+Net Change in Other Balance Sheet Accounts,صافي التغير في حسابات قائمة المركز المالي الأخرى
+Net Pay Amount,مبلغ صافي الراتب,Salary Slip
+New Customer,عميل جديد
+New Hires (This Year),الموظفون الجدد (هذا العام)
+New Housing Supervisor Mobile,جوال مشرف السكن الجديد,Employee Transfer Request
+New Item,صنف جديد
+New Journal Entry,قيد يومية جديد
+New Loan Applications,طلبات القروض الجديدة
+New Payment Entry,سند قبض ودفع جديد
+No Interest Accrual Till Month End,عدم احتساب استحقاق الفائدة حتى نهاية الشهر,Loan
+No. of Shipments,عدد الشحنات,Fuel Increase Request
+Notes(Optional),الملاحظات (اختياري),Fuel Increase Request
+Notes(Optional),الملاحظات (اختياري),Petrol Chips
+Notice Period (Days),مدة الإشعار (بالأيام),Job Offer
+Notice Period During Probation (Days),مدة الإشعار خلال فترة التجربة (بالأيام),Job Offer
+Number of Deliveries,عدد التوصيلات,Daily Deliveries
+Number of Employees on Leave (This Month),عدد الموظفين في إجازة (هذا الشهر)
+Number of Employees on Leave (Today),عدد الموظفين في إجازة (اليوم)
+OS,نظام التشغيل,Mobile Phone
+OTP,رمز التحقق لمرة واحدة,Company
+Odo Meter Issue Time,وقت عطل العداد,Vehicle
+Odometer Reading (Distance),قراءة العداد (المسافة),Fuel Calculator
+Odometer Screen,شاشة العداد,Vehicle Inspection
+Odometer Screen Image,صورة شاشة العداد,Vehicle Inspection
+Offer Valid Till,العرض ساري حتى,Job Offer
+Offline Limit,حد الاستخدام دون اتصال,Petrol Chips
+Offline-Integrations,التكاملات دون اتصال,Sales Invoice
+Oil Card,بطاقة الزيت
+Oil Pressure,ضغط الزيت,Vehicle Inspection
+Oil Pressure Image,صورة ضغط الزيت,Vehicle Inspection
+On Complete,عند الاكتمال,Flow Run
+Onboardings (This Month),عمليات الإعداد الأولي (هذا الشهر)
+Ongoing Appraisal Cycles,دورات تقييم الأداء الجارية
+Open Expense Requests by Status,طلبات المصروف المفتوحة حسب الحالة
+Open Loan Applications,طلبات القروض المفتوحة
+Open Resume in New Tab,فتح السيرة الذاتية في علامة تبويب جديدة,Job Applicant
+Open Team Care Cases Count,عدد حالات رعاية الفريق المفتوحة
+Operation Workspace,مساحة عمل العمليات
+Orders to Bill,الأوامر المطلوب فوترتها
+Orders to Deliver,الأوامر المطلوب تسليمها
+Other Issue,مشكلة أخرى,Vehicle Inspection
+Other Issue Image,صورة المشكلة الأخرى,Vehicle Inspection
+Outside Roof,السقف الخارجي,Vehicle Inspection
+Outside Roof Image,صورة السقف الخارجي,Vehicle Inspection
+Outside Trunk / Back Door,الصندوق الخلفي / الباب الخلفي من الخارج,Vehicle Inspection
+POS Submit line item discount to ZATCA( Applicable for POS Only ),إرسال خصم بنود نقاط البيع إلى زاتكا (يقتصر على نقاط البيع),Company
+Party Specific Items HTML,HTML أصناف الطرف,Customer
+Party Specific Items HTML,HTML أصناف الطرف,Supplier
+Passenger Seat Floor,أرضية مقعد الراكب,Vehicle Inspection
+Passenger Seat Floor Image,صورة أرضية مقعد الراكب,Vehicle Inspection
+Pay Details,تفاصيل الأجر,Job Opening
+Pay Details,تفاصيل الأجر,Job Opening Template
+Pay via Payment Entry,الدفع عبر سند دفع,Leave Encashment
+Payment Term Discounts Calculated,تم احتساب خصومات شروط الدفع,Payment Entry
+Payments Made,المدفوعات الصادرة
+Payments Received,المدفوعات المستلمة
+Pending PR Overview,نظرة عامة على طلبات الصرف المعلقة
+Percent of CTC (%),نسبة التكلفة على الشركة (%)
+Performance Review,مراجعة الأداء
+Personal Trigger,المشغل الشخصي,Flow Session
+Petrol Chips,شرائح الوقود
+Phase 1 or 2 ?,المرحلة الأولى أو الثانية؟,Company
+Plate Number,رقم اللوحة,Fuel Increase Request
+Plate Number,رقم اللوحة,Petrol Chips
+Please Select,يرجى الاختيار,Fuel Increase Request
+Prevent Duplicate Applications,منع الطلبات المكررة,Job Opening
+Print & Email,الطباعة والبريد الإلكتروني,Appointment Letter
+Print & Email,الطباعة والبريد الإلكتروني,Job Offer
+Print Format Creation,إنشاء تنسيق الطباعة,Cheque Print Template
+Private Key,المفتاح الخاص,Company
+Probation Period (Days),فترة التجربة (بالأيام),Job Offer
+Process Loan Accounting Month End,نهاية شهر معالجة محاسبة القروض,Journal Entry
+Process Loan Accounting Voucher,سند معالجة محاسبة القروض,Journal Entry
+Production URL,رابط بيئة الإنتاج,Company
+Profile Sections,أقسام الملف,Employee
+Project Branch,فرع المشروع,Employee
+Project Incident Log,سجل حوادث المشاريع
+Project Link,ربط المشروع,Project Incident Log
+Promotions (This Month),الترقيات (هذا الشهر)
+Prompt,التعليمات,Flow Trigger
+Prompt Template,قالب التعليمات,Flow Trigger
+Proposed Action,الإجراء المقترح,Project Incident Log
+Public Holidays,العطلات الرسمية,Job Offer
+Purchases Billed,المشتريات المفوترة
+Purchases to Bill,المشتريات المطلوب فوترتها
+Purchases to Receive,المشتريات المطلوب استلامها
+Questions,الأسئلة,Flow Run
+Radius,النطاق,Employee Checkin
+Reason of Urgency,سبب الاستعجال
+Reception Status,حالة الاستلام,Custodies
+Rejected Claims (This Month),المطالبات المرفوضة (هذا الشهر)
+Rejected Job Applicants,المتقدمون للوظائف المرفوضون
+Related Documents,المستندات ذات الصلة,Project Incident Log
+Remarks5,الملاحظات 5,Vehicle Inspection
+Rent Company,شركة التأجير,Vehicle
+Rent Details,تفاصيل التأجير,Vehicle
+Rent End Date,تاريخ انتهاء التأجير,Vehicle
+Rent Office,مكتب التأجير,Petrol Chips
+Rent Policy Number,رقم وثيقة التأجير,Vehicle
+Rent Start Date,تاريخ بدء التأجير,Vehicle
+Report Details,تفاصيل البلاغ,Project Incident Log
+Reported By,مقدم البلاغ,Project Incident Log
+Reported On,تاريخ البلاغ,Project Incident Log
+Reporting Manager,المدير المباشر,Vehicle Inspection
+Required Arrival Date,تاريخ الوصول المطلوب,Employee Transfer Request
+Required Arrival Time,وقت الوصول المطلوب,Employee Transfer Request
+Required Liters,اللترات المطلوبة,Fuel Calculator
+Requires Action,يتطلب إجراء,Project Incident Log
+Requires Confirmation,يتطلب التأكيد,Flow Tool
+Resignation,الاستقالة
+Return Against For ZATCA,مرتجع مقابل لزاتكا,Sales Invoice
+Return Date,تاريخ الإرجاع,Shipment Returns
+Right Back Door Inside,الباب الخلفي الأيمن من الداخل,Vehicle Inspection
+Right Back Wheel,العجلة الخلفية اليمنى,Vehicle Inspection
+Right Back Wheel Image,صورة العجلة الخلفية اليمنى,Vehicle Inspection
+Right Door Image,صورة الباب الأيمن,Vehicle Inspection
+Right Doors,الأبواب اليمنى,Vehicle Inspection
+Right Front Door Inside,الباب الأمامي الأيمن من الداخل,Vehicle Inspection
+Right Front Door Inside Image,صورة الباب الأمامي الأيمن من الداخل,Vehicle Inspection
+Right Front Wheel,العجلة الأمامية اليمنى,Vehicle Inspection
+Right Front Wheel Image,صورة العجلة الأمامية اليمنى,Vehicle Inspection
+Right Mirror,المرآة اليمنى,Vehicle Inspection
+Right Mirror Image,صورة المرآة اليمنى,Vehicle Inspection
+Role & Joining,الوظيفة والمباشرة,Job Offer
+Role Allowed to over bill,الدور المسموح له بالفوترة الزائدة,Accounts Settings
+Run As,التشغيل باسم,Flow Trigger
+Run in Background,التشغيل في الخلفية,Flow Tool
+Running Odometer,قراءة العداد الحالية,Fuel Calculator
+SAR,ر.س,Petrol Chips
+SIM,الشريحة
+SIM Card,شريحة الاتصال
+Safety Systems,أنظمة السلامة,Vehicle Inspection
+Sales Invoiced,المبيعات المفوترة
+Sample Invoice Number to Test,رقم الفاتورة النموذجية للاختبار,Company
+Sandbox URL,رابط بيئة الاختبار,Company
+Scissors Jack,الرافعة المقصية,Vehicle Inspection
+Scissors Jack Image,صورة الرافعة المقصية,Vehicle Inspection
+Search Type,نوع البحث,Flow Knowledge Settings
+Select submission method for B2C  ( B2B always send Live as per ZATCA instruction ),طريقة الإرسال لفواتير B2C (فواتير B2B ترسل مباشرة دائما وفق تعليمات زاتكا),Company
+Separations (This Month),حالات إنهاء الخدمة (هذا الشهر)
+Serial No.,الرقم التسلسلي,Custodies
+Serial Number,الرقم التسلسلي,Laptop
+Serial Number,الرقم التسلسلي,Petrol Chips
+Session,الجلسة,Flow Run
+Severity Level,مستوى الخطورة,Project Incident Log
+Shift Assignment Breakup,توزيع تعيينات الورديات
+Shift and Attendance,الورديات والحضور,HR Settings
+Shipment Number,رقم الشحنة,Shipment Returns
+Shipment Returns,مرتجعات الشحنات
+Shipments Distance,مسافة الشحنات,Fuel Calculator
+Show Employer Contributions,عرض مساهمات صاحب العمل
+Show Organizational Chart to All Employees,عرض الهيكل التنظيمي لجميع الموظفين,HR Settings
+Sign to show on appointment letter,التوقيع الظاهر في رسالة التعيين,Appointment Letter
+Sign to show on offer letter,التوقيع الظاهر في خطاب العرض الوظيفي,Job Offer
+Sim No,رقم الشريحة,SIM
+Sim Package,باقة الشريحة,SIM
+Sim Photo,صورة الشريحة,SIM
+Sim Servecise,خدمات الشريحة,SIM
+Sim Service,خدمة الشريحة,SIM
+Simulation URL,رابط بيئة المحاكاة,Company
+Site / Location,الموقع,Project Incident Log
+Skip Validation for Credit Note,تجاوز التحقق للإشعار الدائن,Sales Invoice
+Solution Effectiveness Rating,تقييم فعالية الحل,Project Incident Log
+Source Type,نوع المصدر,Flow Knowledge Source
+Spare Wheel,العجلة الاحتياطية,Vehicle Inspection
+Spare Wheel Image,صورة العجلة الاحتياطية,Vehicle Inspection
+Start Location,موقع الانطلاق,Employee Transfer Request
+Sub-agents,الوكلاء الفرعيون,Flow Agent
+Submit line item discount to ZATCA.,إرسال خصم البند إلى زاتكا.,Sales Invoice
+Summary (human-facing),الملخص (للمستخدم),Flow Tool
+Summary of financial or operational impact,ملخص الأثر المالي أو التشغيلي,Project Incident Log
+Superseded By,المطالبة البديلة,Dunning
+Supplier or Driver Mobile,جوال المورد أو السائق,Employee Transfer Request
+System Generated,منشأ بواسطة النظام,Flow Agent
+System Generated,منشأ بواسطة النظام,Flow Knowledge Base
+System Generated,منشأ بواسطة النظام,Flow Knowledge Source
+System Generated,منشأ بواسطة النظام,Flow Skill
+System Generated,منشأ بواسطة النظام,Flow Tool
+System Generated,منشأ بواسطة النظام,Flow Trigger
+Target DocType,نوع المستند المستهدف,Flow Trigger
+Task Creation Time,وقت إنشاء المهمة,Task
+Tax Exemption Reason,سبب الإعفاء الضريبي,Sales Invoice
+Tax Locker / Adjustment Tax,حساب حجز الضريبة / ضريبة التسوية,Account
+Team Activity Dashboard,تقارير ذكاء الأعمال لنشاط الفريق
+Telecom Compay,شركة الاتصالات,SIM
+Temporary Location,الموقع المؤقت,Employee Transfer Request
+Termination Date,تاريخ الإنهاء,Petrol Chips
+Terms of Appointment,شروط التعيين,Appointment Letter
+Ticket Allowance Summary,ملخص بدل التذاكر
+Timesheet Activity Breakup,توزيع أنشطة سجلات ساعات العمل
+Timesheet days details,تفاصيل أيام سجل ساعات العمل,Timesheet
+Tires / Wheels,الإطارات / العجلات,Vehicle Inspection
+Token Budget,حد الرموز,Flow Agent
+Token Usage,استهلاك الرموز,Flow Run
+Tool Calls,استدعاءات الأدوات,Flow Run
+Top 5 Users by Energy Points - Last Month,أعلى 5 مستخدمين في نقاط الطاقة - الشهر الماضي
+Total Absent (This Month),إجمالي الغياب (هذا الشهر)
+Total Applicants (This Month),إجمالي المتقدمين (هذا الشهر)
+Total Applicants (This month),إجمالي المتقدمين (هذا الشهر)
+Total Cost to Company (CTC),إجمالي التكلفة على الشركة,Job Offer
+Total Disbursed Amount,إجمالي المبلغ المصروف
+Total Distance,إجمالي المسافة,Fuel Calculator
+Total EMI Charges,إجمالي رسوم الأقساط الشهرية,Loan Disbursement
+Total Employees,إجمالي الموظفين
+Total Employer Contribution,إجمالي مساهمة صاحب العمل
+Total Iqama Renewal Tracking,إجمالي متابعة تجديد الإقامة
+Total Present (This Month),إجمالي الحضور (هذا الشهر)
+Total Repayment,إجمالي السداد
+Total System Users,إجمالي مستخدمي النظام
+Total contract price,إجمالي سعر العقد,Laptop
+Total contract price,إجمالي سعر العقد,Mobile Phone
+Total contract price,إجمالي سعر العقد,SIM Card
+Training Type,نوع التدريب
+Trainings (This Month),الدورات التدريبية (هذا الشهر)
+Tranche Number,رقم الدفعة,Loan Disbursement
+Transcript,نص المحادثة,Flow Session
+Transfer Reason,سبب النقل,Employee Transfer Request
+Transfers (This Month),عمليات النقل (هذا الشهر)
+Triangle Image,صورة المثلث التحذيري,Vehicle Inspection
+Trigger,المشغل,Flow Run
+Trip Title,عنوان الرحلة,Employee Transfer Request
+Trip Type,نوع الرحلة,Employee Transfer Request
+Trunk Back Door Inside,الصندوق الخلفي من الداخل,Vehicle Inspection
+Trunk Back Door Inside Image,صورة الصندوق الخلفي من الداخل,Vehicle Inspection
+Trunk/Back Door Image,صورة الصندوق الخلفي / الباب الخلفي,Vehicle Inspection
+Type IQama,نوع إجراء الإقامة,Employee
+Type of Increase,نوع الزيادة,Fuel Increase Request
+URLs / API EndPoints,الروابط / نقاط نهاية API,Company
+UUID,المعرف الفريد (UUID),Sales Invoice
+Under 2 Years,أقل من سنتين
+Unit value,قيمة الوحدة,Laptop
+Unit value,قيمة الوحدة,Mobile Phone
+Unit value,قيمة الوحدة,SIM Card
+Unlink Payment on Cancellation of Employee Advance,إلغاء ربط الدفع عند إلغاء سلفة الموظف,HR Settings
+User Invocable,قابل للاستدعاء من المستخدم,Flow Skill
+User Invoice Number,رقم فاتورة المستخدم,Sales Invoice
+Uses Annual Leave Balance,يستخدم رصيد الإجازة السنوية,Leave Type
+Vacation Allowance Overview,نظرة عامة على بدل الإجازة
+Validation Type,نوع التحقق,Company
+Value Adjustment Amount,مبلغ تعديل القيمة,Asset
+Vehicle Assets,أصول المركبة,Vehicle Inspection
+Vehicle Change Request,طلب تغيير المركبة
+Vehicle Details,تفاصيل المركبة,Petrol Chips
+Vehicle Details,تفاصيل المركبة,Vehicle Inspection
+Vehicle Fuel Calculator,حاسبة وقود المركبة
+Vehicle Inspection,فحص المركبة
+Vehicle Transfer,نقل المركبة
+Vehicle Type,نوع المركبة,Petrol Chips
+Verify By,التحقق بواسطة,Vehicle Inspection
+WPS Report Reference,مرجع تقرير حماية الأجور,Payroll Entry
+Waiting Bank Entries Count,عدد القيود البنكية قيد الانتظار
+Waiting to rejoin,بانتظار العودة للعمل
+Warning Triangle,المثلث التحذيري,Vehicle Inspection
+Weekly Paid Expense Request Count,عدد طلبات المصروف المدفوعة أسبوعيا
+Weekly Trends Chart,مخطط الاتجاهات الأسبوعية
+When,التوقيت,Flow Trigger
+Windows / Windshield,النوافذ / الزجاج الأمامي,Vehicle Inspection
+Windshield,الزجاج الأمامي,Vehicle Inspection
+Windshield Image,صورة الزجاج الأمامي,Vehicle Inspection
+Work Anniversaries,الذكرى السنوية للعمل,HR Settings
+Y-O-Y Promotions,الترقيات على أساس سنوي
+Y-O-Y Transfers,عمليات النقل على أساس سنوي
+ZATCA - Company category for CSR Configuration,زاتكا - فئة الشركة لإعداد طلب توقيع الشهادة (CSR),Company
+ZATCA - Registration Number,زاتكا - رقم التسجيل,Company
+ZATCA - Registration Type,زاتكا - نوع التسجيل,Company
+ZATCA 3rd party invoice,فاتورة طرف ثالث لزاتكا,Purchase Invoice
+ZATCA 3rd party invoice,فاتورة طرف ثالث لزاتكا,Sales Invoice
+ZATCA Account Type,نوع حساب زاتكا,Account
+ZATCA Compliance Check. Check all options below.,فحص الامتثال لزاتكا. يجب تحديد جميع الخيارات أدناه.,Company
+ZATCA Discount reason,سبب الخصم لزاتكا,Sales Invoice
+ZATCA Discount reason code,رمز سبب الخصم لزاتكا,Sales Invoice
+ZATCA Export Invoice,فاتورة التصدير لزاتكا,Sales Invoice
+ZATCA Full Response,الاستجابة الكاملة من زاتكا,Sales Invoice
+ZATCA Import Invoice,فاتورة الاستيراد لزاتكا,Purchase Invoice
+ZATCA Integration Feilds,حقول التكامل مع زاتكا,Sales Invoice
+ZATCA NOMINAL Invoice,الفاتورة الاسمية لزاتكا,Purchase Invoice
+ZATCA NOMINAL Invoice,الفاتورة الاسمية لزاتكا,Sales Invoice
+ZATCA Offline Machines,أجهزة زاتكا غير المتصلة,Company
+ZATCA PMM Warning,تحذير طريقة هامش الربح لزاتكا,Sales Invoice
+ZATCA PMM(Profit Margin Method),طريقة هامش الربح لزاتكا (PMM),Sales Invoice
+ZATCA POS Machine name,اسم جهاز نقاط البيع لزاتكا,Sales Invoice
+ZATCA Self billed Invoice,فاتورة الفوترة الذاتية لزاتكا,Purchase Invoice
+ZATCA Self billed Invoice,فاتورة الفوترة الذاتية لزاتكا,Sales Invoice
+ZATCA Setting,إعدادات زاتكا,Company
+ZATCA Status,حالة زاتكا,Sales Invoice
+ZATCA Status Notification,إشعار حالة زاتكا,Sales Invoice
+ZATCA Summary Invoice,الفاتورة الملخصة لزاتكا,Purchase Invoice
+ZATCA Summary Invoice,الفاتورة الملخصة لزاتكا,Sales Invoice
+ZATCA Tax Category,الفئة الضريبية لزاتكا,Purchase Invoice
+ZATCA Tax Category,الفئة الضريبية لزاتكا,Sales Invoice
+ZATCA invoice enabled,تفعيل فوترة زاتكا,Company
+ZATCA type Simplified ( B2C ),نوع زاتكا مبسطة (B2C),Customer
+ZATCA- Location for CSR Configuratoin,زاتكا - الموقع لإعداد طلب توقيع الشهادة (CSR),Company
+Zatca Integration feilds,حقول التكامل مع زاتكا,Purchase Invoice
+certificate,الشهادة,Company
+iQama Renewal Management,إدارة تجديد الإقامات
+pih,تجزئة الفاتورة السابقة (PIH),Company
+public key,المفتاح العام,Company

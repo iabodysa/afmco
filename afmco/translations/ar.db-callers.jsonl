@@ -532,3 +532,42 @@ fmt:jsonl|keys:key,caller|key:ar.csv source string whose live caller sits only i
 {"key": "Paid Annual Leave", "caller": "Leave Type:leave_type_name"}
 {"key": "Unpaid Annual Leave", "caller": "Leave Type:leave_type_name"}
 {"key": "Umrah Leave", "caller": "Leave Type:leave_type_name"}
+{"key": "Absent Deduction", "caller": "Salary Component:salary_component"}
+{"key": "Assignment Allowance - AFMCO", "caller": "Salary Component:salary_component"}
+{"key": "Assignment Allowance - OP", "caller": "Salary Component:salary_component"}
+{"key": "Balance Salary - AFMCO", "caller": "Salary Component:salary_component"}
+{"key": "Balance Salary - OP", "caller": "Salary Component:salary_component"}
+{"key": "Basic - AFMCO", "caller": "Salary Component:salary_component"}
+{"key": "Basic AFMCO Test", "caller": "Salary Component:salary_component"}
+{"key": "Basic OP", "caller": "Salary Component:salary_component"}
+{"key": "Basic - VIP", "caller": "Salary Component:salary_component"}
+{"key": "Bonus - AFMCO", "caller": "Salary Component:salary_component"}
+{"key": "Bonus - Courier", "caller": "Salary Component:salary_component"}
+{"key": "Bounce worker", "caller": "Salary Component:salary_component"}
+{"key": "Car Rent Deduction", "caller": "Salary Component:salary_component"}
+{"key": "Commission - AFMCO", "caller": "Salary Component:salary_component"}
+{"key": "Commission - OP", "caller": "Salary Component:salary_component"}
+{"key": "Fuel Deduction", "caller": "Salary Component:salary_component"}
+{"key": "Foreman", "caller": "Salary Component:salary_component"}
+{"key": "GOSI - Company Contribution", "caller": "Salary Component:salary_component"}
+{"key": "GOSI - Employer Contribution", "caller": "Salary Component:salary_component"}
+{"key": "Housing", "caller": "Salary Component:salary_component"}
+{"key": "Housing - AFMCO", "caller": "Salary Component:salary_component"}
+{"key": "Housing Head Office", "caller": "Salary Component:salary_component"}
+{"key": "Housing - VIP", "caller": "Salary Component:salary_component"}
+{"key": "Incentive - AFMCO", "caller": "Salary Component:salary_component"}
+{"key": "Incentive - OP", "caller": "Salary Component:salary_component"}
+{"key": "Income Tax", "caller": "Salary Component:salary_component"}
+{"key": "Increase Allowance", "caller": "Salary Component:salary_component"}
+{"key": "Increment Allowance", "caller": "Salary Component:salary_component"}
+{"key": "Night shift Allowance", "caller": "Salary Component:salary_component"}
+{"key": "Other Allowance - AFMCO", "caller": "Salary Component:salary_component"}
+{"key": "Overtime - AFMCO", "caller": "Salary Component:salary_component"}
+{"key": "OVER TIME - Workers", "caller": "Salary Component:salary_component"}
+{"key": "Penalty Deduction", "caller": "Salary Component:salary_component"}
+{"key": "Per Delivery Bonus", "caller": "Salary Component:salary_component"}
+{"key": "Salary increase - Workers", "caller": "Salary Component:salary_component"}
+{"key": "Transportation - AFMCO", "caller": "Salary Component:salary_component"}
+{"key": "Transportation Allowance Head Officce", "caller": "Salary Component:salary_component"}
+{"key": "Transportation - VIP", "caller": "Salary Component:salary_component"}
+{"key": "Vacation Allowance - OP", "caller": "Salary Component:salary_component"}

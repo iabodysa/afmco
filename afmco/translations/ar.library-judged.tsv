@@ -9317,3 +9317,5 @@ Mx	frappe	kept	R30
 ({0}s)	helpdesk	override	R28
 group_by	helpdesk	override	R29
 Please add partner FLGD Account for Loan Partner {0}	lending	override	R28
+No data yet	frappe	override	R01
+This chart couldn't load	frappe	override	R02
