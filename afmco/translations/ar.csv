@@ -16548,12 +16548,6 @@ Viewed On,وقت الاطلاع
 "Unpaid leave deduction to end of {0}: {1} unpaid days, {2} months due, {3} months already deducted, {4} months now",خصم الإجازة دون أجر حتى نهاية {0}: إجمالي الأيام {1} يوما، المستحق خصمه {2} شهر، المخصوم سابقا {3} شهر، الخصم الآن {4} شهر
 Unpaid Months,أشهر الإجازة دون أجر
 Accountant Bot Settings,إعدادات بوت المحاسبة
-Last Run Count,عدد الطلبات في آخر تشغيل
-Last Run On,وقت آخر تشغيل
-Last Run Status,نتيجة آخر تشغيل
-Requisitions Per Run,عدد الطلبات لكل تشغيل
-Run Interval (Minutes),التشغيل كل (دقيقة)
-Automatic Run,التشغيل التلقائي
 Muqeem and Documents,الوثائق الرسمية
 Job and Contract,البيانات الوظيفية
 Salary and Bank,البيانات المالية
@@ -17741,6 +17735,7 @@ Bank Account,الحساب البنكي,Payment Requisition
 Bank Payment Date,تاريخ الدفع البنكي,Payment Requisition
 Reference,المرجع,Payment Requisition
 Send paid requisitions to Accountant Bot automatically,إرسال طلبات الصرف المدفوعة إلى بوت المحاسبة تلقائيًا
+Accountant Bot drafts journal entries for paid requisitions on its own,بوت المحاسبة ينشئ قيود اليومية لطلبات الصرف المدفوعة بنفسه
 SAR,ريال سعودي,Currency
 Employee Dues,مستحقات الموظف,Employee
 Advance Balance,رصيد السلفة,Employee
