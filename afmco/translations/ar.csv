@@ -614,7 +614,6 @@ Worker's Contract Duration Cost,تكلفة مدة عقد العامل
 Working Hours Per Day,ساعات العمل اليومية
 Yearly Summary,الملخص السنوي
 You are updating {0} document(s),تحديث {0} مستند
-"You cannot uncheck ""Bank Entry Created"" once it has been set.","لا يمكن إلغاء تحديد ""أنشئ القيد البنكي"" بعد تعيينه."
 approved,موافق عليه
 currency,العملة
 delivery,التوصيل

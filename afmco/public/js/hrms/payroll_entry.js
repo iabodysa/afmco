@@ -18,18 +18,12 @@ frappe.ui.form.on('Payroll Entry', {
                     afmco.salary_slip_table.print({ payroll_entry: frm.doc.name, docstatus: ['!=', 2] }, frm.doc.name)
                 );
             });
-            frm.add_custom_button(__('Create Payment Requisition'), () => createPaymentRequisition(frm));
+            frm.add_custom_button(__('Create Payment Requisition'), () => createPaymentRequisition(frm), __('Create'));
         }
     },
     after_save: function(frm) {
         if (frm.doc.docstatus == 0 && (frm.doc.employees || []).length) {
             showPayrollCheck(frm, false);
-        }
-    },
-    bank_entry_created: function(frm) {
-        if (frm.doc.bank_entry_created) {
-            frappe.msgprint(__('You cannot uncheck "Bank Entry Created" once it has been set.'));
-            frm.set_value('bank_entry_created', 1);
         }
     }
 });
@@ -98,10 +92,10 @@ async function checkSalarySlipsAndAddButtons(frm) {
         payroll_entry: frm.doc.name
     });
     if (actions.includes('accrual')) {
-        frm.add_custom_button(__('Make Accrual Entry'), () => makeAccrualEntry(frm));
+        frm.add_custom_button(__('Make Accrual Entry'), () => makeAccrualEntry(frm), __('Create'));
     }
     if (actions.includes('bank')) {
-        frm.add_custom_button(__('Make Bank Entry'), () => makeBankEntry(frm));
+        frm.add_custom_button(__('Make Bank Entry'), () => makeBankEntry(frm), __('Create'));
     }
 }
 

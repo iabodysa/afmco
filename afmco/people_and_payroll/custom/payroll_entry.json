@@ -18,6 +18,7 @@
    "dt": "Payroll Entry",
    "fieldname": "employee",
    "fieldtype": "Link",
+   "hidden": "1",
    "idx": "32",
    "insert_after": "dimension_col_break",
    "is_system_generated": "1",
@@ -32,6 +33,7 @@
    "dt": "Payroll Entry",
    "fieldname": "bank_entry_created",
    "fieldtype": "Check",
+   "hidden": "1",
    "idx": "0",
    "insert_after": "salary_slips_submitted",
    "label": "Bank Entry Created",
@@ -45,6 +47,7 @@
    "dt": "Payroll Entry",
    "fieldname": "month_name",
    "fieldtype": "Data",
+   "hidden": "1",
    "idx": "0",
    "insert_after": "end_date",
    "label": "Month Name",
@@ -55,6 +58,46 @@
  ],
  "doctype": "Payroll Entry",
  "property_setters": [
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "accounting_dimensions_section",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-accounting_dimensions_section-collapsible",
+   "property": "collapsible",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "accounting_dimensions_section",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-accounting_dimensions_section-label",
+   "property": "label",
+   "property_type": "Data",
+   "value": "Accounting & Payment"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "bank_account",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-bank_account-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "branch",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-branch-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
   {
    "doc_type": "Payroll Entry",
    "doctype_or_field": "DocField",
@@ -100,6 +143,16 @@
    "doctype_or_field": "DocField",
    "field_name": "currency",
    "module": "People and Payroll",
+   "name": "Payroll Entry-currency-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "currency",
+   "module": "People and Payroll",
    "name": "Payroll Entry-currency-in_list_view",
    "property": "in_list_view",
    "property_type": "Check",
@@ -108,10 +161,50 @@
   {
    "doc_type": "Payroll Entry",
    "doctype_or_field": "DocField",
+   "field_name": "deduct_tax_for_unsubmitted_tax_exemption_proof",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-deduct_tax_for_unsubmitted_tax_exemption_proof-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "designation",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-designation-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
    "field_name": "end_date",
    "module": "People and Payroll",
    "name": "Payroll Entry-end_date-in_list_view",
    "property": "in_list_view",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "exchange_rate",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-exchange_rate-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "grade",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-grade-hidden",
+   "property": "hidden",
    "property_type": "Check",
    "value": "1"
   },
@@ -134,7 +227,7 @@
    "name": "Payroll Entry-main-field_order",
    "property": "field_order",
    "property_type": "Data",
-   "value": "[\"select_payroll_period\", \"posting_date\", \"company\", \"wps_report_reference\", \"column_break_5\", \"currency\", \"exchange_rate\", \"payroll_payable_account\", \"payroll_clearing_account\", \"status\", \"section_break_cypo\", \"salary_slip_based_on_timesheet\", \"payroll_frequency\", \"start_date\", \"end_date\", \"month_name\", \"column_break_13\", \"deduct_tax_for_unsubmitted_tax_exemption_proof\", \"employees_tab\", \"section_break_17\", \"branch\", \"department\", \"column_break_21\", \"designation\", \"grade\", \"number_of_employees\", \"section_break_24\", \"employees\", \"section_break_26\", \"validate_attendance\", \"attendance_detail_html\", \"accounting_dimensions_tab\", \"accounting_dimensions_section\", \"cost_center\", \"dimension_col_break\", \"employee\", \"project\", \"account\", \"payment_account\", \"column_break_35\", \"bank_account\", \"salary_slips_created\", \"salary_slips_submitted\", \"overtime_step\", \"bank_entry_created\", \"failure_details_section\", \"error_message\", \"section_break_41\", \"amended_from\", \"connections_tab\"]"
+   "value": "[\"select_payroll_period\", \"posting_date\", \"payroll_frequency\", \"company\", \"column_break_5\", \"start_date\", \"end_date\", \"status\", \"salary_slips_created\", \"section_break_cypo\", \"currency\", \"exchange_rate\", \"salary_slip_based_on_timesheet\", \"month_name\", \"column_break_13\", \"deduct_tax_for_unsubmitted_tax_exemption_proof\", \"section_break_17\", \"department\", \"branch\", \"column_break_21\", \"designation\", \"grade\", \"section_break_24\", \"number_of_employees\", \"employees\", \"section_break_26\", \"validate_attendance\", \"attendance_detail_html\", \"accounting_dimensions_section\", \"payroll_payable_account\", \"payroll_clearing_account\", \"cost_center\", \"dimension_col_break\", \"payment_account\", \"project\", \"employee\", \"bank_account\", \"account\", \"salary_slips_submitted\", \"overtime_step\", \"column_break_35\", \"bank_entry_created\", \"employees_tab\", \"accounting_dimensions_tab\", \"failure_details_section\", \"error_message\", \"section_break_41\", \"amended_from\", \"connections_tab\"]"
   },
   {
    "doc_type": "Payroll Entry",
@@ -145,6 +238,26 @@
    "property": "in_list_view",
    "property_type": "Check",
    "value": "1"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "overtime_step",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-overtime_step-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "payment_account",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-payment_account-description",
+   "property": "description",
+   "property_type": "Small Text",
+   "value": ""
   },
   {
    "doc_type": "Payroll Entry",
@@ -169,6 +282,36 @@
   {
    "doc_type": "Payroll Entry",
    "doctype_or_field": "DocField",
+   "field_name": "project",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-project-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "salary_slip_based_on_timesheet",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-salary_slip_based_on_timesheet-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "salary_slips_created",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-salary_slips_created-depends_on",
+   "property": "depends_on",
+   "property_type": "Data",
+   "value": "eval:doc.docstatus==1"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
    "field_name": "salary_slips_created",
    "module": "People and Payroll",
    "name": "Payroll Entry-salary_slips_created-hidden",
@@ -183,6 +326,26 @@
    "module": "People and Payroll",
    "name": "Payroll Entry-start_date-in_list_view",
    "property": "in_list_view",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "status",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-status-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "validate_attendance",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-validate_attendance-hidden",
+   "property": "hidden",
    "property_type": "Check",
    "value": "1"
   }
