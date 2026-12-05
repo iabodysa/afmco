@@ -1531,7 +1531,6 @@ Inbox Workflow Action Limit,الحد الأعلى لإجراءات سير الع
 My Open Submissions,مستنداتي المفتوحة
 My Open Tasks,مهامي المفتوحة
 My Tasks,مهامي
-My Unread Notifications,إشعاراتي غير المقروءة
 My Work,مهامي
 My Work Center,مركز مهامي
 No actions available.,لا توجد إجراءات متاحة.
@@ -15367,7 +15366,6 @@ Unmatched Employees,الموظفون غير المطابقين
 Unmatched Employee List,قائمة الموظفين غير المطابقين
 Attendance Errors,أخطاء الدوام
 Company News,أخبار الشركة
-News,الأخبار
 Footer menu,قائمة تذييل الصفحة
 Official holidays,الإجازات الرسمية
 Upcoming official holidays,الإجازات الرسمية القادمة
@@ -15427,10 +15425,6 @@ Expiration Tomorrow,تنتهي غدًا
 Expiration This Week,تنتهي هذا الأسبوع
 Expiration Next Week,تنتهي الأسبوع القادم
 Awaiting Operations Approval,بانتظار موافقة العمليات
-Next news,الخبر التالي
-Previous news,الخبر السابق
-Pause auto-advance,إيقاف التنقل التلقائي
-Resume auto-advance,تشغيل التنقل التلقائي
 Phone Image,صورة الجوال
 Journal Entry cannot be submitted until Payment Requisition {0} is Paid.,لا يمكن اعتماد قيد اليومية قبل أن تصبح حالة طلب الصرف {0} مدفوع.
 {0} is not a choice of this Accounts Bot question.,{0} ليس من خيارات سؤال بوت المحاسبة.

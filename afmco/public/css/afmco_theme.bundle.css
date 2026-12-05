@@ -111,62 +111,6 @@ html[data-theme="dark"] .es-button:not([data-theme="red"]) {
 	color: var(--primary);
 }
 
-html body.desktop-page .desktop-container > .icons-container {
-	width: 100%;
-	max-width: 560px;
-}
-
-html body.desktop-page .desktop-container > .icons-container > .icons {
-	display: flex;
-	flex-direction: column;
-	gap: 0;
-	background-color: var(--card-bg);
-	border: 1px solid var(--border-color);
-	border-radius: var(--radius-lg);
-	box-shadow: var(--shadow-sm);
-	overflow: hidden;
-}
-
-html body.desktop-page .desktop-container > .icons-container > .icons > .desktop-icon {
-	flex-direction: row;
-	justify-content: flex-start;
-	align-items: center;
-	width: 100%;
-	height: auto;
-	gap: 14px;
-	padding: 11px 16px;
-	border-radius: 0;
-	border-width: 0 0 1px;
-	border-style: solid;
-	border-color: var(--border-color);
-}
-
-html body.desktop-page .desktop-container > .icons-container > .icons > .desktop-icon:last-child {
-	border-bottom-width: 0;
-}
-
-html body.desktop-page .desktop-container > .icons-container > .icons > .desktop-icon:hover {
-	background-color: var(--highlight-color);
-}
-
-html body.desktop-page .desktop-container > .icons-container > .icons > .desktop-icon .icon-link::after {
-	border-radius: 0;
-}
-
-html body.desktop-page .desktop-container > .icons-container > .icons > .desktop-icon > .icon-caption {
-	flex-direction: row;
-	align-items: center;
-	justify-content: space-between;
-	gap: 12px;
-	height: auto;
-	min-width: 0;
-	text-align: start;
-}
-
-html body.desktop-page .desktop-container > .icons-container > .icons > .desktop-icon .icon-title {
-	min-width: 0;
-}
-
 .afmco-progress {
 	position: fixed;
 	inset-inline: 0;

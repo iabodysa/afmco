@@ -1,7 +1,7 @@
 {
  "app": "afmco",
  "charts": [],
- "content": "[{\"id\": \"myTasksHdr\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>My Tasks</b></span>\", \"col\": 12}}, {\"id\": \"myTasksNc1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Pending My Action\", \"col\": 6}}, {\"id\": \"myTasksNc3\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Unread Notifications\", \"col\": 6}}, {\"id\": \"myTasksSc1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Leave Application\", \"col\": 3}}, {\"id\": \"myTasksSc2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Payment Requisition\", \"col\": 3}}, {\"id\": \"myTasksSc3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Awaiting My Approval\", \"col\": 3}}, {\"id\": \"myTasksSc4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Journal Entry\", \"col\": 3}}, {\"id\": \"myTasksQl3\", \"type\": \"quick_list\", \"data\": {\"quick_list_name\": \"Announcements\", \"col\": 6}}, {\"id\": \"myTasksQl2\", \"type\": \"quick_list\", \"data\": {\"quick_list_name\": \"My Unread Notifications\", \"col\": 6}}, {\"id\": \"myTasksQl1\", \"type\": \"quick_list\", \"data\": {\"quick_list_name\": \"My Open Tasks\", \"col\": 12}}]",
+ "content": "[{\"id\": \"myTasksHdr\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>My Tasks</b></span>\", \"col\": 12}}, {\"id\": \"myTasksNc1\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Pending My Action\", \"col\": 12}}, {\"id\": \"myTasksSc1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Leave Application\", \"col\": 3}}, {\"id\": \"myTasksSc2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Payment Requisition\", \"col\": 3}}, {\"id\": \"myTasksSc3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Awaiting My Approval\", \"col\": 3}}, {\"id\": \"myTasksSc4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Journal Entry\", \"col\": 3}}, {\"id\": \"myTasksQl1\", \"type\": \"quick_list\", \"data\": {\"quick_list_name\": \"My Open Tasks\", \"col\": 12}}]",
  "creation": "2020-01-01 00:00:08.000000",
  "custom_blocks": [],
  "doctype": "Workspace",
@@ -57,7 +57,7 @@
    "type": "Link"
   }
  ],
- "modified": "2026-12-03 12:00:00.000000",
+ "modified": "2026-12-05 12:00:00.000000",
  "module": "My Tasks",
  "name": "My Tasks",
  "number_cards": [
@@ -66,12 +66,6 @@
    "idx": 1,
    "label": "Pending My Action",
    "number_card_name": "Pending My Action"
-  },
-  {
-   "doctype": "Workspace Number Card",
-   "idx": 2,
-   "label": "Unread Notifications",
-   "number_card_name": "Unread Notifications"
   }
  ],
  "public": 1,
@@ -82,20 +76,6 @@
    "idx": 1,
    "label": "My Open Tasks",
    "quick_list_filter": "{\"status\":[\"=\",\"Open\"],\"allocated_to\":[\"=\",frappe.session.user]}"
-  },
-  {
-   "doctype": "Workspace Quick List",
-   "document_type": "Notification Log",
-   "idx": 2,
-   "label": "My Unread Notifications",
-   "quick_list_filter": "{\"read\":[\"=\",0]}"
-  },
-  {
-   "doctype": "Workspace Quick List",
-   "document_type": "Note",
-   "idx": 3,
-   "label": "Announcements",
-   "quick_list_filter": "{\"public\":[\"=\",1],\"expire_notification_on\":[\">\",frappe.datetime.now_datetime()]}"
   }
  ],
  "roles": [],
@@ -126,8 +106,8 @@
    "idx": 3,
    "label": "Awaiting My Approval",
    "link_to": "Workflow Action",
-   "type": "DocType",
-   "stats_filter": "{\"status\":[\"=\",\"Open\"]}"
+   "stats_filter": "{\"status\":[\"=\",\"Open\"]}",
+   "type": "DocType"
   },
   {
    "color": "Grey",

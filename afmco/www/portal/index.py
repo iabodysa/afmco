@@ -19,8 +19,6 @@ SUPPORT_URL = "https://care.afmco.sa/"
 APEX_URL = "https://apex.afmco.sa"
 APP_URL = f"https://{DESK_HOST}"
 PAGE_LANGUAGES = ("en", "ar")
-NEWS_SLIDESHOW = "Portal News"
-NEWS_LIMIT = 10
 ANNOUNCEMENTS_ROUTE = "announcements"
 HOLIDAY_LIMIT = 6
 SHOW_EMPLOYEE_APP_CARD = False
@@ -41,7 +39,6 @@ def get_context(context):
 		{"href": "#help", "label": _("Help")},
 	]
 	context.services = get_services()
-	context.news = get_news()
 	context.announcement = get_announcement()
 	context.holidays = get_holidays()
 	context.hr_contacts = get_hr_contacts()
@@ -86,21 +83,6 @@ def get_portal_entry(is_guest, is_website_user):
 	if is_website_user:
 		return f"{APP_URL}/me", _("Continue to your account")
 	return f"{APP_URL}/desk", _("Continue to your workspace")
-
-
-def get_news():
-	news = frappe.get_all(
-		"Website Slideshow Item",
-		filters={"parenttype": "Website Slideshow", "parent": NEWS_SLIDESHOW},
-		fields=["image", "custom_phone_image", "heading", "description", "url"],
-		order_by="idx asc",
-		limit=NEWS_LIMIT,
-	)
-	for item in news:
-		image = item.image or HERO_IMAGE
-		item.desktop_image = get_portal_image(image, "desktop")
-		item.thumb_image = get_portal_image(image, "thumb") or image
-	return news
 
 
 def get_portal_image(image, size):

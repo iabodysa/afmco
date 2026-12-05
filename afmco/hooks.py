@@ -25,12 +25,17 @@ page_renderer = [
 	"afmco.overrides.doctype_case_page.DocTypeCaseNotFoundPage",
 ]
 
-app_include_css = ["afmco_form_grid.bundle.css", "afmco_theme.bundle.css"]
+app_include_css = [
+	"afmco_form_grid.bundle.css",
+	"afmco_theme.bundle.css",
+	"desk_home.bundle.css",
+]
 
 app_include_js = [
 	"accounts_bot_choice.bundle.js",
 	"list_column_width.bundle.js",
 	"afmco_theme.bundle.js",
+	"desk_home.bundle.js",
 ]
 
 web_include_css = "/assets/afmco/css/login.css"
