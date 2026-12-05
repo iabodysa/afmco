@@ -16,7 +16,7 @@
    "fieldname": "remark",
    "fieldtype": "Data",
    "idx": "22",
-   "insert_after": "section_break_fxsje",
+   "insert_after": "remark_section",
    "label": "Remark",
    "module": "People and Payroll",
    "name": "Additional Salary-remark",
@@ -32,6 +32,55 @@
    "label": "Recurring Period",
    "module": "People and Payroll",
    "name": "Additional Salary-section_break_fxsje"
+  },
+  {
+   "dt": "Additional Salary",
+   "fieldname": "column_break_payroll_date",
+   "fieldtype": "Column Break",
+   "insert_after": "amount",
+   "module": "People and Payroll",
+   "name": "Additional Salary-column_break_payroll_date"
+  },
+  {
+   "dt": "Additional Salary",
+   "fieldname": "column_break_extra_hours",
+   "fieldtype": "Column Break",
+   "insert_after": "currency",
+   "module": "People and Payroll",
+   "name": "Additional Salary-column_break_extra_hours"
+  },
+  {
+   "dt": "Additional Salary",
+   "fieldname": "remark_section",
+   "fieldtype": "Section Break",
+   "hide_border": 1,
+   "insert_after": "extra_hours",
+   "module": "People and Payroll",
+   "name": "Additional Salary-remark_section"
+  },
+  {
+   "dt": "Additional Salary",
+   "fieldname": "column_break_to_date",
+   "fieldtype": "Column Break",
+   "insert_after": "from_date",
+   "module": "People and Payroll",
+   "name": "Additional Salary-column_break_to_date"
+  },
+  {
+   "dt": "Additional Salary",
+   "fieldname": "column_break_disabled",
+   "fieldtype": "Column Break",
+   "insert_after": "to_date",
+   "module": "People and Payroll",
+   "name": "Additional Salary-column_break_disabled"
+  },
+  {
+   "dt": "Additional Salary",
+   "fieldname": "column_break_recurring_end",
+   "fieldtype": "Column Break",
+   "insert_after": "disabled",
+   "module": "People and Payroll",
+   "name": "Additional Salary-column_break_recurring_end"
   }
  ],
  "doctype": "Additional Salary",
@@ -107,7 +156,7 @@
    "name": "Additional Salary-main-field_order",
    "property": "field_order",
    "property_type": "Data",
-   "value": "[\"employee\", \"employee_name\", \"column_break_5\", \"company\", \"department\", \"salary_details_section\", \"salary_component\", \"type\", \"amount\", \"payroll_date\", \"currency\", \"column_break_8\", \"remark\", \"extra_hours\", \"overwrite_salary_structure_amount\", \"deduct_full_tax_on_selected_payroll_date\", \"section_break_fxsje\", \"from_date\", \"to_date\", \"disabled\", \"properties_and_references_section\", \"naming_series\", \"is_recurring\", \"custom_column_break_q6hc5\", \"amended_from\", \"custom_loan\", \"ref_doctype\", \"ref_docname\"]"
+   "value": "[\"employee\", \"employee_name\", \"column_break_5\", \"department\", \"company\", \"salary_details_section\", \"salary_component\", \"type\", \"column_break_8\", \"amount\", \"column_break_payroll_date\", \"payroll_date\", \"currency\", \"column_break_extra_hours\", \"extra_hours\", \"remark_section\", \"remark\", \"section_break_fxsje\", \"from_date\", \"column_break_to_date\", \"to_date\", \"column_break_disabled\", \"disabled\", \"column_break_recurring_end\", \"properties_and_references_section\", \"is_recurring\", \"overwrite_salary_structure_amount\", \"deduct_full_tax_on_selected_payroll_date\", \"custom_column_break_q6hc5\", \"naming_series\", \"custom_loan\", \"amended_from\", \"ref_doctype\", \"ref_docname\"]"
   },
   {
    "doc_type": "Additional Salary",
@@ -117,7 +166,7 @@
    "module": "People and Payroll",
    "name": "Additional Salary-naming_series-options",
    "property": "options",
-   "property_type": "Text",
+   "property_type": "Small Text",
    "value": "HR-ADS-.YY.-.MM.-"
   },
   {
@@ -181,6 +230,16 @@
    "property": "in_list_view",
    "property_type": "Check",
    "value": "1"
+  },
+  {
+   "doc_type": "Additional Salary",
+   "doctype_or_field": "DocField",
+   "field_name": "payroll_date",
+   "module": "People and Payroll",
+   "name": "Additional Salary-payroll_date-description",
+   "property": "description",
+   "property_type": "Small Text",
+   "value": ""
   }
  ],
  "sync_on_migrate": 1

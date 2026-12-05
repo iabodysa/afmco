@@ -8,12 +8,16 @@
  "engine": "InnoDB",
  "field_order": [
   "employee",
-  "employee_name",
-  "from_date",
   "column_break_status",
+  "employee_name",
+  "dates_section",
+  "from_date",
+  "column_break_from_date",
   "status",
-  "released_by",
+  "column_break_released_on",
   "released_on",
+  "column_break_released_by",
+  "released_by",
   "section_break_reason",
   "reason"
  ],
@@ -29,12 +33,20 @@
    "search_index": 1
   },
   {
+   "fieldname": "column_break_status",
+   "fieldtype": "Column Break"
+  },
+  {
    "fetch_from": "employee.employee_name",
    "fieldname": "employee_name",
    "fieldtype": "Data",
    "in_list_view": 1,
    "label": "Employee Name",
    "read_only": 1
+  },
+  {
+   "fieldname": "dates_section",
+   "fieldtype": "Section Break"
   },
   {
    "default": "Today",
@@ -45,7 +57,7 @@
    "reqd": 1
   },
   {
-   "fieldname": "column_break_status",
+   "fieldname": "column_break_from_date",
    "fieldtype": "Column Break"
   },
   {
@@ -60,16 +72,24 @@
    "search_index": 1
   },
   {
-   "fieldname": "released_by",
-   "fieldtype": "Link",
-   "label": "Released By",
-   "options": "User",
-   "read_only": 1
+   "fieldname": "column_break_released_on",
+   "fieldtype": "Column Break"
   },
   {
    "fieldname": "released_on",
    "fieldtype": "Datetime",
    "label": "Released On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_released_by",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "released_by",
+   "fieldtype": "Link",
+   "label": "Released By",
+   "options": "User",
    "read_only": 1
   },
   {
@@ -84,7 +104,7 @@
   }
  ],
  "links": [],
- "modified": "2026-12-05 20:00:00.000000",
+ "modified": "2026-12-05 22:00:00.000000",
  "modified_by": "Administrator",
  "module": "People and Payroll",
  "name": "Salary Payment Hold",

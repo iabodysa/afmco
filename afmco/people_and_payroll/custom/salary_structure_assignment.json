@@ -108,6 +108,14 @@
    "module": "People and Payroll",
    "name": "Salary Structure Assignment-transportation_allowance",
    "options": "currency"
+  },
+  {
+   "dt": "Salary Structure Assignment",
+   "fieldname": "structure_section",
+   "fieldtype": "Section Break",
+   "insert_after": "grade",
+   "module": "People and Payroll",
+   "name": "Salary Structure Assignment-structure_section"
   }
  ],
  "doctype": "Salary Structure Assignment",
@@ -220,7 +228,7 @@
    "name": "Salary Structure Assignment-main-field_order",
    "property": "field_order",
    "property_type": "Data",
-   "value": "[\"employee\", \"employee_name\", \"column_break_6\", \"department\", \"designation\", \"grade\", \"column_break_11\", \"salary_structure\", \"from_date\", \"income_tax_slab\", \"company\", \"currency\", \"section_break_7\", \"base\", \"housing_allowance\", \"housing\", \"transportation_allowance\", \"food_allowance\", \"column_break_9\", \"variable\", \"commission\", \"supervisor_allowance\", \"attendance_allowance\", \"column_break_kjvm\", \"leave_encashment_amount_per_day\", \"annual_gross_earning\", \"ctc\", \"salary_update\", \"employee_benefits_section\", \"max_benefits\", \"employee_benefits\", \"opening_balances_section\", \"taxable_earnings_till_date\", \"column_break_20\", \"tax_deducted_till_date\", \"column_break_15\", \"column_break_17\", \"section_break_17\", \"payroll_payable_account\", \"payroll_cost_centers\", \"amended_from\"]"
+   "value": "[\"employee\", \"employee_name\", \"column_break_6\", \"department\", \"designation\", \"grade\", \"income_tax_slab\", \"company\", \"currency\", \"structure_section\", \"salary_structure\", \"column_break_11\", \"from_date\", \"section_break_7\", \"base\", \"housing_allowance\", \"housing\", \"column_break_9\", \"transportation_allowance\", \"food_allowance\", \"column_break_kjvm\", \"variable\", \"commission\", \"column_break_15\", \"supervisor_allowance\", \"attendance_allowance\", \"leave_encashment_amount_per_day\", \"annual_gross_earning\", \"ctc\", \"salary_update\", \"employee_benefits_section\", \"max_benefits\", \"employee_benefits\", \"opening_balances_section\", \"taxable_earnings_till_date\", \"column_break_20\", \"tax_deducted_till_date\", \"column_break_17\", \"section_break_17\", \"payroll_payable_account\", \"payroll_cost_centers\", \"amended_from\"]"
   },
   {
    "doc_type": "Salary Structure Assignment",
@@ -281,6 +289,16 @@
    "property": "label",
    "property_type": "Data",
    "value": "Increase Allowance"
+  },
+  {
+   "doc_type": "Salary Structure Assignment",
+   "doctype_or_field": "DocField",
+   "field_name": "employee_benefits_section",
+   "module": "People and Payroll",
+   "name": "Salary Structure Assignment-employee_benefits_section-collapsible",
+   "property": "collapsible",
+   "property_type": "Check",
+   "value": "1"
   }
  ],
  "sync_on_migrate": 1

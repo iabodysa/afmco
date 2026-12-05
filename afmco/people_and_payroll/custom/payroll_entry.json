@@ -54,6 +54,22 @@
    "module": "People and Payroll",
    "name": "Payroll Entry-month_name",
    "read_only": "1"
+  },
+  {
+   "dt": "Payroll Entry",
+   "fieldname": "column_break_end_date",
+   "fieldtype": "Column Break",
+   "insert_after": "start_date",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-column_break_end_date"
+  },
+  {
+   "dt": "Payroll Entry",
+   "fieldname": "column_break_frequency",
+   "fieldtype": "Column Break",
+   "insert_after": "status",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-column_break_frequency"
   }
  ],
  "doctype": "Payroll Entry",
@@ -227,7 +243,7 @@
    "name": "Payroll Entry-main-field_order",
    "property": "field_order",
    "property_type": "Data",
-   "value": "[\"select_payroll_period\", \"posting_date\", \"payroll_frequency\", \"company\", \"column_break_5\", \"start_date\", \"end_date\", \"status\", \"salary_slips_created\", \"section_break_cypo\", \"currency\", \"exchange_rate\", \"salary_slip_based_on_timesheet\", \"month_name\", \"column_break_13\", \"deduct_tax_for_unsubmitted_tax_exemption_proof\", \"section_break_17\", \"department\", \"branch\", \"column_break_21\", \"designation\", \"grade\", \"section_break_24\", \"number_of_employees\", \"employees\", \"section_break_26\", \"validate_attendance\", \"attendance_detail_html\", \"accounting_dimensions_section\", \"payroll_payable_account\", \"payroll_clearing_account\", \"cost_center\", \"dimension_col_break\", \"payment_account\", \"project\", \"employee\", \"bank_account\", \"account\", \"salary_slips_submitted\", \"overtime_step\", \"column_break_35\", \"bank_entry_created\", \"employees_tab\", \"accounting_dimensions_tab\", \"failure_details_section\", \"error_message\", \"section_break_41\", \"amended_from\", \"connections_tab\"]"
+   "value": "[\"select_payroll_period\", \"posting_date\", \"salary_slips_created\", \"column_break_5\", \"start_date\", \"column_break_end_date\", \"end_date\", \"status\", \"column_break_frequency\", \"payroll_frequency\", \"wps_report_reference\", \"section_break_cypo\", \"currency\", \"exchange_rate\", \"salary_slip_based_on_timesheet\", \"month_name\", \"column_break_13\", \"deduct_tax_for_unsubmitted_tax_exemption_proof\", \"section_break_17\", \"company\", \"column_break_21\", \"department\", \"branch\", \"designation\", \"grade\", \"section_break_24\", \"number_of_employees\", \"employees\", \"section_break_26\", \"validate_attendance\", \"attendance_detail_html\", \"accounting_dimensions_section\", \"payroll_payable_account\", \"payroll_clearing_account\", \"dimension_col_break\", \"cost_center\", \"payment_account\", \"project\", \"employee\", \"bank_account\", \"account\", \"salary_slips_submitted\", \"overtime_step\", \"column_break_35\", \"bank_entry_created\", \"employees_tab\", \"accounting_dimensions_tab\", \"failure_details_section\", \"error_message\", \"section_break_41\", \"amended_from\", \"connections_tab\"]"
   },
   {
    "doc_type": "Payroll Entry",

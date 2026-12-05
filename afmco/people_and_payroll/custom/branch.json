@@ -15,7 +15,7 @@
    "dt": "Branch",
    "fieldname": "human_resources_section",
    "fieldtype": "Section Break",
-   "insert_after": "branch",
+   "insert_after": "column_break_branch",
    "label": "Human Resources",
    "module": "People and Payroll",
    "name": "Branch-human_resources_section"
@@ -40,6 +40,22 @@
    "module": "People and Payroll",
    "name": "Branch-ticket_allowance",
    "non_negative": 1
+  },
+  {
+   "dt": "Branch",
+   "fieldname": "column_break_branch",
+   "fieldtype": "Column Break",
+   "insert_after": "branch",
+   "module": "People and Payroll",
+   "name": "Branch-column_break_branch"
+  },
+  {
+   "dt": "Branch",
+   "fieldname": "column_break_ticket_allowance",
+   "fieldtype": "Column Break",
+   "insert_after": "ticket_allowance",
+   "module": "People and Payroll",
+   "name": "Branch-column_break_ticket_allowance"
   }
  ],
  "doctype": "Branch",
@@ -53,6 +69,16 @@
    "property": "collapsible",
    "property_type": "Check",
    "value": "1"
+  },
+  {
+   "doc_type": "Branch",
+   "doctype_or_field": "DocType",
+   "field_name": null,
+   "module": "People and Payroll",
+   "name": "Branch-main-field_order",
+   "property": "field_order",
+   "property_type": "Data",
+   "value": "[\"branch\", \"column_break_branch\", \"human_resources_section\", \"loan_restructure_limit\", \"delinquent_limit\", \"ticket_allowance\", \"column_break_ticket_allowance\", \"custom_zatca_branch_configuration\", \"custom_company\", \"custom_column_break_gmyw1\", \"custom_company_address\", \"custom_street\", \"custom_additional_street\", \"custom_building_number\", \"custom_city\", \"custom_postal_code\", \"custom_district\", \"custom_section_break_yzl02\", \"custom_branch_ids\"]"
   }
  ],
  "sync_on_migrate": 1
