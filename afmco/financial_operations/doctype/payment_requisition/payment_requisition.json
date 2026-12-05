@@ -13,6 +13,15 @@
   "summary_end_section",
   "details_tab",
   "role",
+  "section_payment_approver",
+  "payment_type",
+  "mode_of_payment",
+  "column_break_payment_type",
+  "cost_center",
+  "column_break_project",
+  "project",
+  "column_break_payment_approver",
+  "payment_approver",
   "urgency_and_status_section",
   "verify_payment",
   "if_it__urgent",
@@ -26,22 +35,10 @@
   "payment_details_section",
   "amount",
   "column_break_amount",
-  "payment_type",
-  "mode_of_payment",
-  "column_break_payment_type",
   "tax_invoice_number",
   "open_reference_document",
-  "section_payment_approver",
-  "cost_center",
-  "column_break_project",
-  "project",
-  "column_break_payment_approver",
-  "payment_approver",
-  "section_beneficiary_employee",
-  "naming_series",
-  "amount_in_words",
-  "paid_amount_cf",
-  "column_break_beneficiary_employee",
+  "column_break_reference",
+  "column_break_request_end",
   "section_sadad",
   "sadad_biller_code",
   "column_break_sadad",
@@ -54,6 +51,11 @@
   "column_break_bank_account",
   "bank_payment_date",
   "jv_status",
+  "section_beneficiary_employee",
+  "naming_series",
+  "amount_in_words",
+  "paid_amount_cf",
+  "column_break_beneficiary_employee",
   "section_workflow",
   "accounts_bot_status",
   "accounts_bot_updated",
@@ -144,6 +146,7 @@
   {
    "fieldname": "beneficiary_information_section",
    "fieldtype": "Section Break",
+   "hide_border": 1,
    "label": "Payment Request"
   },
   {
@@ -219,6 +222,14 @@
    "fieldname": "open_reference_document",
    "fieldtype": "Button",
    "label": "Open Reference Document"
+  },
+  {
+   "fieldname": "column_break_reference",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_request_end",
+   "fieldtype": "Column Break"
   },
   {
    "fieldname": "section_payment_approver",
@@ -514,7 +525,7 @@
    "link_fieldname": "expense_request_cf"
   }
  ],
- "modified": "2026-12-05 22:00:00.000000",
+ "modified": "2026-12-05 23:00:00.000000",
  "module": "Financial Operations",
  "name": "Payment Requisition",
  "naming_rule": "By \"Naming Series\" field",
