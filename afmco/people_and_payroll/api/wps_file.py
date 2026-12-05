@@ -25,7 +25,7 @@ def preview(company, payroll_entry=None):
 @frappe.whitelist(methods=["GET"])
 def download(company, payroll_entry=None, file_format=DEFAULT_BANK_FORMAT):
 	check_access()
-	return {"files": build_file(issuable_slips(company, payroll_entry), file_format)}
+	return build_file(issuable_slips(company, payroll_entry), file_format, f"WPS_Report_{payroll_entry}")
 
 
 @frappe.whitelist(methods=["GET"])

@@ -192,9 +192,8 @@ class WpsFile {
 			return;
 		}
 		frappe.call({ method: `${WPS_API}.download`, type: "GET", args, freeze: true }).then((r) => {
-			const { files } = r.message;
-			this.issued = { filename: files.map((file) => file.filename), file_format: args.file_format };
-			files.forEach((file, index) => setTimeout(() => this.save(file), index * 400));
+			this.issued = { filename: r.message.filename, file_format: args.file_format };
+			this.save(r.message);
 		});
 	}
 

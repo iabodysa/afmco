@@ -211,21 +211,11 @@ def get_file_groups(slips):
 	}
 
 
-def build_file(slips, file_format):
+def build_file(slips, file_format, archive_name):
 	if file_format not in BANK_FORMATS:
 		frappe.throw(_("Unknown file format {0}", context="WPS File").format(file_format))
-	files, bat_script = bank_files(slips, file_format, "CSV", [])
-	if len(files) > 1:
-		files = [*files, {"filename": "generate_wps_files.bat", "content": bat_script}]
-	return [
-		{
-			"filename": file["filename"],
-			"content": base64.b64encode(
-				file["content"].encode("utf-8") if isinstance(file["content"], str) else file["content"]
-			).decode("ascii"),
-		}
-		for file in files
-	]
+	filename, content = package_files(slips, file_format, "CSV", [], archive_name)
+	return {"filename": filename, "content": base64.b64encode(content).decode("ascii")}
 
 
 def bank_files(slips, bank_format, file_type, payroll_entries):
