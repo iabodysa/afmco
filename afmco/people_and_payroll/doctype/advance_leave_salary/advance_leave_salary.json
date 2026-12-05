@@ -406,7 +406,7 @@
    "link_fieldname": "tax_invoice_number"
   }
  ],
- "modified": "2026-12-02 01:02:00.000000",
+ "modified": "2026-12-05 20:00:00.000000",
  "module": "People and Payroll",
  "name": "Advance Leave Salary",
  "naming_rule": "By \"Naming Series\" field",
@@ -426,7 +426,7 @@
    "write": 1
   }
  ],
- "quick_entry": 1,
+ "quick_entry": 0,
  "sort_field": "modified",
  "sort_order": "DESC",
  "track_changes": 1,

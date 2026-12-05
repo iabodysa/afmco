@@ -799,6 +799,10 @@ frappe.ui.form.on('Advance Leave Salary', {
   },
   employee: function(frm) {
         updateDashboards(frm);
+        if (frm.is_new() && frm.doc.employee) {
+          frappe.xcall('afmco.people_and_payroll.api.advance_leave_salary.payment_account', { doctype: frm.doctype, employee: frm.doc.employee }, 'GET')
+            .then((account_no) => frm.set_value('account_no', account_no));
+        }
     },
   create_sadad_pr: function(frm) {
         let VisaAmount = frm.doc.days1 === '30' ? 200 : frm.doc.days1 === '60' ? 200 : frm.doc.days1 === '90' ? 300 : frm.doc.days1 === '120' ? 400 : 0;

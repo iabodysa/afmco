@@ -3,8 +3,9 @@
 
 import frappe
 from frappe import _
-from frappe.utils import cint, getdate, now_datetime
+from frappe.utils import cint, getdate, now_datetime, nowdate
 
+from afmco.people_and_payroll.doctype.temporary_iban.temporary_iban import PAYMENT_DOCTYPES, get_payment_bank
 from afmco.people_and_payroll.utils.advance_leave_salary import (
     ADVANCE_LEAVE_SALARY,
     EXTEND,
@@ -94,3 +95,12 @@ def end_of_service_years(start: str, end: str, employee: str | None = None) -> f
     if employee:
         frappe.has_permission("Employee", "read", employee, throw=True)
     return service_value(start, end, unpaid_leave(employee))
+
+
+@frappe.whitelist(methods=["GET"])
+def payment_account(doctype: str, employee: str) -> str | None:
+    if doctype not in PAYMENT_DOCTYPES:
+        frappe.throw(_("Not permitted"), frappe.PermissionError)
+    frappe.has_permission(doctype, "create", throw=True)
+    frappe.has_permission("Employee", "read", employee, throw=True)
+    return get_payment_bank(employee, nowdate()).account_no

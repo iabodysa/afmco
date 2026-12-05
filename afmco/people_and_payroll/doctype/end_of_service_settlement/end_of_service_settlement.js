@@ -2,6 +2,12 @@ frappe.ui.form.on('End of Service Settlement', {
     
     onload(frm) {
     },
+  employee: function(frm) {
+    if (frm.is_new() && frm.doc.employee) {
+      frappe.xcall('afmco.people_and_payroll.api.advance_leave_salary.payment_account', { doctype: frm.doctype, employee: frm.doc.employee }, 'GET')
+        .then((account_no) => frm.set_value('account_no', account_no));
+    }
+  },
   before_save: function(frm) {
       ['salary_per_day', 'duration_of_service', 'dos_years', 'cva_total','total_eos', 'deductions', 'amount'].forEach(field => {
       frm.set_df_property(field, 'read_only', 0);

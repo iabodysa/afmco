@@ -575,7 +575,7 @@
    "link_fieldname": "tax_invoice_number"
   }
  ],
- "modified": "2026-12-03 00:40:00.000000",
+ "modified": "2026-12-05 20:00:00.000000",
  "module": "People and Payroll",
  "name": "End of Service Settlement",
  "naming_rule": "By \"Naming Series\" field",
@@ -652,7 +652,7 @@
    "role": "Accountant Bot"
   }
  ],
- "quick_entry": 1,
+ "quick_entry": 0,
  "sort_field": "modified",
  "sort_order": "DESC",
  "title_field": "employee_name",
