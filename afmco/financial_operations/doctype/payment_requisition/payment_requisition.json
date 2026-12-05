@@ -90,7 +90,8 @@
   {
    "fieldname": "details_tab",
    "fieldtype": "Tab Break",
-   "label": "Details"
+   "label": "Details",
+   "show_dashboard": 1
   },
   {
    "fetch_from": "payment_approver.roles",
@@ -513,7 +514,7 @@
    "link_fieldname": "expense_request_cf"
   }
  ],
- "modified": "2026-12-05 15:30:00.000000",
+ "modified": "2026-12-05 22:00:00.000000",
  "module": "Financial Operations",
  "name": "Payment Requisition",
  "naming_rule": "By \"Naming Series\" field",
