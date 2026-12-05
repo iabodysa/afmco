@@ -17709,3 +17709,7 @@ This journal entry does not pay held salaries.,هذا القيد لا يتضمن
 You have no new notifications,لا توجد لديك إشعارات جديدة
 as_of,حتى تاريخ
 Payroll Entry,مسير الرواتب,Payment Requisition
+Department,القسم,Payroll Employee Detail
+Is Salary Withheld,الراتب محجوز,Payroll Employee Detail
+Payroll Entries,مسيرات الرواتب
+New Payroll Entry,مسير رواتب جديد
