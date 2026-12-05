@@ -141,7 +141,7 @@
 			this.body.empty().append(this.head(d));
 			const figures = this.figures(d);
 			if (figures) this.body.append(figures);
-			if (filled.length) this.body.append(`<div class="efs-grid efs-cols-${filled.length === 4 ? 2 : Math.min(filled.length, 3)}">${filled.map((key) => this.card(key, d[key])).join("")}</div>`);
+			if (filled.length) this.body.append(`<div class="efs-grid">${filled.map((key) => this.card(key, d[key])).join("")}</div>`);
 			if (empty.length) this.body.append(this.none(empty));
 		}
 
@@ -166,7 +166,7 @@
 				[__("Date of Birth"), day(e.date_of_birth)],
 				[__("Iqama Expiry"), day(e.iqama_expiration_date)],
 			].filter((fact) => fact[1]);
-			card.find(".efs-facts").html(facts.map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${value}</dd></div>`).join(""));
+			card.find(".efs-facts").addClass(`efs-cols-${facts.length > 4 ? Math.ceil(facts.length / 2) : facts.length}`).html(facts.map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${value}</dd></div>`).join(""));
 			return card;
 		}
 
