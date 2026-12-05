@@ -74,7 +74,6 @@ def unpaid_held_slips(holds):
 				"end_date": period,
 				"docstatus": 1,
 				"payment_hold": 1,
-				"hold": 0,
 				"net_pay": [">", 0],
 				"payroll_entry": ["is", "set"],
 			},

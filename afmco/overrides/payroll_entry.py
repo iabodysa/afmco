@@ -9,7 +9,7 @@ from frappe.utils import flt, fmt_money, getdate, today
 
 from afmco.overrides.employee import employees_on_hold
 from afmco.people_and_payroll.utils.iban import recorded_swift_codes
-from afmco.people_and_payroll.utils.wps_file import HOLD_GROUP, group_by_labor_office
+from afmco.people_and_payroll.utils.wps_file import group_by_labor_office
 from afmco.overrides.leave_application import employees_not_returned
 from afmco.people_and_payroll.utils.payroll_check import held_employee_rows, payroll_check
 
@@ -317,7 +317,6 @@ def build_bank_entry(payroll_entry, fees):
 			"net_pay",
 			"cost_center",
 			"remark",
-			"hold",
 			"labor_office_file_number",
 		],
 		{"payment_hold": 0},
@@ -336,7 +335,6 @@ def build_bank_entry(payroll_entry, fees):
 		)
 
 	wps_files = group_by_labor_office(slips)
-	wps_files.pop(HOLD_GROUP, None)
 	if not wps_files:
 		frappe.throw(_("No salary slips with net pay in this payroll entry", context="WPS File"))
 	paid = [slip for file_slips in wps_files.values() for slip in file_slips]

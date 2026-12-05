@@ -52,7 +52,7 @@ function build_options(filters, subtitle) {
 		has_loan && { fieldname: "total_loan_repayment", numeric: true },
 		{ fieldname: "net_pay", numeric: true },
 		{ fieldname: "bank_account_no" },
-		{ fieldname: "hold" },
+		{ fieldname: "payment_hold" },
 	].filter(Boolean);
 	columns.forEach((col) => {
 		col.label = __(frappe.meta.get_label("Salary Slip", col.fieldname));
@@ -91,8 +91,8 @@ function build_options(filters, subtitle) {
 				),
 			];
 			const cell = (slip, col) => {
-				if (col.fieldname === "hold") {
-					return slip.hold ? __("Hold") : "";
+				if (col.fieldname === "payment_hold") {
+					return slip.payment_hold ? col.label : "";
 				}
 				return col.numeric
 					? money(slip[col.fieldname])

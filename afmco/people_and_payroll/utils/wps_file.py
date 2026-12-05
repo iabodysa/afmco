@@ -45,7 +45,6 @@ SUBMITTED_FIELDS = (
 	"deduction33",
 	"remark",
 	"net_pay",
-	"hold",
 	"start_date",
 	"end_date",
 	"company",
@@ -82,7 +81,6 @@ EMP_HEADERS_SIBC = [
 	"Net Pay",
 	"Remark",
 ]
-HOLD_GROUP = "WPS_HOLD_FILE"
 NO_OFFICE_GROUP = "NO_LABOR_OFFICE"
 SLIP_BATCH = 1_000
 PAYROLL_SETTINGS = "Payroll Settings"
@@ -108,7 +106,6 @@ def get_slips(company, payroll_entry):
 			"payroll_entry",
 			"iban_holder_name",
 			"labor_office_file_number",
-			"hold",
 			"end_date",
 			"rounded_total",
 			*FILE_FIELDS,
@@ -181,7 +178,6 @@ def get_problems(slips):
 
 def get_file_groups(slips):
 	grouped = group_by_labor_office(slips)
-	hold = grouped.pop(HOLD_GROUP, [])
 	offices = [office for office in grouped if office != NO_OFFICE_GROUP]
 	crs = {}
 	if offices:
@@ -207,7 +203,6 @@ def get_file_groups(slips):
 		"employees_count": sum(file["employees_count"] for file in files),
 		"total_net_pay": flt(sum(file["total_net_pay"] for file in files), 2),
 		"rounded_total": flt(sum(file["rounded_total"] for file in files), 2),
-		"hold": {"employees_count": len(hold), "total_net_pay": flt(sum(row.net_pay for row in hold), 2)},
 	}
 
 
@@ -291,12 +286,6 @@ def email_body(company, payroll_entry, payment_requisition=None):
 				"total": f"{groups['total_net_pay']:,.2f}",
 				"rounded": f"{groups['rounded_total']:,.0f}",
 			},
-			"hold": {
-				"count": groups["hold"]["employees_count"],
-				"total": f"{groups['hold']['total_net_pay']:,.2f}",
-				"file_count": groups["employees_count"] + groups["hold"]["employees_count"],
-				"file_total": f"{groups['total_net_pay'] + groups['hold']['total_net_pay']:,.2f}",
-			},
 			"notes": md_to_html(email_setting("wps_email_notes")),
 			"closing": md_to_html(email_setting("wps_email_closing")),
 		},
@@ -312,31 +301,23 @@ def email_setting(fieldname):
 
 def group_by_labor_office(slips):
 	grouped = {}
-	hold_slips = []
 	for slip in slips:
-		if slip.get("hold") == 1:
-			hold_slips.append(slip)
-			continue
 		if not slip.get("net_pay") or slip["net_pay"] <= 0:
 			continue
 		grouped.setdefault(slip.get("labor_office_file_number") or NO_OFFICE_GROUP, []).append(slip)
-	if hold_slips:
-		grouped[HOLD_GROUP] = hold_slips
 	return grouped
 
 
 def build_bank_files(grouped, bank_format, file_type):
 	files, bat_blocks = [], []
 	for office, slips in grouped.items():
-		is_hold_file = office == HOLD_GROUP
-		if not is_hold_file:
-			slips = [slip for slip in slips if slip.get("net_pay") and slip["net_pay"] > 0]
-			if not slips:
-				continue
+		slips = [slip for slip in slips if slip.get("net_pay") and slip["net_pay"] > 0]
+		if not slips:
+			continue
 		total_net = sum(slip.get("net_pay", 0) for slip in slips)
 		corporation = ""
 		corporation_cr = ""
-		if not is_hold_file and office != NO_OFFICE_GROUP:
+		if office != NO_OFFICE_GROUP:
 			corps = frappe.get_all(
 				"Corporation",
 				filters=[["establishment_number", "=", office]],
@@ -346,19 +327,18 @@ def build_bank_files(grouped, bank_format, file_type):
 			if corps:
 				corporation = corps[0].name
 				corporation_cr = corps[0].get("cr", "")
-		filename = bank_file_name(office, corporation_cr, slips, total_net, is_hold_file, file_type)
+		filename = bank_file_name(office, corporation_cr, slips, total_net, file_type)
 		headers, rows = bank_rows(slips, bank_format)
 		content = make_csv(headers, rows) if file_type == "CSV" else make_xlsx(headers, rows)
 		files.append(
 			{
 				"filename": filename,
 				"content": content,
-				"labor_office_file_number": office if not is_hold_file else "WPS Hold File",
+				"labor_office_file_number": office,
 				"employees_count": len(slips),
 				"total_net_pay": total_net,
 				"corporation": corporation,
 				"corporation_cr": corporation_cr,
-				"is_hold_file": is_hold_file,
 				"rows": rows,
 			}
 		)
@@ -366,10 +346,8 @@ def build_bank_files(grouped, bank_format, file_type):
 	return files, bat_blocks
 
 
-def bank_file_name(office, corporation_cr, slips, total_net, is_hold_file, file_type):
+def bank_file_name(office, corporation_cr, slips, total_net, file_type):
 	extension = FILE_EXTENSIONS[file_type]
-	if is_hold_file:
-		return f"WPS_Hold_File_{datetime.now().strftime('%y%m%d')}.{extension}"
 	end_date = slips[0].get("end_date") if slips else datetime.now()
 	if isinstance(end_date, str):
 		end_date = datetime.strptime(end_date, "%Y-%m-%d")

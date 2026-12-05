@@ -33,6 +33,7 @@
    "dt": "Salary Slip",
    "fieldname": "hold",
    "fieldtype": "Check",
+   "hidden": "1",
    "idx": "17",
    "insert_after": "exchange_rate",
    "label": "Hold",

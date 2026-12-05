@@ -41,10 +41,6 @@
 			<td bgcolor="#00844E" style="{{ grand_cell }}text-align:right;white-space:nowrap;">{{ grand.rounded }}</td>
 		</tr>
 	</table>
-	{%- if hold.count %}
-	<p style="margin:0 0 4px 0;">Hold Information: {{ hold.count }} employees ({{ hold.total }} SAR) are on hold. Their salary slips are included in the attached file and excluded from the Grand Total above.</p>
-	<p style="margin:0 0 18px 0;font-weight:bold;color:#072B1A;">Attached File Total: {{ hold.file_count }} employees, {{ hold.file_total }} SAR</p>
-	{%- endif %}
 	<div style="margin:0 0 6px 0;">{{ notes }}</div>
 	<div style="padding:14px 0 0 0;border-top:1px solid #ECE6D6;">{{ closing }}</div>
 </div>
