@@ -74,6 +74,7 @@ doctype_list_js = {
 }
 
 after_install = "afmco.install.after_install"
+after_migrate = "afmco.people_and_payroll.utils.list_view_settings.seed_list_view_settings"
 
 permission_query_conditions = {
 	"Payment Requisition": "afmco.financial_operations.doctype.payment_requisition.payment_requisition.get_permission_query_conditions",
