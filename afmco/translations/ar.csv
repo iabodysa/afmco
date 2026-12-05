@@ -1152,7 +1152,6 @@ Please note that contract period start dates are repeated. Please review the dat
 SAR,ر.س,Advance Leave Salary
 A new payment request was created,أنشئ طلب صرف جديد,Advance Leave Salary
 A new repayment request was created,أنشئ طلب سداد جديد,Advance Leave Salary
-Warning,تحذير,Advance Leave Salary
 Found {0} previous leave settlements for this employee:,عثر على {0} من تصفيات الإجازات السابقة لهذا الموظف:,Advance Leave Salary
 Settlement No. {0}: from {1} to {2},رقم التسوية {0}: من {1} إلى {2},Advance Leave Salary
 Previous Leave Update,تحديث الإجازات السابقة,Advance Leave Salary
