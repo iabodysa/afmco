@@ -56,7 +56,6 @@ class WpsFile {
 				label: __("Company", null, "WPS File"),
 				fieldtype: "Link",
 				options: "Company",
-				reqd: 1,
 				default: frappe.defaults.get_user_default("Company"),
 				change: reload,
 			}),
@@ -65,7 +64,6 @@ class WpsFile {
 				label: __("Payroll Entry", null, "WPS File"),
 				fieldtype: "Link",
 				options: "Payroll Entry",
-				reqd: 1,
 				get_query: () => ({
 					query: "afmco.people_and_payroll.api.wps_report.payroll_entries_newest_first",
 					filters: { company: this.filters.company.get_value() },
