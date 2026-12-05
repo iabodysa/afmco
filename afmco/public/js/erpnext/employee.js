@@ -369,7 +369,7 @@ function showEmployeeDuesDialog(dues) {
         title: __('Employee Dues', null, 'Employee'),
         fields: [
             { fieldname: 'monthly_salary', label: __('Monthly Salary', null, 'Employee'), fieldtype: 'Currency', read_only: 1, default: dues.monthly_salary },
-            { fieldname: 'advance_balance', label: __('Advance Balance', null, 'Employee'), fieldtype: 'Currency', read_only: 1, default: dues.advance_balance }
+            { fieldname: 'advance_balance', label: __('Advance Balance', null, 'Employee'), fieldtype: 'Currency', read_only: 1, hidden: dues.advance_balance <= 0, default: dues.advance_balance }
         ]
     }).show();
 }
