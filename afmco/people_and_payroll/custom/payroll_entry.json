@@ -57,6 +57,66 @@
  "property_setters": [
   {
    "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "branch",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-branch-in_list_view",
+   "property": "in_list_view",
+   "property_type": "Check",
+   "value": "0"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "company",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-company-in_list_view",
+   "property": "in_list_view",
+   "property_type": "Check",
+   "value": "0"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "company",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-company-in_standard_filter",
+   "property": "in_standard_filter",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "cost_center",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-cost_center-in_list_view",
+   "property": "in_list_view",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "currency",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-currency-in_list_view",
+   "property": "in_list_view",
+   "property_type": "Check",
+   "value": "0"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "end_date",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-end_date-in_list_view",
+   "property": "in_list_view",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Payroll Entry",
    "doctype_or_field": "DocType",
    "field_name": null,
    "is_system_generated": "1",
@@ -79,6 +139,16 @@
   {
    "doc_type": "Payroll Entry",
    "doctype_or_field": "DocField",
+   "field_name": "number_of_employees",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-number_of_employees-in_list_view",
+   "property": "in_list_view",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
    "field_name": "payroll_frequency",
    "module": "People and Payroll",
    "name": "Payroll Entry-payroll_frequency-default",
@@ -89,12 +159,32 @@
   {
    "doc_type": "Payroll Entry",
    "doctype_or_field": "DocField",
+   "field_name": "posting_date",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-posting_date-in_list_view",
+   "property": "in_list_view",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
    "field_name": "salary_slips_created",
    "module": "People and Payroll",
    "name": "Payroll Entry-salary_slips_created-hidden",
    "property": "hidden",
    "property_type": "Check",
    "value": "0"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "start_date",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-start_date-in_list_view",
+   "property": "in_list_view",
+   "property_type": "Check",
+   "value": "1"
   }
  ],
  "sync_on_migrate": 1
