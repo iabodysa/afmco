@@ -16,12 +16,12 @@
   "section_payment_approver",
   "payment_type",
   "mode_of_payment",
-  "column_break_payment_type",
   "cost_center",
-  "column_break_project",
+  "column_break_payment_type",
   "project",
-  "column_break_payment_approver",
   "payment_approver",
+  "column_break_project",
+  "column_break_payment_approver",
   "urgency_and_status_section",
   "verify_payment",
   "if_it__urgent",
@@ -243,7 +243,8 @@
   },
   {
    "fieldname": "column_break_project",
-   "fieldtype": "Column Break"
+   "fieldtype": "Column Break",
+   "hidden": 1
   },
   {
    "allow_in_quick_entry": 1,
@@ -254,7 +255,8 @@
   },
   {
    "fieldname": "column_break_payment_approver",
-   "fieldtype": "Column Break"
+   "fieldtype": "Column Break",
+   "hidden": 1
   },
   {
    "allow_in_quick_entry": 1,
@@ -327,8 +329,7 @@
   },
   {
    "fieldname": "remark_section",
-   "fieldtype": "Section Break",
-   "label": "Remark"
+   "fieldtype": "Section Break"
   },
   {
    "allow_in_quick_entry": 1,
@@ -525,7 +526,7 @@
    "link_fieldname": "expense_request_cf"
   }
  ],
- "modified": "2026-12-05 23:00:00.000000",
+ "modified": "2026-12-05 23:30:00.000000",
  "module": "Financial Operations",
  "name": "Payment Requisition",
  "naming_rule": "By \"Naming Series\" field",
