@@ -402,3 +402,8 @@ html.afmco-theme-fade * {
 .dock-item .dock-item-dot {
 	padding: 0;
 }
+
+[dir="rtl"] .es-badge__label,
+[dir="rtl"] .grid-heading-row .static-area {
+	text-align: start !important;
+}

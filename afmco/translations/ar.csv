@@ -16975,7 +16975,7 @@ Is Recurring,صرف متكرر,Additional Salary
 Disabled,موقوف عن الصرف,Additional Salary
 Payroll Cost This Month,تكلفة الرواتب للشهر الجاري
 Net Pay This Month,صافي الرواتب للشهر الجاري
-Employees Paid This Month,الموظفون المصروفة رواتبهم للشهر الجاري
+Employees Paid This Month,مستلمو الرواتب للشهر الجاري
 Additional Earnings This Month,المستحقات الإضافية للشهر الجاري
 Additional Deductions This Month,الاستقطاعات الإضافية للشهر الجاري
 Loan Repayments This Month,سداد القروض للشهر الجاري
@@ -17683,3 +17683,7 @@ Flow Tool,أداة فلو
 Flow Trigger,مشغّل فلو
 Cron Expression,تعبير الجدولة,Flow Trigger
 Description (LLM-facing),الوصف الذي يقرؤه النموذج اللغوي,Flow Tool
+No {0} created,لا توجد سجلات في {0} بعد
+Nothing has been added yet.,لا توجد أي سجلات حتى الآن.
+Clear the filters to see all records.,امسح عوامل التصفية لعرض جميع السجلات.
+Create your first {0} to get started.,أنشئ أول سجل في {0} للبدء.
