@@ -271,8 +271,8 @@ frappe.provide("afmco.pr_summary");
 
 	function hlText(text) {
 		return urls(esc(text))
-			.replace(/(SA\d{2}[\d*]{10,30})/g, '<span class="prc-hl prc-mono">$1</span>')
-			.replace(/(^|\s)(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d{3,}(?:\.\d+)?)(?=$|\s|[،,.؛:)](?:\s|$))/gm, '$1<span class="prc-hl">$2</span>');
+			.replace(/(SA\d{2}[\d*]{10,30})/g, '<bdi class="prc-hl prc-mono">$1</bdi>')
+			.replace(/(^|\s)(\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d{3,}(?:\.\d+)?)(?=$|\s|[،,.؛:)](?:\s|$))/gm, '$1<bdi class="prc-hl">$2</bdi>');
 	}
 
 	function cellHtml(value) {
