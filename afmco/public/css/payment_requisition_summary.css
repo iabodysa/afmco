@@ -62,7 +62,7 @@
 .afmco-pr-summary .ch-k{font-size:12px;color:var(--prc-muted);font-weight:600}
 .afmco-pr-summary .ch-name{font-size:20px;font-weight:700;line-height:1.35;border-bottom:1px dashed color-mix(in srgb,var(--prc-ink) 30%,transparent);padding-bottom:4px;overflow-wrap:break-word;text-wrap:balance;unicode-bidi:plaintext}
 .afmco-pr-summary .ch-amt{flex:none;border:1.5px solid var(--prc-ink);border-radius:8px;padding:6px 14px;background:var(--prc-card);text-align:center;max-width:100%}
-.afmco-pr-summary .ch-amt b{display:block;font-size:23px;line-height:1.25;direction:ltr;white-space:nowrap}
+.afmco-pr-summary .ch-amt b{display:block;font-size:23px;line-height:1.25;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
 .afmco-pr-summary .ch-words{font-size:14px;color:var(--prc-muted);border-bottom:1px dashed color-mix(in srgb,var(--prc-ink) 20%,transparent);padding-bottom:6px;overflow-wrap:break-word;text-wrap:pretty}
 .afmco-pr-summary .ch-acct{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:flex-end;padding:8px 12px;border:1px solid var(--prc-line);border-radius:10px;background:color-mix(in srgb,var(--prc-card) 88%,transparent)}
 .afmco-pr-summary .ch-acct__seg{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1 1 220px}
@@ -85,7 +85,7 @@
 .afmco-pr-summary .ch-cell b{font-size:14px;font-weight:600;line-height:1.45;overflow-wrap:break-word;text-wrap:balance}
 .afmco-pr-summary .ch-foot{display:flex;justify-content:space-between;gap:6px 10px;flex-wrap:wrap;font-size:12.5px;color:var(--prc-muted)}
 .afmco-pr-summary .ch-foot b{color:var(--prc-ink);font-weight:600;text-wrap:balance}
-.afmco-pr-summary .ch-micr{font-family:var(--prc-mono);font-size:12px;letter-spacing:.14em;color:var(--prc-faint);direction:ltr;text-align:center;border-top:1px dashed var(--prc-line);padding:8px 0 4px;overflow-wrap:anywhere}
+.afmco-pr-summary .ch-micr{font-family:var(--prc-mono);font-size:12px;letter-spacing:.14em;color:var(--prc-faint);direction:ltr;unicode-bidi:isolate;text-align:center;border-top:1px dashed var(--prc-line);padding:8px 0 4px;overflow-wrap:anywhere}
 .afmco-pr-summary .prc-cheque .prc-cheque__dates{padding:0}
 @container afmco-pr-summary (max-width:560px){
 .afmco-pr-summary .prc-cheque{padding:14px 14px 16px}
@@ -179,8 +179,9 @@
 .afmco-pr-summary .prc-table th{position:sticky;top:0;background:var(--prc-soft);color:var(--prc-muted);font-weight:600;font-size:12px;text-align:start;padding:8px 10px;border-bottom:1px solid var(--prc-line);white-space:nowrap}
 .afmco-pr-summary .prc-table td{padding:8px 10px;border-top:1px solid var(--prc-line);vertical-align:top;white-space:nowrap;unicode-bidi:plaintext;min-width:70px}
 .afmco-pr-summary .prc-table tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--prc-soft) 55%,transparent)}
-.afmco-pr-summary .prc-table td.is-num,.afmco-pr-summary .prc-table th.is-num{text-align:end;font-variant-numeric:tabular-nums;white-space:nowrap;direction:ltr}
-.afmco-pr-summary .prc-table td.is-id{font-family:var(--prc-mono);font-size:12px;white-space:nowrap;direction:ltr;text-align:end}
+.afmco-pr-summary .prc-table td.is-num,.afmco-pr-summary .prc-table th.is-num{text-align:end;font-variant-numeric:tabular-nums;white-space:nowrap}
+.afmco-pr-summary .prc-table td.is-id{font-family:var(--prc-mono);font-size:12px;white-space:nowrap;text-align:end}
+.afmco-pr-summary .prc-table td.is-num > span,.afmco-pr-summary .prc-table td.is-id > span{unicode-bidi:plaintext}
 .afmco-pr-summary .prc-table td.is-idx,.afmco-pr-summary .prc-table th.is-idx{width:1%;color:var(--prc-faint);text-align:center;min-width:0}
 .afmco-pr-summary .prc-table tfoot td{background:var(--prc-accent-soft);color:var(--prc-accent-ink);font-weight:700;border-top:1px solid var(--prc-line)}
 .afmco-pr-summary .prc-tsum{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px;font-size:12.5px}
@@ -197,12 +198,12 @@
 .afmco-pr-summary:dir(rtl) .prc-table--cards td{text-align:right!important}
 .afmco-pr-summary .prc-table--cards td.is-idx{display:none}
 .afmco-pr-summary .prc-table--cards td.is-num,.afmco-pr-summary .prc-table--cards td.is-id{direction:rtl}
-.afmco-pr-summary .prc-table--cards td.is-num > span,.afmco-pr-summary .prc-table--cards td.is-id > span{direction:ltr;unicode-bidi:isolate;text-align:end}
+.afmco-pr-summary .prc-table--cards td.is-num > span,.afmco-pr-summary .prc-table--cards td.is-id > span{unicode-bidi:plaintext;text-align:end}
 .afmco-pr-summary .prc-table--cards tfoot tr{background:var(--prc-accent-soft)}
 .afmco-pr-summary .prc-table--cards tfoot td{background:none}
 }
 .afmco-pr-summary .prc-ids{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px}
-.afmco-pr-summary .prc-ids span{font-family:var(--prc-mono);font-size:12.5px;padding:5px 8px;border-radius:8px;background:var(--prc-soft);direction:ltr;text-align:center;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.afmco-pr-summary .prc-ids span{font-family:var(--prc-mono);font-size:12.5px;padding:5px 8px;border-radius:8px;background:var(--prc-soft);direction:ltr;unicode-bidi:isolate;text-align:center;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 .afmco-pr-summary .prc-ids-head{display:flex;gap:6px;align-items:center;margin-bottom:8px;font-size:12.5px;color:var(--prc-muted)}
 .afmco-pr-summary .prc-list{margin:0;padding-inline-start:22px;display:grid;gap:4px}
 .afmco-pr-summary .prc-list li{overflow-wrap:break-word;unicode-bidi:plaintext}
