@@ -156,12 +156,41 @@ body.desktop-page .afmco-desk-news__text {
 	}
 }
 
-body.desktop-page .desktop-container > .icons-container > .icons > .desktop-icon .icon-title {
-	display: -webkit-box;
+body.desktop-page .desktop-wrapper .desktop-container > .icons-container > .icons > .desktop-icon,
+body.desktop-page .modal.desktop-modal .desktop-modal-body > .icons-container > .icons > .desktop-icon {
+	height: auto;
+	min-height: var(--desktop-icon-container, 126px);
+	padding-inline: 6px;
+}
+
+body.desktop-page .desktop-icon > .icon-caption {
+	height: auto;
+	min-height: 35px;
+	text-wrap: wrap;
+}
+
+body.desktop-page .desktop-icon > .icon-caption > .icon-title {
+	overflow: visible;
 	white-space: normal;
-	text-align: center;
-	-webkit-line-clamp: 2;
-	-webkit-box-orient: vertical;
+	text-overflow: clip;
+	overflow-wrap: break-word;
+	line-height: 1.3;
+}
+
+body.desktop-page .modal.desktop-modal .desktop-modal-body {
+	min-height: 0;
+}
+
+body.desktop-page .modal.desktop-modal .desktop-modal-body > .icons-container > .icons {
+	grid-template-rows: none;
+}
+
+@media (min-width: 571px) {
+	body.desktop-page .modal.desktop-modal .desktop-modal-body > .icons-container > .icons {
+		display: flex;
+		flex-wrap: wrap;
+		max-width: calc(4 * 127px + 3 * 16px);
+	}
 }
 
 body.desktop-page .desktop-navbar {
