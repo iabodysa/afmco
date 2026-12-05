@@ -16946,3 +16946,6 @@ Freelancer bank details updated.,تم تحديث البيانات البنكية
 New account:,الحساب الجديد:
 Previous account:,الحساب السابق:
 Users Who Edit Freelancer Bank Details,المستخدمون المخوّلون بتعديل البيانات البنكية لموظفي العمل الحر
+{0} has {1} draft Salary Slips. Submit or cancel them before creating the Bank Entry.,يحتوي {0} على {1} قسيمة راتب في وضع المسودة. يلزم اعتمادها أو إلغاؤها قبل إنشاء القيد البنكي.
+Read access is missing for {0} of the {1} submitted Salary Slips of {2}.,لا تتوفر صلاحية قراءة {0} من أصل {1} قسيمة راتب معتمدة في {2}.
+WPS Salary File {0} - {1} employees,ملف رواتب حماية الأجور {0} - {1} موظف

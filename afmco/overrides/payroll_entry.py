@@ -3,11 +3,13 @@
 
 import frappe
 from erpnext.accounts.doctype.journal_entry.journal_entry import get_account_details_and_party_type
+from erpnext.accounts.general_ledger import get_round_off_account_and_cost_center
 from frappe import _
 from frappe.utils import flt, fmt_money, getdate, today
 
 from afmco.overrides.employee import employees_on_hold
 from afmco.people_and_payroll.utils.iban import recorded_swift_codes
+from afmco.people_and_payroll.utils.wps_file import HOLD_GROUP, group_by_labor_office
 from afmco.overrides.leave_application import employees_not_returned
 from afmco.people_and_payroll.utils.payroll_check import held_employee_rows, payroll_check
 
@@ -298,11 +300,42 @@ def build_bank_entry(payroll_entry, fees):
 		f"Salary payment from {payroll_entry.start_date} to {payroll_entry.end_date}",
 	)
 
+	drafts = frappe.db.count("Salary Slip", {"payroll_entry": payroll_entry.name, "docstatus": 0})
+	if drafts:
+		frappe.throw(
+			_("{0} has {1} draft Salary Slips. Submit or cancel them before creating the Bank Entry.").format(
+				payroll_entry.name, drafts
+			)
+		)
+
 	slips = submitted_salary_slips(
-		payroll_entry.name, ["name", "employee", "employee_name", "net_pay", "cost_center", "remark"]
+		payroll_entry.name,
+		[
+			"name",
+			"employee",
+			"employee_name",
+			"net_pay",
+			"cost_center",
+			"remark",
+			"hold",
+			"labor_office_file_number",
+		],
 	)
 	if not slips:
 		frappe.throw(_("No Salary Slips found for payment."))
+	submitted = frappe.db.count("Salary Slip", {"payroll_entry": payroll_entry.name, "docstatus": 1})
+	if len(slips) < submitted:
+		frappe.throw(
+			_("Read access is missing for {0} of the {1} submitted Salary Slips of {2}.").format(
+				submitted - len(slips), submitted, payroll_entry.name
+			)
+		)
+
+	wps_files = group_by_labor_office(slips)
+	wps_files.pop(HOLD_GROUP, None)
+	if not wps_files:
+		frappe.throw(_("No salary slips with net pay in this payroll entry", context="WPS File"))
+	paid = [slip for file_slips in wps_files.values() for slip in file_slips]
 
 	clearing = clearing_account(payroll_entry)
 	missing = []
@@ -318,65 +351,79 @@ def build_bank_entry(payroll_entry, fees):
 		_("Cost Center is missing for Salary Slip {0} or Payroll Entry default for Bank Entry.").format(
 			slip.name
 		)
-		for slip in slips
-		if (slip.net_pay or 0) > 0 and not (slip.cost_center or payroll_entry.cost_center)
+		for slip in paid
+		if not (slip.cost_center or payroll_entry.cost_center)
 	)
 	refuse_if_missing(payroll_entry, missing)
 
-	total_payment = 0
-	for slip in slips:
-		if (slip.net_pay or 0) > 0:
-			append_account_row(
-				journal_entry,
-				{
-					"account": clearing,
-					"debit_in_account_currency": slip.net_pay,
-					"cost_center": slip.cost_center or payroll_entry.cost_center,
-					"user_remark": slip.remark or "",
-				},
-				party=slip.employee,
-			)
-			total_payment += slip.net_pay
+	for slip in paid:
+		append_account_row(
+			journal_entry,
+			{
+				"account": clearing,
+				"debit_in_account_currency": slip.net_pay,
+				"cost_center": slip.cost_center or payroll_entry.cost_center,
+				"user_remark": slip.remark or "",
+			},
+			party=slip.employee,
+		)
 
-	if total_payment > 0:
+	precision = journal_entry.accounts[0].precision("credit")
+	for office, file_slips in wps_files.items():
 		append_account_row(
 			journal_entry,
 			{
 				"account": payroll_entry.payment_account,
 				"bank_account": payroll_entry.bank_account,
-				"credit_in_account_currency": total_payment,
+				"credit_in_account_currency": flt(sum(slip.net_pay for slip in file_slips), precision),
 				"cost_center": payroll_entry.cost_center,
-				"user_remark": f"{payroll_entry.cost_center} - {payroll_entry.month_name or ''}",
+				"user_remark": _("WPS Salary File {0} - {1} employees").format(office, len(file_slips)),
 			},
 		)
-		if fees.get("apply_fees") and flt(fees.get("total_fees")) > 0:
-			total_fees = fees.get("total_fees") or 0
-			vat_amount = fees.get("vat_amount") or 0
-			for row in (
-				{
-					"account": fees.get("bank_fees_account"),
-					"debit_in_account_currency": total_fees,
-					"cost_center": payroll_entry.cost_center
-					or frappe.get_cached_value("Company", payroll_entry.company, "cost_center"),
-					"user_remark": _("Bank transfer fees"),
-				},
-				{
-					"account": fees.get("vat_account"),
-					"debit_in_account_currency": vat_amount,
-					"user_remark": _("VAT for bank transfer fees"),
-				},
-				{
-					"account": payroll_entry.payment_account,
-					"credit_in_account_currency": total_fees,
-					"user_remark": _("Bank transfer fees"),
-				},
-				{
-					"account": payroll_entry.payment_account,
-					"credit_in_account_currency": vat_amount,
-					"user_remark": _("VAT for bank transfer fees"),
-				},
-			):
-				append_account_row(journal_entry, row)
+
+	journal_entry.set_total_debit_credit()
+	if journal_entry.difference:
+		round_off_account, round_off_cost_center = get_round_off_account_and_cost_center(
+			payroll_entry.company, "Journal Entry", None, use_company_default=True
+		)[:2]
+		side = "credit_in_account_currency" if journal_entry.difference > 0 else "debit_in_account_currency"
+		append_account_row(
+			journal_entry,
+			{
+				"account": round_off_account,
+				side: abs(journal_entry.difference),
+				"cost_center": round_off_cost_center,
+			},
+		)
+
+	if fees.get("apply_fees") and flt(fees.get("total_fees")) > 0:
+		total_fees = fees.get("total_fees") or 0
+		vat_amount = fees.get("vat_amount") or 0
+		for row in (
+			{
+				"account": fees.get("bank_fees_account"),
+				"debit_in_account_currency": total_fees,
+				"cost_center": payroll_entry.cost_center
+				or frappe.get_cached_value("Company", payroll_entry.company, "cost_center"),
+				"user_remark": _("Bank transfer fees"),
+			},
+			{
+				"account": fees.get("vat_account"),
+				"debit_in_account_currency": vat_amount,
+				"user_remark": _("VAT for bank transfer fees"),
+			},
+			{
+				"account": payroll_entry.payment_account,
+				"credit_in_account_currency": total_fees,
+				"user_remark": _("Bank transfer fees"),
+			},
+			{
+				"account": payroll_entry.payment_account,
+				"credit_in_account_currency": vat_amount,
+				"user_remark": _("VAT for bank transfer fees"),
+			},
+		):
+			append_account_row(journal_entry, row)
 
 	journal_entry.set_total_debit_credit()
 	return journal_entry
