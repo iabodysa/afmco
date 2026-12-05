@@ -16948,7 +16948,7 @@ Users Who Edit Freelancer Bank Details,المستخدمون المخوّلون �
 Read access is missing for {0} of the {1} submitted Salary Slips of {2}.,لا تتوفر صلاحية قراءة {0} من قسائم الرواتب المعتمدة في {2} وعددها {1}.
 WPS Salary File {0} - {1} employees,ملف رواتب حماية الأجور {0} - عدد الموظفين {1}
 Service & Salary Info,معلومات الخدمة والراتب
-ZATCA Branch Configuration,إعدادات الفرع في زاتكا,Branch
+ZATCA Branch Configuration,إعدادات زاتكا للفرع,Branch
 Street,الشارع,Branch
 Additional Street,الشارع الإضافي,Branch
 Building Number,رقم المبنى,Branch
@@ -17083,8 +17083,8 @@ Attach XML with invoice,إرفاق ملف XML مع الفاتورة,Company
 Attach a copy of the contract,إرفاق نسخة من العقد,SIM Card
 Attach e_invoice send status with invoice,إرفاق حالة إرسال الفاتورة الإلكترونية مع الفاتورة,Company
 Attachments & References,المرفقات والمراجع,Project Incident Log
-Auto Create PDF-A3,الإنشاء التلقائي لملف PDF-A3,Company
-Auto Creation of  PDF-A3,الإنشاء التلقائي لملف PDF-A3,Company
+Auto Create PDF-A3,الإنشاء التلقائي لملف PDF الأرشيفي,Company
+Auto Creation of  PDF-A3,الإنشاء التلقائي لملف PDF الأرشيفي,Company
 Auto Sync,المزامنة التلقائية,Flow Knowledge Source
 Available to All Agents,متاحة لجميع الوكلاء,Flow Skill
 Average Commission Rate,متوسط نسبة العمولة
@@ -17158,7 +17158,6 @@ Costing Details,تفاصيل احتساب التكلفة,Travel Request
 Create CSR,إنشاء طلب توقيع الشهادة,Company
 Create CSR Configuration,إنشاء تهيئة طلب توقيع الشهادة,Company
 Credit Note Reason(Instruction Note),سبب الإشعار الدائن (ملاحظة التعليمات),Sales Invoice
-Cron Expression,تعبير Cron,Flow Trigger
 Current City,المدينة الحالية,Employee Transfer Request
 Current Employer,جهة العمل الحالية,Employee Referral
 Current Housing Supervisor Mobile,جوال مشرف السكن الحالي,Employee Transfer Request
@@ -17187,7 +17186,6 @@ Department wise Expense Claims,مطالبات المصروفات حسب القس
 Department wise Timesheet Hours,ساعات العمل المسجلة حسب القسم
 Depreciation date,تاريخ الإهلاك,Laptop
 Depreciation date,تاريخ الإهلاك,Mobile Phone
-Description (LLM-facing),الوصف (الموجه إلى النموذج اللغوي الكبير),Flow Tool
 Designation Wise Employee Count,عدد الموظفين حسب المسمى الوظيفي
 Designation Wise Openings,الشواغر حسب المسمى الوظيفي
 Destination City,المدينة المنقول إليها,Employee Transfer Request
@@ -17195,7 +17193,7 @@ Detailed Description,الوصف التفصيلي,Project Incident Log
 Details and OTP,التفاصيل ورمز التحقق لمرة واحدة,Company
 Devices details,تفاصيل الأجهزة,Laptop
 Devices details,تفاصيل الأجهزة,Mobile Phone
-Disable,معطّل,Account
+Disable,تعطيل الحساب,Account
 Display ZATCA response on the screen ( Untick for silent submission ),عرض استجابة هيئة الزكاة والضريبة والجمارك على الشاشة (إلغاء التحديد للإرسال دون عرض),Company
 Distance Inside The Rout,المسافة داخل المسار,Fuel Calculator
 Distance To Rout,المسافة إلى المسار,Fuel Calculator
@@ -17248,18 +17246,6 @@ Financial Summary,الملخص المالي
 Fire Extinguisher,طفاية الحريق,Vehicle Inspection
 Fire Extinguisher Imgage,صورة طفاية الحريق,Vehicle Inspection
 Fleet Procedures,إجراءات الأسطول,Employee Transfer Request
-Flow Agent,وكيل Flow
-Flow Knowledge Base,قاعدة معرفة Flow
-Flow Knowledge Settings,إعدادات معرفة Flow
-Flow Knowledge Source,مصدر معرفة Flow
-Flow Model,نموذج Flow
-Flow Provider,مزود خدمة Flow
-Flow Run,تشغيل Flow
-Flow Server Run,تشغيل خادم Flow,Flow Run
-Flow Session,جلسة Flow
-Flow Skill,مهارة Flow
-Flow Tool,أداة Flow
-Flow Trigger,مشغّل Flow
 Follow-up Date,تاريخ المتابعة,Project Incident Log
 For Designation,المسمى الوظيفي المرشح له,Employee Referral
 Formula/Amount,الصيغة/المبلغ
@@ -17290,7 +17276,7 @@ Holidays in this month,عطلات هذا الشهر
 Hood,غطاء المحرك,Vehicle Inspection
 Hood Image,صورة غطاء المحرك,Vehicle Inspection
 Human Resource,الموارد البشرية
-"If Invoice still in Draft status, submit and send to ZATCA( Applicable for B2C/POS Invoice only )",اعتماد الفاتورة وإرسالها إلى هيئة الزكاة والضريبة والجمارك إذا كانت لا تزال مسودة (لفواتير البيع للمستهلك ونقاط البيع فقط),Company
+"If Invoice still in Draft status, submit and send to ZATCA( Applicable for B2C/POS Invoice only )",اعتماد الفاتورة وإرسالها إلى هيئة الزكاة والضريبة والجمارك إذا كانت لا تزال مسودة (يقتصر على فواتير البيع للمستهلك ونقاط البيع),Company
 Import Path,مسار الاستيراد,Flow Tool
 Incident Log,سجل الحوادث
 Include Shift Attendance Without Checkins,تضمين حضور الورديات دون بصمات
@@ -17323,7 +17309,6 @@ Job Application Status,حالة طلب التوظيف
 Job Offer Acceptance Rate,معدل قبول العرض الوظيفي
 Job Offer Status,حالة العرض الوظيفي
 Job Offers (This Month),العروض الوظيفية (هذا الشهر)
-Jomah,جمعة
 KRA,مجال النتائج الرئيسي,Goal
 KRAs,مجالات النتائج الرئيسية,Appraisal
 KRAs,مجالات النتائج الرئيسية,Appraisal Template
@@ -17526,7 +17511,7 @@ Sandbox URL,رابط بيئة الاختبار,Company
 Scissors Jack,الرافعة المقصية,Vehicle Inspection
 Scissors Jack Image,صورة الرافعة المقصية,Vehicle Inspection
 Search Type,نوع البحث,Flow Knowledge Settings
-Select submission method for B2C  ( B2B always send Live as per ZATCA instruction ),طريقة الإرسال لفواتير B2C (فواتير B2B ترسل مباشرة دائما وفق تعليمات زاتكا),Company
+Select submission method for B2C  ( B2B always send Live as per ZATCA instruction ),طريقة إرسال الفواتير الضريبية المبسطة (الفواتير الضريبية القياسية ترسل مباشرة دائمًا وفق تعليمات زاتكا),Company
 Separations (This Month),حالات إنهاء الخدمة (هذا الشهر)
 Serial No.,الرقم التسلسلي,Custodies
 Serial Number,الرقم التسلسلي,Laptop
@@ -17616,7 +17601,7 @@ Trunk/Back Door Image,صورة الصندوق الخلفي / الباب الخل
 Type IQama,نوع إجراء الإقامة,Employee
 Type of Increase,نوع الزيادة,Fuel Increase Request
 URLs / API EndPoints,الروابط / نقاط نهاية API,Company
-UUID,المعرف الفريد (UUID),Sales Invoice
+UUID,المعرف الفريد العالمي,Sales Invoice
 Under 2 Years,أقل من سنتين
 Unit value,قيمة الوحدة,Laptop
 Unit value,قيمة الوحدة,Mobile Phone
@@ -17650,7 +17635,7 @@ Windshield Image,صورة الزجاج الأمامي,Vehicle Inspection
 Work Anniversaries,الذكرى السنوية للعمل,HR Settings
 Y-O-Y Promotions,الترقيات على أساس سنوي
 Y-O-Y Transfers,عمليات النقل على أساس سنوي
-ZATCA - Company category for CSR Configuration,زاتكا - فئة الشركة لإعداد طلب توقيع الشهادة (CSR),Company
+ZATCA - Company category for CSR Configuration,زاتكا - فئة الشركة لإعداد طلب توقيع الشهادة,Company
 ZATCA - Registration Number,زاتكا - رقم التسجيل,Company
 ZATCA - Registration Type,زاتكا - نوع التسجيل,Company
 ZATCA 3rd party invoice,فاتورة طرف ثالث لزاتكا,Purchase Invoice
@@ -17667,7 +17652,7 @@ ZATCA NOMINAL Invoice,الفاتورة الاسمية لزاتكا,Purchase Invo
 ZATCA NOMINAL Invoice,الفاتورة الاسمية لزاتكا,Sales Invoice
 ZATCA Offline Machines,أجهزة زاتكا غير المتصلة,Company
 ZATCA PMM Warning,تحذير طريقة هامش الربح لزاتكا,Sales Invoice
-ZATCA PMM(Profit Margin Method),طريقة هامش الربح لزاتكا (PMM),Sales Invoice
+ZATCA PMM(Profit Margin Method),طريقة هامش الربح لزاتكا,Sales Invoice
 ZATCA POS Machine name,اسم جهاز نقاط البيع لزاتكا,Sales Invoice
 ZATCA Self billed Invoice,فاتورة الفوترة الذاتية لزاتكا,Purchase Invoice
 ZATCA Self billed Invoice,فاتورة الفوترة الذاتية لزاتكا,Sales Invoice
@@ -17679,10 +17664,10 @@ ZATCA Summary Invoice,الفاتورة الملخصة لزاتكا,Sales Invoice
 ZATCA Tax Category,الفئة الضريبية لزاتكا,Purchase Invoice
 ZATCA Tax Category,الفئة الضريبية لزاتكا,Sales Invoice
 ZATCA invoice enabled,تفعيل فوترة زاتكا,Company
-ZATCA type Simplified ( B2C ),نوع زاتكا مبسطة (B2C),Customer
-ZATCA- Location for CSR Configuratoin,زاتكا - الموقع لإعداد طلب توقيع الشهادة (CSR),Company
+ZATCA type Simplified ( B2C ),فاتورة زاتكا المبسطة (للمستهلك),Customer
+ZATCA- Location for CSR Configuratoin,زاتكا - الموقع لإعداد طلب توقيع الشهادة,Company
 Zatca Integration feilds,حقول التكامل مع زاتكا,Purchase Invoice
 certificate,الشهادة,Company
 iQama Renewal Management,إدارة تجديد الإقامات
-pih,تجزئة الفاتورة السابقة (PIH),Company
+pih,رمز تجزئة الفاتورة السابقة,Company
 public key,المفتاح العام,Company

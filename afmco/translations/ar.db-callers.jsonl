@@ -571,3 +571,181 @@ fmt:jsonl|keys:key,caller|key:ar.csv source string whose live caller sits only i
 {"key": "Transportation Allowance Head Officce", "caller": "Salary Component:salary_component"}
 {"key": "Transportation - VIP", "caller": "Salary Component:salary_component"}
 {"key": "Vacation Allowance - OP", "caller": "Salary Component:salary_component"}
+{"key": "ADIL M", "caller": "Dashboard Chart:chart_name"}
+{"key": "Action Owner", "caller": "Project Incident Log:action_owner"}
+{"key": "Actions & Follow-up", "caller": "Project Incident Log:actions_section"}
+{"key": "Address in Arabic", "caller": "Address:address_in_arabic"}
+{"key": "Ajeer End", "caller": "Number Card:label"}
+{"key": "Allow credit-note without original invoice in the system", "caller": "Company:custom_allow_creditnote_without_original_invoice_in_the_system"}
+{"key": "Alternative Rewards Summary", "caller": "Dashboard Chart:chart_name"}
+{"key": "Async GL Reversal Start Date", "caller": "Company:async_gl_reversal_start_date"}
+{"key": "Attach a copy of the contract", "caller": "SIM Card:attach_a_copy_of_the_contract"}
+{"key": "Attachments & References", "caller": "Project Incident Log:attachments_section"}
+{"key": "Auto Create PDF-A3", "caller": "Company:custom_auto_create_pdfa3"}
+{"key": "Auto Creation of  PDF-A3", "caller": "Company:custom_section_break_qauoe"}
+{"key": "B2C", "caller": "Sales Invoice:custom_b2c"}
+{"key": "Background submission End Time", "caller": "Company:custom_end_time"}
+{"key": "Background submission End Time ( Session-2 )", "caller": "Company:custom_end_time_session"}
+{"key": "Background submission Start Time", "caller": "Company:custom_start_time"}
+{"key": "Background submission Start Time ( Session-2 )", "caller": "Company:custom_start_time_session"}
+{"key": "CEO DASHBOARD", "caller": "Dashboard:dashboard_name"}
+{"key": "COMMISSION 2", "caller": "Employee:commission_2"}
+{"key": "CRC", "caller": "Company:crc"}
+{"key": "CRC Registration Details", "caller": "Company:crc_registration_details"}
+{"key": "Cancellation Request", "caller": "Workspace Sidebar Item:label"}
+{"key": "Company name in Arabic", "caller": "Company:custom__company_name_in_arabic__"}
+{"key": "Comprehensive iQama Renewal Operations Dashboard", "caller": "Dashboard:dashboard_name"}
+{"key": "Conside Cost-Center as branch. ( If checked- Need to add Branch CRN and Address in Cost Center )", "caller": "Company:custom_costcenter"}
+{"key": "Consolidate Loan GL Monthly", "caller": "Company:loan_gl_consolidation"}
+{"key": "Contract Number", "caller": "Custodies:contract_number"}
+{"key": "Contracting company", "caller": "SIM Card:contracting_company"}
+{"key": "Create CSR Configuration", "caller": "Company:custom_create_csr_configuration"}
+{"key": "Credit Note Reason(Instruction Note)", "caller": "POS Invoice:custom_credit_note_reasoninstruction_note"}
+{"key": "Current City", "caller": "Employee Transfer Request:current_city"}
+{"key": "Current Housing Supervisor Mobile", "caller": "Employee Transfer Request:current_housing_supervisor_mobile"}
+{"key": "Custodies details", "caller": "Custodies:custodies_details"}
+{"key": "Custody Transfer Log", "caller": "Custodies:custody_transfer_log"}
+{"key": "Customer ID Number for ZATCA", "caller": "Customer:custom_buyer_id"}
+{"key": "Customer ID Type for ZATCA", "caller": "Customer:custom_buyer_id_type"}
+{"key": "Customer Name Arabic", "caller": "Customer:zatca_customer_name_in_arabic"}
+{"key": "Date Cleared", "caller": "IT Log:date_cleared"}
+{"key": "Date Received", "caller": "Custody Transfer Log:date_received"}
+{"key": "Date of purchase", "caller": "Laptop:start"}
+{"key": "Days Past Due Threshold For Auto Write Off", "caller": "Company:days_past_due_threshold_for_auto_write_off"}
+{"key": "Delinquent Limit % (Overall)", "caller": "Company:delinquent_limit"}
+{"key": "Depreciation date", "caller": "Laptop:end"}
+{"key": "Destination City", "caller": "Employee Transfer Request:destination_city"}
+{"key": "Detailed Description", "caller": "Project Incident Log:description"}
+{"key": "Devices details", "caller": "Laptop:devices_details"}
+{"key": "Display ZATCA response on the screen ( Untick for silent submission )", "caller": "Company:custom_send_einvoice_background"}
+{"key": "EMAD 2", "caller": "Workspace Link:label"}
+{"key": "EOS Transactions Summary", "caller": "Number Card:label"}
+{"key": "Emad Report", "caller": "Workspace Link:label"}
+{"key": "Emirate", "caller": "Address:emirate"}
+{"key": "Employee Transfer Request", "caller": "DocType:name"}
+{"key": "Enable Loan Accounting", "caller": "Company:enable_loan_accounting"}
+{"key": "Enable async reversal of GL for future demand and accruals", "caller": "Company:enable_async_gl_reversal"}
+{"key": "End of term or mutual agreement", "caller": "Number Card:label"}
+{"key": "Expense Request Dashboard", "caller": "Workspace Sidebar Item:label"}
+{"key": "Extends Contract Year", "caller": "Leave Type:extends_contract_year"}
+{"key": "Final  CSID  Generation", "caller": "Company:custom_production__csid__generation"}
+{"key": "Final Auth CSID", "caller": "Company:custom_basic_auth_from_production"}
+{"key": "Financial Impact", "caller": "Project Incident Log:financial_impact"}
+{"key": "Financial Impact & Evaluation", "caller": "Project Incident Log:financial_section"}
+{"key": "Financial Summary", "caller": "Dashboard Chart:chart_name"}
+{"key": "Fleet Procedures", "caller": "Employee Transfer Request:status_tab"}
+{"key": "Follow-up Date", "caller": "Project Incident Log:follow_up_date"}
+{"key": "General Ledger Afmco", "caller": "Report:name"}
+{"key": "Generate Final CSIDs", "caller": "Company:custom_generate_production_csids"}
+{"key": "Has Financial Impact", "caller": "Project Incident Log:has_financial_impact"}
+{"key": "Health Insurance Date", "caller": "Employee:health_insurance_date"}
+{"key": "If Invoice still in Draft status, submit and send to ZATCA( Applicable for B2C/POS Invoice only )", "caller": "Company:custom_submit_or_not"}
+{"key": "Incident Log", "caller": "Workspace Link:label"}
+{"key": "Iqama Renewal Tracking Report", "caller": "Report:name"}
+{"key": "KSA E-Invoicing XML", "caller": "Sales Invoice:custom_ksa_einvoicing_xml"}
+{"key": "Keys & Certificate For ZATCA", "caller": "Company:custom_keys__certificate_for_zatca"}
+{"key": "Laptop Details", "caller": "Laptop:asset_details"}
+{"key": "Last Quarter Paid Expense Request Amount by Project", "caller": "Dashboard Chart:chart_name"}
+{"key": "Letterhead", "caller": "Company:custom_letterhead"}
+{"key": "Loan Accrual Frequency", "caller": "Company:loan_accrual_frequency"}
+{"key": "Loan Deductions Summary", "caller": "Dashboard Chart:chart_name"}
+{"key": "Loan GL Consolidation Start Date", "caller": "Company:loan_gl_consolidation_start_date"}
+{"key": "Lone type", "caller": "Dashboard Chart:chart_name"}
+{"key": "Main Project", "caller": "Employee:branch"}
+{"key": "Mobile Image", "caller": "Mobile Phone:mobile_image"}
+{"key": "Mobile number", "caller": "Employee Grievance:mobile_number"}
+{"key": "Model Number", "caller": "Mobile Phone:serial_number"}
+{"key": "Monthly Average EOS Values Chart", "caller": "Dashboard Chart:chart_name"}
+{"key": "Monthly EOS Expense Requests Count", "caller": "Number Card:label"}
+{"key": "Monthly Paid Expense Request Amount", "caller": "Dashboard Chart:chart_name"}
+{"key": "Monthly Paid Vacation Allowance Requests Count", "caller": "Number Card:label"}
+{"key": "Net Pay Amount", "caller": "Salary Slip:custom_net_pay_amount"}
+{"key": "New Housing Supervisor Mobile", "caller": "Employee Transfer Request:new_housing_supervisor_mobile"}
+{"key": "Number of Deliveries", "caller": "Daily Deliveries:number_of_deliveries"}
+{"key": "OS", "caller": "Mobile Phone:cpu"}
+{"key": "Offline-Integrations", "caller": "Sales Invoice:custom_integrations"}
+{"key": "Open Expense Requests by Status", "caller": "Dashboard Chart:chart_name"}
+{"key": "Open Team Care Cases Count", "caller": "Number Card:label"}
+{"key": "Operation Workspace", "caller": "Workspace:label"}
+{"key": "POS Submit line item discount to ZATCA( Applicable for POS Only )", "caller": "Company:custom_submit_line_item_discount_to_zatca"}
+{"key": "Pending PR Overview", "caller": "Number Card:label"}
+{"key": "Performance Review", "caller": "Dashboard Chart:chart_name"}
+{"key": "Phase 1 or 2 ?", "caller": "Company:custom_phase_1_or_2"}
+{"key": "Process Loan Accounting Month End", "caller": "Journal Entry:process_loan_accounting_month_end"}
+{"key": "Project Branch", "caller": "Employee:project_branch"}
+{"key": "Project Incident Log", "caller": "DocType:name"}
+{"key": "Project Link", "caller": "Project Incident Log:project_link_section"}
+{"key": "Proposed Action", "caller": "Project Incident Log:proposed_action"}
+{"key": "Reception Status", "caller": "Custody Transfer Log:reception_status"}
+{"key": "Related Documents", "caller": "Project Incident Log:related_documents"}
+{"key": "Report Details", "caller": "Project Incident Log:report_details_section"}
+{"key": "Reported By", "caller": "Project Incident Log:reported_by"}
+{"key": "Reported On", "caller": "Project Incident Log:reported_on"}
+{"key": "Required Arrival Date", "caller": "Employee Transfer Request:required_arrival_date"}
+{"key": "Required Arrival Time", "caller": "Employee Transfer Request:required_arrival_time"}
+{"key": "Requires Action", "caller": "Project Incident Log:requires_action"}
+{"key": "Resignation", "caller": "Number Card:label"}
+{"key": "Return Against For ZATCA", "caller": "Sales Invoice:custom_return_against_for_zatca"}
+{"key": "Return Date", "caller": "Shipment Returns:date"}
+{"key": "Select submission method for B2C  ( B2B always send Live as per ZATCA instruction )", "caller": "Company:custom_send_invoice_to_zatca"}
+{"key": "Serial No.", "caller": "Custodies:serial_no"}
+{"key": "Severity Level", "caller": "Project Incident Log:severity_level"}
+{"key": "Shipment Number", "caller": "Shipment Returns:shipment_number"}
+{"key": "Site / Location", "caller": "Project Incident Log:location"}
+{"key": "Skip Validation for Credit Note", "caller": "Sales Invoice:custom_skip_validation_for_credit_note"}
+{"key": "Solution Effectiveness Rating", "caller": "Project Incident Log:solution_effectiveness_rating"}
+{"key": "Start Location", "caller": "Trip Location Item:location_type"}
+{"key": "Submit line item discount to ZATCA.", "caller": "Sales Invoice:custom_submit_line_item_discount_to_zatca"}
+{"key": "Summary of financial or operational impact", "caller": "Project Incident Log:resolution_notes"}
+{"key": "Supplier or Driver Mobile", "caller": "Employee Transfer Request:supplier_mobile"}
+{"key": "Task Creation Time", "caller": "Task:task_creation_time"}
+{"key": "Tax Exemption Reason", "caller": "Item Tax Template:custom_tax_exemption_reason"}
+{"key": "Tax Locker / Adjustment Tax", "caller": "Account:custom_tax_locker__adjustment_tax"}
+{"key": "Team Activity Dashboard", "caller": "Dashboard:dashboard_name"}
+{"key": "Temporary Location", "caller": "Employee Transfer Request:is_temporary"}
+{"key": "Ticket Allowance Summary", "caller": "Dashboard Chart:chart_name"}
+{"key": "Timesheet days details", "caller": "Timesheet:custom_project"}
+{"key": "Top 5 Users by Energy Points - Last Month", "caller": "Dashboard Chart:chart_name"}
+{"key": "Total Iqama Renewal Tracking", "caller": "Number Card:label"}
+{"key": "Total contract price", "caller": "Laptop:total_contract_price"}
+{"key": "Transfer Reason", "caller": "Employee Transfer Request:transfer_reason"}
+{"key": "Trip Title", "caller": "Employee Transfer Request:trip_title"}
+{"key": "Trip Type", "caller": "Employee Transfer Request:trip_type"}
+{"key": "Type IQama", "caller": "Employee:type"}
+{"key": "Under 2 Years", "caller": "Number Card:label"}
+{"key": "Unit value", "caller": "Laptop:unit_value"}
+{"key": "User Invoice Number", "caller": "Sales Invoice:custom_user_invoice_number"}
+{"key": "Uses Annual Leave Balance", "caller": "Leave Type:uses_leave_balance"}
+{"key": "Vacation Allowance Overview", "caller": "Dashboard Chart:chart_name"}
+{"key": "Vehicle Fuel Calculator", "caller": "Workspace Shortcut:label"}
+{"key": "WPS Report Reference", "caller": "Payroll Entry:wps_report_reference"}
+{"key": "Waiting Bank Entries Count", "caller": "Number Card:label"}
+{"key": "Waiting to rejoin", "caller": "Number Card:label"}
+{"key": "Weekly Paid Expense Request Count", "caller": "Dashboard Chart:chart_name"}
+{"key": "Weekly Trends Chart", "caller": "Dashboard Chart:chart_name"}
+{"key": "ZATCA - Company category for CSR Configuration", "caller": "Company:custom_zatca__company_category_for_csr_configuration"}
+{"key": "ZATCA - Registration Number", "caller": "Company:custom_company_registration"}
+{"key": "ZATCA - Registration Type", "caller": "Company:custom_registration_type"}
+{"key": "ZATCA 3rd party invoice", "caller": "Purchase Invoice:custom_zatca_3rd_party_invoice"}
+{"key": "ZATCA Account Type", "caller": "Account:custom_zatca_account_type"}
+{"key": "ZATCA Compliance Check. Check all options below.", "caller": "Company:custom_zatca_compliance_check_check_all_options_below"}
+{"key": "ZATCA Discount reason", "caller": "Sales Invoice:custom_zatca_discount_reason"}
+{"key": "ZATCA Discount reason code", "caller": "Sales Invoice:custom_zatca_discount_reason_code"}
+{"key": "ZATCA Export Invoice", "caller": "Sales Invoice:custom_zatca_export_invoice"}
+{"key": "ZATCA Full Response", "caller": "POS Invoice:custom_zatca_full_response"}
+{"key": "ZATCA Import Invoice", "caller": "Purchase Invoice:custom_zatca_import_invoice"}
+{"key": "ZATCA Integration Feilds", "caller": "Sales Invoice:custom_section_break_gqwpx"}
+{"key": "ZATCA NOMINAL Invoice", "caller": "Purchase Invoice:custom_zatca_nominal_invoice"}
+{"key": "ZATCA Offline Machines", "caller": "Company:custom_zatca_offline_machines"}
+{"key": "ZATCA PMM Warning", "caller": "Sales Invoice:custom_zatca_pmm_warning"}
+{"key": "ZATCA PMM(Profit Margin Method)", "caller": "Sales Invoice:custom_zatca_pmm"}
+{"key": "ZATCA POS Machine name", "caller": "Sales Invoice:custom_zatca_pos_name"}
+{"key": "ZATCA Self billed Invoice", "caller": "Purchase Invoice:custom_zatca_self_billed_invoice"}
+{"key": "ZATCA Setting", "caller": "Company:custom_zatca_setting"}
+{"key": "ZATCA Status Notification", "caller": "Sales Invoice:custom_zatca_status_notification"}
+{"key": "ZATCA Summary Invoice", "caller": "Purchase Invoice:custom_zatca_summary_invoice"}
+{"key": "ZATCA invoice enabled", "caller": "Company:custom_zatca_invoice_enabled"}
+{"key": "ZATCA type Simplified ( B2C )", "caller": "Customer:custom_b2c"}
+{"key": "ZATCA- Location for CSR Configuratoin", "caller": "Company:custom_zatca__location_for_csr_configuratoin"}
+{"key": "Zatca Integration feilds", "caller": "Purchase Invoice:custom_section_break_fse8j"}
+{"key": "iQama Renewal Management", "caller": "Workspace Link:label"}
