@@ -4,17 +4,9 @@
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
-  "enabled",
   "send_paid_requisitions"
  ],
  "fields": [
-  {
-   "default": "0",
-   "fieldname": "enabled",
-   "fieldtype": "Check",
-   "label": "Stop automatic sending of paid requisitions",
-   "permlevel": 1
-  },
   {
    "default": "0",
    "fieldname": "send_paid_requisitions",
@@ -25,7 +17,7 @@
  ],
  "issingle": 1,
  "links": [],
- "modified": "2026-12-06 12:30:00.000000",
+ "modified": "2026-12-06 12:45:00.000000",
  "modified_by": "Administrator",
  "module": "Financial Operations",
  "name": "Accountant Bot Settings",
