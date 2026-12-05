@@ -509,7 +509,7 @@ frappe.provide("afmco.pr_summary");
 			<div class="ch-top">${payee ? `<div class="ch-pay"><span class="ch-k">${esc(__("Pay to the order of"))}</span><div class="ch-name">${payee}</div></div>` : ""}<div class="ch-amt"><b>${money(doc.amount)}</b></div></div>
 			${words ? `<div class="ch-words"><bdi dir="auto">${esc(words)}</bdi></div>` : ""}
 			${accountStrip(doc)}
-			<div class="ch-grid">${cell(__("Project"), doc.cost_center)}${cell(__("Cost Center"), doc.project)}<div class="prc-cheque__dates">${date(__("Request date"), day(doc.creation))}${showBankDate ? date(__("Bank Payment Date"), day(doc.bank_payment_date)) : ""}</div></div>
+			<div class="ch-grid">${cell(__("Project"), doc.cost_center)}${cell(__("Cost Center"), doc.project)}<div class="prc-cheque__dates">${date(__("Request date"), day(doc.creation))}${showBankDate ? date(__("Bank Payment Date", null, "Payment Requisition"), day(doc.bank_payment_date)) : ""}</div></div>
 			${isBlank(doc.payment_approver) ? "" : `<div class="ch-foot"><span><span>${esc(__("Payment Approver"))}:</span> <b>${mixed(doc.payment_approver)}</b></span></div>`}
 			<div class="ch-micr" aria-hidden="true">⑆ ${esc(doc.name)} ⑆ ${micr ? `<span class="ch-micr__acct">${esc(micr)} ⑈ </span>` : ""}${amount(doc.amount)} ⑈</div>
 		</section>`;
@@ -546,7 +546,7 @@ frappe.provide("afmco.pr_summary");
 		if (BANK_ENTRY.includes(state) || BANK_LOCKED.includes(state) || !isBlank(doc.bank_reference_cf)) {
 			const paid = flt(doc.paid_amount_cf) ? money(doc.paid_amount_cf) : "";
 			const rows =
-				grid(2, field(__("Bank Account"), val(doc.bank_account)), field(__("Bank Payment Date"), isBlank(doc.bank_payment_date) ? "" : ltr(day(doc.bank_payment_date), "prc-num"))) +
+				grid(2, field(__("Bank Account", null, "Payment Requisition"), val(doc.bank_account)), field(__("Bank Payment Date", null, "Payment Requisition"), isBlank(doc.bank_payment_date) ? "" : ltr(day(doc.bank_payment_date), "prc-num"))) +
 				grid(2, field(__("Bank Reference"), val(doc.bank_reference_cf)), field(__("Paid Amount"), paid));
 			if (rows) cards.push(`<section class="prc-card"><div class="prc-card__head"><h3 class="prc-card__title">${no()}${esc(__("Bank payment"))}</h3></div><div class="prc-card__body">${rows}</div></section>`);
 		}
@@ -563,7 +563,7 @@ frappe.provide("afmco.pr_summary");
 		cards.push(`<section class="prc-card"><div class="prc-card__head"><h3 class="prc-card__title">${no()}${esc(__("Additional details"))}</h3></div><div class="prc-card__body">
 			${grid(2, field(__("Payment Type"), isBlank(doc.payment_type) ? "" : esc(__(doc.payment_type))), je ? field(__("JV Status"), isBlank(doc.jv_status) ? "" : esc(doc.jv_status === "JV Not Created" ? __("Awaiting Journal Entry") : __(doc.jv_status))) : "")}
 			${dates ? `<div class="prc-jedates">${dates}</div>` : ""}
-			${grid(2, field(__("Reference"), isBlank(doc.tax_invoice_number) ? "" : clamp(esc(doc.tax_invoice_number), 2)), field(__("Last modified"), isBlank(doc.modified) ? "" : ltr(stamp(doc.modified), "prc-num")))}
+			${grid(2, field(__("Reference", null, "Payment Requisition"), isBlank(doc.tax_invoice_number) ? "" : clamp(esc(doc.tax_invoice_number), 2)), field(__("Last modified"), isBlank(doc.modified) ? "" : ltr(stamp(doc.modified), "prc-num")))}
 			${grid(3, field(__("Accounts Bot Status"), isBlank(doc.accounts_bot_status) ? "" : esc(__(doc.accounts_bot_status))), field(__("Accounts Bot Updated"), isBlank(doc.accounts_bot_updated) ? "" : ltr(stamp(doc.accounts_bot_updated), "prc-num")), field(__("Sent to Accounts Bot"), esc(doc.accounts_bot_cf ? __("Yes") : __("No"))))}
 			${note}
 		</div></section>`);

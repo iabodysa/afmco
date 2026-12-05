@@ -229,7 +229,7 @@ Helpdesk Reports,تقارير مكتب المساعدة
 Hourly Rate,أجر الساعة
 Housing Allowance,بدل السكن
 Housing Cost (Months),تكلفة السكن (أشهر)
-Housing old,السكن السابق
+Housing old,بدل السكن السابق
 "However, failed to update status on the following documents:",ومع ذلك، تعذر تحديث الحالة في المستندات التالية:
 Hub Sync ID,معرّف مزامنة المركز
 I understand and will comply with the Financial Policy .,إقرار بالاطلاع على السياسة المالية والالتزام بها.
@@ -17027,7 +17027,7 @@ Housing - VIP,بدل سكن - كبار الموظفين
 Incentive - AFMCO,حافز - إدارة
 Incentive - OP,حافز - تشغيل
 Income Tax,ضريبة الدخل
-Increase Allowance,بدل زيادة
+Increase Allowance,بدل الزيادة
 Increment Allowance,بدل علاوة
 Night shift Allowance,بدل وردية ليلية
 Other Allowance - AFMCO,بدلات أخرى - إدارة
@@ -17713,3 +17713,32 @@ Department,القسم,Payroll Employee Detail
 Is Salary Withheld,الراتب محجوز,Payroll Employee Detail
 Payroll Entries,مسيرات الرواتب
 New Payroll Entry,مسير رواتب جديد
+Employee Benefits,مزايا الموظف,Salary Structure Assignment
+Maximum Benefit Amount,الحد الأقصى لمبلغ الميزة,Salary Structure Assignment
+Flexible Benefits,المزايا المرنة,Salary Structure Assignment
+Company,الشركة,Additional Salary
+Overwrite Salary Structure Amount,استبدال مبلغ هيكل الراتب,Additional Salary
+Posting Date,تاريخ الترحيل,Payroll Entry
+Company,الشركة,Payroll Entry
+Salary Slips Created,تم إنشاء قسائم الرواتب,Payroll Entry
+Branch,الفرع,Branch
+Reason,السبب,Salary Payment Hold
+Details,التفاصيل,Salary Slip
+Posting Date,تاريخ الترحيل,Salary Slip
+Branch,الفرع,Salary Slip
+Company,الشركة,Salary Slip
+Department,القسم,Salary Slip
+Payroll Frequency,دورة صرف الرواتب,Salary Slip
+Salary Slip Based on Timesheet,قسيمة الراتب حسب سجل ساعات العمل,Salary Slip
+Leave Without Pay,إجازة دون أجر,Salary Slip
+Leaves,الإجازات,Salary Slip
+Earnings,الاستحقاقات,Salary Slip
+Deductions,الاستقطاعات,Salary Slip
+Gross Pay,إجمالي الأجر,Salary Slip
+Total Deduction,إجمالي الاستقطاعات,Salary Slip
+Rounded Total,الإجمالي المقرب,Salary Slip
+Component,المكون,Salary Detail
+Details,التفاصيل,Payment Requisition
+Bank Account,الحساب البنكي,Payment Requisition
+Bank Payment Date,تاريخ الدفع البنكي,Payment Requisition
+Reference,المرجع,Payment Requisition
