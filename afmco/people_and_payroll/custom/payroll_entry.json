@@ -157,6 +157,16 @@
   {
    "doc_type": "Payroll Entry",
    "doctype_or_field": "DocField",
+   "field_name": "cost_center",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-cost_center-width",
+   "property": "width",
+   "property_type": "Data",
+   "value": "200"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
    "field_name": "currency",
    "module": "People and Payroll",
    "name": "Payroll Entry-currency-hidden",
@@ -273,7 +283,7 @@
    "name": "Payroll Entry-number_of_employees-width",
    "property": "width",
    "property_type": "Data",
-   "value": "90"
+   "value": "100"
   },
   {
    "doc_type": "Payroll Entry",
