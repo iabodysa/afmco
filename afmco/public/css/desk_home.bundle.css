@@ -1,7 +1,93 @@
+body.desktop-page .desktop-container:has(> .afmco-desk-block) {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr);
+	grid-template-areas:
+		"icons"
+		"alerts"
+		"notes"
+		"news";
+	align-items: start;
+	row-gap: 20px;
+	padding-inline: 13px;
+}
+
+body.desktop-page .desktop-container:has(> .afmco-desk-block) > .icons-container {
+	grid-area: icons;
+	min-width: 0;
+}
+
+body.desktop-page .afmco-desk-alerts {
+	grid-area: alerts;
+}
+
+body.desktop-page .afmco-desk-notes {
+	grid-area: notes;
+}
+
 body.desktop-page .afmco-desk-news {
-	width: 0;
-	min-width: 100%;
-	margin-top: 28px;
+	grid-area: news;
+	min-width: 0;
+}
+
+@media (min-width: 768px) {
+	body.desktop-page .desktop-container:has(> .afmco-desk-block) {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		grid-template-areas:
+			"icons icons"
+			"notes alerts"
+			"news news";
+		column-gap: 24px;
+		padding: 0 24px 40px;
+	}
+
+	body.desktop-page .desktop-container:has(> .afmco-desk-block) > .icons-container > .icons {
+		grid-template-columns: repeat(auto-fill, 127px);
+		grid-template-rows: none;
+		justify-content: center;
+	}
+}
+
+@media (min-width: 1200px) {
+	body.desktop-page .desktop-container:has(> .afmco-desk-block) {
+		grid-template-columns: minmax(220px, 260px) minmax(0, 900px) minmax(220px, 260px);
+		grid-template-rows: auto 1fr;
+		grid-template-areas:
+			"notes icons alerts"
+			"notes news alerts";
+		justify-content: center;
+		row-gap: 0;
+	}
+
+	body.desktop-page .afmco-desk-panel {
+		margin-top: 80px;
+	}
+
+	body.desktop-page .afmco-desk-news {
+		margin-top: 8px;
+	}
+}
+
+body.desktop-page .afmco-desk-panel {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+	background-color: var(--card-bg);
+	border: 1px solid var(--border-color);
+	border-radius: var(--radius-lg);
+	box-shadow: var(--shadow-sm);
+}
+
+body.desktop-page .afmco-desk-panel__list {
+	padding: 0 8px;
+}
+
+body.desktop-page .afmco-desk-panel .notification-body .message {
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+body.desktop-page .afmco-desk-panel .list-footer {
+	margin: 0 8px 8px;
 }
 
 body.desktop-page .afmco-desk-news__head {
