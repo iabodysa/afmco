@@ -17687,3 +17687,16 @@ No {0} created,لا توجد سجلات في {0} بعد
 Nothing has been added yet.,لا توجد أي سجلات حتى الآن.
 Clear the filters to see all records.,امسح عوامل التصفية لعرض جميع السجلات.
 Create your first {0} to get started.,أنشئ أول سجل في {0} للبدء.
+Salary Payment Hold,إيقاف صرف الراتب
+Pay Held Salaries,صرف الرواتب المعلقة
+Payment Hold,إيقاف الصرف
+Held Salary Payment Entry,قيد صرف الراتب المعلق
+Released By,رافع الإيقاف
+Released On,تاريخ رفع الإيقاف
+Employee Status: Hold,حالة الموظف: معلّق
+Release the hold and create the payment entry?,رفع الإيقاف وإنشاء قيد الصرف؟
+No held salary slips to pay.,لا توجد قسائم رواتب معلقة للصرف.
+Employee {0} already has an active Salary Payment Hold {1}.,لدى الموظف {0} إيقاف صرف راتب قائم {1}.
+Select holds of one company.,يجب أن تكون سجلات الإيقاف المختارة لشركة واحدة.
+All salary slips of {0} are on payment hold.,جميع قسائم رواتب {0} موقوفة الصرف.
+Salary Slip {0} is already paid by Journal Entry {1}.,قسيمة الراتب {0} مصروفة مسبقًا بقيد اليومية {1}.
