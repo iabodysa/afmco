@@ -46,7 +46,6 @@ STRUCTURE_FIELDS = [
 	"salary_structure",
 	"from_date",
 	"base",
-	"housing",
 	"housing_allowance",
 	"transportation_allowance",
 	"food_allowance",
@@ -187,7 +186,7 @@ def salary_section(ctx):
 def structure(assignment):
 	parts = [
 		["Basic Wage", flt(assignment.base)],
-		["Housing", flt(assignment.housing_allowance) or flt(assignment.housing)],
+		["Housing", flt(assignment.housing_allowance)],
 		["Transportation", flt(assignment.transportation_allowance)],
 		["Food", flt(assignment.food_allowance)],
 		["Supervisor", flt(assignment.supervisor_allowance)],
