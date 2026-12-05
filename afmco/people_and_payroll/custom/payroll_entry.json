@@ -207,6 +207,16 @@
   {
    "doc_type": "Payroll Entry",
    "doctype_or_field": "DocField",
+   "field_name": "end_date",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-end_date-width",
+   "property": "width",
+   "property_type": "Data",
+   "value": "90"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
    "field_name": "exchange_rate",
    "module": "People and Payroll",
    "name": "Payroll Entry-exchange_rate-hidden",
@@ -258,6 +268,16 @@
   {
    "doc_type": "Payroll Entry",
    "doctype_or_field": "DocField",
+   "field_name": "number_of_employees",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-number_of_employees-width",
+   "property": "width",
+   "property_type": "Data",
+   "value": "90"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
    "field_name": "overtime_step",
    "module": "People and Payroll",
    "name": "Payroll Entry-overtime_step-hidden",
@@ -294,6 +314,16 @@
    "property": "in_list_view",
    "property_type": "Check",
    "value": "1"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "posting_date",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-posting_date-width",
+   "property": "width",
+   "property_type": "Data",
+   "value": "90"
   },
   {
    "doc_type": "Payroll Entry",
@@ -344,6 +374,16 @@
    "property": "in_list_view",
    "property_type": "Check",
    "value": "1"
+  },
+  {
+   "doc_type": "Payroll Entry",
+   "doctype_or_field": "DocField",
+   "field_name": "start_date",
+   "module": "People and Payroll",
+   "name": "Payroll Entry-start_date-width",
+   "property": "width",
+   "property_type": "Data",
+   "value": "90"
   },
   {
    "doc_type": "Payroll Entry",
