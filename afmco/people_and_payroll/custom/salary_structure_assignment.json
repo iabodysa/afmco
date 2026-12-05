@@ -55,6 +55,7 @@
    "dt": "Salary Structure Assignment",
    "fieldname": "salary_update",
    "fieldtype": "Check",
+   "hidden": "1",
    "idx": "21",
    "insert_after": "commission",
    "label": "update",
@@ -114,10 +115,50 @@
   {
    "doc_type": "Salary Structure Assignment",
    "doctype_or_field": "DocField",
+   "field_name": "annual_gross_earning",
+   "module": "People and Payroll",
+   "name": "Salary Structure Assignment-annual_gross_earning-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Salary Structure Assignment",
+   "doctype_or_field": "DocField",
    "field_name": "base",
    "module": "People and Payroll",
    "name": "Salary Structure Assignment-base-in_list_view",
    "property": "in_list_view",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Salary Structure Assignment",
+   "doctype_or_field": "DocField",
+   "field_name": "company",
+   "module": "People and Payroll",
+   "name": "Salary Structure Assignment-company-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Salary Structure Assignment",
+   "doctype_or_field": "DocField",
+   "field_name": "ctc",
+   "module": "People and Payroll",
+   "name": "Salary Structure Assignment-ctc-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Salary Structure Assignment",
+   "doctype_or_field": "DocField",
+   "field_name": "currency",
+   "module": "People and Payroll",
+   "name": "Salary Structure Assignment-currency-hidden",
+   "property": "hidden",
    "property_type": "Check",
    "value": "1"
   },
@@ -153,13 +194,23 @@
   },
   {
    "doc_type": "Salary Structure Assignment",
+   "doctype_or_field": "DocField",
+   "field_name": "income_tax_slab",
+   "module": "People and Payroll",
+   "name": "Salary Structure Assignment-income_tax_slab-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Salary Structure Assignment",
    "doctype_or_field": "DocType",
    "field_name": null,
    "module": "People and Payroll",
    "name": "Salary Structure Assignment-main-field_order",
    "property": "field_order",
    "property_type": "Data",
-   "value": "[\"employee\", \"employee_name\", \"department\", \"designation\", \"grade\", \"column_break_6\", \"salary_structure\", \"from_date\", \"income_tax_slab\", \"column_break_11\", \"company\", \"payroll_payable_account\", \"currency\", \"housing\", \"section_break_7\", \"base\", \"housing_allowance\", \"column_break_9\", \"variable\", \"commission\", \"salary_update\", \"column_break_15\", \"transportation_allowance\", \"food_allowance\", \"column_break_17\", \"supervisor_allowance\", \"attendance_allowance\", \"amended_from\", \"taxable_earnings_till_date\", \"column_break_20\", \"tax_deducted_till_date\", \"section_break_17\", \"payroll_cost_centers\"]"
+   "value": "[\"employee\", \"employee_name\", \"column_break_6\", \"department\", \"designation\", \"grade\", \"column_break_11\", \"salary_structure\", \"from_date\", \"income_tax_slab\", \"company\", \"currency\", \"section_break_7\", \"base\", \"housing_allowance\", \"housing\", \"transportation_allowance\", \"food_allowance\", \"column_break_9\", \"variable\", \"commission\", \"supervisor_allowance\", \"attendance_allowance\", \"column_break_kjvm\", \"leave_encashment_amount_per_day\", \"annual_gross_earning\", \"ctc\", \"salary_update\", \"employee_benefits_section\", \"max_benefits\", \"employee_benefits\", \"opening_balances_section\", \"taxable_earnings_till_date\", \"column_break_20\", \"tax_deducted_till_date\", \"column_break_15\", \"column_break_17\", \"section_break_17\", \"payroll_payable_account\", \"payroll_cost_centers\", \"amended_from\"]"
   },
   {
    "doc_type": "Salary Structure Assignment",
@@ -170,6 +221,26 @@
    "property": "in_list_view",
    "property_type": "Check",
    "value": "0"
+  },
+  {
+   "doc_type": "Salary Structure Assignment",
+   "doctype_or_field": "DocField",
+   "field_name": "section_break_17",
+   "module": "People and Payroll",
+   "name": "Salary Structure Assignment-section_break_17-label",
+   "property": "label",
+   "property_type": "Data",
+   "value": "Accounting"
+  },
+  {
+   "doc_type": "Salary Structure Assignment",
+   "doctype_or_field": "DocField",
+   "field_name": "section_break_7",
+   "module": "People and Payroll",
+   "name": "Salary Structure Assignment-section_break_7-label",
+   "property": "label",
+   "property_type": "Data",
+   "value": "Salary"
   },
   {
    "doc_type": "Salary Structure Assignment",
