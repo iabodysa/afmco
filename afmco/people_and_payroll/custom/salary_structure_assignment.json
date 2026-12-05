@@ -76,19 +76,6 @@
   },
   {
    "dt": "Salary Structure Assignment",
-   "fetch_from": "grade.default_base_pay",
-   "fieldname": "housing",
-   "fieldtype": "Currency",
-   "idx": "14",
-   "insert_after": "currency",
-   "label": "Housing old",
-   "module": "People and Payroll",
-   "name": "Salary Structure Assignment-housing",
-   "options": "currency",
-   "read_only": "1"
-  },
-  {
-   "dt": "Salary Structure Assignment",
    "fieldname": "supervisor_allowance",
    "fieldtype": "Currency",
    "idx": "26",
@@ -228,7 +215,7 @@
    "name": "Salary Structure Assignment-main-field_order",
    "property": "field_order",
    "property_type": "Data",
-   "value": "[\"employee\", \"employee_name\", \"column_break_6\", \"department\", \"designation\", \"grade\", \"income_tax_slab\", \"company\", \"currency\", \"structure_section\", \"salary_structure\", \"column_break_11\", \"from_date\", \"section_break_7\", \"base\", \"housing_allowance\", \"housing\", \"column_break_9\", \"transportation_allowance\", \"food_allowance\", \"column_break_kjvm\", \"variable\", \"commission\", \"column_break_15\", \"supervisor_allowance\", \"attendance_allowance\", \"leave_encashment_amount_per_day\", \"annual_gross_earning\", \"ctc\", \"salary_update\", \"employee_benefits_section\", \"max_benefits\", \"employee_benefits\", \"opening_balances_section\", \"taxable_earnings_till_date\", \"column_break_20\", \"tax_deducted_till_date\", \"column_break_17\", \"section_break_17\", \"payroll_payable_account\", \"payroll_cost_centers\", \"amended_from\"]"
+   "value": "[\"employee\", \"employee_name\", \"column_break_6\", \"department\", \"designation\", \"grade\", \"income_tax_slab\", \"company\", \"currency\", \"structure_section\", \"salary_structure\", \"column_break_11\", \"from_date\", \"section_break_7\", \"base\", \"housing_allowance\", \"column_break_9\", \"transportation_allowance\", \"food_allowance\", \"column_break_kjvm\", \"variable\", \"commission\", \"column_break_15\", \"supervisor_allowance\", \"attendance_allowance\", \"leave_encashment_amount_per_day\", \"annual_gross_earning\", \"ctc\", \"salary_update\", \"employee_benefits_section\", \"max_benefits\", \"employee_benefits\", \"opening_balances_section\", \"taxable_earnings_till_date\", \"column_break_20\", \"tax_deducted_till_date\", \"column_break_17\", \"section_break_17\", \"payroll_payable_account\", \"payroll_cost_centers\", \"amended_from\"]"
   },
   {
    "doc_type": "Salary Structure Assignment",
