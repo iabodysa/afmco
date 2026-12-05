@@ -10,7 +10,6 @@ frappe.provide("afmco.pr_summary");
 	const riyal = () => `<span class="prc-riyal" role="img" aria-label="${esc(__("Riyals"))}">\u20C1</span>`;
 	const money = (value) => `<span class="prc-money prc-num">${riyal()}${amount(value)}</span>`;
 	const day = (value) => (isBlank(value) ? "" : frappe.datetime.str_to_user(value, false, true));
-	const stamp = (value) => (isBlank(value) ? "" : frappe.datetime.str_to_user(value));
 	const ltr = (value, cls = "") => `<span class="prc-ltr ${cls}">${esc(value)}</span>`;
 	const mixed = (value) => (isBlank(value) ? "" : `<bdi dir="auto">${esc(value).replace(/ - (?=[^-]*$)/, " -&nbsp;")}</bdi>`);
 	const parseNum = (value) => {
@@ -550,7 +549,6 @@ frappe.provide("afmco.pr_summary");
 				grid(2, field(__("Bank Reference"), val(doc.bank_reference_cf)), field(__("Paid Amount"), paid));
 			if (rows) cards.push(`<section class="prc-card"><div class="prc-card__head"><h3 class="prc-card__title">${no()}${esc(__("Bank payment"))}</h3></div><div class="prc-card__body">${rows}</div></section>`);
 		}
-		const note = grid(1, field(__("Accounts Bot Note"), isBlank(doc.accounts_bot_note) ? "" : clamp(`<bdi dir="auto">${frappe.format(doc.accounts_bot_note, { fieldtype: "Small Text" })}</bdi>`, 3)));
 		const je = jeShown(frm);
 		const dates = je
 			? paymentDates(frm)
@@ -563,9 +561,7 @@ frappe.provide("afmco.pr_summary");
 		cards.push(`<section class="prc-card"><div class="prc-card__head"><h3 class="prc-card__title">${no()}${esc(__("Additional details"))}</h3></div><div class="prc-card__body">
 			${grid(2, field(__("Payment Type"), isBlank(doc.payment_type) ? "" : esc(__(doc.payment_type))), je ? field(__("JV Status"), isBlank(doc.jv_status) ? "" : esc(doc.jv_status === "JV Not Created" ? __("Awaiting Journal Entry") : __(doc.jv_status))) : "")}
 			${dates ? `<div class="prc-jedates">${dates}</div>` : ""}
-			${grid(2, field(__("Reference", null, "Payment Requisition"), isBlank(doc.tax_invoice_number) ? "" : clamp(esc(doc.tax_invoice_number), 2)), field(__("Last modified"), isBlank(doc.modified) ? "" : ltr(stamp(doc.modified), "prc-num")))}
-			${grid(3, field(__("Accounts Bot Status"), isBlank(doc.accounts_bot_status) ? "" : esc(__(doc.accounts_bot_status))), field(__("Accounts Bot Updated"), isBlank(doc.accounts_bot_updated) ? "" : ltr(stamp(doc.accounts_bot_updated), "prc-num")), field(__("Sent to Accounts Bot"), esc(doc.accounts_bot_cf ? __("Yes") : __("No"))))}
-			${note}
+			${grid(2, field(__("Reference", null, "Payment Requisition"), isBlank(doc.tax_invoice_number) ? "" : clamp(esc(doc.tax_invoice_number), 2)))}
 		</div></section>`);
 		return cards.join("");
 	}

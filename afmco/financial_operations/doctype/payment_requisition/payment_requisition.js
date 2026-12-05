@@ -271,6 +271,10 @@ frappe.ui.form.on('Payment Requisition', {
         stopAccountsBotStatus(frm);
     },
 
+    on_tab_change(frm) {
+        placeAccountsBotIntro(frm);
+    },
+
     onload(frm) {
         if (frm.doc.workflow_state === 'Financial Controller' && frappe.user_roles.includes('Auditor')) {
             displayPaymentApproverPermissions(frm);
@@ -492,6 +496,11 @@ function renderAccountsBotIntro(frm) {
     frm.set_intro(text, stopQuestion || choice ? 'green' : color);
     if (stopQuestion && frm.$intro_message) addAccountsBotStopAnswerBox(frm, stopQuestion);
     if (choice && frm.$intro_message) addAccountsBotChoice(frm, choice);
+    placeAccountsBotIntro(frm);
+}
+
+function placeAccountsBotIntro(frm) {
+    frm.$intro_message?.toggleClass('hide', frm.get_active_tab()?.df.fieldname === 'summary_tab');
 }
 
 function addAccountsBotChoice(frm, choice) {

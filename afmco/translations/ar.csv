@@ -15516,7 +15516,6 @@ Formatted,منسق
 IBAN is not valid,رقم الآيبان غير صحيح
 IBAN is valid,رقم الآيبان صحيح
 ID or Iqama numbers,أرقام هوية أو إقامة
-Last modified,آخر تعديل
 Multiple beneficiaries,عدة مستفيدين
 Original text,النص الأصلي
 Paid before,مدفوع سابقًا
@@ -15531,7 +15530,6 @@ Request rejected,رُفض الطلب
 Riyals,ريال
 SADAD bill number,رقم فاتورة سداد
 Search in table,بحث في الجدول
-Sent to Accounts Bot,مرسل إلى بوت المحاسبة
 Show all,عرض الكل
 Show all rows ({0}),عرض كل الصفوف ({0})
 Show first {0} rows,عرض أول {0} صفوف
