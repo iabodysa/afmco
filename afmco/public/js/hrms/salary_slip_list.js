@@ -6,6 +6,8 @@ frappe.listview_settings["Salary Slip"] = frappe.listview_settings["Salary Slip"
 (function (settings) {
 	const hrms_onload = settings.onload;
 
+	settings.hide_name_column = true;
+
 	settings.onload = function (listview) {
 		if (hrms_onload) hrms_onload.call(this, listview);
 
