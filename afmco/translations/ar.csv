@@ -17690,10 +17690,11 @@ Held Salary Payment Entry,قيد صرف الراتب المعلق
 Released By,رافع الإيقاف
 Released On,تاريخ رفع الإيقاف
 Employee Status: Hold,حالة الموظف: معلّق
-Release the hold and create the payment entry?,رفع الإيقاف وإنشاء قيد الصرف؟
 No held salary slips to pay.,لا توجد قسائم رواتب معلقة للصرف.
-Employee {0} already has an active Salary Payment Hold {1}.,لدى الموظف {0} إيقاف صرف راتب قائم {1}.
 Select holds of one company.,يجب أن تكون سجلات الإيقاف المختارة لشركة واحدة.
+Create the payment entry for the held salaries?,إنشاء قيد صرف الرواتب المعلقة؟
+A closed Salary Payment Hold cannot be activated again. A new hold requires a new Salary Payment Hold.,لا يمكن إعادة تفعيل إيقاف صرف راتب مغلق. يتطلب الإيقاف الجديد إنشاء سجل إيقاف صرف راتب جديد.
+Salary Payment Hold {0} of employee {1} covers part of this period.,تتداخل فترة إيقاف صرف الراتب {0} للموظف {1} مع هذه الفترة.
 All salary slips of {0} are on payment hold.,جميع قسائم رواتب {0} موقوفة الصرف.
 Salary Slip {0} is already paid by Journal Entry {1}.,قسيمة الراتب {0} مصروفة مسبقًا بقيد اليومية {1}.
 Create Payment Requisition,إنشاء أمر صرف

@@ -13,7 +13,7 @@ from afmco.overrides.payroll_entry import (
 	refuse_if_missing,
 	round_off_difference,
 )
-from afmco.people_and_payroll.utils.payment_hold import ACTIVE, PAYMENT_HOLD, RELEASED
+from afmco.people_and_payroll.utils.payment_hold import PAYMENT_HOLD
 from afmco.people_and_payroll.utils.payroll_requisition import existing_requisition, make_requisition
 from afmco.people_and_payroll.utils.wps_file import (
 	DEFAULT_BANK_FORMAT,
@@ -30,57 +30,77 @@ class SalaryPaymentHold(Document):
 		self.set_onload(
 			"employee_on_hold", frappe.db.get_value("Employee", self.employee, "status") == HOLD_STATUS
 		)
-		self.set_onload("unpaid_held_slips", len(unpaid_held_slips([self.employee])))
+		self.set_onload("unpaid_held_slips", len(unpaid_held_slips([self])))
 
 	def validate(self):
-		if self.status != ACTIVE:
-			return
-		other = frappe.db.exists(
-			self.doctype, {"employee": self.employee, "status": ACTIVE, "name": ["!=", self.name]}
+		if self.to_date and self.is_active:
+			frappe.throw(
+				_(
+					"A closed Salary Payment Hold cannot be activated again. A new hold requires a new Salary Payment Hold."
+				)
+			)
+		if not self.is_active and not self.to_date:
+			self.update(
+				{"to_date": today(), "released_by": frappe.session.user, "released_on": now_datetime()}
+			)
+		filters = {"employee": self.employee, "name": ["!=", self.name]}
+		if self.to_date:
+			filters["from_date"] = ["<=", self.to_date]
+		other = frappe.get_all(
+			self.doctype,
+			filters=filters,
+			or_filters=[["to_date", "is", "not set"], ["to_date", ">=", self.from_date]],
+			pluck="name",
+			limit=1,
 		)
 		if other:
 			frappe.throw(
-				_("Employee {0} already has an active Salary Payment Hold {1}.").format(
-					frappe.bold(self.employee), get_link_to_form(self.doctype, other)
+				_("Salary Payment Hold {0} of employee {1} covers part of this period.").format(
+					get_link_to_form(self.doctype, other[0]), frappe.bold(self.employee)
 				)
 			)
 
 
-def unpaid_held_slips(employees):
-	slips = frappe.get_all(
-		"Salary Slip",
-		filters={
-			"employee": ["in", employees],
-			"docstatus": 1,
-			"payment_hold": 1,
-			"hold": 0,
-			"net_pay": [">", 0],
-			"payroll_entry": ["is", "set"],
-		},
-		fields=[*SUBMITTED_FIELDS, "cost_center"],
-		order_by="end_date asc, name asc",
-	)
+def unpaid_held_slips(holds):
+	slips = {}
+	for hold in holds:
+		period = [">=", hold.from_date]
+		if hold.to_date:
+			period = ["between", [hold.from_date, hold.to_date]]
+		for slip in frappe.get_all(
+			"Salary Slip",
+			filters={
+				"employee": hold.employee,
+				"end_date": period,
+				"docstatus": 1,
+				"payment_hold": 1,
+				"hold": 0,
+				"net_pay": [">", 0],
+				"payroll_entry": ["is", "set"],
+			},
+			fields=[*SUBMITTED_FIELDS, "cost_center"],
+		):
+			slips[slip.name] = slip
 	if not slips:
 		return []
 	in_entries = set(
 		frappe.get_all(
 			"Journal Entry Account",
-			filters={"salary_slip": ["in", [slip.name for slip in slips]], "docstatus": ["<", 2]},
+			filters={"salary_slip": ["in", list(slips)], "docstatus": ["<", 2]},
 			pluck="salary_slip",
 		)
 	)
-	return [slip for slip in slips if slip.name not in in_entries]
+	return sorted(
+		(slip for name, slip in slips.items() if name not in in_entries),
+		key=lambda slip: (slip.end_date, slip.name),
+	)
 
 
 def pay_held_salaries(names):
 	holds = [frappe.get_doc(PAYMENT_HOLD, name) for name in names]
 	for hold in holds:
 		hold.check_permission("write")
-	slips = unpaid_held_slips([hold.employee for hold in holds])
-	for hold in holds:
-		if hold.status == ACTIVE:
-			hold.update({"status": RELEASED, "released_by": frappe.session.user, "released_on": now_datetime()})
-			hold.save()
+	slips = unpaid_held_slips(holds)
 	if not slips:
 		return None
 	entries = {name: frappe.get_doc("Payroll Entry", name) for name in {slip.payroll_entry for slip in slips}}
