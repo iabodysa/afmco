@@ -840,35 +840,6 @@ frappe.ui.form.on('Advance Leave Salary', {
       frm.set_df_property(field, 'read_only', 0);
     });
   },
-  after_save: async function (frm) {
-    if (!frm.doc.employee || !frm.doc.total_salary) return;
-
-    const { message: salaryAssignments } = await frappe.call({
-      method: "frappe.client.get_list",
-      args: {
-        doctype: "Salary Structure Assignment",
-        filters: {
-          employee: frm.doc.employee,
-          docstatus: 1
-        },
-        fields: ["base"],
-        order_by: "from_date desc",
-        limit_page_length: 1
-      }
-    });
-
-    if (salaryAssignments && salaryAssignments.length > 0) {
-      const base_salary = salaryAssignments[0].base;
-
-      if (frm.doc.total_salary != base_salary) {
-        frappe.msgprint({
-          title: __('Warning', null, 'Advance Leave Salary'),
-          message: __('Total salary ({0}) does not match the base salary in the system ({1}).', [frm.doc.total_salary, base_salary], 'Advance Leave Salary'),
-          indicator: "orange"
-        });
-      }
-    }
-  },
   
 });
 function checkPreviousVacations_old(frm) {
