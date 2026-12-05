@@ -123,7 +123,7 @@
    "fetch_from": "employee.corporation",
    "fieldname": "establishment",
    "fieldtype": "Data",
-   "label": " Establishment"
+   "label": "Establishment"
   },
   {
    "fieldname": "column_break_bank_account",
@@ -165,7 +165,7 @@
    "fetch_from": "employee.date_of_joining",
    "fieldname": "date_1",
    "fieldtype": "Date",
-   "label": " Date of Joining"
+   "label": "Date of Joining"
   },
   {
    "allow_in_quick_entry": 1,
@@ -346,7 +346,7 @@
    "default": "0",
    "fieldname": "check1",
    "fieldtype": "Check",
-   "label": " Exit and return visa"
+   "label": "Exit and return visa"
   },
   {
    "allow_on_submit": 1,
@@ -406,7 +406,7 @@
    "link_fieldname": "tax_invoice_number"
   }
  ],
- "modified": "2026-12-05 20:00:00.000000",
+ "modified": "2026-12-05 20:05:00.000000",
  "module": "People and Payroll",
  "name": "Advance Leave Salary",
  "naming_rule": "By \"Naming Series\" field",
