@@ -8,5 +8,15 @@
   "visibility": "Inherit",
   "widgets": "{\"chart\": [{\"chart_name\": \"Monthly Net Pay\", \"label\": \"Monthly Net Pay\"}, {\"chart_name\": \"Monthly Deductions\", \"label\": \"Monthly Deductions\"}, {\"chart_name\": \"Payroll Cost by Department This Month\", \"label\": \"Payroll Cost by Department This Month\"}, {\"chart_name\": \"Additional Salary by Component This Month\", \"label\": \"Additional Salary by Component This Month\"}], \"number_card\": [{\"label\": \"Payroll Cost This Month\", \"number_card_name\": \"Payroll Cost This Month\"}, {\"label\": \"Net Pay This Month\", \"number_card_name\": \"Net Pay This Month\"}, {\"label\": \"Employees Paid This Month\", \"number_card_name\": \"Employees Paid This Month\"}, {\"label\": \"Additional Earnings This Month\", \"number_card_name\": \"Additional Earnings This Month\"}, {\"label\": \"Additional Deductions This Month\", \"number_card_name\": \"Additional Deductions This Month\"}, {\"label\": \"Loan Repayments This Month\", \"number_card_name\": \"Loan Repayments This Month\"}]}",
   "workspace": "Payroll"
+ },
+ {
+  "content": "[{\"id\": \"2f9f8fdd6e\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Benefit Claims\", \"col\": 12}}, {\"id\": \"191a303e61\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Benefit Claims (This Month)\", \"col\": 4}}]",
+  "doctype": "Custom Workspace",
+  "modified": "2026-12-05 12:00:00.000000",
+  "name": "Tax & Benefits",
+  "override_sequence": 0,
+  "visibility": "Inherit",
+  "widgets": "{}",
+  "workspace": "Tax & Benefits"
  }
 ]
