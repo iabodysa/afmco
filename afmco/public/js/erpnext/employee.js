@@ -13,6 +13,9 @@ frappe.ui.form.on('Employee', {
         if (frm.doc.__onload && frm.doc.__onload.can_edit_freelancer_bank) {
             frm.add_custom_button(__('Edit Bank Details'), () => edit_freelancer_bank(frm), __('Actions'));
         }
+        if (frm.doc.__onload && frm.doc.__onload.payment_hold) {
+            frm.dashboard.add_indicator(__('Salary Payment Hold'), 'orange');
+        }
     }
 });
 

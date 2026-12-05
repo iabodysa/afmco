@@ -10,6 +10,7 @@ from frappe.utils import add_days, flt, get_first_day, get_link_to_form, get_yea
 from hrms.utils.holiday_list import get_holiday_list_for_employee
 
 from afmco.people_and_payroll.utils.iban import BANK_FIELDS, can_edit_freelancer_bank
+from afmco.people_and_payroll.utils.payment_hold import PAYMENT_HOLD, active_payment_hold
 
 HOLD_STATUS = "Hold"
 ON_LEAVE_STATUS = "On Leave"
@@ -30,6 +31,8 @@ class AfmcoEmployee:
 
 	def onload(self):
 		self.set_onload("can_edit_freelancer_bank", can_edit_freelancer_bank(self))
+		if frappe.has_permission(PAYMENT_HOLD):
+			self.set_onload("payment_hold", active_payment_hold(self.name))
 
 	def validate(self):
 		self.run_with_core_status(super().validate)

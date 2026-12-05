@@ -12,6 +12,17 @@
    "name": "Journal Entry Account-employee",
    "options": "Employee",
    "print_width": "12%"
+  },
+  {
+   "dt": "Journal Entry Account",
+   "fieldname": "salary_slip",
+   "fieldtype": "Link",
+   "insert_after": "reference_name",
+   "label": "Salary Slip",
+   "module": "Financial Operations",
+   "name": "Journal Entry Account-salary_slip",
+   "options": "Salary Slip",
+   "read_only": "1"
   }
  ],
  "doctype": "Journal Entry Account",

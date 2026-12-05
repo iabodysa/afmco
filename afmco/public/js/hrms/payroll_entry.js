@@ -139,7 +139,7 @@ async function getExistingJournalEntries(payrollEntry) {
             method: 'frappe.client.get_list',
             args: {
                 doctype: 'Journal Entry',
-                filters: { payroll_entry: payrollEntry },
+                filters: { payroll_entry: payrollEntry, docstatus: ['<', 2] },
                 fields: ['name', 'voucher_type'],
                 limit_page_length: 0
             }

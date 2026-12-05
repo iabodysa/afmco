@@ -41,6 +41,31 @@
   },
   {
    "dt": "Salary Slip",
+   "fieldname": "payment_hold",
+   "fieldtype": "Check",
+   "insert_after": "hold",
+   "label": "Payment Hold",
+   "module": "People and Payroll",
+   "name": "Salary Slip-payment_hold",
+   "no_copy": "1",
+   "read_only": "1"
+  },
+  {
+   "allow_on_submit": "1",
+   "depends_on": "payment_hold",
+   "dt": "Salary Slip",
+   "fieldname": "payment_release_entry",
+   "fieldtype": "Link",
+   "insert_after": "payment_hold",
+   "label": "Held Salary Payment Entry",
+   "module": "People and Payroll",
+   "name": "Salary Slip-payment_release_entry",
+   "no_copy": "1",
+   "options": "Journal Entry",
+   "read_only": "1"
+  },
+  {
+   "dt": "Salary Slip",
    "fieldname": "deduction33",
    "fieldtype": "Currency",
    "idx": "101",

@@ -57,9 +57,29 @@ class AfmcoJournalEntry:
 			limit=1,
 		)
 		if not attachments and not any(
-			row.reference_type == "Payroll Entry" and row.reference_name for row in self.accounts
+			(row.reference_type == "Payroll Entry" and row.reference_name) or row.salary_slip
+			for row in self.accounts
 		):
 			frappe.throw(_("The document cannot be approved before the required documents are attached."))
+		self.validate_held_salary_slips_unpaid()
+
+	def held_salary_slips(self):
+		return list({row.salary_slip for row in self.accounts if row.salary_slip})
+
+	def validate_held_salary_slips_unpaid(self):
+		slips = self.held_salary_slips()
+		paid = slips and frappe.get_all(
+			"Salary Slip",
+			filters={"name": ["in", slips], "payment_release_entry": ["is", "set"]},
+			fields=["name", "payment_release_entry"],
+			limit=1,
+		)
+		if paid:
+			frappe.throw(
+				_("Salary Slip {0} is already paid by Journal Entry {1}.").format(
+					frappe.bold(paid[0].name), get_link_to_form(self.doctype, paid[0].payment_release_entry)
+				)
+			)
 
 	def validate(self):
 		super().validate()
@@ -104,6 +124,8 @@ class AfmcoJournalEntry:
 
 	def on_submit(self):
 		super().on_submit()
+		if slips := self.held_salary_slips():
+			frappe.db.set_value("Salary Slip", {"name": ["in", slips]}, "payment_release_entry", self.name)
 		if frappe.flags.in_install or frappe.flags.in_migrate:
 			return
 		frappe.enqueue(
@@ -131,6 +153,10 @@ class AfmcoJournalEntry:
 
 	def on_cancel(self):
 		super().on_cancel()
+		if slips := self.held_salary_slips():
+			frappe.db.set_value(
+				"Salary Slip", {"name": ["in", slips], "payment_release_entry": self.name}, "payment_release_entry", None
+			)
 		self.mark_expense_request_jv_not_created()
 
 	def on_trash(self):

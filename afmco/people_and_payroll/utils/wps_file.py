@@ -30,6 +30,26 @@ FILE_FIELDS = (
 	"other_allowance33",
 	"deduction33",
 )
+SUBMITTED_FIELDS = (
+	"name",
+	"employee",
+	"employee_name",
+	"iban_holder_name",
+	"payroll_entry",
+	"labor_office_file_number",
+	"bank_name",
+	"bank_account_no",
+	"basic33",
+	"housing33",
+	"other_allowance33",
+	"deduction33",
+	"remark",
+	"net_pay",
+	"hold",
+	"start_date",
+	"end_date",
+	"company",
+)
 NUMBER_FIELDS = ("net_pay", "rounded_total", "basic33", "housing33", "other_allowance33", "deduction33")
 NATIONAL_ID = re.compile(r"^[12][0-9]{9}$")
 BANK_FORMATS = ("NCBK", "SIBC")
@@ -79,7 +99,7 @@ def check_access():
 def get_slips(company, payroll_entry):
 	if not payroll_entry:
 		frappe.throw(_("Select a Payroll Entry", context="WPS File"))
-	filters = {"docstatus": ["!=", 2], "company": company, "payroll_entry": payroll_entry}
+	filters = {"docstatus": ["!=", 2], "company": company, "payroll_entry": payroll_entry, "payment_hold": 0}
 	slips = frappe.get_list(
 		"Salary Slip",
 		filters=filters,
@@ -207,9 +227,13 @@ def bank_files(slips, bank_format, file_type, payroll_entries):
 def build_payroll_entry_file(payroll_entry, bank_format, file_type):
 	if bank_format not in BANK_FORMATS or file_type not in FILE_EXTENSIONS:
 		frappe.throw(_("Unknown file format {0}", context="WPS File").format(f"{bank_format} {file_type}"))
-	files, bat_script = bank_files(
-		fetch_submitted_slips(payroll_entry), bank_format, file_type, [payroll_entry]
+	return package_files(
+		fetch_submitted_slips(payroll_entry), bank_format, file_type, [payroll_entry], f"WPS_Report_{payroll_entry}"
 	)
+
+
+def package_files(slips, bank_format, file_type, payroll_entries, archive_name):
+	files, bat_script = bank_files(slips, bank_format, file_type, payroll_entries)
 	if len(files) == 1 and file_type == "CSV":
 		content = files[0]["content"]
 		return files[0]["filename"], content.encode("utf-8") if isinstance(content, str) else content
@@ -218,7 +242,7 @@ def build_payroll_entry_file(payroll_entry, bank_format, file_type):
 		for file in files:
 			archive.writestr(file["filename"], file["content"])
 		archive.writestr("generate_wps_files.bat", bat_script.encode("utf-8"))
-	return f"WPS_Report_{payroll_entry}_{datetime.now().strftime('%Y%m%d_%H%M%S')}.zip", buffer.getvalue()
+	return f"{archive_name}_{datetime.now().strftime('%Y%m%d_%H%M%S')}.zip", buffer.getvalue()
 
 
 def fetch_submitted_slips(payroll_entry):
@@ -228,27 +252,8 @@ def fetch_submitted_slips(payroll_entry):
 	while True:
 		batch = frappe.get_all(
 			"Salary Slip",
-			filters={"payroll_entry": payroll_entry, "docstatus": 1},
-			fields=[
-				"name",
-				"employee",
-				"employee_name",
-				"iban_holder_name",
-				"payroll_entry",
-				"labor_office_file_number",
-				"bank_name",
-				"bank_account_no",
-				"basic33",
-				"housing33",
-				"other_allowance33",
-				"deduction33",
-				"remark",
-				"net_pay",
-				"hold",
-				"start_date",
-				"end_date",
-				"company",
-			],
+			filters={"payroll_entry": payroll_entry, "docstatus": 1, "payment_hold": 0},
+			fields=list(SUBMITTED_FIELDS),
 			limit_start=start,
 			limit_page_length=SLIP_BATCH,
 		)

@@ -54,10 +54,10 @@ class AfmcoPayrollEntry:
 		return self.get_employees_with_unmarked_attendance()
 
 
-def submitted_salary_slips(payroll_entry, fields):
+def submitted_salary_slips(payroll_entry, fields, filters=None):
 	return frappe.get_list(
 		"Salary Slip",
-		filters={"payroll_entry": payroll_entry, "docstatus": 1},
+		filters={"payroll_entry": payroll_entry, "docstatus": 1, **(filters or {})},
 		fields=fields,
 		limit_page_length=0,
 	)
@@ -139,11 +139,11 @@ def clearing_account(payroll_entry):
 		return default
 
 
-def refuse_if_missing(payroll_entry, missing):
+def refuse_if_missing(company, missing):
 	if missing:
 		frappe.throw(
 			list(dict.fromkeys(missing)),
-			title=_("Set these for {0} before creating the Journal Entry").format(payroll_entry.company),
+			title=_("Set these for {0} before creating the Journal Entry").format(company),
 			as_list=True,
 		)
 
@@ -180,7 +180,7 @@ def build_accrual_entry(payroll_entry):
 			for row in slip.deductions
 			if not accounts.get(row.salary_component)
 		)
-	refuse_if_missing(payroll_entry, missing)
+	refuse_if_missing(payroll_entry.company, missing)
 
 	start_date = getdate(payroll_entry.start_date)
 	journal_entry = new_journal_entry(
@@ -268,7 +268,7 @@ def bank_fee_defaults(payroll_entry):
 	payer_bank, fees_per_transfer = TRANSFER_FEES.get((abbr, account_number), (None, 0))
 	paid = [
 		slip.employee
-		for slip in submitted_salary_slips(payroll_entry.name, ["employee", "net_pay"])
+		for slip in submitted_salary_slips(payroll_entry.name, ["employee", "net_pay"], {"payment_hold": 0})
 		if (slip.net_pay or 0) > 0
 	]
 	ibans = dict(
@@ -320,10 +320,14 @@ def build_bank_entry(payroll_entry, fees):
 			"hold",
 			"labor_office_file_number",
 		],
+		{"payment_hold": 0},
 	)
+	held = frappe.db.count("Salary Slip", {"payroll_entry": payroll_entry.name, "docstatus": 1, "payment_hold": 1})
+	submitted = frappe.db.count("Salary Slip", {"payroll_entry": payroll_entry.name, "docstatus": 1}) - held
 	if not slips:
+		if held and not submitted:
+			frappe.throw(_("All salary slips of {0} are on payment hold.").format(payroll_entry.name))
 		frappe.throw(_("No Salary Slips found for payment."))
-	submitted = frappe.db.count("Salary Slip", {"payroll_entry": payroll_entry.name, "docstatus": 1})
 	if len(slips) < submitted:
 		frappe.throw(
 			_("Read access is missing for {0} of the {1} submitted Salary Slips of {2}.").format(
@@ -354,7 +358,7 @@ def build_bank_entry(payroll_entry, fees):
 		for slip in paid
 		if not (slip.cost_center or payroll_entry.cost_center)
 	)
-	refuse_if_missing(payroll_entry, missing)
+	refuse_if_missing(payroll_entry.company, missing)
 
 	for slip in paid:
 		append_account_row(
@@ -381,20 +385,7 @@ def build_bank_entry(payroll_entry, fees):
 			},
 		)
 
-	journal_entry.set_total_debit_credit()
-	if journal_entry.difference:
-		round_off_account, round_off_cost_center = get_round_off_account_and_cost_center(
-			payroll_entry.company, "Journal Entry", None, use_company_default=True
-		)[:2]
-		side = "credit_in_account_currency" if journal_entry.difference > 0 else "debit_in_account_currency"
-		append_account_row(
-			journal_entry,
-			{
-				"account": round_off_account,
-				side: abs(journal_entry.difference),
-				"cost_center": round_off_cost_center,
-			},
-		)
+	round_off_difference(journal_entry, payroll_entry.company)
 
 	if fees.get("apply_fees") and flt(fees.get("total_fees")) > 0:
 		total_fees = fees.get("total_fees") or 0
@@ -427,6 +418,25 @@ def build_bank_entry(payroll_entry, fees):
 
 	journal_entry.set_total_debit_credit()
 	return journal_entry
+
+
+def round_off_difference(journal_entry, company):
+	journal_entry.set_total_debit_credit()
+	if not journal_entry.difference:
+		return
+	round_off_account, round_off_cost_center = get_round_off_account_and_cost_center(
+		company, "Journal Entry", None, use_company_default=True
+	)[:2]
+	side = "credit_in_account_currency" if journal_entry.difference > 0 else "debit_in_account_currency"
+	append_account_row(
+		journal_entry,
+		{
+			"account": round_off_account,
+			side: abs(journal_entry.difference),
+			"cost_center": round_off_cost_center,
+		},
+	)
+	journal_entry.set_total_debit_credit()
 
 
 def build_employee_wise_entry(payroll_entry, salary_slips):
