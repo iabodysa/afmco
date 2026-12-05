@@ -398,3 +398,7 @@ html.afmco-theme-fade * {
 		transition: none !important;
 	}
 }
+
+.dock-item .dock-item-dot {
+	padding: 0;
+}
