@@ -369,7 +369,7 @@ class PaymentRequisition(Document):
 		)
 		if status in accounts_bot_choice.FINISHED and status != previous:
 			if choice := accounts_bot_choice.open_choice(self.name):
-				accounts_bot_choice.publish_choice(choice, 1)
+				accounts_bot_choice.publish_choice(choice)
 			accounts_bot_run.announce_finish(self.name, status)
 
 	def validate(self):

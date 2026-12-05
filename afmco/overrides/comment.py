@@ -16,4 +16,4 @@ class AfmcoComment:
 		):
 			choice = accounts_bot_choice.open_choice(self.reference_name)
 			if choice and choice["q"] == (accounts_bot_choice.parse_choice(self.content) or {}).get("q"):
-				accounts_bot_choice.publish_choice(choice, 1)
+				accounts_bot_choice.publish_choice(choice)

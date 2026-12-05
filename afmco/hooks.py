@@ -114,9 +114,6 @@ extend_doctype_class = {
 
 scheduler_events = {
 	"cron": {
-		"* * * * *": [
-			"afmco.financial_operations.utils.accounts_bot_choice.republish_open_choices",
-		],
 		"0 7 1-15 1,2 *": [
 			"afmco.overrides.leave_application.cut_unpaid_days",
 		],
