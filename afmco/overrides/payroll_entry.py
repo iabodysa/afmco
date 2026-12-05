@@ -303,7 +303,7 @@ def build_bank_entry(payroll_entry, fees):
 	drafts = frappe.db.count("Salary Slip", {"payroll_entry": payroll_entry.name, "docstatus": 0})
 	if drafts:
 		frappe.throw(
-			_("{0} has {1} draft Salary Slips. Submit or cancel them before creating the Bank Entry.").format(
+			_("{0} has draft Salary Slips: {1}. Submit or cancel them before creating the Bank Entry.").format(
 				payroll_entry.name, drafts
 			)
 		)
