@@ -23,11 +23,13 @@
    "translatable": "1"
   },
   {
+   "depends_on": "eval:doc.is_recurring || doc.disabled",
    "dt": "Additional Salary",
    "fieldname": "section_break_fxsje",
    "fieldtype": "Section Break",
    "idx": "21",
    "insert_after": "overwrite_salary_structure_amount",
+   "label": "Recurring Period",
    "module": "People and Payroll",
    "name": "Additional Salary-section_break_fxsje"
   }
@@ -44,6 +46,36 @@
    "property": "in_list_view",
    "property_type": "Check",
    "value": "1"
+  },
+  {
+   "doc_type": "Additional Salary",
+   "doctype_or_field": "DocField",
+   "field_name": "currency",
+   "module": "People and Payroll",
+   "name": "Additional Salary-currency-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Additional Salary",
+   "doctype_or_field": "DocField",
+   "field_name": "deduct_full_tax_on_selected_payroll_date",
+   "module": "People and Payroll",
+   "name": "Additional Salary-deduct_full_tax_on_selected_payroll_date-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Additional Salary",
+   "doctype_or_field": "DocField",
+   "field_name": "disabled",
+   "module": "People and Payroll",
+   "name": "Additional Salary-disabled-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.is_recurring || doc.disabled"
   },
   {
    "doc_type": "Additional Salary",
@@ -75,7 +107,7 @@
    "name": "Additional Salary-main-field_order",
    "property": "field_order",
    "property_type": "Data",
-   "value": "[\"naming_series\", \"employee\", \"employee_name\", \"department\", \"column_break_5\", \"company\", \"is_recurring\", \"disabled\", \"from_date\", \"to_date\", \"payroll_date\", \"amended_from\", \"salary_details_section\", \"salary_component\", \"type\", \"currency\", \"amount\", \"column_break_8\", \"deduct_full_tax_on_selected_payroll_date\", \"overwrite_salary_structure_amount\", \"section_break_fxsje\", \"remark\", \"extra_hours\", \"custom_column_break_q6hc5\", \"custom_loan\", \"properties_and_references_section\", \"ref_doctype\", \"ref_docname\"]"
+   "value": "[\"employee\", \"employee_name\", \"column_break_5\", \"company\", \"department\", \"salary_details_section\", \"salary_component\", \"type\", \"amount\", \"payroll_date\", \"currency\", \"column_break_8\", \"remark\", \"extra_hours\", \"overwrite_salary_structure_amount\", \"deduct_full_tax_on_selected_payroll_date\", \"section_break_fxsje\", \"from_date\", \"to_date\", \"disabled\", \"properties_and_references_section\", \"naming_series\", \"is_recurring\", \"custom_column_break_q6hc5\", \"amended_from\", \"custom_loan\", \"ref_doctype\", \"ref_docname\"]"
   },
   {
    "doc_type": "Additional Salary",
@@ -96,6 +128,46 @@
    "module": "People and Payroll",
    "name": "Additional Salary-payroll_date-in_list_view",
    "property": "in_list_view",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Additional Salary",
+   "doctype_or_field": "DocField",
+   "field_name": "properties_and_references_section",
+   "module": "People and Payroll",
+   "name": "Additional Salary-properties_and_references_section-collapsible",
+   "property": "collapsible",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Additional Salary",
+   "doctype_or_field": "DocField",
+   "field_name": "properties_and_references_section",
+   "module": "People and Payroll",
+   "name": "Additional Salary-properties_and_references_section-label",
+   "property": "label",
+   "property_type": "Data",
+   "value": "More Info"
+  },
+  {
+   "doc_type": "Additional Salary",
+   "doctype_or_field": "DocField",
+   "field_name": "ref_docname",
+   "module": "People and Payroll",
+   "name": "Additional Salary-ref_docname-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Additional Salary",
+   "doctype_or_field": "DocField",
+   "field_name": "ref_doctype",
+   "module": "People and Payroll",
+   "name": "Additional Salary-ref_doctype-hidden",
+   "property": "hidden",
    "property_type": "Check",
    "value": "1"
   },
