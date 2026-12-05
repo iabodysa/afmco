@@ -9,6 +9,8 @@ from frappe.query_builder.functions import Count
 from frappe.utils import add_days, flt, get_first_day, get_link_to_form, get_year_ending, getdate, today
 from hrms.utils.holiday_list import get_holiday_list_for_employee
 
+from afmco.people_and_payroll.utils.iban import BANK_FIELDS
+
 HOLD_STATUS = "Hold"
 ON_LEAVE_STATUS = "On Leave"
 CORE_STAND_IN_STATUS = {HOLD_STATUS: "Inactive", ON_LEAVE_STATUS: "Active"}
@@ -22,6 +24,10 @@ LEAVE_STATUSES = ("Active", ON_LEAVE_STATUS)
 
 
 class AfmcoEmployee:
+	def before_insert(self):
+		super().before_insert()
+		self.flags.ignore_permlevel_for_fields = BANK_FIELDS
+
 	def validate(self):
 		self.run_with_core_status(super().validate)
 

@@ -38,6 +38,7 @@ BANK_CODES = {
 }
 
 SAUDI_IBAN = re.compile(r"SA\d{22}")
+BANK_FIELDS = ["iban", "bank_ac_no", "bank_name"]
 BIC = re.compile(r"[A-Z]{4}([A-Z]{2})[A-Z0-9]{2}(?:[A-Z0-9]{3})?")
 IBAN_SHAPE = re.compile(r"([A-Z]{2})\d{2}[A-Z0-9]{11,30}")
 FOREIGN_ACCOUNT = re.compile(r"[A-Z0-9]{5,34}")
