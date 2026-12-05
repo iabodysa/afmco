@@ -204,6 +204,16 @@
   },
   {
    "doc_type": "Salary Structure Assignment",
+   "doctype_or_field": "DocField",
+   "field_name": "leave_encashment_amount_per_day",
+   "module": "People and Payroll",
+   "name": "Salary Structure Assignment-leave_encashment_amount_per_day-read_only",
+   "property": "read_only",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Salary Structure Assignment",
    "doctype_or_field": "DocType",
    "field_name": null,
    "module": "People and Payroll",
