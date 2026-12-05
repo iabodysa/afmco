@@ -360,37 +360,18 @@ function addEmployeeDuesButton(frm) {
             method: 'afmco.people_and_payroll.api.employee_dues.get_employee_dues',
             args: { employee: frm.doc.name }
         });
-        showEmployeeDuesDialog(frm.doc, Math.round(dues.advance_balance), Math.round(dues.monthly_salary));
+        showEmployeeDuesDialog(dues);
     });
 }
 
-function showEmployeeDuesDialog(employee, balance, netPay) {
-    const escape = frappe.utils.escape_html;
-    const rows = [
-        [__('Employee Number', null, 'Employee'), employee.employee_number],
-        [__('Employee Name', null, 'Employee'), employee.employee_name],
-        [__('Nationality', null, 'Employee'), employee.nationality],
-        [__('Designation', null, 'Employee'), employee.designation],
-        [__('Monthly Salary', null, 'Employee'), __('{0} Saudi Riyals', [netPay], 'Employee')],
-        [__('Iqama Status', null, 'Employee'), employee.iqama_expiration_date]
-    ].map(([label, value]) => `<tr><th>${escape(label)}</th><td>${escape(value == null ? '' : String(value))}</td></tr>`);
-
-    const debt = balance > 0
-        ? `<div class="alert alert-warning"><strong>${escape(__('Important Notice', null, 'Employee'))}</strong>
-           <div>${escape(__('The employee has an outstanding debt of {0} Saudi Riyals.', [balance], 'Employee'))}</div></div>`
-        : '';
-
-    const dialog = new frappe.ui.Dialog({
-        title: __('Salary Certificate', null, 'Employee'),
-        fields: [{ fieldname: 'certificate', fieldtype: 'HTML' }]
-    });
-    dialog.fields_dict.certificate.$wrapper.html(`
-        <p>${escape(__('We, {0}, certify that the employee whose details are shown below works for us:', [employee.company], 'Employee'))}</p>
-        <table class="table table-bordered">${rows.join('')}</table>
-        <p class="text-muted">${escape(__("This certificate was issued at the employee's request without any liability on the company.", null, 'Employee'))}</p>
-        ${debt}
-    `);
-    dialog.show();
+function showEmployeeDuesDialog(dues) {
+    new frappe.ui.Dialog({
+        title: __('Employee Dues', null, 'Employee'),
+        fields: [
+            { fieldname: 'monthly_salary', label: __('Monthly Salary', null, 'Employee'), fieldtype: 'Currency', read_only: 1, default: dues.monthly_salary },
+            { fieldname: 'advance_balance', label: __('Advance Balance', null, 'Employee'), fieldtype: 'Currency', read_only: 1, default: dues.advance_balance }
+        ]
+    }).show();
 }
 
 function handleIqamaExpiredStatus(frm) {

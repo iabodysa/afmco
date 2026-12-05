@@ -17742,3 +17742,5 @@ Bank Payment Date,تاريخ الدفع البنكي,Payment Requisition
 Reference,المرجع,Payment Requisition
 Send paid requisitions to Accountant Bot automatically,إرسال طلبات الصرف المدفوعة إلى بوت المحاسبة تلقائيًا
 SAR,ريال سعودي,Currency
+Employee Dues,مديونيات الموظف,Employee
+Advance Balance,رصيد السلفة,Employee
