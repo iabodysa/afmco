@@ -4,20 +4,109 @@
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
-  "send_paid_requisitions"
+  "enabled",
+  "send_paid_requisitions",
+  "run_section",
+  "start_time",
+  "end_time",
+  "column_break_run",
+  "interval_minutes",
+  "max_per_run",
+  "last_run_section",
+  "last_run_on",
+  "last_run_count",
+  "column_break_last_run",
+  "last_run_status"
  ],
  "fields": [
+  {
+   "default": "0",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled",
+   "permlevel": 1
+  },
   {
    "default": "0",
    "fieldname": "send_paid_requisitions",
    "fieldtype": "Check",
    "label": "Send paid requisitions to Accountant Bot automatically",
    "permlevel": 1
+  },
+  {
+   "fieldname": "run_section",
+   "fieldtype": "Section Break",
+   "label": "Automatic Run"
+  },
+  {
+   "fieldname": "start_time",
+   "fieldtype": "Time",
+   "label": "Start Time",
+   "permlevel": 1,
+   "mandatory_depends_on": "eval:doc.enabled"
+  },
+  {
+   "fieldname": "end_time",
+   "fieldtype": "Time",
+   "label": "End Time",
+   "permlevel": 1,
+   "mandatory_depends_on": "eval:doc.enabled"
+  },
+  {
+   "fieldname": "column_break_run",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "15",
+   "fieldname": "interval_minutes",
+   "fieldtype": "Int",
+   "label": "Run Interval (Minutes)",
+   "non_negative": 1,
+   "permlevel": 1,
+   "mandatory_depends_on": "eval:doc.enabled"
+  },
+  {
+   "fieldname": "max_per_run",
+   "fieldtype": "Int",
+   "label": "Requisitions Per Run",
+   "non_negative": 1,
+   "permlevel": 1,
+   "mandatory_depends_on": "eval:doc.enabled"
+  },
+  {
+   "fieldname": "last_run_section",
+   "fieldtype": "Section Break",
+   "label": "Last Run"
+  },
+  {
+   "fieldname": "last_run_on",
+   "fieldtype": "Datetime",
+   "label": "Last Run On",
+   "permlevel": 2,
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_run_count",
+   "fieldtype": "Int",
+   "label": "Last Run Count",
+   "permlevel": 2,
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_last_run",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_run_status",
+   "fieldtype": "Small Text",
+   "label": "Last Run Status",
+   "permlevel": 2,
+   "read_only": 1
   }
  ],
  "issingle": 1,
  "links": [],
- "modified": "2026-12-06 12:45:00.000000",
+ "modified": "2026-12-05 12:00:00.000000",
  "modified_by": "Administrator",
  "module": "Financial Operations",
  "name": "Accountant Bot Settings",

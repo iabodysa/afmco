@@ -10,6 +10,7 @@ from afmco.financial_operations.utils.requisition_pack import is_generated
 
 SETTINGS = "Accountant Bot Settings"
 SEND_PAID_FIELD = "send_paid_requisitions"
+SERVER_RUN_FIELD = "enabled"
 PAYMENT_REQUISITION = accounts_bot_choice.PAYMENT_REQUISITION
 FILE_ATTACHED = "file_attached"
 
@@ -18,8 +19,12 @@ def signals_on() -> bool:
 	return bool(cint(frappe.db.get_single_value(SETTINGS, SEND_PAID_FIELD)))
 
 
+def send_paid_on() -> bool:
+	return signals_on() and not cint(frappe.db.get_single_value(SETTINGS, SERVER_RUN_FIELD))
+
+
 def send_paid(requisition: str) -> bool:
-	if not signals_on():
+	if not send_paid_on():
 		return False
 	doc = frappe.get_doc(PAYMENT_REQUISITION, requisition, for_update=True)
 	if (
@@ -33,7 +38,7 @@ def send_paid(requisition: str) -> bool:
 
 
 def enqueue_send_paid(requisition: str) -> None:
-	if frappe.flags.in_install or frappe.flags.in_migrate or frappe.flags.in_import or not signals_on():
+	if frappe.flags.in_install or frappe.flags.in_migrate or frappe.flags.in_import or not send_paid_on():
 		return
 	frappe.enqueue(
 		"afmco.financial_operations.utils.accounts_bot_signals.send_paid",
