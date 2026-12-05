@@ -17740,3 +17740,4 @@ Details,التفاصيل,Payment Requisition
 Bank Account,الحساب البنكي,Payment Requisition
 Bank Payment Date,تاريخ الدفع البنكي,Payment Requisition
 Reference,المرجع,Payment Requisition
+Send paid requisitions to Accountant Bot automatically,إرسال طلبات الصرف المدفوعة إلى بوت المحاسبة تلقائيًا
