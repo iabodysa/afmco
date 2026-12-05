@@ -17700,3 +17700,10 @@ Employee {0} already has an active Salary Payment Hold {1}.,لدى الموظف 
 Select holds of one company.,يجب أن تكون سجلات الإيقاف المختارة لشركة واحدة.
 All salary slips of {0} are on payment hold.,جميع قسائم رواتب {0} موقوفة الصرف.
 Salary Slip {0} is already paid by Journal Entry {1}.,قسيمة الراتب {0} مصروفة مسبقًا بقيد اليومية {1}.
+Create Payment Requisition,إنشاء أمر صرف
+Open Payroll Entry,فتح مسير الرواتب
+Open Additional Salary,فتح الراتب الإضافي
+Amount from draft salary slips,المبلغ محسوب من قسائم الرواتب المسودة
+Amount from submitted salary slips,المبلغ محسوب من قسائم الرواتب المعتمدة
+This payroll entry has no salary slips to pay.,لا توجد في هذا المسير قسائم رواتب للصرف.
+This journal entry does not pay held salaries.,هذا القيد لا يتضمن صرف رواتب معلقة.

@@ -14,12 +14,15 @@ from afmco.overrides.payroll_entry import (
 	round_off_difference,
 )
 from afmco.people_and_payroll.utils.payment_hold import ACTIVE, PAYMENT_HOLD, RELEASED
+from afmco.people_and_payroll.utils.payroll_requisition import existing_requisition, make_requisition
 from afmco.people_and_payroll.utils.wps_file import (
 	DEFAULT_BANK_FORMAT,
 	SUBMITTED_FIELDS,
 	group_by_labor_office,
 	package_files,
 )
+
+BANK_ACCOUNT_TYPES = ("Bank", "Cash")
 
 
 class SalaryPaymentHold(Document):
@@ -161,3 +164,33 @@ def build_release_entry(holds, slips, entries):
 		)
 	round_off_difference(journal_entry, company)
 	return journal_entry
+
+
+def release_requisition(name):
+	journal_entry = frappe.get_doc("Journal Entry", name)
+	journal_entry.check_permission("read")
+	slips = [row.salary_slip for row in journal_entry.accounts if row.salary_slip]
+	if journal_entry.docstatus != 1 or not slips:
+		frappe.throw(_("This journal entry does not pay held salaries."))
+	if requisition := existing_requisition(name):
+		return {"name": requisition}
+	bank_rows = [
+		row
+		for row in journal_entry.accounts
+		if frappe.get_cached_value("Account", row.account, "account_type") in BANK_ACCOUNT_TYPES
+	]
+	files = frappe.get_all(
+		"File",
+		filters={"attached_to_doctype": journal_entry.doctype, "attached_to_name": name},
+		fields=["file_name", "file_url"],
+	)
+	return {
+		"name": make_requisition(
+			name,
+			f"Held Salaries {name} ({len(slips)} Emps)",
+			len(slips),
+			flt(sum(row.credit_in_account_currency for row in bank_rows), 2),
+			bank_rows[0].cost_center if bank_rows else None,
+			files,
+		)
+	}

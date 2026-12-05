@@ -1342,7 +1342,7 @@ const REFERENCE_DOCTYPES = {
     'SADAD Payment': ['SADAD Batch', 'Advance Leave Salary'],
     'Employee Loan': ['Loan Application'],
     'Petty Cash': ['Petty Cash'],
-    'Payroll (Salary)': ['Payroll Entry']
+    'Payroll (Salary)': ['Payroll Entry', 'Journal Entry', 'Additional Salary']
 };
 
 async function showReferenceButton(frm) {
@@ -1356,8 +1356,36 @@ async function showReferenceButton(frm) {
         if (frm.doc.tax_invoice_number !== reference) return;
         frm.reference_doctype = doctype;
         frm.toggle_display('open_reference_document', true);
+        if (frm.doc.payment_type !== 'Payroll (Salary)') return;
+        if (doctype === 'Payroll Entry') addPayrollEntryButtons(frm, reference);
+        if (doctype === 'Additional Salary') {
+            frm.add_custom_button(__('Open Additional Salary'), () => frappe.set_route('Form', doctype, reference));
+        }
         return;
     }
+}
+
+async function addPayrollEntryButtons(frm, payrollEntry) {
+    const actions = await frappe.xcall('afmco.people_and_payroll.api.payroll_entry.payroll_entry_actions', {
+        payroll_entry: payrollEntry
+    });
+    if (frm.doc.tax_invoice_number !== payrollEntry) return;
+    const group = __('Payroll Entry');
+    const openEntry = () => frappe.set_route('Form', 'Payroll Entry', payrollEntry);
+    frm.add_custom_button(__('Open Payroll Entry'), openEntry, group);
+    if (actions.includes('print')) {
+        frm.add_custom_button(__('Print Salary Slips'), () => frappe.require('salary_slip_table.bundle.js', () =>
+            afmco.salary_slip_table.print({ payroll_entry: payrollEntry, docstatus: ['!=', 2] }, payrollEntry)
+        ), group);
+    }
+    if (actions.includes('accrual')) {
+        frm.add_custom_button(__('Make Accrual Entry'), () => frappe.model.open_mapped_doc({
+            method: 'afmco.people_and_payroll.api.payroll_entry.make_accrual_entry',
+            source_name: payrollEntry
+        }), group);
+    }
+    if (actions.includes('bank')) frm.add_custom_button(__('Make Bank Entry'), openEntry, group);
+    if (actions.includes('submit_slips')) frm.add_custom_button(__('Submit Salary Slips'), openEntry, group);
 }
 
 function addUrgentButton(frm) {

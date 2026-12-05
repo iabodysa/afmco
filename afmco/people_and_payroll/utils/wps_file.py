@@ -130,6 +130,17 @@ def get_slips(company, payroll_entry):
 	return slips
 
 
+def issuable_slips(company, payroll_entry):
+	slips = get_slips(company, payroll_entry)
+	if not slips:
+		frappe.throw(_("No salary slips match these filters", context="WPS File"))
+	if problems := get_problems(slips):
+		frappe.throw(
+			_("Resolve the {0} open checks before issuing the file", context="WPS File").format(len(problems))
+		)
+	return slips
+
+
 def get_problems(slips):
 	per_employee = Counter(slip.employee for slip in slips)
 	foreign = recorded_swift_codes(slip.bank_account_no for slip in slips)

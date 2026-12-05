@@ -8,8 +8,19 @@ frappe.ui.form.on('Journal Entry', {
         er_status(frm);
         je_attachments(frm);
         je_dossier_button(frm);
+        if (frm.doc.docstatus === 1 && (frm.doc.accounts || []).some((row) => row.salary_slip)) {
+            frm.add_custom_button(__('Create Payment Requisition'), () => je_payment_requisition(frm));
+        }
     }
 });
+
+function je_payment_requisition(frm) {
+    frappe.call({
+        method: 'afmco.people_and_payroll.api.salary_payment_hold.create_payment_requisition',
+        args: { journal_entry: frm.doc.name },
+        freeze: true,
+    }).then(({ message }) => frappe.set_route('Form', 'Payment Requisition', message.name));
+}
 
 const DT_ER = 'Payment Requisition';
 const DT_CM = 'Comment';

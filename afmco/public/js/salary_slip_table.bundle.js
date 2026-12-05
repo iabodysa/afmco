@@ -6,10 +6,42 @@ import "./templates/salary_slip_table.html";
 frappe.provide("afmco.salary_slip_table");
 
 afmco.salary_slip_table.print = function (filters, subtitle) {
-	frappe.model.with_doctype("Salary Slip", () => print_table(filters, subtitle));
+	table_options(filters, subtitle).then((opts) => {
+		if (!opts) {
+			frappe.msgprint(__("No Salary Slip found"));
+			return;
+		}
+		frappe.ui.get_print_settings(false, (print_settings) => {
+			frappe.render_grid({ ...opts, print_settings });
+		});
+	});
 };
 
-function print_table(filters, subtitle) {
+afmco.salary_slip_table.html = function (filters, subtitle) {
+	return table_options(filters, subtitle).then(
+		(opts) =>
+			opts &&
+			frappe.render_template("print_template", {
+				...opts,
+				content: frappe.render_template("salary_slip_table", opts),
+				base_url: frappe.urllib.get_base_url(),
+				print_css: frappe.boot.print_css,
+				landscape: opts.columns.length > 10,
+				can_use_smaller_font: false,
+				print_settings: {},
+				lang: frappe.boot.lang,
+				layout_direction: frappe.utils.is_rtl() ? "rtl" : "ltr",
+			})
+	);
+};
+
+function table_options(filters, subtitle) {
+	return new Promise((resolve) =>
+		frappe.model.with_doctype("Salary Slip", () => resolve(build_options(filters, subtitle)))
+	);
+}
+
+function build_options(filters, subtitle) {
 	const has_loan = !!frappe.meta.get_docfield("Salary Slip", "total_loan_repayment");
 	const columns = [
 		{ fieldname: "employee" },
@@ -30,7 +62,7 @@ function print_table(filters, subtitle) {
 		.map((col) => col.fieldname)
 		.concat(["start_date", "end_date", "currency"]);
 
-	frappe
+	return frappe
 		.call({
 			method: "frappe.client.get_list",
 			args: {
@@ -44,8 +76,7 @@ function print_table(filters, subtitle) {
 		.then((r) => {
 			const slips = r.message || [];
 			if (!slips.length) {
-				frappe.msgprint(__("No Salary Slip found"));
-				return;
+				return null;
 			}
 			const currency = slips[0].currency;
 			const money = (value) => format_currency(value, currency);
@@ -72,16 +103,13 @@ function print_table(filters, subtitle) {
 				col.numeric ? money(slips.reduce((sum, slip) => sum + flt(slip[col.fieldname]), 0)) : ""
 			);
 
-			frappe.ui.get_print_settings(false, (print_settings) => {
-				frappe.render_grid({
-					template: "salary_slip_table",
-					title: __("Salary Slips"),
-					subtitles: [subtitle, ...periods].filter(Boolean),
-					columns: columns,
-					rows: rows,
-					totals: totals,
-					print_settings: print_settings,
-				});
-			});
+			return {
+				template: "salary_slip_table",
+				title: __("Salary Slips"),
+				subtitles: [subtitle, ...periods].filter(Boolean),
+				columns: columns,
+				rows: rows,
+				totals: totals,
+			};
 		});
 }

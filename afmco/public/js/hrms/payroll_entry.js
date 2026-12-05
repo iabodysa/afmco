@@ -18,6 +18,7 @@ frappe.ui.form.on('Payroll Entry', {
                     afmco.salary_slip_table.print({ payroll_entry: frm.doc.name, docstatus: ['!=', 2] }, frm.doc.name)
                 );
             });
+            frm.add_custom_button(__('Create Payment Requisition'), () => createPaymentRequisition(frm));
         }
     },
     after_save: function(frm) {
@@ -93,61 +94,37 @@ function renderPayrollCheck(check) {
 }
 
 async function checkSalarySlipsAndAddButtons(frm) {
-    try {
-        const salarySlips = await getSalarySlips(frm.doc.name);
-        if (!salarySlips || salarySlips.length === 0) {
-            return;
-        }
-
-        const journalEntries = await getExistingJournalEntries(frm.doc.name);
-        
-        const hasAccrual = journalEntries.some(entry => entry.voucher_type === 'Payroll Entry');
-        const hasBank = journalEntries.some(entry => entry.voucher_type === 'Bank Entry');
-
-        if (!hasAccrual) {
-            frm.add_custom_button(__('Make Accrual Entry'), () => makeAccrualEntry(frm));
-        }
-
-        if (!hasBank) {
-            frm.add_custom_button(__('Make Bank Entry'), () => makeBankEntry(frm));
-        }
-    } catch (error) {
-        frappe.msgprint(__('An error occurred while checking salary slips or adding buttons. Please check console for details.'));
+    const actions = await frappe.xcall('afmco.people_and_payroll.api.payroll_entry.payroll_entry_actions', {
+        payroll_entry: frm.doc.name
+    });
+    if (actions.includes('accrual')) {
+        frm.add_custom_button(__('Make Accrual Entry'), () => makeAccrualEntry(frm));
+    }
+    if (actions.includes('bank')) {
+        frm.add_custom_button(__('Make Bank Entry'), () => makeBankEntry(frm));
     }
 }
 
-async function getSalarySlips(payrollEntry) {
-    try {
-        const response = await frappe.call({
-            method: 'frappe.client.get_list',
-            args: {
-                doctype: 'Salary Slip',
-                filters: { payroll_entry: payrollEntry, docstatus: 1 },
-                fields: ['name', 'employee', 'net_pay'],
-                limit_page_length: 0
-            }
-        });
-        return response.message || [];
-    } catch (error) {
-        throw error;
-    }
-}
-
-async function getExistingJournalEntries(payrollEntry) {
-    try {
-        const response = await frappe.call({
-            method: 'frappe.client.get_list',
-            args: {
-                doctype: 'Journal Entry',
-                filters: { payroll_entry: payrollEntry, docstatus: ['<', 2] },
-                fields: ['name', 'voucher_type'],
-                limit_page_length: 0
-            }
-        });
-        return response.message || [];
-    } catch (error) {
-        throw error;
-    }
+function createPaymentRequisition(frm) {
+    frappe.require('salary_slip_table.bundle.js', () =>
+        afmco.salary_slip_table.html({ payroll_entry: frm.doc.name, docstatus: ['!=', 2] }, frm.doc.name)
+            .then((slipsHtml) => frappe.call({
+                method: 'afmco.people_and_payroll.api.payroll_entry.create_payment_requisition',
+                args: { payroll_entry: frm.doc.name, slips_html: slipsHtml || '' },
+                freeze: true
+            }))
+            .then(({ message }) => {
+                frappe.set_route('Form', 'Payment Requisition', message.name);
+                if (message.basis) {
+                    frappe.show_alert({
+                        message: message.basis === 'draft'
+                            ? __('Amount from draft salary slips')
+                            : __('Amount from submitted salary slips'),
+                        indicator: message.basis === 'draft' ? 'orange' : 'green'
+                    }, 10);
+                }
+            })
+    );
 }
 
 function makeAccrualEntry(frm) {

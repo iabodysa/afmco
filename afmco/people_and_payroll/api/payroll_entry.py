@@ -11,7 +11,11 @@ from afmco.overrides.payroll_entry import (
 	build_bank_entry,
 	build_employee_wise_entry,
 )
-from afmco.people_and_payroll.utils.payroll_entry import readable_payroll_entry
+from afmco.people_and_payroll.utils.payroll_entry import (
+	entry_actions,
+	payroll_entry_requisition,
+	readable_payroll_entry,
+)
 
 
 @frappe.whitelist()
@@ -47,3 +51,13 @@ def make_employee_wise_journal_entry(payroll_entry, salary_slips):
 	)
 	if journal_entry:
 		return frappe.get_doc(journal_entry).insert().name
+
+
+@frappe.whitelist()
+def payroll_entry_actions(payroll_entry):
+	return entry_actions(readable_payroll_entry(payroll_entry))
+
+
+@frappe.whitelist(methods=["POST"])
+def create_payment_requisition(payroll_entry, slips_html):
+	return payroll_entry_requisition(readable_payroll_entry(payroll_entry), slips_html)
