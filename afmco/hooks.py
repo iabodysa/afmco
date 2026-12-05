@@ -87,6 +87,7 @@ has_permission = {
 extend_doctype_class = {
 	"Additional Salary": "afmco.overrides.employee.AfmcoHoldGuard",
 	"Comment": "afmco.overrides.comment.AfmcoComment",
+	"Data Import": "afmco.overrides.data_import.AfmcoDataImport",
 	"Employee": "afmco.overrides.employee.AfmcoEmployee",
 	"Employee Advance": "afmco.overrides.employee.AfmcoHoldGuard",
 	"Employee Incentive": "afmco.overrides.employee.AfmcoHoldGuard",
