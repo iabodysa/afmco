@@ -17669,3 +17669,17 @@ certificate,الشهادة,Company
 iQama Renewal Management,إدارة تجديد الإقامات
 pih,رمز تجزئة الفاتورة السابقة,Company
 public key,المفتاح العام,Company
+Flow Agent,وكيل فلو
+Flow Knowledge Base,قاعدة معرفة فلو
+Flow Knowledge Settings,إعدادات معرفة فلو
+Flow Knowledge Source,مصدر معرفة فلو
+Flow Model,نموذج فلو
+Flow Provider,مزود خدمة فلو
+Flow Run,تشغيل فلو
+Flow Server Run,تشغيل خادم فلو,Flow Run
+Flow Session,جلسة فلو
+Flow Skill,مهارة فلو
+Flow Tool,أداة فلو
+Flow Trigger,مشغّل فلو
+Cron Expression,تعبير الجدولة,Flow Trigger
+Description (LLM-facing),الوصف الذي يقرؤه النموذج اللغوي,Flow Tool
