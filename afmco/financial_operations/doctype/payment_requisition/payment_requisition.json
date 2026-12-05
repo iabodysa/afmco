@@ -8,6 +8,10 @@
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
+  "summary_tab",
+  "summary_html",
+  "summary_end_section",
+  "details_tab",
   "role",
   "urgency_and_status_section",
   "verify_payment",
@@ -66,12 +70,28 @@
   "section_urgency",
   "column_break_urgency_reason",
   "column_break_jv_status",
-  "column_break_amount_in_words",
-  "summary_tab",
-  "summary_html",
-  "summary_end_section"
+  "column_break_amount_in_words"
  ],
  "fields": [
+  {
+   "fieldname": "summary_tab",
+   "fieldtype": "Tab Break",
+   "label": "Summary"
+  },
+  {
+   "depends_on": "eval:!doc.__islocal",
+   "fieldname": "summary_html",
+   "fieldtype": "HTML"
+  },
+  {
+   "fieldname": "summary_end_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Details"
+  },
   {
    "fetch_from": "payment_approver.roles",
    "fieldname": "role",
@@ -482,20 +502,6 @@
    "fieldname": "column_break_amount_in_words",
    "fieldtype": "Column Break",
    "hidden": 1
-  },
-  {
-   "fieldname": "summary_tab",
-   "fieldtype": "Tab Break",
-   "label": "Summary"
-  },
-  {
-   "depends_on": "eval:!doc.__islocal",
-   "fieldname": "summary_html",
-   "fieldtype": "HTML"
-  },
-  {
-   "fieldname": "summary_end_section",
-   "fieldtype": "Section Break"
   }
  ],
  "index_web_pages_for_search": 1,
@@ -507,7 +513,7 @@
    "link_fieldname": "expense_request_cf"
   }
  ],
- "modified": "2026-11-17 19:30:00.000000",
+ "modified": "2026-12-05 15:30:00.000000",
  "module": "Financial Operations",
  "name": "Payment Requisition",
  "naming_rule": "By \"Naming Series\" field",
