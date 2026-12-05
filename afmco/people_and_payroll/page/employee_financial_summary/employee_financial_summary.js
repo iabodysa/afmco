@@ -153,28 +153,20 @@
 					<bdi class="text-muted">${esc(e.name)}</bdi>
 					${e.status ? pill(e.status, "Employee Financial Summary") : ""}
 				</div>
-				<div class="efs-facts"></div>
+				<dl class="efs-facts"></dl>
 			</div>`);
 			card.find(".efs-name").text((e.employee_name || e.name).trim());
 			const facts = [
-				["Data", "designation", __("Designation"), local(e.designation)],
-				["Data", "department", __("Department"), local(e.department)],
-				["Data", "branch", __("Branch"), local(e.branch)],
-				["Data", "nationality", __("Nationality"), local(e.nationality)],
-				["Date", "date_of_joining", __("Date of Joining"), e.date_of_joining],
-				["Date", "relieving_date", __("Relieving Date"), e.relieving_date],
-				["Date", "date_of_birth", __("Date of Birth"), e.date_of_birth],
-				["Date", "iqama_expiration_date", __("Iqama Expiry"), e.iqama_expiration_date],
-			].filter((fact) => fact[3]);
-			const per_column = Math.ceil(facts.length / 4);
-			const fields = [];
-			facts.forEach(([fieldtype, fieldname, label], i) => {
-				if (i && i % per_column === 0) fields.push({ fieldtype: "Column Break" });
-				fields.push({ fieldtype, fieldname, label, read_only: 1 });
-			});
-			const group = new frappe.ui.FieldGroup({ body: card.find(".efs-facts"), fields });
-			group.make();
-			group.set_values(Object.fromEntries(facts.map((fact) => [fact[1], fact[3]])));
+				[__("Designation"), esc(local(e.designation))],
+				[__("Department"), esc(local(e.department))],
+				[__("Branch"), esc(local(e.branch))],
+				[__("Nationality"), esc(local(e.nationality))],
+				[__("Date of Joining"), day(e.date_of_joining)],
+				[__("Relieving Date"), day(e.relieving_date)],
+				[__("Date of Birth"), day(e.date_of_birth)],
+				[__("Iqama Expiry"), day(e.iqama_expiration_date)],
+			].filter((fact) => fact[1]);
+			card.find(".efs-facts").html(facts.map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${value}</dd></div>`).join(""));
 			return card;
 		}
 
@@ -283,7 +275,7 @@
 		salary: {
 			heads: () => [__("Month"), __("Gross Pay"), __("Deductions"), __("Net Pay")],
 			num: [0, 1, 1, 1],
-			cells: (s) => [form("Salary Slip", s.name, month(s.start_date)), money(s.gross_pay), money(s.total_deduction), money(s.net_pay)],
+			cells: (s) => [form("Salary Slip", s.name, month(s.start_date)), money(s.gross_pay), money(flt(s.total_deduction) + flt(s.total_loan_repayment)), money(s.net_pay)],
 		},
 		loans: {
 			heads: () => [__("Loan"), __("Date"), __("Disbursed"), __("Repaid"), __("Balance")],

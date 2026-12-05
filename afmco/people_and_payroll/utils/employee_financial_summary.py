@@ -55,7 +55,7 @@ STRUCTURE_FIELDS = [
 ]
 
 
-SLIP_FIELDS = ["name", "start_date", "gross_pay", "total_deduction", "net_pay"]
+SLIP_FIELDS = ["name", "start_date", "gross_pay", "total_deduction", "total_loan_repayment", "net_pay"]
 
 
 LOAN_FIELDS = ["name", "posting_date", "status", "loan_product", "loan_amount"]
