@@ -13,11 +13,20 @@
   },
   {
    "dt": "Branch",
+   "fieldname": "human_resources_section",
+   "fieldtype": "Section Break",
+   "insert_after": "branch",
+   "label": "Human Resources",
+   "module": "People and Payroll",
+   "name": "Branch-human_resources_section"
+  },
+  {
+   "dt": "Branch",
    "fieldname": "loan_restructure_limit",
    "fieldtype": "Percent",
    "hidden": "1",
    "idx": "0",
-   "insert_after": "branch",
+   "insert_after": "human_resources_section",
    "label": "Restructure Limit %",
    "module": "People and Payroll",
    "name": "Branch-loan_restructure_limit"
@@ -34,6 +43,17 @@
   }
  ],
  "doctype": "Branch",
- "property_setters": [],
+ "property_setters": [
+  {
+   "doc_type": "Branch",
+   "doctype_or_field": "DocField",
+   "field_name": "custom_zatca_branch_configuration",
+   "module": "People and Payroll",
+   "name": "Branch-custom_zatca_branch_configuration-collapsible",
+   "property": "collapsible",
+   "property_type": "Check",
+   "value": "1"
+  }
+ ],
  "sync_on_migrate": 1
 }

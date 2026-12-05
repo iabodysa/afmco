@@ -16950,3 +16950,12 @@ Users Who Edit Freelancer Bank Details,المستخدمون المخوّلون �
 Read access is missing for {0} of the {1} submitted Salary Slips of {2}.,لا تتوفر صلاحية قراءة {0} من قسائم الرواتب المعتمدة في {2} وعددها {1}.
 WPS Salary File {0} - {1} employees,ملف رواتب حماية الأجور {0} - عدد الموظفين {1}
 Service & Salary Info,معلومات الخدمة والراتب
+ZATCA Branch Configuration,إعدادات الفرع في زاتكا,Branch
+Street,الشارع,Branch
+Additional Street,الشارع الإضافي,Branch
+Building Number,رقم المبنى,Branch
+District,الحي,Branch
+Branch IDs,معرّفات الفرع,Branch
+Type Name,اسم النوع,Additional Seller IDs
+Type Code,رمز النوع,Additional Seller IDs
+Human Resources,الموارد البشرية,Branch
