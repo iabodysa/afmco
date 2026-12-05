@@ -10,7 +10,7 @@
    "name": "Payroll Employee Detail-employee-columns",
    "property": "columns",
    "property_type": "Int",
-   "value": "4"
+   "value": "10"
   },
   {
    "doc_type": "Payroll Employee Detail",
@@ -48,6 +48,36 @@
    "field_name": "employee_name",
    "module": "People and Payroll",
    "name": "Payroll Employee Detail-employee_name-in_list_view",
+   "property": "in_list_view",
+   "property_type": "Check",
+   "value": "0"
+  },
+  {
+   "doc_type": "Payroll Employee Detail",
+   "doctype_or_field": "DocField",
+   "field_name": "department",
+   "module": "People and Payroll",
+   "name": "Payroll Employee Detail-department-in_list_view",
+   "property": "in_list_view",
+   "property_type": "Check",
+   "value": "0"
+  },
+  {
+   "doc_type": "Payroll Employee Detail",
+   "doctype_or_field": "DocField",
+   "field_name": "designation",
+   "module": "People and Payroll",
+   "name": "Payroll Employee Detail-designation-in_list_view",
+   "property": "in_list_view",
+   "property_type": "Check",
+   "value": "0"
+  },
+  {
+   "doc_type": "Payroll Employee Detail",
+   "doctype_or_field": "DocField",
+   "field_name": "is_salary_withheld",
+   "module": "People and Payroll",
+   "name": "Payroll Employee Detail-is_salary_withheld-in_list_view",
    "property": "in_list_view",
    "property_type": "Check",
    "value": "0"
