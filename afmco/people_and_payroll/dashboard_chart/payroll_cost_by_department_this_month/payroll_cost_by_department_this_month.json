@@ -1,0 +1,30 @@
+{
+ "aggregate_function_based_on": "gross_pay",
+ "chart_name": "Payroll Cost by Department This Month",
+ "chart_type": "Group By",
+ "color": "#449CF0",
+ "doctype": "Dashboard Chart",
+ "document_type": "Salary Slip",
+ "dynamic_filters_json": "[]",
+ "filters_json": "[[\"Salary Slip\",\"docstatus\",\"=\",\"1\"],[\"Salary Slip\",\"start_date\",\"Timespan\",\"this month\"]]",
+ "group_by_based_on": "department",
+ "group_by_type": "Sum",
+ "is_public": 1,
+ "is_standard": 1,
+ "modified": "2026-12-05 12:00:00.000000",
+ "module": "People and Payroll",
+ "name": "Payroll Cost by Department This Month",
+ "number_of_groups": 0,
+ "roles": [
+  {
+   "role": "Payroll User"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "time_interval": "Monthly",
+ "timeseries": 0,
+ "timespan": "Last Year",
+ "type": "Bar"
+}

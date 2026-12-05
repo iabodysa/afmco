@@ -1,0 +1,29 @@
+{
+ "based_on": "start_date",
+ "chart_name": "Monthly Net Pay",
+ "chart_type": "Sum",
+ "color": "#29CD42",
+ "doctype": "Dashboard Chart",
+ "document_type": "Salary Slip",
+ "dynamic_filters_json": "[]",
+ "filters_json": "[[\"Salary Slip\",\"docstatus\",\"=\",\"1\"]]",
+ "is_public": 1,
+ "is_standard": 1,
+ "modified": "2026-12-05 12:00:00.000000",
+ "module": "People and Payroll",
+ "name": "Monthly Net Pay",
+ "number_of_groups": 0,
+ "roles": [
+  {
+   "role": "Payroll User"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "time_interval": "Monthly",
+ "timeseries": 1,
+ "timespan": "Last Year",
+ "type": "Line",
+ "value_based_on": "net_pay"
+}

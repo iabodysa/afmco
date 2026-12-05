@@ -1,0 +1,48 @@
+{
+ "cards": [
+  {
+   "card": "Payroll Cost This Month"
+  },
+  {
+   "card": "Net Pay This Month"
+  },
+  {
+   "card": "Employees Paid This Month"
+  },
+  {
+   "card": "Additional Earnings This Month"
+  },
+  {
+   "card": "Additional Deductions This Month"
+  },
+  {
+   "card": "Loan Repayments This Month"
+  }
+ ],
+ "charts": [
+  {
+   "chart": "Monthly Net Pay",
+   "width": "Half"
+  },
+  {
+   "chart": "Monthly Deductions",
+   "width": "Half"
+  },
+  {
+   "chart": "Payroll Cost by Department This Month",
+   "width": "Full"
+  },
+  {
+   "chart": "Additional Salary by Component This Month",
+   "width": "Full"
+  }
+ ],
+ "dashboard_name": "Payroll Dashboard",
+ "doctype": "Dashboard",
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2026-12-05 12:00:00.000000",
+ "module": "People and Payroll",
+ "name": "Payroll Dashboard",
+ "owner": "Administrator"
+}

@@ -1,0 +1,17 @@
+{
+ "color": "#7575FF",
+ "doctype": "Number Card",
+ "document_type": "Salary Slip",
+ "dynamic_filters_json": "[]",
+ "filters_json": "[[\"Salary Slip\",\"docstatus\",\"=\",\"1\"],[\"Salary Slip\",\"start_date\",\"Timespan\",\"this month\"]]",
+ "function": "Count",
+ "is_public": 1,
+ "is_standard": 1,
+ "label": "Employees Paid This Month",
+ "modified": "2026-12-05 12:00:00.000000",
+ "module": "People and Payroll",
+ "name": "Employees Paid This Month",
+ "show_full_number": 0,
+ "show_percentage_stats": 0,
+ "type": "Document Type"
+}
