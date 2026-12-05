@@ -4,7 +4,7 @@
 import frappe
 from erpnext.accounts.doctype.journal_entry.journal_entry import get_account_details_and_party_type
 from frappe import _
-from frappe.utils import flt, getdate, today
+from frappe.utils import flt, fmt_money, getdate, today
 
 from afmco.overrides.employee import employees_on_hold
 from afmco.people_and_payroll.utils.iban import recorded_swift_codes
@@ -218,7 +218,18 @@ def build_accrual_entry(payroll_entry):
 				{
 					"account": payroll_entry.payroll_payable_account,
 					"credit_in_account_currency": slip.total_loan_repayment,
-					"user_remark": remark,
+					"user_remark": "\n".join(
+						filter(
+							None,
+							[
+								_("Loan installment {0}: {1}").format(
+									", ".join(row.loan for row in slip.get("loans", [])),
+									fmt_money(slip.total_loan_repayment, currency=slip.currency),
+								),
+								remark,
+							],
+						)
+					),
 				},
 				party=slip.employee,
 			)
