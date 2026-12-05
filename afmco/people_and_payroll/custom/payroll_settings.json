@@ -39,6 +39,25 @@
    "label": "WPS Email Closing",
    "module": "People and Payroll",
    "name": "Payroll Settings-wps_email_closing"
+  },
+  {
+   "dt": "Payroll Settings",
+   "fieldname": "freelancer_bank_section",
+   "fieldtype": "Section Break",
+   "insert_after": "wps_email_closing",
+   "label": "Freelancer Bank Details",
+   "module": "People and Payroll",
+   "name": "Payroll Settings-freelancer_bank_section"
+  },
+  {
+   "dt": "Payroll Settings",
+   "fieldname": "freelancer_bank_editors",
+   "fieldtype": "Table MultiSelect",
+   "insert_after": "freelancer_bank_section",
+   "label": "Users Who Edit Freelancer Bank Details",
+   "module": "People and Payroll",
+   "name": "Payroll Settings-freelancer_bank_editors",
+   "options": "Freelancer Bank Editor"
   }
  ],
  "doctype": "Payroll Settings",

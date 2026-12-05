@@ -10,8 +10,21 @@ frappe.ui.form.on('Employee', {
         if (!frm.is_new() && frappe.model.can_create('Leave Allocation')) {
             frm.add_custom_button(__('Add Compensatory Leave'), () => add_compensatory_leave(frm), __('Actions'));
         }
+        if (frm.doc.__onload && frm.doc.__onload.can_edit_freelancer_bank) {
+            frm.add_custom_button(__('Edit Bank Details'), () => edit_freelancer_bank(frm), __('Actions'));
+        }
     }
 });
+
+function edit_freelancer_bank(frm) {
+    frappe.prompt(
+        [{ fieldname: 'iban', fieldtype: 'Data', label: __('IBAN'), reqd: 1, default: frm.doc.bank_ac_no }],
+        ({ iban }) => frappe.xcall('afmco.people_and_payroll.api.freelancer_bank.update_freelancer_bank', { employee: frm.doc.name, iban })
+            .then(() => frm.reload_doc()),
+        __('Edit Bank Details'),
+        __('Save')
+    );
+}
 
 function merge_action_groups(frm) {
     const dropped = [__('Shift'), __('Shift Schedule')];
