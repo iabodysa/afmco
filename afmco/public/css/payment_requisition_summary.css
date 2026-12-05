@@ -29,7 +29,7 @@
 .afmco-pr-summary .prc-tear{position:relative;height:24px;background:radial-gradient(circle at 0 50%,transparent 11px,var(--prc-card) 11.5px) left/51% 100% no-repeat,radial-gradient(circle at 100% 50%,transparent 11px,var(--prc-card) 11.5px) right/51% 100% no-repeat}
 .afmco-pr-summary .prc-tear::before{content:"";position:absolute;inset-inline:22px;top:50%;border-top:2px dashed var(--prc-line)}
 .afmco-pr-summary .prc-tear span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--prc-card);padding:0 10px;font-size:11px;color:var(--prc-faint);white-space:nowrap}
-.afmco-pr-summary .prc-ltr{direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap}
+.afmco-pr-summary .prc-ltr{display:inline-block;white-space:nowrap}
 .afmco-pr-summary .prc-money{direction:ltr;unicode-bidi:isolate;display:inline-block;white-space:nowrap}
 .afmco-pr-summary .prc-riyal{font-family:"Saudi Riyal",var(--font-stack);font-size:1em;font-weight:inherit;line-height:1;vertical-align:baseline;margin-inline-end:.2em}
 .afmco-pr-summary .prc-url{overflow-wrap:anywhere}

@@ -10,7 +10,7 @@ frappe.provide("afmco.pr_summary");
 	const riyal = () => `<span class="prc-riyal" role="img" aria-label="${esc(__("Riyals"))}">\u20C1</span>`;
 	const money = (value) => `<span class="prc-money prc-num">${riyal()}${amount(value)}</span>`;
 	const day = (value) => (isBlank(value) ? "" : frappe.datetime.str_to_user(value, false, true));
-	const ltr = (value, cls = "") => `<span class="prc-ltr ${cls}">${esc(value)}</span>`;
+	const ltr = (value, cls = "") => `<bdi dir="ltr" class="prc-ltr ${cls}">${esc(value)}</bdi>`;
 	const mixed = (value) => (isBlank(value) ? "" : `<bdi dir="auto">${esc(value).replace(/ - (?=[^-]*$)/, " -&nbsp;")}</bdi>`);
 	const parseNum = (value) => {
 		const text = String(value).replace(/[,\s]/g, "");
@@ -502,7 +502,7 @@ frappe.provide("afmco.pr_summary");
 			isBlank(value) ? "" : `<div class="ch-cell"><span class="ch-k">${esc(label)}</span><b>${clamp(mixed(value), 2)}</b></div>`;
 		const showBankDate = !isBlank(doc.bank_payment_date) && (doc.verify_payment || BANK_DATE_STATES.includes(state));
 		const date = (label, value) =>
-			isBlank(value) ? "" : `<div class="prc-dt"><span class="prc-label">${esc(label)}</span><b class="prc-ltr prc-num">${esc(value)}</b></div>`;
+			isBlank(value) ? "" : `<div class="prc-dt"><span class="prc-label">${esc(label)}</span><b class="prc-num">${ltr(value)}</b></div>`;
 		return `<section class="prc-cheque" aria-label="${esc(__("Payment order"))}">
 			<div class="ch-head"><div class="ch-kind">${esc(__("Payment order"))} <span class="prc-mono ch-ref">${esc(doc.name)}</span></div>${state ? `<div class="ch-chips">${chip(tone || "plain", __(state))}</div>` : ""}</div>
 			<div class="ch-top">${payee ? `<div class="ch-pay"><span class="ch-k">${esc(__("Pay to the order of"))}</span><div class="ch-name">${payee}</div></div>` : ""}<div class="ch-amt"><b>${money(doc.amount)}</b></div></div>
@@ -554,7 +554,7 @@ frappe.provide("afmco.pr_summary");
 			? paymentDates(frm)
 					.map(
 						([entry, posted]) =>
-							`<div class="prc-dt prc-dt--je"><span class="prc-label">${esc(__("Journal Entry"))} <span class="prc-ltr prc-mono">${esc(entry)}</span></span><b class="prc-ltr prc-num">${esc(day(posted))}</b></div>`,
+							`<div class="prc-dt prc-dt--je"><span class="prc-label">${esc(__("Journal Entry"))} ${ltr(entry, "prc-mono")}</span><b class="prc-num">${ltr(day(posted))}</b></div>`,
 					)
 					.join("")
 			: "";
