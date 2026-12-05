@@ -16962,11 +16962,11 @@ Recurring Period,فترة التكرار
 Base,الراتب الأساسي,Salary Structure Assignment
 From Date,تاريخ السريان,Salary Structure Assignment
 Department,القسم,Salary Structure Assignment
-Leave Encashment Amount Per Day,أجر يوم الإجازة,Salary Structure Assignment
+Leave Encashment Amount Per Day,مبلغ صرف الإجازة لليوم الواحد,Salary Structure Assignment
 Department,القسم,Payroll Entry
 Payroll Frequency,دورة صرف الرواتب,Payroll Entry
 Validate Attendance,التحقق من الحضور,Payroll Entry
-Payment Entry,بيانات الدفع,Payroll Entry
+Payment Entry,سند القبض والدفع,Payroll Entry
 Bank Account,الحساب البنكي,Payroll Entry
 Error Message,رسالة الخطأ,Payroll Entry
 Department,القسم,Additional Salary
@@ -17391,7 +17391,7 @@ Number of Employees on Leave (This Month),عدد الموظفين في إجاز�
 Number of Employees on Leave (Today),عدد الموظفين في إجازة (اليوم)
 OS,نظام التشغيل,Mobile Phone
 OTP,رمز التحقق لمرة واحدة,Company
-Odo Meter Issue Time,وقت عطل العداد,Vehicle
+Odo Meter Issue Time,قراءة العداد عند التسليم,Vehicle
 Odometer Reading (Distance),قراءة العداد (المسافة),Fuel Calculator
 Odometer Screen,شاشة العداد,Vehicle Inspection
 Odometer Screen Image,صورة شاشة العداد,Vehicle Inspection
@@ -17423,7 +17423,7 @@ Passenger Seat Floor,أرضية مقعد الراكب,Vehicle Inspection
 Passenger Seat Floor Image,صورة أرضية مقعد الراكب,Vehicle Inspection
 Pay Details,تفاصيل الأجر,Job Opening
 Pay Details,تفاصيل الأجر,Job Opening Template
-Pay via Payment Entry,الدفع عبر سند دفع,Leave Encashment
+Pay via Payment Entry,الدفع عبر سند القبض والدفع,Leave Encashment
 Payment Term Discounts Calculated,اكتمل احتساب خصومات شروط الدفع,Payment Entry
 Payments Made,المدفوعات الصادرة
 Payments Received,المدفوعات المستلمة
