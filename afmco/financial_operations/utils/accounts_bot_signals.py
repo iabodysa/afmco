@@ -1,8 +1,6 @@
 # Copyright (c) 2026, AFMCO and contributors
 # For license information, please see license.txt
 
-import re
-
 import frappe
 from frappe.utils import cint
 
@@ -14,7 +12,6 @@ SETTINGS = "Accountant Bot Settings"
 SEND_PAID_FIELD = "send_paid_requisitions"
 SERVER_RUN_FIELD = "enabled"
 PAYMENT_REQUISITION = accounts_bot_choice.PAYMENT_REQUISITION
-BANK_RECEIPT = re.compile(r"ACCOUNT_STATEMENT_DETAILS|_(MOIPAYMENT|BILLPAYMENT|NCBTRANSFER|LOCALTRANSFER)_")
 FILE_ATTACHED = "file_attached"
 
 
@@ -26,17 +23,6 @@ def send_paid_on() -> bool:
 	return signals_on() and not cint(frappe.db.get_single_value(SETTINGS, SERVER_RUN_FIELD))
 
 
-def has_bank_receipt(requisition: str) -> bool:
-	return any(
-		BANK_RECEIPT.search(file_name or "")
-		for file_name in frappe.get_all(
-			"File",
-			filters={"attached_to_doctype": PAYMENT_REQUISITION, "attached_to_name": requisition, "is_folder": 0},
-			pluck="file_name",
-		)
-	)
-
-
 def send_paid(requisition: str) -> bool:
 	if not send_paid_on():
 		return False
@@ -46,7 +32,6 @@ def send_paid(requisition: str) -> bool:
 		or doc.accounts_bot_cf
 		or doc.request_pending()
 		or doc.accounts_bot_refusal()
-		or not has_bank_receipt(doc.name)
 	):
 		return False
 	return doc.queue_for_accounts_bot() == "queued"
@@ -83,22 +68,20 @@ def file_attached(file) -> None:
 	if (
 		not requisition
 		or requisition.docstatus != 1
+		or not requisition.accounts_bot_cf
 		or file.owner in accounts_bot_choice.bot_users()
 		or journal_entry_pdf(file)
 	):
 		return
-	if requisition.accounts_bot_cf or (
-		BANK_RECEIPT.search(file.file_name or "") and send_paid(file.attached_to_name)
-	):
-		frappe.publish_realtime(
-			"list_update",
-			{
-				"doctype": PAYMENT_REQUISITION,
-				"name": file.attached_to_name,
-				"user": frappe.session.user,
-				"reason": FILE_ATTACHED,
-				"file": file.name,
-			},
-			doctype=PAYMENT_REQUISITION,
-			after_commit=True,
-		)
+	frappe.publish_realtime(
+		"list_update",
+		{
+			"doctype": PAYMENT_REQUISITION,
+			"name": file.attached_to_name,
+			"user": frappe.session.user,
+			"reason": FILE_ATTACHED,
+			"file": file.name,
+		},
+		doctype=PAYMENT_REQUISITION,
+		after_commit=True,
+	)
