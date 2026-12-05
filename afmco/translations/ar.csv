@@ -16962,8 +16962,6 @@ Recurring Period,فترة التكرار
 Base,الراتب الأساسي,Salary Structure Assignment
 From Date,تاريخ السريان,Salary Structure Assignment
 Department,القسم,Salary Structure Assignment
-Variable,بدل الزيادة,Salary Structure Assignment
-COMMISSION,البدل الآخر,Salary Structure Assignment
 Leave Encashment Amount Per Day,أجر يوم الإجازة,Salary Structure Assignment
 Department,القسم,Payroll Entry
 Payroll Frequency,دورة صرف الرواتب,Payroll Entry
@@ -16973,8 +16971,8 @@ Bank Account,الحساب البنكي,Payroll Entry
 Error Message,رسالة الخطأ,Payroll Entry
 Department,القسم,Additional Salary
 Payroll Date,تاريخ مسير الرواتب,Additional Salary
-Is Recurring,التكرار الشهري,Additional Salary
-Disabled,الإيقاف,Additional Salary
+Is Recurring,صرف متكرر,Additional Salary
+Disabled,موقوف عن الصرف,Additional Salary
 Payroll Cost This Month,تكلفة الرواتب للشهر الجاري
 Net Pay This Month,صافي الرواتب للشهر الجاري
 Employees Paid This Month,الموظفون المصروفة رواتبهم للشهر الجاري
@@ -16995,15 +16993,15 @@ Tax Exemption Proofs (This Year),إثباتات الإعفاء الضريبي (�
 Benefit Claims (This Month),مطالبات المزايا (الشهر الجاري)
 Benefit Claims,مطالبات المزايا
 No data yet,لا توجد بيانات بعد
-This card has not been built,لم يتم إنشاء هذه البطاقة
-This chart has not been built,لم يتم إنشاء هذا المخطط
-This chart couldn't load,لم يتم تحميل هذا المخطط
+This card has not been built,لم يكتمل إعداد هذه البطاقة بعد
+This chart has not been built,لم يكتمل إعداد هذا المخطط بعد
+This chart couldn't load,تعذر تحميل هذا المخطط
 Its assets are missing. Build the app that ships it.,ملفاته غير موجودة، ويلزم بناء التطبيق الذي يوفره.
 You don't have access to anything on this dashboard,لا توجد صلاحية وصول إلى أي عنصر في تقارير ذكاء الأعمال هذه
-Ask your administrator for access to its reports or document types.,يلزم طلب صلاحية الوصول إلى تقاريرها أو أنواع مستنداتها من مسؤول النظام.
+Ask your administrator for access to its reports or document types.,اطلب من مسؤول النظام صلاحية الوصول إلى تقاريرها أو أنواع مستنداتها.
 Dashboard List,قائمة تقارير ذكاء الأعمال
 No dashboard named {0},لا توجد تقارير ذكاء أعمال باسم {0}
-"Check the link, or open one from the dashboard list.",يلزم التحقق من الرابط أو الفتح من قائمة تقارير ذكاء الأعمال.
+"Check the link, or open one from the dashboard list.",تحقق من الرابط، أو افتح أحد التقارير من قائمة تقارير ذكاء الأعمال.
 Absent Deduction,خصم الغياب
 Assignment Allowance - AFMCO,بدل تكليف - إدارة
 Assignment Allowance - OP,بدل تكليف - تشغيل
@@ -17299,7 +17297,7 @@ Interview Type Name,اسم نوع المقابلة,Interview Type
 Invoiced Amount (Excl. Tax),المبلغ المفوتر (غير شامل الضريبة)
 Iqama Id,رقم الإقامة,Fuel Increase Request
 Iqama Renewal Tracking Report,تقرير متابعة تجديد الإقامة
-Is Invoice generated,تم إنشاء الفاتورة,Loan Repayment
+Is Invoice generated,صدرت الفاتورة,Loan Repayment
 Issue Time Odo,قراءة عداد المسافة وقت التسليم,Vehicle Transfer
 Iterations,التكرارات,Flow Run
 Job Applicant Pipeline,مسار المتقدمين للوظائف
@@ -17426,7 +17424,7 @@ Passenger Seat Floor Image,صورة أرضية مقعد الراكب,Vehicle Ins
 Pay Details,تفاصيل الأجر,Job Opening
 Pay Details,تفاصيل الأجر,Job Opening Template
 Pay via Payment Entry,الدفع عبر سند دفع,Leave Encashment
-Payment Term Discounts Calculated,تم احتساب خصومات شروط الدفع,Payment Entry
+Payment Term Discounts Calculated,اكتمل احتساب خصومات شروط الدفع,Payment Entry
 Payments Made,المدفوعات الصادرة
 Payments Received,المدفوعات المستلمة
 Pending PR Overview,نظرة عامة على طلبات الصرف المعلقة
@@ -17546,12 +17544,12 @@ Summary (human-facing),الملخص (للمستخدم),Flow Tool
 Summary of financial or operational impact,ملخص الأثر المالي أو التشغيلي,Project Incident Log
 Superseded By,المطالبة البديلة,Dunning
 Supplier or Driver Mobile,جوال المورد أو السائق,Employee Transfer Request
-System Generated,منشأ بواسطة النظام,Flow Agent
-System Generated,منشأ بواسطة النظام,Flow Knowledge Base
-System Generated,منشأ بواسطة النظام,Flow Knowledge Source
-System Generated,منشأ بواسطة النظام,Flow Skill
-System Generated,منشأ بواسطة النظام,Flow Tool
-System Generated,منشأ بواسطة النظام,Flow Trigger
+System Generated,ينشئه النظام تلقائيا,Flow Agent
+System Generated,ينشئه النظام تلقائيا,Flow Knowledge Base
+System Generated,ينشئه النظام تلقائيا,Flow Knowledge Source
+System Generated,ينشئه النظام تلقائيا,Flow Skill
+System Generated,ينشئه النظام تلقائيا,Flow Tool
+System Generated,ينشئه النظام تلقائيا,Flow Trigger
 Target DocType,نوع المستند المستهدف,Flow Trigger
 Task Creation Time,وقت إنشاء المهمة,Task
 Tax Exemption Reason,سبب الإعفاء الضريبي,Sales Invoice
@@ -17621,7 +17619,7 @@ Vehicle Fuel Calculator,حاسبة وقود المركبة
 Vehicle Inspection,فحص المركبة
 Vehicle Transfer,نقل المركبة
 Vehicle Type,نوع المركبة,Petrol Chips
-Verify By,التحقق بواسطة,Vehicle Inspection
+Verify By,المتحقق,Vehicle Inspection
 WPS Report Reference,مرجع تقرير حماية الأجور,Payroll Entry
 Waiting Bank Entries Count,عدد القيود البنكية قيد الانتظار
 Waiting to rejoin,بانتظار العودة للعمل

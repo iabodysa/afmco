@@ -35,7 +35,7 @@
    "fieldtype": "Currency",
    "idx": "20",
    "insert_after": "variable",
-   "label": "COMMISSION",
+   "label": "Other Allowance",
    "module": "People and Payroll",
    "name": "Salary Structure Assignment-commission",
    "options": "currency"
@@ -271,6 +271,16 @@
    "property": "hidden",
    "property_type": "Check",
    "value": "1"
+  },
+  {
+   "doc_type": "Salary Structure Assignment",
+   "doctype_or_field": "DocField",
+   "field_name": "variable",
+   "module": "People and Payroll",
+   "name": "Salary Structure Assignment-variable-label",
+   "property": "label",
+   "property_type": "Data",
+   "value": "Increase Allowance"
   }
  ],
  "sync_on_migrate": 1
