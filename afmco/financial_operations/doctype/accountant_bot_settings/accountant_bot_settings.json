@@ -5,6 +5,7 @@
  "engine": "InnoDB",
  "field_order": [
   "enabled",
+  "send_paid_requisitions",
   "run_section",
   "start_time",
   "end_time",
@@ -23,6 +24,13 @@
    "fieldname": "enabled",
    "fieldtype": "Check",
    "label": "Enabled",
+   "permlevel": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "send_paid_requisitions",
+   "fieldtype": "Check",
+   "label": "Send paid requisitions to Accountant Bot automatically",
    "permlevel": 1
   },
   {
@@ -98,7 +106,7 @@
  ],
  "issingle": 1,
  "links": [],
- "modified": "2026-12-02 01:50:00.000000",
+ "modified": "2026-12-05 12:00:00.000000",
  "modified_by": "Administrator",
  "module": "Financial Operations",
  "name": "Accountant Bot Settings",

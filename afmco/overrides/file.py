@@ -1,6 +1,7 @@
 # Copyright (c) 2026, AFMCO and contributors
 # For license information, please see license.txt
 
+from afmco.financial_operations.utils import accounts_bot_signals
 from afmco.financial_operations.utils.report_export import shorten_file_name
 
 PAYMENT_REQUISITION = "Payment Requisition"
@@ -23,3 +24,7 @@ class AfmcoFile:
 		):
 			self.is_private = 1
 		super().validate()
+
+	def on_update(self):
+		if self.has_value_changed("attached_to_doctype") or self.has_value_changed("attached_to_name"):
+			accounts_bot_signals.file_attached(self)

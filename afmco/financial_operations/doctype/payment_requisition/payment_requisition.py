@@ -12,7 +12,7 @@ from frappe.utils import add_days, escape_html, flt, getdate, money_in_words, no
 from frappe.utils.html_utils import sanitize_html
 
 from afmco.approver_check import ai_reading
-from afmco.financial_operations.utils import accounts_bot_choice, accounts_bot_run
+from afmco.financial_operations.utils import accounts_bot_choice, accounts_bot_run, accounts_bot_signals
 from afmco.people_and_payroll.doctype.end_of_service_settlement.end_of_service_settlement import mark_settlement_paid
 from afmco.people_and_payroll.utils.iban import normalise_account, recorded_swift_codes
 
@@ -389,6 +389,9 @@ class PaymentRequisition(Document):
 		doctype = SOURCE_DOCTYPES.get(self.payment_type)
 		if doctype and self.tax_invoice_number and frappe.db.exists(doctype, self.tax_invoice_number):
 			frappe.db.set_value(doctype, self.tax_invoice_number, "pr_status", "PR Created")
+
+	def on_submit(self):
+		accounts_bot_signals.enqueue_send_paid(self.name)
 
 	def apply_multiple_beneficiaries(self):
 		if not self.multiple_beneficiaries:
