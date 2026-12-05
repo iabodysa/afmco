@@ -268,7 +268,7 @@ def bank_fee_defaults(payroll_entry):
 	payer_bank, fees_per_transfer = TRANSFER_FEES.get((abbr, account_number), (None, 0))
 	paid = [
 		slip.employee
-		for slip in submitted_salary_slips(payroll_entry.name, ["employee", "net_pay"], {"payment_hold": 0})
+		for slip in submitted_salary_slips(payroll_entry.name, ["employee", "net_pay"], {"payment_hold": 0, "hold": 0})
 		if (slip.net_pay or 0) > 0
 	]
 	ibans = dict(
@@ -319,10 +319,12 @@ def build_bank_entry(payroll_entry, fees):
 			"remark",
 			"labor_office_file_number",
 		],
-		{"payment_hold": 0},
+		{"payment_hold": 0, "hold": 0},
 	)
-	held = frappe.db.count("Salary Slip", {"payroll_entry": payroll_entry.name, "docstatus": 1, "payment_hold": 1})
-	submitted = frappe.db.count("Salary Slip", {"payroll_entry": payroll_entry.name, "docstatus": 1}) - held
+	submitted = frappe.db.count(
+		"Salary Slip", {"payroll_entry": payroll_entry.name, "docstatus": 1, "payment_hold": 0, "hold": 0}
+	)
+	held = frappe.db.count("Salary Slip", {"payroll_entry": payroll_entry.name, "docstatus": 1}) - submitted
 	if not slips:
 		if held and not submitted:
 			frappe.throw(_("All salary slips of {0} are on payment hold.").format(payroll_entry.name))

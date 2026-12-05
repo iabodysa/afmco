@@ -97,7 +97,7 @@ def check_access():
 def get_slips(company, payroll_entry):
 	if not payroll_entry:
 		frappe.throw(_("Select a Payroll Entry", context="WPS File"))
-	filters = {"docstatus": ["!=", 2], "company": company, "payroll_entry": payroll_entry, "payment_hold": 0}
+	filters = {"docstatus": ["!=", 2], "company": company, "payroll_entry": payroll_entry, "payment_hold": 0, "hold": 0}
 	slips = frappe.get_list(
 		"Salary Slip",
 		filters=filters,
@@ -248,7 +248,7 @@ def fetch_submitted_slips(payroll_entry):
 	while True:
 		batch = frappe.get_all(
 			"Salary Slip",
-			filters={"payroll_entry": payroll_entry, "docstatus": 1, "payment_hold": 0},
+			filters={"payroll_entry": payroll_entry, "docstatus": 1, "payment_hold": 0, "hold": 0},
 			fields=list(SUBMITTED_FIELDS),
 			limit_start=start,
 			limit_page_length=SLIP_BATCH,

@@ -325,7 +325,7 @@ def get_salary_component_type(salary_component):
 def get_salary_slips(filters, company_currency):
 	doc_status = {"Draft": 0, "Submitted": 1, "Cancelled": 2}
 
-	query = frappe.qb.from_(salary_slip).select(salary_slip.star).where(salary_slip.payment_hold == 0)
+	query = frappe.qb.from_(salary_slip).select(salary_slip.star).where((salary_slip.payment_hold == 0) & (salary_slip.hold == 0))
 
 	if filters.get("docstatus"):
 		query = query.where(salary_slip.docstatus == doc_status[filters.get("docstatus")])
