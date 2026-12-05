@@ -16851,6 +16851,9 @@ Holiday list not assigned,قائمة العطلات غير مرتبطة بالم
 Leave policy renewal failed,تعذّر تجديد سياسة الإجازات
 Renew Leave Policy Yearly,تجديد سياسة الإجازات سنويًا
 Unpaid Leave,إجازة دون أجر
+Annual and Unpaid Leave,الإجازة السنوية والإجازة دون أجر
+Sick Leave,الإجازة المرضية,Leave Rules
+Other Paid Leave,الإجازات الأخرى المدفوعة الأجر
 "With company approval, deducted first from the annual leave balance, then without pay.",بموافقة الشركة، تخصم أولاً من رصيد الإجازة السنوية، ثم تكون دون أجر.
 "21 days with pay a year, rising to 30 days after five continuous years of service, within the leave balance.",واحد وعشرون يومًا بأجر في السنة، تصبح ثلاثين يومًا بعد خمس سنوات خدمة متصلة، في حدود رصيد الإجازة.
 Sick Leave with Full Pay,إجازة مرضية بأجر كامل
@@ -16867,8 +16870,6 @@ Newborn Leave,إجازة المولود
 "5 days with pay on the death of a spouse, a parent, a grandparent, a child or a grandchild.",خمسة أيام بأجر عند وفاة الزوج أو أحد الوالدين أو الأجداد أو الأبناء أو الأحفاد.
 Sibling Bereavement Leave,إجازة وفاة الأخ أو الأخت
 3 days with pay on the death of a brother or sister.,ثلاثة أيام بأجر عند وفاة الأخ أو الأخت.
-Iddah Leave,إجازة العدة
-Four months and ten days with pay from the date of the husband's death.,أربعة أشهر وعشرة أيام بأجر من تاريخ وفاة الزوج.
 Exam Leave,إجازة الامتحان
 "With pay for the exam days if the company approved the studies, and without pay for a repeated year.",بأجر بعدد أيام الامتحان إذا وافقت الشركة على الدراسة، ودون أجر عن السنة المعادة.
 The company may ask for supporting documents.,للشركة أن تطلب المستندات المؤيدة.
