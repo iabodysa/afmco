@@ -1266,6 +1266,8 @@ function createBalanceTable(final_balance, max_limit) {
 function renderRequestCards(frm) {
     frm.dashboard.parent.find('.afmco-pr-card').remove();
     const cards = [];
+    const stepper = workflowStepper(frm);
+    if (stepper) cards.push([stepper, __('Workflow')]);
     if (!frm.is_new() && frm.doc.if_it__urgent) {
         const reason = frm.doc.reason_of_urgency || __('No reason provided');
         cards.push([
@@ -1279,12 +1281,10 @@ function renderRequestCards(frm) {
             __('Already paid')
         ]);
     }
-    const stepper = workflowStepper(frm);
-    if (stepper) cards.push([stepper, __('Workflow')]);
 
     cards.forEach(([html, label]) => {
         const body = frm.dashboard.add_section(html, label);
-        body.closest('.form-dashboard-section').addClass('afmco-pr-card');
+        body.closest('.form-dashboard-section').addClass('afmco-pr-card').insertBefore(frm.dashboard.progress_area.wrapper);
         afmco.stepper.center(body);
     });
     if (cards.length) frm.dashboard.show();

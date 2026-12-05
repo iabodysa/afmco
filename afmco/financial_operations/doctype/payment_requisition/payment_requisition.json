@@ -13,12 +13,17 @@
   "summary_end_section",
   "details_tab",
   "role",
-  "section_payment_approver",
+  "section_reference",
+  "tax_invoice_number",
+  "open_reference_document",
+  "column_break_reference",
   "payment_type",
   "mode_of_payment",
+  "section_payment_approver",
   "cost_center",
   "column_break_payment_type",
   "project",
+  "column_break_request_end",
   "payment_approver",
   "column_break_project",
   "column_break_payment_approver",
@@ -35,10 +40,6 @@
   "payment_details_section",
   "amount",
   "column_break_amount",
-  "tax_invoice_number",
-  "open_reference_document",
-  "column_break_reference",
-  "column_break_request_end",
   "section_sadad",
   "sadad_biller_code",
   "column_break_sadad",
@@ -230,6 +231,10 @@
   {
    "fieldname": "column_break_request_end",
    "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_reference",
+   "fieldtype": "Section Break"
   },
   {
    "fieldname": "section_payment_approver",
@@ -526,7 +531,7 @@
    "link_fieldname": "expense_request_cf"
   }
  ],
- "modified": "2026-12-05 23:30:00.000000",
+ "modified": "2026-12-06 01:00:00.000000",
  "module": "Financial Operations",
  "name": "Payment Requisition",
  "naming_rule": "By \"Naming Series\" field",
