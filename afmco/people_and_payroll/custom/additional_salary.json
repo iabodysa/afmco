@@ -261,7 +261,7 @@
    "name": "Additional Salary-type-options",
    "property": "options",
    "property_type": "Text",
-   "value": "Earning\nDeduction"
+   "value": "Earning\nDeduction\nEmployer Contribution"
   }
  ],
  "sync_on_migrate": 1
