@@ -9,9 +9,12 @@ from collections.abc import Callable, Iterable
 import frappe
 from frappe.model.document import Document
 
+from afmco.people_and_payroll.utils.gov_sync import mark_gov_sync
+
 
 class IqamaRenewalTracking(Document):
 	def validate(self):
+		mark_gov_sync(self)
 		if frappe.flags.in_install or frappe.flags.in_migrate:
 			return
 		self.apply_operations_decision()

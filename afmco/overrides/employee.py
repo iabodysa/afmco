@@ -9,6 +9,7 @@ from frappe.query_builder.functions import Count
 from frappe.utils import add_days, flt, get_first_day, get_link_to_form, get_year_ending, getdate, today
 from hrms.utils.holiday_list import get_holiday_list_for_employee
 
+from afmco.people_and_payroll.utils.gov_sync import mark_gov_sync
 from afmco.people_and_payroll.utils.iban import BANK_FIELDS, can_edit_freelancer_bank
 from afmco.people_and_payroll.utils.payment_hold import PAYMENT_HOLD, active_payment_hold
 
@@ -35,6 +36,7 @@ class AfmcoEmployee:
 			self.set_onload("payment_hold", active_payment_hold(self.name))
 
 	def validate(self):
+		mark_gov_sync(self)
 		self.run_with_core_status(super().validate)
 
 	def after_insert(self):
