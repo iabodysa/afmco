@@ -70,6 +70,7 @@ doctype_js = {
 }
 doctype_list_js = {
 	"Employee": "public/js/erpnext/employee_list.js",
+	"Salary Component": "public/js/hrms/salary_component_list.js",
 	"Salary Slip": "public/js/hrms/salary_slip_list.js",
 	"Salary Structure": "public/js/hrms/salary_structure_list.js",
 }
