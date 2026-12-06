@@ -17853,3 +17853,12 @@ End of Service Gratuity (First Five Years),مكافأة نهاية الخدمة 
 End of Service Gratuity (After Five Years up to 10 Years),مكافأة نهاية الخدمة (بعد خمس سنوات حتى عشر سنوات),Offer Term
 to,إلى,Employee Transfer Request
 via Gov Sync,عبر المزامنة الحكومية
+Standard Tax Invoice,فاتورة ضريبية
+Simplified Tax Invoice,فاتورة ضريبية مبسطة
+Standard Tax Invoice Credit Note,إشعار دائن للفاتورة الضريبية
+Simplified Tax Invoice Credit Note,إشعار دائن للفاتورة الضريبية المبسطة
+Standard Tax Invoice Debit Note,إشعار مدين للفاتورة الضريبية
+Simplified Tax Invoice Debit Note,إشعار مدين للفاتورة الضريبية المبسطة
+VAT Amount,مبلغ ضريبة القيمة المضافة
+Total With VAT,الإجمالي شامل ضريبة القيمة المضافة
+Total With VAT,الإجمالي,Tax Invoice

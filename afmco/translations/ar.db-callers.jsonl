@@ -816,3 +816,11 @@ fmt:jsonl|keys:key,caller|key:ar.csv source string whose live caller sits only i
 {"key": "End of Service Gratuity (First Five Years)", "caller": "Offer Term:name"}
 {"key": "End of Service Gratuity (After Five Years up to 10 Years)", "caller": "Offer Term:name"}
 {"key": "to", "caller": "Print Format:html"}
+{"key": "Standard Tax Invoice", "caller": "Print Format:html"}
+{"key": "Simplified Tax Invoice", "caller": "Print Format:html"}
+{"key": "Standard Tax Invoice Credit Note", "caller": "Print Format:html"}
+{"key": "Simplified Tax Invoice Credit Note", "caller": "Print Format:html"}
+{"key": "Standard Tax Invoice Debit Note", "caller": "Print Format:html"}
+{"key": "Simplified Tax Invoice Debit Note", "caller": "Print Format:html"}
+{"key": "VAT Amount", "caller": "Print Format:html"}
+{"key": "Total With VAT", "caller": "Print Format:html"}
