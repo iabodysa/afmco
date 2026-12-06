@@ -17749,3 +17749,15 @@ Cancelled - Head Office - Basic + Housing,ملغي - الإدارة العامة
 Cancelled - Head Office - Basic,ملغي - الإدارة العامة - أساسي
 Cancelled - Operations - Basic + Food,ملغي - التشغيل - أساسي وإعاشة
 Cancelled - Operations - Basic,ملغي - التشغيل - أساسي
+Department,القسم,Leave Resumption
+On Time,عودة في الموعد,Leave Resumption
+Early,عودة مبكرة,Leave Resumption
+Late,عودة متأخرة,Leave Resumption
+Assistant,مساعد
+Representative,المندوب
+Team Leader,قائد فريق
+Barista,صانع قهوة
+Head of Accounts Department,رئيس قسم الحسابات
+Workforce Manager,مدير القوى العاملة
+"Financial Controller, Payroll Department.",المراقب المالي، قسم الرواتب.
+Leave,الإجازة,Leave Resumption
