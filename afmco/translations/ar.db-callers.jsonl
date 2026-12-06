@@ -1,11 +1,10 @@
 fmt:jsonl|keys:key,caller|key:ar.csv source string whose live caller sits only in the production database|caller:doctype:field of the first live hit, unnamed where the scan kept none
 {"key": "(..........................) nationality, who works for ..............................................................", "caller": "unnamed"}
 {"key": ", and that I enjoy all the employment rights set out in the Saudi Labor Law and the approved Work Regulations of the company.", "caller": "Print Format:html"}
-{"key": "2025 AD", "caller": "Print Format:html"}
+{"key": "{0} AD", "caller": "Print Format:html"}
 {"key": "30 days", "caller": "unnamed"}
 {"key": "A copy has been sent to Payroll to prepare the payroll based on the advance leave pay.", "caller": "Print Format:html"}
 {"key": "AL Mutairy Co", "caller": "unnamed"}
-{"key": "Abdullah Fahad Al-Mutairi Support Services Company", "caller": "Print Format:html"}
 {"key": "Absent Day", "caller": "Print Format:html"}
 {"key": "Abu Dhabi", "caller": "unnamed"}
 {"key": "Acknowledgement and Declaration", "caller": "unnamed"}
@@ -85,7 +84,7 @@ fmt:jsonl|keys:key,caller|key:ar.csv source string whose live caller sits only i
 {"key": "However, failed to update status on the following documents:", "caller": "Client Script:script"}
 {"key": "Hub Sync ID", "caller": "unnamed"}
 {"key": "I acknowledge that I am still in service with", "caller": "Print Format:html"}
-{"key": "I acknowledge that my annual leave starts on ___ / ___ / 2025 AD for ____________ days, and I commit to actually taking the leave according to the schedule approved by the company management.", "caller": "Print Format:html"}
+{"key": "I acknowledge that my annual leave starts on ___ / ___ / {0} AD for ____________ days, and I commit to actually taking the leave according to the schedule approved by the company management.", "caller": "Print Format:html"}
 {"key": "I acknowledge that the advance payment of leave pay gives me no additional right to claim other amounts for the leave, and I undertake not to submit additional financial claims as work allowance or leave compensation as long as I take my leave on its set date.", "caller": "Print Format:html"}
 {"key": "I also acknowledge that I have signed this declaration of my own free will, without any pressure or coercion, and I release the company from any future obligations or rights.", "caller": "unnamed"}
 {"key": "I bear full legal and administrative responsibility for the accuracy of this undertaking, and I agree to its keeping in my employment file at the company for reliance when needed.", "caller": "Print Format:html"}
@@ -217,7 +216,7 @@ fmt:jsonl|keys:key,caller|key:ar.csv source string whose live caller sits only i
 {"key": "This payslip is confidential and intended for the named employee only.", "caller": "Print Format:html"}
 {"key": "This quotation is valid for 30 days from the issue date. The general contract terms include providing all documents required for employment and following all company policies and procedures.", "caller": "Print Format:html"}
 {"key": "This request must be in Approved state before creating an Expense Request.", "caller": "Client Script:script"}
-{"key": "This undertaking was issued on: ___ / ___ / 2025 AD", "caller": "Print Format:html"}
+{"key": "This undertaking was issued on: ___ / ___ / {0} AD", "caller": "Print Format:html"}
 {"key": "Tip: Use \"Add Supplier Details\" button to update IBAN", "caller": "Client Script:script"}
 {"key": "To approve, please sign below and return to proceed with contract preparation.", "caller": "Print Format:html"}
 {"key": "Total Cost Before Tax", "caller": "Print Format:html"}
@@ -757,3 +756,5 @@ fmt:jsonl|keys:key,caller|key:ar.csv source string whose live caller sits only i
 {"key": "Cancelled - Head Office - Basic", "caller": "Salary Structure:name"}
 {"key": "Cancelled - Operations - Basic + Food", "caller": "Salary Structure:name"}
 {"key": "Cancelled - Operations - Basic", "caller": "Salary Structure:name"}
+{"key": "Settlement No.", "caller": "Print Format:html"}
+{"key": "Years: {0} | Months: {1} | Days: {2}", "caller": "Print Format:html"}
