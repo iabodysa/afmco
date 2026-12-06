@@ -142,7 +142,7 @@
    "options": "Corporation"
   },
   {
-   "depends_on": "eval:doc.nationality != 'Saudi Arabia' && doc.employment_type != 'Freelancer'",
+   "depends_on": "eval:doc.employment_type==\"Ajeer\"",
    "dt": "Employee",
    "fieldname": "ajeer_from",
    "fieldtype": "Link",
