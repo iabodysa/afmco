@@ -1131,7 +1131,6 @@ Iqama Expiry,انتهاء الإقامة,Employee
 The employee is already linked to an approved leave policy,الموظف مرتبط مسبقًا بسياسة إجازات معتمدة,Employee
 Please take the necessary steps to renew the Iqama to ensure compliance with residency and labor regulations.,يلزم اتخاذ إجراءات تجديد الإقامة لضمان الامتثال للوائح العمل والإقامة.,Employee
 Iqama Expired,الإقامة منتهية,Employee
-View Employee Dues,عرض مستحقات الموظف,Employee
 Found,عثر على,End of Service Settlement
 to,إلى,End of Service Settlement
 Please note that contract period start dates are repeated. Please review the data and make sure the dates do not overlap so the procedure is correct.,تكررت تواريخ بداية مدد العقد. يلزم مراجعة البيانات والتأكد من عدم تداخل التواريخ لضمان صحة الإجراء.,End of Service Settlement
@@ -17742,8 +17741,6 @@ Bank Payment Date,تاريخ الدفع البنكي,Payment Requisition
 Reference,المرجع,Payment Requisition
 Send paid requisitions to Accountant Bot automatically,إرسال طلبات الصرف المدفوعة إلى بوت المحاسبة تلقائيًا
 SAR,ريال سعودي,Currency
-Employee Dues,مستحقات الموظف,Employee
-Advance Balance,رصيد السلفة,Employee
 Operations Staff,موظفو التشغيل
 Head Office Staff,موظفو الإدارة العامة
 Top Management,الإدارة العليا

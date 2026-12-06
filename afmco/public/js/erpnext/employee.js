@@ -303,10 +303,6 @@ frappe.ui.form.on('Employee', {
             addOpeningLeaveAllocationButton(frm);
         }
 
-        if (frappe.user.has_role('General Manager')) {
-            addEmployeeDuesButton(frm);
-        }
-
         handleIqamaExpiredStatus(frm);
         displayIqamaExpiredAlert(frm);
     }
@@ -353,26 +349,6 @@ function addOpeningLeaveAllocationButton(frm) {
     });
 }
 
-
-function addEmployeeDuesButton(frm) {
-    frm.page.add_menu_item(__('View Employee Dues', null, 'Employee'), async function() {
-        const { message: dues } = await frappe.call({
-            method: 'afmco.people_and_payroll.api.employee_dues.get_employee_dues',
-            args: { employee: frm.doc.name }
-        });
-        showEmployeeDuesDialog(dues);
-    });
-}
-
-function showEmployeeDuesDialog(dues) {
-    new frappe.ui.Dialog({
-        title: __('Employee Dues', null, 'Employee'),
-        fields: [
-            { fieldname: 'monthly_salary', label: __('Monthly Salary', null, 'Employee'), fieldtype: 'Currency', read_only: 1, default: dues.monthly_salary },
-            { fieldname: 'advance_balance', label: __('Advance Balance', null, 'Employee'), fieldtype: 'Currency', read_only: 1, hidden: dues.advance_balance <= 0, default: dues.advance_balance }
-        ]
-    }).show();
-}
 
 function handleIqamaExpiredStatus(frm) {
 
