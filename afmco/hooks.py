@@ -152,6 +152,7 @@ jinja = {
 		"afmco.financial_operations.utils.saudi_riyal.currency_mark",
 		"afmco.financial_operations.utils.saudi_riyal.riyal_words",
 		"afmco.financial_operations.utils.saudi_riyal.arabic_money_words",
+		"afmco.financial_operations.utils.saudi_riyal.arabic_in_words",
 		"afmco.financial_operations.utils.journal_entry_print.journal_entry_trail",
 		"afmco.financial_operations.utils.journal_entry_print.money_words",
 	],
