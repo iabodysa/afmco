@@ -1,5 +1,5 @@
 {%- macro money(v) -%}{{ frappe.utils.fmt_money(v or 0, 2) }}{%- endmacro -%}
-{%- macro amount(in_account, in_company, currency) -%}{% if in_company %}{% if currency %}{{ money(in_account) }} <span class="ltr">{{ currency }}</span><span class="sub">{{ money(in_company) }}</span>{% else %}{{ money(in_company) }}{% endif %}{% endif %}{%- endmacro -%}
+{%- macro amount(in_account, in_company, currency) -%}{% if in_company %}{% if currency %}{{ money(in_account) }} <span class="ltr">{{ currency_mark(currency) }}</span><span class="sub">{{ money(in_company) }}</span>{% else %}{{ money(in_company) }}{% endif %}{% endif %}{%- endmacro -%}
 {%- macro pair(ar, en) -%}<span class="pair">{% if ar != en %}<span class="ar">{{ ar }}</span>{% endif %}<span class="en">{{ en }}</span></span>{%- endmacro -%}
 {%- macro stack(ar, en) -%}{% if ar != en %}<span class="ar">{{ ar }}</span>{% endif %}<span class="en">{{ en }}</span>{%- endmacro -%}
 {%- macro stamp(at) -%}{% if at %}<span class="num">{{ frappe.utils.format_datetime(at, "yyyy-MM-dd HH:mm") }}</span>{% endif %}{%- endmacro -%}
