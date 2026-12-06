@@ -17744,3 +17744,11 @@ Send paid requisitions to Accountant Bot automatically,إرسال طلبات ا�
 SAR,ريال سعودي,Currency
 Employee Dues,مستحقات الموظف,Employee
 Advance Balance,رصيد السلفة,Employee
+Operations Staff,موظفو التشغيل
+Head Office Staff,موظفو الإدارة العامة
+Top Management,الإدارة العليا
+Cancelled - Head Office - Basic + Housing + Transport,ملغي - الإدارة العامة - أساسي وسكن ونقل
+Cancelled - Head Office - Basic + Housing,ملغي - الإدارة العامة - أساسي وسكن
+Cancelled - Head Office - Basic,ملغي - الإدارة العامة - أساسي
+Cancelled - Operations - Basic + Food,ملغي - التشغيل - أساسي وإعاشة
+Cancelled - Operations - Basic,ملغي - التشغيل - أساسي

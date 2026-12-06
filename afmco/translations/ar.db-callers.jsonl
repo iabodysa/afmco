@@ -749,3 +749,11 @@ fmt:jsonl|keys:key,caller|key:ar.csv source string whose live caller sits only i
 {"key": "ZATCA- Location for CSR Configuratoin", "caller": "Company:custom_zatca__location_for_csr_configuratoin"}
 {"key": "Zatca Integration feilds", "caller": "Purchase Invoice:custom_section_break_fse8j"}
 {"key": "iQama Renewal Management", "caller": "Workspace Link:label"}
+{"key": "Operations Staff", "caller": "Salary Structure:name"}
+{"key": "Head Office Staff", "caller": "Salary Structure:name"}
+{"key": "Top Management", "caller": "Salary Structure:name"}
+{"key": "Cancelled - Head Office - Basic + Housing + Transport", "caller": "Salary Structure:name"}
+{"key": "Cancelled - Head Office - Basic + Housing", "caller": "Salary Structure:name"}
+{"key": "Cancelled - Head Office - Basic", "caller": "Salary Structure:name"}
+{"key": "Cancelled - Operations - Basic + Food", "caller": "Salary Structure:name"}
+{"key": "Cancelled - Operations - Basic", "caller": "Salary Structure:name"}
