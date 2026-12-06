@@ -17781,3 +17781,74 @@ Saudi National Bank (SNB),البنك الأهلي السعودي,Tax Invoice
 Account Name,اسم الحساب,Tax Invoice
 IBAN No,رقم الآيبان,Tax Invoice
 Account No,رقم الحساب,Tax Invoice
+TRANSFER REQUEST,طلب نقل,Employee Transfer Request
+Trip Details,تفاصيل الرحلة,Employee Transfer Request
+Type:,النوع:,Employee Transfer Request
+Date:,التاريخ:,Employee Transfer Request
+Time:,الوقت:,Employee Transfer Request
+From:,من:,Employee Transfer Request
+To:,إلى:,Employee Transfer Request
+Transport,النقل,Employee Transfer Request
+Method:,الوسيلة:,Employee Transfer Request
+Supplier:,المورد:,Employee Transfer Request
+Mobile:,الجوال:,Employee Transfer Request
+Amount:,المبلغ:,Employee Transfer Request
+All Passengers ({0}),جميع الركاب ({0}),Employee Transfer Request
+Name,الاسم,Employee Transfer Request
+Mobile,الجوال,Employee Transfer Request
+REQUEST COPY — {0},نسخة الطلب — {0},Employee Transfer Request
+Cut here,خط القص,Employee Transfer Request
+SUPPLIER ORDER,أمر المورد,Employee Transfer Request
+DRIVER ORDER,أمر السائق,Employee Transfer Request
+Trip Information,معلومات الرحلة,Employee Transfer Request
+Passengers:,عدد الركاب:,Employee Transfer Request
+Pickup Location,موقع الانطلاق,Employee Transfer Request
+Dropoff Location,موقع الوصول,Employee Transfer Request
+Contact,التواصل,Employee Transfer Request
+Supervisor:,المشرف:,Employee Transfer Request
+SUPPLIER COPY,نسخة المورد,Employee Transfer Request
+DRIVER COPY,نسخة السائق,Employee Transfer Request
+BOARDING PASS,بطاقة الصعود,Employee Transfer Request
+Trip Schedule,موعد الرحلة,Employee Transfer Request
+Route:,المسار:,Employee Transfer Request
+Pickup Point,نقطة الانطلاق,Employee Transfer Request
+Location to be confirmed,يحدد الموقع لاحقاً,Employee Transfer Request
+All Passengers,جميع الركاب,Employee Transfer Request
+BOARDING PASS — Keep this for boarding,بطاقة الصعود — يحتفظ بها الراكب حتى الصعود,Employee Transfer Request
+OPERATIONS COPY,نسخة العمليات,Employee Transfer Request
+Request Summary,ملخص الطلب,Employee Transfer Request
+Status:,الحالة:,Employee Transfer Request
+Payment:,الدفع:,Employee Transfer Request
+Schedule,الموعد,Employee Transfer Request
+Total PAX:,إجمالي الركاب:,Employee Transfer Request
+Supplier,المورد,Employee Transfer Request
+Name:,الاسم:,Employee Transfer Request
+Complete Passenger List,قائمة الركاب الكاملة,Employee Transfer Request
+OPERATIONS — {0},العمليات — {0},Employee Transfer Request
+Date:,التاريخ:,Job Offer AFMCO
+"Dear {0},",المكرم/ {0}،,Job Offer AFMCO
+We are pleased to appoint you in the services of {0} on the terms and conditions detailed in this letter.,يسرنا تعيينكم لدى {0} وفق الشروط والأحكام المبينة في هذا الخطاب.,Job Offer AFMCO
+Your designation shall be {0}.,يكون مسماكم الوظيفي {0}.,Job Offer AFMCO
+"Please read the detailed terms as below. If you have any queries, feel free to get in touch with us.",نأمل الاطلاع على الشروط التفصيلية أدناه، ويسعدنا تواصلكم معنا لأي استفسار.,Job Offer AFMCO
+We look forward to your long and fruitful career association with our organisation.,نتطلع إلى مسيرة مهنية طويلة ومثمرة لكم معنا.,Job Offer AFMCO
+"If you decide to join us, 'Welcome to {0} !'",في حال قبولكم الانضمام إلينا، أهلاً بكم في {0}!,Job Offer AFMCO
+"Yours truly,",مع خالص التحية والتقدير،,Job Offer AFMCO
+Authorized Signatory,المفوض بالتوقيع,Job Offer AFMCO
+In City,داخل المدينة
+Learning & Development Assessment,تقييم التعلم والتطوير
+Identity Documents,الوثائق الثبوتية,Employee Profile
+ID,الرقم الوظيفي,Employee ID Card
+Remarks,الملاحظات,Leave Resumption
+Working Days Late,أيام التأخر عن العمل,Leave Resumption
+Left,منتهي الخدمة,Employee Profile
+Leaves per Year (After 5 Years of Service),أيام الإجازة السنوية (بعد خمس سنوات من الخدمة),Offer Term
+Leaves per Year (First 5 Years),أيام الإجازة السنوية (أول خمس سنوات),Offer Term
+Monthly Salary,الراتب الشهري,Offer Term
+Medical Insurance,التأمين الطبي,Offer Term
+Transportation Provision from Housing to Work Location,النقل من السكن إلى موقع العمل,Offer Term
+Housing Provision,السكن,Offer Term
+Annual Ticket Allowance,بدل تذكرة السفر السنوية,Offer Term
+Contract Duration,مدة العقد,Offer Term
+End of Service Gratuity (First Five Years),مكافأة نهاية الخدمة (أول خمس سنوات),Offer Term
+End of Service Gratuity (After Five Years up to 10 Years),مكافأة نهاية الخدمة (بعد خمس سنوات حتى عشر سنوات),Offer Term
+to,إلى,Employee Transfer Request

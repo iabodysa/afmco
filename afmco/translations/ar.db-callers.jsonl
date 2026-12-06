@@ -760,3 +760,59 @@ fmt:jsonl|keys:key,caller|key:ar.csv source string whose live caller sits only i
 {"key": "Years: {0} | Months: {1} | Days: {2}", "caller": "Print Format:html"}
 {"key": "Approval History", "caller": "Print Format:html"}
 {"key": "Being for", "caller": "Print Format:html"}
+{"key": "TRANSFER REQUEST", "caller": "Print Format:html"}
+{"key": "Type:", "caller": "Print Format:html"}
+{"key": "Time:", "caller": "Print Format:html"}
+{"key": "From:", "caller": "Print Format:html"}
+{"key": "To:", "caller": "Print Format:html"}
+{"key": "Transport", "caller": "Print Format:html"}
+{"key": "Method:", "caller": "Print Format:html"}
+{"key": "Supplier:", "caller": "Print Format:html"}
+{"key": "Mobile:", "caller": "Print Format:html"}
+{"key": "All Passengers ({0})", "caller": "Print Format:html"}
+{"key": "REQUEST COPY — {0}", "caller": "Print Format:html"}
+{"key": "Cut here", "caller": "Print Format:html"}
+{"key": "SUPPLIER ORDER", "caller": "Print Format:html"}
+{"key": "DRIVER ORDER", "caller": "Print Format:html"}
+{"key": "Trip Information", "caller": "Print Format:html"}
+{"key": "Passengers:", "caller": "Print Format:html"}
+{"key": "Supervisor:", "caller": "Print Format:html"}
+{"key": "SUPPLIER COPY", "caller": "Print Format:html"}
+{"key": "DRIVER COPY", "caller": "Print Format:html"}
+{"key": "BOARDING PASS", "caller": "Print Format:html"}
+{"key": "Trip Schedule", "caller": "Print Format:html"}
+{"key": "Route:", "caller": "Print Format:html"}
+{"key": "Pickup Point", "caller": "Print Format:html"}
+{"key": "Location to be confirmed", "caller": "Print Format:html"}
+{"key": "All Passengers", "caller": "Print Format:html"}
+{"key": "BOARDING PASS — Keep this for boarding", "caller": "Print Format:html"}
+{"key": "OPERATIONS COPY", "caller": "Print Format:html"}
+{"key": "Request Summary", "caller": "Print Format:html"}
+{"key": "Status:", "caller": "Print Format:html"}
+{"key": "Payment:", "caller": "Print Format:html"}
+{"key": "Schedule", "caller": "Print Format:html"}
+{"key": "Total PAX:", "caller": "Print Format:html"}
+{"key": "Complete Passenger List", "caller": "Print Format:html"}
+{"key": "OPERATIONS — {0}", "caller": "Print Format:html"}
+{"key": "Dear {0},", "caller": "Print Format:html"}
+{"key": "We are pleased to appoint you in the services of {0} on the terms and conditions detailed in this letter.", "caller": "Print Format:html"}
+{"key": "Your designation shall be {0}.", "caller": "Print Format:html"}
+{"key": "Please read the detailed terms as below. If you have any queries, feel free to get in touch with us.", "caller": "Print Format:html"}
+{"key": "We look forward to your long and fruitful career association with our organisation.", "caller": "Print Format:html"}
+{"key": "If you decide to join us, 'Welcome to {0} !'", "caller": "Print Format:html"}
+{"key": "Yours truly,", "caller": "Print Format:html"}
+{"key": "Authorized Signatory", "caller": "Print Format:html"}
+{"key": "In City", "caller": "Print Format:html"}
+{"key": "Learning & Development Assessment", "caller": "Print Format:html"}
+{"key": "Identity Documents", "caller": "Print Format:html"}
+{"key": "Leaves per Year (After 5 Years of Service)", "caller": "Offer Term:name"}
+{"key": "Leaves per Year (First 5 Years)", "caller": "Offer Term:name"}
+{"key": "Monthly Salary", "caller": "Offer Term:name"}
+{"key": "Medical Insurance", "caller": "Offer Term:name"}
+{"key": "Transportation Provision from Housing to Work Location", "caller": "Offer Term:name"}
+{"key": "Housing Provision", "caller": "Offer Term:name"}
+{"key": "Annual Ticket Allowance", "caller": "Offer Term:name"}
+{"key": "Contract Duration", "caller": "Offer Term:name"}
+{"key": "End of Service Gratuity (First Five Years)", "caller": "Offer Term:name"}
+{"key": "End of Service Gratuity (After Five Years up to 10 Years)", "caller": "Offer Term:name"}
+{"key": "to", "caller": "Print Format:html"}
