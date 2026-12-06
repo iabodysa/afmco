@@ -79,7 +79,7 @@ def arabic_words(amount, currency):
 	)
 	whole = int(amount)
 	fraction = round((amount - whole) * (units.fraction_units or 100))
-	words = f"{in_words(whole)} {_(units.currency_name or currency)}" if whole or not fraction else ""
+	words = f"{in_words(whole)} {_(units.currency_name or currency, context='Currency')}" if whole or not fraction else ""
 	if fraction:
 		joint = f"{words} {_('and')} " if words else ""
 		words = f"{joint}{in_words(fraction)} {_(units.fraction or '')}"
