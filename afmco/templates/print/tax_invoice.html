@@ -126,7 +126,6 @@ body:last-child .print-format .afm.inv .inv-top td.qr img, .print-format .afm.in
 .afm.inv .inv-notes .hd .en, .afm.inv .inv-notes .hd .ar { color: #00824e; font-weight: bold; font-size: 7.5pt; line-height: 12px; }
 .print-format .afm.inv .inv-notes p { font-size: 7pt; line-height: 11px; color: #1a1a1a; direction: ltr; text-align: left; }
 .print-format .afm.inv .inv-notes .bank { margin: 0 0 3mm 0; }
-.print-format .afm.inv .inv-notes .bank p.ar { direction: rtl; text-align: right; }
 .print-format .afm.inv .inv-notes p.qrn { color: #6b6b6b; font-size: 6pt; line-height: 9px; }
 .print-format .afm.inv .inv-notes p.qrn.ar { direction: rtl; text-align: right; }
 .print-format .afm.inv .inv-stamp img { height: {{ '18mm' if orientation == 'Landscape' else '22mm' }}; width: auto; max-width: none; object-fit: contain; display: block; margin: 2mm 0 0 0; }
@@ -288,7 +287,7 @@ body:last-child .print-format .afm.inv .inv-top td.qr img, .print-format .afm.in
       <tr class="grand"><td class="lb-ar"><span class="ar">{{ _("Total Amount Due", "ar", ctx) }}</span></td><td class="lb-en"><span class="en">Total Amount Due ({{ cur_mark }})</span></td><td class="num">{{ money(doc.grand_total) }}</td></tr>
     </table>
     {%- set words_amount = (doc.grand_total if doc.is_rounded_total_disabled() else doc.rounded_total) | abs -%}
-    {%- if words_amount %}
+    {%- if doc.in_words %}
     <table class="inv-words"><tr><td dir="auto">{{ arabic_money_words(words_amount, cur) }}</td></tr></table>
     {%- endif %}
   </td>
@@ -297,7 +296,7 @@ body:last-child .print-format .afm.inv .inv-top td.qr img, .print-format .afm.in
     <div class="inv-notes">
       {%- if notes %}
       <div class="pair hd"><span class="ar">{{ _("Notes", "ar") }}</span><span class="en">Notes</span></div>
-      <div class="bank">{% for en, ar in notes %}{% if ar %}<p class="ar">{{ ar }}</p>{% endif %}<p>{{ en }}</p>{% endfor %}</div>
+      <div class="bank">{% for line in notes %}<p>{{ line }}</p>{% endfor %}</div>
       {%- endif %}
       {%- if qr_note %}
       <p class="qrn">This QR code is encoded as per ZATCA e-invoicing requirements</p>

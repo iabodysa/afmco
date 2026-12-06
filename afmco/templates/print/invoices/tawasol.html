@@ -16,12 +16,11 @@
   ('Invoice Remark', _("Invoice Remark", "ar", ctx), doc.po_no or '', 'wrap')
 ] -%}
 {%- set title = ((doc.select_print_heading or 'Credit Note'), _("Credit Note", "ar", ctx)) if doc.is_return == 1 else none -%}
-{%- set holder_ar = frappe.db.get_value("Company", doc.company, "company_name_in_arabic") if doc.company else none -%}
 {%- set notes = [
-  ('Saudi National Bank (SNB)', _("Saudi National Bank (SNB)", "ar", ctx)),
-  ('Account Name: Tawasol Supplies Company for Logistical Services', (_("Account Name", "ar", ctx) ~ ': ' ~ holder_ar) if holder_ar else none),
-  ('IBAN No: SA5410000024700000209901', _("IBAN No", "ar", ctx) ~ ': <bdi>SA5410000024700000209901</bdi>'),
-  ('Account No: 24700000209901', _("Account No", "ar", ctx) ~ ': <bdi>24700000209901</bdi>')
+  'Saudi National Bank (SNB)',
+  'Account Name: Tawasol Supplies Company for Logistical Services',
+  'IBAN No: SA5410000024700000209901',
+  'Account No: 24700000209901'
 ] -%}
 {%- call invoice(doc, columns, title=title, extra_meta=extra_meta, buyer_name=doc.customer, buyer_address=doc.customer_name_in_arabic, notes=notes, qr_note=True, letter_head=None if no_letterhead else letter_head) %}
 {%- for row in doc.items %}
