@@ -6,6 +6,8 @@ from functools import cache
 
 import frappe
 from frappe import _
+from frappe.translate import print_language
+from frappe.utils import money_in_words
 
 FONT_WEIGHTS = {400: "SaudiRiyal-Regular.ttf", 700: "SaudiRiyal-Bold.ttf"}
 
@@ -48,3 +50,8 @@ def riyal_words(words, currency):
 		if words.startswith(f"{token} "):
 			return currency_mark(currency) + words[len(token) :]
 	return words
+
+
+def arabic_money_words(amount, currency):
+	with print_language("ar"):
+		return riyal_words(money_in_words(amount, currency), currency)

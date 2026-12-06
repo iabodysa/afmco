@@ -1283,23 +1283,23 @@ Tax Invoice,فاتورة ضريبية,Samsa Tax Invoice
 Invoice Number,رقم الفاتورة,Samsa Tax Invoice
 Issue Date,تاريخ الإصدار,Samsa Tax Invoice
 Supply Date,تاريخ التوريد,Samsa Tax Invoice
-Purchase Order Number,رقم طلب الشراء,Samsa Tax Invoice
+Purchase Order Number,رقم أمر الشراء,Samsa Tax Invoice
 Purchase Order Date,تاريخ أمر الشراء,Samsa Tax Invoice
-Supplier,المورد,Samsa Tax Invoice
+Seller,البائع,Samsa Tax Invoice
 Buyer,المشتري,Samsa Tax Invoice
 Name,الاسم,Samsa Tax Invoice
 Address,العنوان,Samsa Tax Invoice
 VAT Registration Number,رقم تسجيل ضريبة القيمة المضافة,Samsa Tax Invoice
 Commercial Registration,السجل التجاري,Samsa Tax Invoice
-Products,المنتجات,Samsa Tax Invoice
+Product,المنتج,Samsa Tax Invoice
 Quantity,الكمية,Samsa Tax Invoice
 Rate,السعر,Samsa Tax Invoice
-Value,قيمة,Samsa Tax Invoice
+Value,القيمة,Samsa Tax Invoice
 Discount,الخصم,Samsa Tax Invoice
 Taxable Amount,المبلغ الخاضع للضريبة,Samsa Tax Invoice
 Tax Rate,نسبة الضريبة,Samsa Tax Invoice
 Tax Amount,مبلغ الضريبة,Samsa Tax Invoice
-Total inclusive of VAT,شامل ضريبة القيمة المضافة,Samsa Tax Invoice
+Total inclusive of VAT,الإجمالي شامل ضريبة القيمة المضافة,Samsa Tax Invoice
 Total (Excluding VAT),الإجمالي (غير شامل ضريبة القيمة المضافة),Samsa Tax Invoice
 Total Discounts,إجمالي الخصومات,Samsa Tax Invoice
 Total Taxable Amount (Excluding VAT),الإجمالي الخاضع للضريبة (غير شامل ضريبة القيمة المضافة),Samsa Tax Invoice
@@ -12668,9 +12668,9 @@ Day/Hour,أيام/ساعات,Tax Invoice
 Extra Hours,الساعات الإضافية,Tax Invoice
 Unit Price,سعر الوحدة,Tax Invoice
 VAT,مبلغ الضريبة,Tax Invoice
-Amount Excl. VAT,المبلغ بدون ضريبة,Tax Invoice
+Amount Excl. VAT,المبلغ غير شامل ضريبة القيمة المضافة,Tax Invoice
 Due Date,تاريخ الاستحقاق,Tax Invoice
-Invoice Remark,وصف الفاتورة,Tax Invoice
+Invoice Remark,ملاحظة الفاتورة,Tax Invoice
 Credit Note,إشعار دائن,Tax Invoice
 Subtotal,المجموع الفرعي,Tax Invoice
 This QR code is encoded as per ZATCA e-invoicing requirements,رمز الاستجابة السريعة مرمّز بحسب متطلبات هيئة الزكاة والضريبة والجمارك للفوترة الإلكترونية,Tax Invoice
@@ -17776,3 +17776,8 @@ Account,الحساب
 Difference,الفرق
 Reason,السبب
 Phone,الهاتف
+Seller,البائع,Tax Invoice
+Saudi National Bank (SNB),البنك الأهلي السعودي,Tax Invoice
+Account Name,اسم الحساب,Tax Invoice
+IBAN No,رقم الآيبان,Tax Invoice
+Account No,رقم الحساب,Tax Invoice
