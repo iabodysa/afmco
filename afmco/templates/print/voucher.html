@@ -50,7 +50,7 @@ html body .print-format .cv td.logo img { height: 11mm !important; width: auto !
 {% macro stars() -%}{{ "* " * 600 }}{%- endmacro %}
 
 {% macro fill(value, cls="") -%}
-<div class="fill {{ cls }}"><div class="stars">{{ stars() }}</div>{% if value %}<span class="val">{{ value }}</span>{% endif %}</div>
+<div class="fill {{ cls }}"><div class="stars">{{ stars() }}</div>{% if value %}<span class="val" dir="auto">{{ value }}</span>{% endif %}</div>
 {%- endmacro %}
 
 {% macro num(value) -%}{% if value %}<span class="num">{{ value }}</span>{% endif %}{%- endmacro %}
@@ -90,7 +90,7 @@ html body .print-format .cv td.logo img { height: 11mm !important; width: auto !
 		<td>
 			<div class="title-ar">{{ _(title, "ar", ctx) }}</div>
 			<div class="title-en en">{{ title }}</div>
-			{%- if void %}<div class="void en">{{ _("CANCELLED") }}</div>{% endif %}
+			{%- if void %}<div class="void">{{ _("CANCELLED", "ar") }} &middot; <span class="en">CANCELLED</span></div>{% endif %}
 		</td>
 		<td>
 			<table class="meta">
@@ -109,15 +109,6 @@ html body .print-format .cv td.logo img { height: 11mm !important; width: auto !
 <div class="keyline"></div>
 {%- endmacro %}
 
-{% macro words(amount, currency) -%}
-{%- set c = frappe.db.get_value("Currency", currency, ["currency_name", "fraction", "fraction_units"], as_dict=1) or {} -%}
-{%- set whole = amount | int -%}
-{%- set frac = ((amount - whole) * (c.fraction_units or 100)) | round | int -%}
-{%- set w = frappe.utils.in_words(whole) ~ " " ~ _(c.currency_name or currency) if whole or not frac else "" -%}
-{%- if frac -%}{%- set w = (w ~ " " ~ _("and") ~ " " if w else "") ~ frappe.utils.in_words(frac) ~ " " ~ _(c.fraction or "") -%}{%- endif -%}
-{{ _("Only {0} and nothing more").format(w) }}
-{%- endmacro %}
-
 {% macro figures(amount, currency) -%}{{ currency_mark(currency) }} ** {{ frappe.utils.fmt_money(amount, 2) }} **{%- endmacro %}
 
 {% macro foot(company) -%}
@@ -126,11 +117,11 @@ html body .print-format .cv td.logo img { height: 11mm !important; width: auto !
 {%- set ns = namespace(cr="") -%}
 {%- if zbs -%}{%- for r in frappe.get_doc("ZATCA Business Settings", zbs).other_ids -%}{%- if r.type_code == "CRN" and r.value and not ns.cr -%}{%- set ns.cr = r.value -%}{%- endif -%}{%- endfor -%}{%- endif -%}
 {%- set parts = [] -%}
-{%- if co and co.tax_id %}{% set parts = parts + ["VAT No. " ~ co.tax_id] %}{% endif -%}
-{%- if ns.cr %}{% set parts = parts + ["CR No. " ~ ns.cr] %}{% endif -%}
+{%- if co and co.tax_id %}{% set parts = parts + [_("Tax Id", "ar") ~ " / VAT No. " ~ co.tax_id] %}{% endif -%}
+{%- if ns.cr %}{% set parts = parts + [_("Commercial Registration Number", "ar") ~ " / CR No. " ~ ns.cr] %}{% endif -%}
 {%- if co and co.website %}{% set parts = parts + [co.website] %}{% endif -%}
-{%- if co and co.phone_no %}{% set parts = parts + ["T: " ~ co.phone_no] %}{% endif -%}
-{%- if parts %}<div class="foot-line en">{{ parts | join("   |   ") }}</div>{% endif -%}
+{%- if co and co.phone_no %}{% set parts = parts + [_("Phone", "ar") ~ " / T: " ~ co.phone_no] %}{% endif -%}
+{%- if parts %}<div class="foot-line">{{ parts | join("   |   ") }}</div>{% endif -%}
 {%- endmacro %}
 
 {% macro page(company, sigs) -%}
@@ -157,7 +148,7 @@ html body .print-format .cv td.logo img { height: 11mm !important; width: auto !
 {%- for a in doc.accounts -%}{%- if a.party and not ns.party -%}{%- set ns.party = a.party -%}{%- endif -%}{%- endfor -%}
 {%- set amt = (doc.total_amount or doc.total_debit or 0) | abs -%}
 {%- set cur = doc.total_amount_currency or frappe.db.get_value("Company", doc.company, "default_currency") or "SAR" -%}
-{%- set extra = [doc.mode_of_payment] if doc.mode_of_payment else [] -%}
+{%- set extra = [_(doc.mode_of_payment, "ar")] if doc.mode_of_payment else [] -%}
 {%- if doc.cheque_no -%}{%- set extra = extra + [_("Cheque Number", "ar") ~ " " ~ num(doc.cheque_no)] -%}{%- endif -%}
 {%- if doc.cheque_date -%}{%- set extra = extra + [_("Cheque Date", "ar") ~ " " ~ num(frappe.utils.formatdate(doc.cheque_date))] -%}{%- endif -%}
 {%- set party_en = "Paid To" if title == "Cash Payment Voucher" else "Received From" -%}
@@ -168,7 +159,7 @@ html body .print-format .cv td.logo img { height: 11mm !important; width: auto !
 		<colgroup><col style="width:27mm"><col><col style="width:27mm"></colgroup>
 		{{ row("Name:", title, party_en, doc.pay_to_recd_from or ns.party) }}
 		{{ row("Amount:", title, "Amount", figures(amt, cur), "amount num") }}
-		{{ row("Amount in Words", none, "Amount in Words", words(amt, cur)) }}
+		{{ row("Amount in Words", none, "Amount in Words", money_words(amt, cur).ar) }}
 		{{ row("Being for", title, "Being For", doc.user_remark or doc.remark) }}
 		{%- if extra %}
 		{{ row("Mode of Payment", none, "Mode of Payment", extra | join("  |  ")) }}
@@ -191,7 +182,7 @@ html body .print-format .cv td.logo img { height: 11mm !important; width: auto !
 		{{ pair(("Cheque Number", none, "Cheque No.", num(doc.cheque_no)), ("Cheque Date", none, "Cheque Date", num(frappe.utils.formatdate(doc.cheque_date) if doc.cheque_date else ""))) }}
 		{%- endif %}
 		{{ row("Amount", title, "Amount", figures(amt, cur), "amount num") }}
-		{{ row("Amount in Words", none, "Amount in Words", words(amt, cur)) }}
+		{{ row("Amount in Words", none, "Amount in Words", money_words(amt, cur).ar) }}
 		{{ row("References", none, "References", doc.remark) }}
 	</table>
 	<div class="lead">{{ _("This amount is in full / part settlement of the listed bills", "ar") }} <span class="en">This amount is in full / part settlement of the listed bills</span></div>
@@ -204,7 +195,7 @@ html body .print-format .cv td.logo img { height: 11mm !important; width: auto !
 	<div class="chq" style="top: 0.7cm; left: 5.9cm;"><b>_____________</b></div>
 	<div class="chq" style="top: 0.9cm; left: 12cm; width: 4cm;">{{ fill(num(frappe.utils.formatdate(doc.cheque_date) if doc.cheque_date else "")) }}</div>
 	<div class="chq" style="top: 1.9cm; left: 1cm; width: 10cm;" dir="rtl">{{ fill(doc.pay_to_recd_from) }}</div>
-	<div class="chq" style="top: 2.6cm; left: 1cm; width: 7cm;" dir="rtl">{{ fill(words(amt, cur)) }}</div>
+	<div class="chq" style="top: 2.6cm; left: 1cm; width: 7cm;" dir="rtl">{{ fill(money_words(amt, cur).ar) }}</div>
 	<div class="chq" style="top: 3.7cm; left: 12cm; width: 4cm;">{{ fill(num("** " ~ frappe.utils.fmt_money(amt, 2) ~ " **")) }}</div>
 </div>
 </div>

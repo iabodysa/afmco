@@ -7,6 +7,7 @@ from pathlib import Path
 
 import frappe
 import pikepdf
+from frappe.translate import print_language
 from frappe.utils import get_datetime
 from PIL import Image, ImageOps, UnidentifiedImageError
 
@@ -107,7 +108,8 @@ def merge(cover: bytes, files: list[dict], downsample: bool) -> tuple[bytes, lis
 
 def attach(requisition: str, journal_entry: str) -> dict:
 	files = requisition_files(requisition)
-	cover = frappe.get_print(PAYMENT_REQUISITION, requisition, PRINT_FORMAT, as_pdf=True)
+	with print_language("ar"):
+		cover = frappe.get_print(PAYMENT_REQUISITION, requisition, PRINT_FORMAT, as_pdf=True)
 	content, skipped = merge(cover, files, input_size(files) > DOWNSAMPLE_THRESHOLD)
 	file_name = pack_file_name(requisition)
 	for previous in frappe.get_all(

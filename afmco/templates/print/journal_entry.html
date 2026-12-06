@@ -177,7 +177,7 @@ html body, body[onload] { padding: 0 !important; margin: 0 !important; }
     (_("Entry Type", "ar"), "Entry Type", (_(doc.voucher_type, "ar") ~ ' <span class="en">' ~ doc.voucher_type ~ '</span>') if doc.voucher_type else "", ""),
     (_("Cheque No.", "ar"), "Cheque No.", ('<span class="num">' ~ doc.cheque_no ~ '</span>') if doc.cheque_no else "", ""),
     (_("Cheque Date", "ar"), "Cheque Date", ('<span class="num">' ~ frappe.utils.formatdate(doc.cheque_date, "yyyy-mm-dd") ~ '</span>') if doc.cheque_date else "", ""),
-    (_("Mode of Payment", "ar"), "Mode of Payment", doc.mode_of_payment or "", ""),
+    (_("Mode of Payment", "ar"), "Mode of Payment", _(doc.mode_of_payment, "ar") if doc.mode_of_payment else "", ""),
     (_("Pay To / Recd From", "ar"), "Pay To / Recd From", ('<span dir="auto">' ~ doc.pay_to_recd_from ~ '</span>') if doc.pay_to_recd_from else "", ""),
     (_("Payment Requisition", "ar"), "Payment Requisition", ('<span class="num">' ~ doc.get("expense_request_cf") ~ '</span>' ~ ((' <span class="muted">' ~ _(doc.get("pr_status"), "ar") ~ '</span>') if doc.get("pr_status") else "")) if doc.get("expense_request_cf") else "", "")
   ] | selectattr("2") | list -%}

@@ -43,7 +43,7 @@ Apply Bank Transfer Fees,تطبيق رسوم التحويل البنكي
 Approval Date,تاريخ الموافقة
 Approve,موافقة
 Approve Renewal,الموافقة على التجديد
-Approved By,وافق عليه
+Approved By,المعتمد
 Approvers,مسؤولو الموافقة
 Asset Type,نوع الأصل
 Assignment,الإسناد
@@ -1661,7 +1661,7 @@ Voucher Date,تاريخ السند
 Reference / Cheque No.,رقم المرجع / الشيك
 Reference / Cheque Date,تاريخ المرجع / الشيك
 This amount is in full / part settlement of the listed bills,هذا المبلغ سداد كلي أو جزئي للفواتير المذكورة
-Prepared By,أعدّه
+Prepared By,المعدّ
 Authorised Signatory,المفوض بالتوقيع
 Received Payment as Above,استلمت المبلغ أعلاه
 Allocated Leaves,الإجازات المخصصة
@@ -2080,7 +2080,7 @@ The {0} is already on auto repeat {1},{0} مدرج بالفعل في التكر�
 "To configure Auto Repeat, enable ""Allow Auto Repeat"" from {0}.","لتهيئة التكرار التلقائي، يلزم تفعيل ""السماح بالتكرار التلقائي"" من {0}."
 Track Field,حقل التتبع
 Unassign Condition,شرط إلغاء الإسناد
-User,مستخدم
+User,المستخدم
 Users,المستخدمون
 Value from this field will be set as the due date in the ToDo,ستعيّن قيمة هذا الحقل تاريخًا للاستحقاق في المهمة
 via Assignment Rule,عبر قاعدة الإسناد
@@ -5567,7 +5567,7 @@ example: Next Day Shipping,مثال: شحن في اليوم التالي
 Exchange Gain/Loss,أرباح/خسائر صرف العملات
 Exchange Rate,سعر الصرف
 Exchange rate {0} does not match the exchange rate of Purchase Receipt {1}. Use the same exchange rate as the Purchase Receipt or enable {2} in {3} to adjust the landed cost based on this invoice.,سعر الصرف {0} لا يطابق سعر الصرف في سند استلام المشتريات {1}. يلزم استخدام سعر الصرف نفسه المستخدم في سند استلام المشتريات أو تفعيل {2} في {3} لتعديل تكلفة الوصول بناء على هذه الفاتورة.
-Excise Entry,قيد ضريبة
+Excise Entry,قيد ضريبة انتقائية
 Exclude Zero Balance Parties,استبعاد الأطراف ذات الرصيد الصفري
 Expense,المصروفات
 Expense Account,حساب المصروفات
@@ -12725,7 +12725,7 @@ Sell Asset,بيع أصل
 Price List,قائمة الاسعار
 Account No,رقم الحساب
 Total Sales Amount,إجمالي حجم المبيعات
-Customer,عميل
+Customer,العميل
 Sales Partner,شريك مبيعات
 Branch,الفرع
 Parent Task,المهمة الرئيسية
@@ -12742,7 +12742,7 @@ Timeless Night,النمط الداكن
 Item-wise Purchase Register,سجل المشتريات حسب الصنف
 Selling,المبيعات
 Supplier Addresses And Contacts,عناوين الموردين وجهات الاتصال
-Remarks,التعليقات
+Remarks,الملاحظات
 Shift Type,نوع الوردية
 Attendance Request,طلب حضور
 Subcontracting,التعاقد من الباطن
@@ -17767,3 +17767,12 @@ Signature,التوقيع
 Deductions,الاستقطاعات,End of Service Settlement
 Settlement No.,رقم التصفية
 Years: {0} | Months: {1} | Days: {2},السنوات: {0} | الأشهر: {1} | الأيام: {2}
+Being for,البيان,Cash Payment Voucher
+Being for,البيان,Cash Receipt Voucher
+Approval History,سجل الموافقات
+Received By,المستلم
+Requested By,مقدم الطلب,Payment Request Form
+Account,الحساب
+Difference,الفرق
+Reason,السبب
+Phone,الهاتف

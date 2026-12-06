@@ -11,6 +11,7 @@ import frappe
 import pikepdf
 from frappe import _
 from frappe.core.api.file import get_max_file_size
+from frappe.translate import print_language
 from frappe.utils.pdf import get_pdf
 
 from afmco.financial_operations.utils import requisition_pack
@@ -154,7 +155,8 @@ def build(journal_entry: str) -> dict:
 	if cached:
 		return {"file_url": cached.file_url, "listed": listed, "skipped": json.loads(recorded(cached, SKIPPED_KEY) or "[]")}
 
-	cover = frappe.get_print(JOURNAL_ENTRY, journal_entry, print_format(), as_pdf=True)
+	with print_language("ar"):
+		cover = frappe.get_print(JOURNAL_ENTRY, journal_entry, print_format(), as_pdf=True)
 	merged, excluded = requisition_pack.merge(
 		cover, files, requisition_pack.input_size(files) > requisition_pack.DOWNSAMPLE_THRESHOLD
 	)
