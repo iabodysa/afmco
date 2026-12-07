@@ -7,6 +7,14 @@ frappe.ui.form.on('Payment Requisition', {
 			query: 'afmco.financial_operations.api.payment_approver.active_approvers',
 		}))
 	},
+	onload(frm) {
+		if (!frm.is_new() || frm.doc.payment_approver) return;
+		frm.call('own_approver').then(({ message }) => {
+			if (!message || frm.doc.payment_approver) return;
+			frm.doc.__onload = { ...(frm.doc.__onload || {}), own_approver: message };
+			frm.set_value('payment_approver', message);
+		});
+	},
 });
 
 const user_language = frappe.boot.user.language || 'en';

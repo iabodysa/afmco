@@ -4,7 +4,7 @@
 import frappe
 from frappe import _
 from frappe.model.document import Document
-from frappe.permissions import add_user_permission
+from frappe.permissions import add_user_permission, get_role_permissions, get_user_permissions
 
 RESTRICTED_DOCTYPE = "Payment Requisition"
 
@@ -45,6 +45,23 @@ class PaymentApprover(Document):
 				frappe.delete_doc("User Permission", granted, force=True, ignore_permissions=True)
 		elif self.active:
 			grant_user_permission(self.name, self.user)
+
+
+def approver_for_user(user):
+	if get_user_permissions(user).get("Payment Approver"):
+		return None
+	if "read" not in (get_role_permissions(RESTRICTED_DOCTYPE, user).get("if_owner") or {}):
+		return None
+	departments = frappe.get_all(
+		"Employee", filters={"user_id": user, "status": "Active"}, pluck="department", limit=2
+	)
+	if len(departments) != 1 or not departments[0]:
+		return None
+	approvers = frappe.get_all(
+		"Payment Approver", filters={"department": departments[0], "active": 1}, pluck="name", limit=2
+	)
+	if len(approvers) == 1:
+		return approvers[0]
 
 
 def grant_user_permission(approver, user):

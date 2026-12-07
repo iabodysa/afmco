@@ -12,6 +12,7 @@ from frappe.utils import add_days, escape_html, flt, getdate, money_in_words, no
 from frappe.utils.html_utils import sanitize_html
 
 from afmco.approver_check import ai_reading
+from afmco.financial_operations.doctype.payment_approver.payment_approver import approver_for_user
 from afmco.financial_operations.utils import accounts_bot_choice, accounts_bot_run, accounts_bot_signals
 from afmco.people_and_payroll.doctype.end_of_service_settlement.end_of_service_settlement import mark_settlement_paid
 from afmco.people_and_payroll.utils.iban import normalise_account, recorded_swift_codes
@@ -55,6 +56,7 @@ class PaymentRequisition(Document):
 			and not refusal,
 		)
 		self.set_onload("accounts_bot_viewer", bool(roles.intersection(ACCOUNTS_BOT_VIEWER_ROLES)))
+		self.set_onload("own_approver", approver_for_user(frappe.session.user))
 		if roles.intersection(ACCOUNTS_BOT_VIEWER_ROLES):
 			self.set_onload("accounts_bot_choice", accounts_bot_choice.open_choice(self.name))
 		receipt_role = bool(roles.intersection(RECEIPT_READ_ROLES)) and not self.receipt_read_refusal()
@@ -377,6 +379,7 @@ class PaymentRequisition(Document):
 			self.amount_in_words=money_in_words(self.amount,frappe.get_cached_value("Company", get_default_company(), "default_currency"))
 		if frappe.flags.in_install or frappe.flags.in_migrate:
 			return
+		self.set_own_approver()
 		self.apply_multiple_beneficiaries()
 		self.set_mode_of_payment()
 		self.validate_urgency_reason()
@@ -392,6 +395,20 @@ class PaymentRequisition(Document):
 
 	def on_submit(self):
 		accounts_bot_signals.enqueue_send_paid(self.name)
+
+	@frappe.whitelist()
+	def own_approver(self):
+		return approver_for_user(frappe.session.user)
+
+	def set_own_approver(self):
+		approver = approver_for_user(frappe.session.user)
+		if not approver or self.payment_approver == approver:
+			return
+		before = self.get_doc_before_save()
+		if self.payment_approver and not (before and before.payment_approver == approver):
+			return
+		self.payment_approver = approver
+		self.role = frappe.db.get_value("Payment Approver", approver, "roles")
 
 	def apply_multiple_beneficiaries(self):
 		if not self.multiple_beneficiaries:
