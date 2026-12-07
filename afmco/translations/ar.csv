@@ -422,8 +422,8 @@ Please select documents to reject renewal.,يرجى اختيار المستند�
 Please select documents to update Renewal Preference.,يرجى اختيار المستندات لتحديث رغبة التجديد.
 Please select documents to update SADAD number or exemption status.,يرجى اختيار المستندات لتحديث رقم سداد أو حالة الإعفاء.
 Please select documents with status Awaiting Payment.,يرجى اختيار المستندات ذات الحالة بانتظار الدفع.
-Please select only documents with status Awaiting Operations Approval.,يقتصر الاختيار على المستندات ذات الحالة «بانتظار موافقة العمليات».
-Please select only documents with status New.,يقتصر الاختيار على المستندات ذات الحالة «جديد».
+Please select only documents with status Awaiting Operations Approval.,يرجى الاقتصار على اختيار المستندات ذات الحالة «بانتظار موافقة العمليات».
+Please select only documents with status New.,يرجى الاقتصار على اختيار المستندات ذات الحالة «جديد».
 Please set both Payroll Payable Account and Payment Account.,يرجى تحديد حساب رواتب مستحقة الدفع وحساب الدفع.
 Please set the Payroll Payable Account.,يرجى تحديد حساب رواتب مستحقة الدفع.
 Policy Info,معلومات الوثيقة
@@ -766,7 +766,7 @@ Abdullah Fahad Al-Mutairi Co. Ltd.,شركة عبدالله فهد المطيري
 Complaints email,بريد الشكاوى
 Continue to workspace,المتابعة إلى مساحة العمل
 Office phone,هاتف المكتب
-This portal is for AFMCO employees only.,الدخول مخصص لموظفي شركة عبدالله فهد المطيري للخدمات المساندة.
+This portal is for AFMCO employees only.,يقتصر الدخول على موظفي شركة عبدالله فهد المطيري للخدمات المساندة.
 Journal Entry Details,تفاصيل قيد اليومية
 Credit Bank Account,حساب البنك الدائن
 Login to Frappe HR,تسجيل الدخول إلى نظام شركة عبدالله فهد المطيري للخدمات المساندة
@@ -2800,9 +2800,9 @@ Security.txt,Security.txt
 Seen,تمت المشاهدة
 Select,تحديد
 select,تحديد
-Select atleast 2 actions,حدد إجراءين على الأقل
-Select Document Type or Role to start.,حدد نوع المستند أو الدور للبدء.
-Select Document Types to set which User Permissions are used to limit access.,حدد أنواع المستندات لتعيين صلاحيات المستخدم المستخدمة لتقييد الوصول.
+Select atleast 2 actions,يرجى تحديد إجراءين على الأقل
+Select Document Type or Role to start.,يرجى تحديد نوع المستند أو الدور للبدء.
+Select Document Types to set which User Permissions are used to limit access.,يرجى تحديد أنواع المستندات لتعيين صلاحيات المستخدم التي تقيد الوصول.
 Select Transaction,حدد المعاملة
 Send Notifications For Documents Followed By Me,إرسال إشعارات للمستندات التي أتابعها
 Send Notifications For Email Threads,إرسال إشعارات لسلاسل رسائل البريد الإلكتروني
@@ -3044,10 +3044,10 @@ Apply Module Export Filter,تطبيق عامل تصفية تصدير الوحد�
 Apply To,تطبيق على
 Audit System Hooks,تدقيق خطافات النظام
 Can not rename as column {0} is already present on DocType.,لا يمكن إعادة التسمية لأن العمود {0} موجود بالفعل في نوع المستند.
-Cannot delete standard action. You can hide it if you want,لا يمكن حذف الإجراء القياسي. يمكنك إخفاؤه إن أردت
+Cannot delete standard action. You can hide it if you want,لا يمكن حذف الإجراء القياسي. يمكن إخفاؤه عند الحاجة
 Cannot delete standard document state.,لا يمكن حذف حالة المستند القياسية.
 Cannot delete standard field <strong>{0}</strong>. You can hide it instead.,لا يمكن حذف الحقل القياسي <strong>{0}</strong>. البديل المتاح إخفاؤه.
-Cannot delete standard link. You can hide it if you want,لا يمكن حذف الرابط القياسي. يمكنك إخفاؤه إن أردت
+Cannot delete standard link. You can hide it if you want,لا يمكن حذف الرابط القياسي. يمكن إخفاؤه عند الحاجة
 Collapsible Depends On,قابلية الطي تعتمد على
 Core DocTypes cannot be customized.,لا يمكن تخصيص أنواع مستندات النواة.
 Custom Field {0} is created by the Administrator and can only be deleted through the Administrator account.,أنشأ مسؤول النظام الحقل المخصص {0}، ولا يمكن حذفه إلا من حساب مسؤول النظام.
@@ -3102,7 +3102,7 @@ Sync on Migrate,المزامنة عند الترحيل
 Sync {0} Fields,مزامنة {0} من الحقول
 Table Trimmed,تم تشذيب الجدول
 Trim Table,تشذيب الجدول
-Use this fieldname to generate title,استخدم اسم الحقل هذا لتوليد العنوان
+Use this fieldname to generate title,يستخدم النظام اسم الحقل هذا لتوليد العنوان
 Value for a check field can be either 0 or 1,يمكن أن تكون قيمة حقل مربع الاختيار إما 0 أو 1
 Warning: DATA LOSS IMMINENT! Proceeding will permanently delete following database columns from doctype {0}:,تحذير: فقدان البيانات وشيك! ستؤدي المتابعة إلى حذف أعمدة قاعدة البيانات التالية نهائيًا من نوع المستند {0}:
 You can't set 'Options' for field {0},لا يمكن تعيين 'الخيارات' للحقل {0}
@@ -3184,7 +3184,7 @@ Checking this will hide custom doctypes and reports cards in Links section,سي�
 Child Item,عنصر فرعي
 Choose which notification types are emailed to you. Unchecked types still show as in-app notifications.,أنواع الإشعارات المرسلة بالبريد الإلكتروني. تظل الأنواع غير المحددة تظهر كإشعارات داخل التطبيق.
 cleared {0},مسح {0}
-Click table to edit,انقر على الجدول للتعديل
+Click table to edit,يرجى النقر على الجدول للتعديل
 Cloud settings,إعدادات السحابة
 Comment publicity can only be updated by the original author or a System Manager.,لا يمكن تحديث إتاحة التعليق للعامة إلا من المؤلف الأصلي أو مدير النظام.
 Commit,التثبيت
@@ -3381,7 +3381,7 @@ Search fields updated.,تم تحديث حقول البحث.
 Seen By,المشاهدون
 Seen By Table,جدول المشاهدين
 Select Dashboard,تحديد تقارير ذكاء الأعمال
-Select Google Calendar to which event should be synced.,حدد تقويم Google الذي يجب مزامنة الحدث معه.
+Select Google Calendar to which event should be synced.,يرجى تحديد تقويم Google المراد مزامنة الحدث معه.
 Select Language,تحديد اللغة
 Select List View,تحديد عرض القائمة
 Send an email reminder in the morning,إرسال رسالة تذكير بالبريد الإلكتروني في الصباح
@@ -3962,7 +3962,7 @@ Select a DocType to make a new format,تحديد نوع المستند لإنش�
 Select Document Type,تحديد نوع المستند
 Select Network Printer,تحديد طابعة الشبكة
 Select Print Format,تحديد تنسيق الطباعة
-Select Print Format to Edit,حدد تنسيق الطباعة المراد تعديله
+Select Print Format to Edit,تحديد تنسيق الطباعة المراد تعديله
 Select Table Columns for {0},تحديد أعمدة الجدول لـ {0}
 Send Email Print Attachments as PDF (Recommended),إرسال مرفقات الطباعة في البريد الإلكتروني بصيغة PDF (موصى به)
 Server IP,عنوان IP للخادم
@@ -4096,7 +4096,7 @@ Deadlock Occurred,حدث قفل متبادل
 Decimal Separator must be '.' when Quoting is set to Non-numeric,يجب أن يكون الفاصل العشري '.' عند ضبط علامات التنصيص على غير رقمي
 Delete Row,حذف الصف
 Delete Table,حذف الجدول
-Delete {0} items permanently?,هل تريد حذف {0} عناصر نهائيًا؟,Title of confirmation dialog
+Delete {0} items permanently?,حذف {0} عناصر نهائياً؟,Title of confirmation dialog
 Deleted!,تم الحذف!
 Deleting {0} records...,جار حذف {0} سجلات...
 Deleting {0}...,جار حذف {0}...
@@ -4150,7 +4150,7 @@ Edit {0} rows,تعديل {0} صفوف
 Editing Row,تعديل الصف
 Email not sent to {0} (unsubscribed / disabled),لم يرسل البريد الإلكتروني إلى {0} (ألغي الاشتراك / معطل)
 Email Sent,تم إرسال البريد الإلكتروني
-"Enter Email Recipient(s) in the To, CC, or BCC fields","أدخل مستلمي البريد الإلكتروني في حقول ""إلى"" أو ""نسخة"" أو ""نسخة مخفية"""
+"Enter Email Recipient(s) in the To, CC, or BCC fields","يرجى إدخال مستلمي البريد الإلكتروني في حقول ""إلى"" أو ""نسخة"" أو ""نسخة مخفية"""
 Enter your password,أدخل كلمة المرور
 Error in Client Script,خطأ في البرنامج النصي للعميل
 Error in Client Script.,خطأ في البرنامج النصي للعميل.
@@ -4385,17 +4385,17 @@ Select Field,تحديد الحقل
 Select Field...,تحديد الحقل...
 Select Filters,حدد عوامل التصفية
 Select Mandatory,حدد الحقول الإلزامية
-Select multiple list items,حدد عدة عناصر من القائمة,Description of a list view shortcut
+Select multiple list items,تحديد عدة عناصر من القائمة,Description of a list view shortcut
 Select or drag across time slots to create a new event.,تحديد الفترات الزمنية أو السحب عبرها لإنشاء حدث جديد.
 Select records for assignment,تحديد السجلات المراد إسنادها
-Select records for removing assignment,حدد السجلات لإزالة الإسناد
+Select records for removing assignment,تحديد السجلات لإزالة الإسناد
 Send Read Receipt,إرسال إشعار بالقراءة
 Series,سلسلة الترقيم
 Set,محدد,Field value is set
 Set all private,اجعل الكل خاصًا
 Set all public,اجعل الكل عامًا
 Set Chart,تعيين المخطط
-Set dynamic filter values in JavaScript for the required fields here.,عيّن قيم التصفية الديناميكية بلغة JavaScript للحقول المطلوبة هنا.
+Set dynamic filter values in JavaScript for the required fields here.,يرجى تعيين قيم التصفية الديناميكية بلغة JavaScript للحقول المطلوبة هنا.
 Setup Auto Email,إعداد البريد الإلكتروني التلقائي
 Show,إظهار
 Show keyboard shortcuts,إظهار اختصارات لوحة المفاتيح
@@ -4821,7 +4821,7 @@ Submit another response,تقديم رد آخر,Button in web form
 Success message,رسالة النجاح
 Team Members Subtitle,العنوان الفرعي لأعضاء الفريق
 Text Color,لون النص
-Thank you for your feedback!,وصلت الملاحظات!
+Thank you for your feedback!,شكراً على الملاحظات!
 "The meta description is an HTML attribute that provides a brief summary of a web page. Search engines such as Google often display the meta description in search results, which can influence click-through rates.",الوصف التعريفي هو سمة HTML تقدم ملخصًا موجزًا لصفحة الويب. غالبًا ما تعرض محركات البحث مثل Google الوصف التعريفي في نتائج البحث، مما قد يؤثر في معدلات النقر.
 "The meta image is unique image representing the content of the page. Images for this Card should be at least 280px in width, and at least 150px in height.",الصورة التعريفية هي صورة فريدة تمثل محتوى الصفحة. يجب ألا يقل عرض صور هذه البطاقة عن 280 بكسل، وألا يقل ارتفاعها عن 150 بكسل.
 The process for deletion of {0} data associated with {1} has been initiated.,بدأت عملية حذف بيانات {0} المرتبطة بـ{1}.
@@ -9066,7 +9066,7 @@ Select Alternate Item,اختر الصنف البديل
 Select Brand...,اختر العلامة التجارية...
 Select Payment Schedule,حدد جدول الدفعات
 Select the modules that you plan to implement,تحديد الوحدات المخطط تطبيقها
-Select Vouchers to Match,اختر السندات للمطابقة
+Select Vouchers to Match,اختيار السندات للمطابقة
 Select Warehouse...,حدد مستودعًا...
 Selected document must be in submitted state,يجب أن يكون المستند المحدد معتمدًا
 Send SMS,إرسال رسالة SMS
@@ -9426,13 +9426,13 @@ Sales Pipeline,خط المبيعات
 "Search by customer name, phone, email.",البحث حسب اسم العميل، الهاتف، البريد الإلكتروني.
 "Search by item code, serial number or barcode",البحث برمز الصنف أو الرقم التسلسلي أو الرمز الشريطي
 Select a Supplier,اختر موردًا
-Select Alternative Items for Sales Order,اختر أصنافًا بديلة لأمر البيع
+Select Alternative Items for Sales Order,اختيار أصناف بديلة لأمر البيع
 Select an item from each set to be used in the Sales Order.,يلزم اختيار صنف واحد من كل مجموعة لاستخدامه في أمر البيع.
 Select BOM,اختر قائمة المواد
-Select BOM and Qty for Production,اختر قائمة المواد والكمية للإنتاج
+Select BOM and Qty for Production,اختيار قائمة المواد والكمية للإنتاج
 Select item group,حدد مجموعة الأصناف
-Select Items based on Delivery Date,حدد الأصناف بناء على تاريخ التسليم
-Select Items up to Delivery Date,اختر الأصناف حتى تاريخ التسليم
+Select Items based on Delivery Date,اختيار الأصناف بناء على تاريخ التسليم
+Select Items up to Delivery Date,اختيار الأصناف حتى تاريخ التسليم
 Select the group first to filter the applicable withholding categories below.,يلزم اختيار المجموعة أولا لتصفية فئات الاستقطاع المطبقة أدناه.
 Selling Rate,سعر البيع
 Selling Setup,إعداد المبيعات
@@ -10768,11 +10768,11 @@ Same item and warehouse combination already entered.,تم إدخال تركيب�
 Sample Retention Stock Entry,حركة مخزون الاحتفاظ بالعينات
 SCO Supplied Item,الصنف المورد لأمر التعاقد من الباطن
 Search values...,البحث في القيم...
-Select a Supplier for Item {0},اختر موردًا للصنف {0}
-Select an Item Group.,حدد مجموعة أصناف.
-Select at least one attribute value.,حدد قيمة سمة واحدة على الأقل.
-Select at least one Item,حدد صنفًا واحدًا على الأقل
-Select Supplier for Items,اختر موردًا للأصناف
+Select a Supplier for Item {0},يرجى اختيار مورد للصنف {0}
+Select an Item Group.,يرجى تحديد مجموعة أصناف.
+Select at least one attribute value.,يرجى تحديد قيمة سمة واحدة على الأقل.
+Select at least one Item,يرجى تحديد صنف واحد على الأقل
+Select Supplier for Items,اختيار مورد للأصناف
 Select Target Warehouse,حدد المستودع المستهدف
 Selected Serial and Batch Bundle entries have been fixed.,تم إصلاح سجلات حزمة الرقم التسلسلي والتشغيلة المحددة.
 Serial & Batch Item,صنف الرقم التسلسلي والتشغيلة
@@ -11138,7 +11138,7 @@ Row #{0}: Rejected Qty cannot be set for Secondary Item {1}.,الصف #{0}: لا
 Row #{0}: Secondary Item Qty cannot be zero,الصف #{0}: لا يمكن أن تكون كمية الصنف الثانوي صفرًا
 Secondary Items Cost Per Qty,تكلفة الأصناف الثانوية لكل وحدة
 Secondary Items Generated,الأصناف الثانوية المنتجة
-Select Items to Receive,اختر الأصناف المراد استلامها
+Select Items to Receive,اختيار الأصناف المراد استلامها
 Select Job Worker Address,تحديد عنوان المقاول من الباطن
 Serial and Batch Details,تفاصيل الرقم التسلسلي والتشغيلة
 Service Cost Per Qty,تكلفة الخدمة لكل وحدة
@@ -11171,7 +11171,7 @@ There is already an active Subcontracting BOM {0} for the Finished Good {1}.,ت�
 Time at which materials were received,وقت استلام المواد
 Transporter Details,تفاصيل الناقل
 All communications including and above this shall be moved into the new Issue,يجب نقل جميع المراسلات من هذه المراسلة فما فوق إلى المشكلة الجديدة
-Cancel Material Visit {0} before cancelling this Warranty Claim,ألغ زيارة المواد {0} قبل إلغاء مطالبة الضمان هذه
+Cancel Material Visit {0} before cancelling this Warranty Claim,يرجى إلغاء زيارة المواد {0} قبل إلغاء مطالبة الضمان هذه
 Close Issue After Days,إغلاق المشكلة بعد أيام
 First Responded On,تاريخ أول استجابة
 First Response Due,موعد استحقاق الاستجابة الأولى
@@ -11640,7 +11640,7 @@ Cause of Grievance,سبب التظلم
 Changed the status from {0} to {1} and Status for Other Half to {2} via Attendance Request,تم تغيير الحالة من {0} إلى {1} وحالة النصف الآخر إلى {2} عبر طلب الحضور
 Changing '{0}' to {1}.,تغيير '{0}' إلى {1}.
 "Changing KRA in this parent goal will align all the child goals to the same KRA, if any.",سيؤدي تغيير مجال النتائج الرئيسي في هذا الهدف الرئيسي إلى مواءمة جميع الأهداف الفرعية مع المجال نفسه، إن وجدت.
-Check {0} for more details,راجع {0} لمزيد من التفاصيل
+Check {0} for more details,يرجى مراجعة {0} لمزيد من التفاصيل
 Checkin Radius,نطاق البصمة
 Child nodes can only be created under 'Group' type nodes,لا يمكن إنشاء العقد الفرعية إلا تحت العقد من نوع 'مجموعة'
 Closed On,تاريخ الإغلاق
@@ -11679,7 +11679,7 @@ Default Base Pay,الأجر الأساسي الافتراضي
 Department Wise Openings,الشواغر حسب القسم
 Department {0} does not belong to company: {1},القسم {0} لا يتبع الشركة: {1}
 Description of a Job Opening,وصف الوظيفة الشاغرة
-Disable {0} or {1} to proceed.,عطّل {0} أو {1} للمتابعة.
+Disable {0} or {1} to proceed.,يرجى تعطيل {0} أو {1} للمتابعة.
 Do you want to update the Job Applicant {0} as {1} based on this interview result?,تحديث المتقدم للوظيفة {0} إلى {1} بناء على نتيجة هذه المقابلة؟
 Duplicate Attendance,حضور مكرر
 Duplicate Job Requisition,طلب توظيف مكرر
@@ -11730,15 +11730,15 @@ Employees without Goals: {0},الموظفون دون أهداف: {0}
 Employment Type,نوع التوظيف
 Enable Early Exit Marking,تفعيل تسجيل الانصراف المبكر
 Enable Late Entry Marking,تفعيل تسجيل التأخر في الحضور
-"Enable this to use a specific multiplier for public holidays. If unchecked, the standard multiplier will be used instead.",فعّل هذا الخيار لاستخدام معامل محدد للعطلات الرسمية. إذا لم يحدد، فسيستخدم المعامل القياسي بدلًا منه.
-"Enable this to use a specific multiplier for weekends. If unchecked, the standard multiplier will be used instead.",فعّل هذا الخيار لاستخدام معامل محدد لعطلات نهاية الأسبوع. إذا لم يحدد، فسيستخدم المعامل القياسي بدلًا منه.
+"Enable this to use a specific multiplier for public holidays. If unchecked, the standard multiplier will be used instead.",عند تفعيل هذا الخيار يستخدم معامل محدد للعطلات الرسمية. إذا لم يحدد، فسيستخدم المعامل القياسي بدلًا منه.
+"Enable this to use a specific multiplier for weekends. If unchecked, the standard multiplier will be used instead.",عند تفعيل هذا الخيار يستخدم معامل محدد لعطلات نهاية الأسبوع. إذا لم يحدد، فسيستخدم المعامل القياسي بدلًا منه.
 Encashment Days,أيام التعويض النقدي
 Encashment Days cannot exceed {0} {1} as per Leave Type settings,لا يمكن أن تتجاوز أيام التعويض النقدي {0} {1} وفق إعدادات نوع الإجازة
 Encashment Limit Applied,تم تطبيق حد التعويض النقدي
-Enter a non-zero value to adjust.,أدخل قيمة غير صفرية للتسوية.
+Enter a non-zero value to adjust.,يرجى إدخال قيمة غير صفرية للتسوية.
 Enter Interview Round,إدخال جولة المقابلات
 Enter the number of leaves you want to allocate for the period.,عدد الإجازات المراد تخصيصها للفترة.
-Enter the Standard Working Hours for a normal work day. These hours will be used in calculations of reports such as Employee Hours Utilization and Project Profitability analysis.,أدخل ساعات العمل القياسية ليوم العمل العادي. ستستخدم هذه الساعات في حسابات التقارير، مثل استخدام ساعات الموظفين وتحليل ربحية المشاريع.
+Enter the Standard Working Hours for a normal work day. These hours will be used in calculations of reports such as Employee Hours Utilization and Project Profitability analysis.,يرجى إدخال ساعات العمل القياسية ليوم العمل العادي. ستستخدم هذه الساعات في حسابات التقارير، مثل استخدام ساعات الموظفين وتحليل ربحية المشاريع.
 Error in some rows,خطأ في بعض الصفوف
 Evaluation Method cannot be changed as there are existing appraisals created for this cycle,لا يمكن تغيير طريقة التقييم لوجود تقييمات أداء منشأة لهذه الدورة
 Every 2 Weeks,كل أسبوعين
@@ -11850,7 +11850,7 @@ Interview Reminder Notification Template,قالب إشعار التذكير با
 Interview Rescheduled successfully,تمت إعادة جدولة المقابلة بنجاح
 Interview Round,جولة مقابلات
 Interview Round {0} is only applicable for the Designation {1},جولة المقابلات {0} لا تنطبق إلا على المسمى الوظيفي {1}
-Interview Round {0} is only for Designation {1}. Job Applicant has applied for the role {2},جولة المقابلات {0} خاصة بالمسمى الوظيفي {1}، بينما تقدم المتقدم للوظيفة لشغل وظيفة {2}
+Interview Round {0} is only for Designation {1}. Job Applicant has applied for the role {2},جولة المقابلات {0} لا تنطبق إلا على المسمى الوظيفي {1}، بينما تقدم المتقدم للوظيفة إلى الوظيفة {2}
 Interview Scheduled Date,تاريخ المقابلة المجدول
 Interview Status,حالة المقابلة
 Interview Summary,ملخص المقابلة
@@ -12109,7 +12109,7 @@ Retry Failed Allocations,إعادة محاولة التخصيصات الفاشل
 Retry Successful,نجحت إعادة المحاولة
 Retrying allocations,جار إعادة محاولة التخصيصات
 Return amount cannot be greater than unclaimed amount,لا يمكن أن يكون مبلغ الإرجاع أكبر من المبلغ غير المطالب به
-Review various other settings related to Employee Leaves and Expense Claim,راجع الإعدادات الأخرى المتعلقة بإجازات الموظفين ومطالبات المصروفات
+Review various other settings related to Employee Leaves and Expense Claim,مراجعة الإعدادات الأخرى المتعلقة بإجازات الموظفين ومطالبات المصروفات
 Reviewer,المراجع
 Reviewer Name,اسم المراجع
 Revised CTC,التكلفة الإجمالية المعدلة على الشركة
@@ -12129,20 +12129,20 @@ Sanctioned Amount,المبلغ الموافق عليه
 Sanctioned Amount (Company Currency),المبلغ الموافق عليه (عملة الشركة)
 Scheduled On,مجدول في
 Scores,الدرجات
-Select Applicable Components for Overtime Type,حدد المكونات المنطبقة على نوع العمل الإضافي
+Select Applicable Components for Overtime Type,تحديد المكونات المنطبقة على نوع العمل الإضافي
 Select Interview first,حدد المقابلة أولًا
-Select Interview Round First,حدد جولة المقابلات أولًا
+Select Interview Round First,يرجى تحديد جولة المقابلات أولاً
 Select Shift Requests,تحديد طلبات الورديات
-Select the date after which this Leave Allocation will expire.,حدد التاريخ الذي ينتهي بعده تخصيص الإجازة هذا.
-Select the date from which this Leave Allocation will be valid.,حدد التاريخ الذي يسري منه تخصيص الإجازة هذا.
+Select the date after which this Leave Allocation will expire.,يرجى تحديد التاريخ الذي ينتهي بعده تخصيص الإجازة هذا.
+Select the date from which this Leave Allocation will be valid.,يرجى تحديد التاريخ الذي يسري منه تخصيص الإجازة هذا.
 Select the Employee for which you want to allocate leaves.,الموظف المراد تخصيص الإجازات له.
 Select the Employee.,حدد الموظف.
-Select the end date for your Leave Application.,حدد تاريخ نهاية طلب الإجازة.
-"Select the Leave Type like Sick leave, Privilege Leave, Casual Leave, etc.",حدد نوع الإجازة مثل الإجازة المرضية، الإجازة السنوية، الإجازة العارضة، إلخ.
-Select the salary components whose total will be used from the salary slip to calculate the hourly overtime rate.,حدد مكونات الراتب التي سيستخدم إجماليها من قسيمة الراتب لاحتساب أجر الساعة للعمل الإضافي.
-Select the start date for your Leave Application.,حدد تاريخ بداية طلب الإجازة.
+Select the end date for your Leave Application.,يرجى تحديد تاريخ نهاية طلب الإجازة.
+"Select the Leave Type like Sick leave, Privilege Leave, Casual Leave, etc.",يرجى تحديد نوع الإجازة مثل الإجازة المرضية، الإجازة السنوية، الإجازة العارضة، إلخ.
+Select the salary components whose total will be used from the salary slip to calculate the hourly overtime rate.,يرجى تحديد مكونات الراتب التي سيستخدم إجماليها من قسيمة الراتب لاحتساب أجر الساعة للعمل الإضافي.
+Select the start date for your Leave Application.,يرجى تحديد تاريخ بداية طلب الإجازة.
 Select this if you want shift assignments to be automatically created indefinitely.,عند التحديد، تنشأ إسنادات الورديات تلقائيا إلى أجل غير مسمى.
-"Select type of leave the employee wants to apply for, like Sick Leave, Privilege Leave, Casual Leave, etc.",حدد نوع الإجازة التي يرغب الموظف في التقدم بها، مثل الإجازة المرضية، الإجازة السنوية، الإجازة العارضة، إلخ.
+"Select type of leave the employee wants to apply for, like Sick Leave, Privilege Leave, Casual Leave, etc.",يرجى تحديد نوع الإجازة التي يرغب الموظف في التقدم بها، مثل الإجازة المرضية، الإجازة السنوية، الإجازة العارضة، إلخ.
 Select your Leave Approver i.e. the person who approves or rejects your leaves.,المخول بالموافقة على الإجازات، أي الشخص الذي يوافق على الإجازات أو يرفضها.
 Self Appraisal,تقييم ذاتي
 Self Appraisal Pending: {0},التقييم الذاتي معلق: {0}
@@ -12161,11 +12161,11 @@ Separation Activities,إجراءات إنهاء الخدمة
 Separation Begins On,تاريخ بدء إنهاء الخدمة
 Set filters to fetch employees,تعيين عوامل التصفية لجلب الموظفين
 Set Leave Details,تعيين تفاصيل الإجازة
-Set optional filters to fetch employees in the appraisee list,عيّن عوامل تصفية اختيارية لجلب الموظفين إلى قائمة الخاضعين للتقييم
+Set optional filters to fetch employees in the appraisee list,يمكن تعيين عوامل تصفية اختيارية لجلب الموظفين إلى قائمة الخاضعين للتقييم
 Set Relieving Date for Employee: {0},إدخال تاريخ إنهاء الخدمة للموظف: {0}
 Set the frequency for holiday reminders,تعيين تكرار تذكيرات العطلات
-Set the properties that should be updated in the Employee master on promotion submission,عيّن الخصائص التي يجب تحديثها في البيانات الرئيسية للموظف عند اعتماد الترقية
-Set the status to {0} if required.,عيّن الحالة إلى {0} إذا لزم الأمر.
+Set the properties that should be updated in the Employee master on promotion submission,يرجى تعيين الخصائص المراد تحديثها في البيانات الرئيسية للموظف عند اعتماد الترقية
+Set the status to {0} if required.,يرجى تعيين الحالة إلى {0} عند الحاجة.
 Settings Missing,الإعدادات مفقودة
 Settle all Payables and Receivables before submission,يجب تسوية جميع الذمم الدائنة والمدينة قبل الاعتماد
 Shared document with the user {0} with 'Submit' permission,تمت مشاركة المستند مع المستخدم {0} بصلاحية 'اعتماد'
@@ -12372,11 +12372,11 @@ Cancellation Queued,أدرج الإلغاء في قائمة الانتظار
 Cannot create Salary Slip for Employee joining after Payroll Period,لا يمكن إنشاء قسيمة راتب لموظف باشر العمل بعد فترة الرواتب
 Cannot create Salary Slip for Employee who has left before Payroll Period,لا يمكن إنشاء قسيمة راتب لموظف منتهي الخدمة قبل فترة الرواتب
 Cannot submit. Attendance is not marked for some employees.,لا يمكن الاعتماد. لم يسجّل الحضور لبعض الموظفين.
-Check Error Log {0} for more details.,راجع سجل الأخطاء {0} لمزيد من التفاصيل.
+Check Error Log {0} for more details.,يرجى مراجعة سجل الأخطاء {0} لمزيد من التفاصيل.
 Choose the date on which you want to create these components as arrears.,تاريخ إنشاء هذه المكونات كفروقات.
 Claimed amount of employee {0} exceeds maximum amount eligible for claim {1},المبلغ المطالب به للموظف {0} يتجاوز الحد الأقصى للمبلغ المؤهل للمطالبة {1}
 Claimed amount of employee {0} should be greater than 0,يجب أن يكون المبلغ المطالب به للموظف {0} أكبر من 0
-Click {0} to change the configuration and then resave salary slip,انقر على {0} لتغيير التهيئة ثم أعد حفظ قسيمة الراتب
+Click {0} to change the configuration and then resave salary slip,يرجى النقر على {0} لتغيير التهيئة ثم إعادة حفظ قسيمة الراتب
 Condition & Formula,الشرط والصيغة
 Condition and Formula Help,مساعدة الشرط والصيغة
 Consider Marked Attendance on Holidays,احتساب الحضور المسجل في العطلات
@@ -12400,7 +12400,7 @@ Deductions before tax calculation,الاستقطاعات قبل احتساب ا�
 Department: {0},القسم: {0}
 Depends On Payment Days,يعتمد على أيام الاستحقاق
 Designation: {0},المسمى الوظيفي: {0}
-"Disable {0} for the {1} component, to prevent the amount from being deducted twice, as its formula already uses a payment-days-based component.",عطّل {0} للمكون {1} لتجنب استقطاع المبلغ مرتين، لأن صيغته تستخدم بالفعل مكونًا مبنيًا على أيام الاستحقاق.
+"Disable {0} for the {1} component, to prevent the amount from being deducted twice, as its formula already uses a payment-days-based component.",يرجى تعطيل {0} للمكون {1} لتجنب استقطاع المبلغ مرتين، لأن صيغته تستخدم بالفعل مكونًا مبنيًا على أيام الاستحقاق.
 Do Not Include in Accounting Entries,عدم الإدراج في القيود المحاسبية
 Duplicate Claim Detected,تم اكتشاف مطالبة مكررة
 Duplicate Overwritten Salary,راتب مستبدل مكرر
@@ -12421,7 +12421,7 @@ Employee: {0} have to complete minimum {1} years for gratuity,الموظف: {0} 
 Enabled only for Employee Benefit components from Salary Structure Assignment,مفعّل فقط لمكونات مزايا الموظفين من إسناد هيكل الراتب
 End date: {0},تاريخ الانتهاء: {0}
 Enter the number of Leave Without Pay (LWP) days you want to reverse. This value cannot exceed the total LWP days recorded for the selected month,عدد أيام الإجازة دون أجر المراد عكسها. لا يمكن أن تتجاوز هذه القيمة إجمالي أيام الإجازة دون أجر المسجلة للشهر المحدد
-Enter yearly benefit amounts,أدخل مبالغ المزايا السنوية
+Enter yearly benefit amounts,إدخال مبالغ المزايا السنوية
 Error in formula or condition,خطأ في الصيغة أو الشرط
 Error in formula or condition: {0} in Income Tax Slab,خطأ في الصيغة أو الشرط: {0} في شرائح ضريبة الدخل
 Error while evaluating the {doctype} {doclink} at row {row_id}. <br><br> <b>Error:</b> {error} <br><br> <b>Hint:</b> {description},حدث خطأ أثناء تقييم {doctype} {doclink} في الصف {row_id}. <br><br> <b>الخطأ:</b> {error} <br><br> <b>تلميح:</b> {description}
@@ -12584,10 +12584,10 @@ Salary Structures updated successfully,تم تحديث هياكل الرواتب
 Salary Withholding,حجز الراتب
 Salary Withholding Cycle,دورة حجز الراتب
 Salary Withholding {0} already exists for employee {1} for the selected period,يوجد حجز راتب {0} بالفعل للموظف {1} للفترة المحددة
-Select Month for LWP Reversal,اختر الشهر لعكس الإجازة دون أجر
+Select Month for LWP Reversal,اختيار الشهر لعكس الإجازة دون أجر
 Select Payroll Frequency.,اختر الدورة الزمنية لدفع الرواتب.
 Sender Copy,نسخة للمرسل
-"Set ""From(Year)"" and ""To(Year)"" to 0 for no upper and lower limit.","عيّن ""من (سنة)"" و""إلى (سنة)"" على 0 لعدم وجود حد أعلى أو أدنى."
+"Set ""From(Year)"" and ""To(Year)"" to 0 for no upper and lower limit.","يمكن تعيين ""من (سنة)"" و""إلى (سنة)"" على 0 لعدم وجود حد أعلى أو أدنى."
 Set Assignment Details,تعيين تفاصيل الإسناد
 Set opening balances for earnings and taxes from the previous employer,تعيين الأرصدة الافتتاحية للاستحقاقات والضرائب من صاحب العمل السابق
 Set {0} for selected employees,تعيين {0} للموظفين المحددين
@@ -12657,7 +12657,7 @@ Attendance has been marked for all the employees between the selected payroll da
 Attendance is pending for these employees between the selected payroll dates. Mark attendance to proceed. Refer {0} for details.,لم يسجّل حضور هؤلاء الموظفين بعد بين تواريخ الرواتب المحددة. سجّل الحضور للمتابعة. راجع {0} لمزيد من التفاصيل.
 Average rating of demonstrated skills,متوسط تقييم المهارات المثبتة
 based on,بناء على
-Check <a href='/app/List/Error Log?reference_doctype={0}'>{1}</a> for more details,راجع <a href='/app/List/Error Log?reference_doctype={0}'>{1}</a> لمزيد من التفاصيل
+Check <a href='/app/List/Error Log?reference_doctype={0}'>{1}</a> for more details,يرجى مراجعة <a href='/app/List/Error Log?reference_doctype={0}'>{1}</a> لمزيد من التفاصيل
 create/submit,إنشاء/اعتماد
 ERROR({0}): {1},خطأ({0}): {1}
 Exporting...,جار التصدير...
@@ -12713,7 +12713,7 @@ Invoice Remark,ملاحظة الفاتورة,Tax Invoice
 Credit Note,إشعار دائن,Tax Invoice
 Subtotal,المجموع الفرعي,Tax Invoice
 This QR code is encoded as per ZATCA e-invoicing requirements,رمز الاستجابة السريعة مرمّز بحسب متطلبات هيئة الزكاة والضريبة والجمارك للفوترة الإلكترونية,Tax Invoice
-Add at least one leave type,أضف نوع إجازة واحدًا على الأقل
+Add at least one leave type,يرجى إضافة نوع إجازة واحد على الأقل
 Leave Allocations created: {0},تم إنشاء تخصيصات الإجازات: {0}
 Opening leave allocation is only for active employees,لا يتاح التخصيص الافتتاحي للإجازات إلا للموظفين النشطين
 Opening leave allocations created: {0},تم إنشاء التخصيصات الافتتاحية للإجازات: {0}
@@ -12954,7 +12954,7 @@ The reading does not match reading shape version 1 at {0}.,القراءة لا �
 {0} is not attached to {1}.,{0} غير مرفق بـ {1}.
 Reading attachments,جار قراءة المرفقات
 "Attachments could not be read, review them yourself",تعذرت قراءة المرفقات، تلزم مراجعتها يدويا
-Review these points in the attachments,راجع هذه النقاط في المرفقات
+Review these points in the attachments,يرجى مراجعة هذه النقاط في المرفقات
 Attachments match the request,المرفقات مطابقة للطلب
 Verify attachments,تحقق من المرفقات
 Read {0},تمت القراءة {0}
@@ -13341,9 +13341,9 @@ submitted,معتمد
 {0} is not in Optional Holiday List,{0} ليس في قائمة العطلات الاختيارية
 {0} must be submitted,يجب اعتماد {0}
 Opening (Cr),افتتاحي (دائن)
-Please select Subcontracting Order instead of Purchase Order {0},يجب تحديد أمر تعاقد من الباطن بدلا من أمر الشراء {0}
-Please set default Cash or Bank account in Mode of Payment {},يجب تعيين حساب النقدية أو البنك الافتراضي في طريقة الدفع {}
-Please set default Cash or Bank account in Mode of Payments {},يجب تعيين حساب النقدية أو البنك الافتراضي في طرق الدفع {}
+Please select Subcontracting Order instead of Purchase Order {0},يرجى تحديد أمر تعاقد من الباطن بدلا من أمر الشراء {0}
+Please set default Cash or Bank account in Mode of Payment {},يرجى تعيين حساب النقدية أو البنك الافتراضي في طريقة الدفع {}
+Please set default Cash or Bank account in Mode of Payments {},يرجى تعيين حساب النقدية أو البنك الافتراضي في طرق الدفع {}
 Pound-Force,رطل القوة
 Pound/Cubic Foot,رطل/قدم مكعب
 Pound/Cubic Inch,رطل/بوصة مكعبة
@@ -14133,16 +14133,16 @@ Percentage of total tickets by type,نسبة إجمالي التذاكر حسب 
 Personal mobile no,رقم الجوال الشخصي
 Pick an option,تحديد خيار
 Pin View,تثبيت العرض
-Please add this priority in the <a href='/app/hd-service-level-agreement'>required SLA documents</a>,يجب إضافة هذه الأولوية في <a href='/app/hd-service-level-agreement'>مستندات اتفاقية مستوى الخدمة المطلوبة</a>
-Please add {0} priority in {1} SLA,يجب إضافة أولوية {0} في اتفاقية مستوى الخدمة {1}
+Please add this priority in the <a href='/app/hd-service-level-agreement'>required SLA documents</a>,يرجى إضافة هذه الأولوية في <a href='/app/hd-service-level-agreement'>مستندات اتفاقية مستوى الخدمة المطلوبة</a>
+Please add {0} priority in {1} SLA,يرجى إضافة أولوية {0} في اتفاقية مستوى الخدمة {1}
 Please create a new ticket to proceed with the next step.,يلزم إنشاء تذكرة جديدة للمتابعة إلى الخطوة التالية.
 Please enter a subject to continue,الموضوع مطلوب للمتابعة
 Please enter a valid phone number,يلزم إدخال رقم هاتف صالح
 Please enter at least one valid email to send an invite.,يلزم إدخال بريد إلكتروني صالح واحد على الأقل لإرسال الدعوة.
 Please fill all required fields,يلزم تعبئة جميع الحقول المطلوبة
 Please fill all the required fields,يلزم تعبئة جميع الحقول المطلوبة
-Please fix the errors in the form,يجب تصحيح الأخطاء في النموذج
-Please select at least one restriction option for teams in the settings.,يجب تحديد خيار تقييد واحد على الأقل للفرق في الإعدادات.
+Please fix the errors in the form,يرجى تصحيح الأخطاء في النموذج
+Please select at least one restriction option for teams in the settings.,يرجى تحديد خيار تقييد واحد على الأقل للفرق في الإعدادات.
 Policy name,اسم السياسة
 Positive first,الإيجابي أولاً
 Prefer knowledge base,تفضيل قاعدة المعرفة
@@ -14464,7 +14464,7 @@ viewed this,شاهد هذا
 <table class='table table-bordered'><tr><th>{0}</th><th>{1}</th></tr>,<table class='table table-bordered'><tr><th>{0}</th><th>{1}</th></tr>
 Cleared,تمت التصفية
 Posted On,تاريخ النشر
-This method is only meant for developer mode,الطريقة مخصصة لوضع المطور
+This method is only meant for developer mode,يقتصر استخدام هذه الطريقة على وضع المطور
 % Of Applicant Portfolio,% من محفظة مقدّم الطلب
 % Of Total Portfolio,% من إجمالي المحفظة
 "<span class=""h4"">Loan Origination</span>","<span class=""h4"">إصدار القرض</span>"
@@ -14924,8 +14924,8 @@ Pending Charge Amount,مبلغ الرسم المعلق
 Pending Principal Amount,مبلغ أصل القرض المعلق
 Pending Principal: {0},أصل القرض المعلق: {0}
 Pending principal amount for loan {0} is {1},مبلغ أصل القرض المعلق للقرض {0} هو {1}
-Please add customer refund account in Loan Product,يجب إضافة حساب استرداد العميل في منتج القرض
-Please add partner Payable Account for Loan Partner {0},يجب إضافة حساب الدفع المستحق للشريك لشريك القرض {0}
+Please add customer refund account in Loan Product,يرجى إضافة حساب استرداد العميل في منتج القرض
+Please add partner Payable Account for Loan Partner {0},يرجى إضافة حساب الدفع المستحق للشريك لشريك القرض {0}
 Please enter Repayment Periods,يلزم إدخال عدد فترات السداد
 Please enter monthly repayment amount,يلزم إدخال مبلغ السداد الشهري
 Please enter repayment Amount,يلزم إدخال مبلغ السداد
@@ -14934,19 +14934,19 @@ Please select As on Date.,يلزم تحديد التاريخ (كما في).
 Please select Company.,يلزم تحديد الشركة.
 Please select Loan Disbursement for Line of Credit repayment,يلزم تحديد صرف القرض لسداد خط الائتمان
 Please select Loan Product for company {0},يلزم تحديد منتج القرض للشركة {0}
-Please set Additional Interest Accrued Account in Loan Product {0},يجب تعيين حساب الفائدة الإضافية المستحقة في منتج القرض {0}
-Please set Additional Interest Income Account in Loan Product {0},يجب تعيين حساب إيراد الفائدة الإضافية في منتج القرض {0}
-Please set Broken Period Interest Recovery Account for the Loan Product {0},يجب تعيين حساب استرداد فائدة الفترة المنقطعة لمنتج القرض {0}
-Please set Customer Refund Account in Loan Product {0},يجب تعيين حساب استرداد العميل في منتج القرض {0}
-Please set Interest Accrued Account in Loan Product {0},يجب تعيين حساب الفائدة المستحقة في منتج القرض {0}
-Please set Interest Income Account in Loan Product {0},يجب تعيين حساب إيراد الفائدة في منتج القرض {0}
-Please set Payroll Payable Account in Loan Repayment,يجب تعيين حساب الرواتب المستحقة الدفع في سداد القرض
-Please set Penalty Accrued Account in Loan Product {0},يجب تعيين حساب الغرامة المستحقة في منتج القرض {0}
-Please set Penalty Income Account in Loan Product {0},يجب تعيين حساب إيراد الغرامة في منتج القرض {0}
-Please set Write Off Recovery Account in Loan Product {0},يجب تعيين حساب استرداد الشطب في منتج القرض {0}
-Please set {0} Accrual Account in Loan Product {1},يجب تعيين حساب استحقاق {0} في منتج القرض {1}
-Please set {0} Receivable Account in Loan Product {1},يجب تعيين حساب {0} المدين في منتج القرض {1}
-Please set {0} in either Company or Loan Product,يجب تعيين {0} في الشركة أو في منتج القرض
+Please set Additional Interest Accrued Account in Loan Product {0},يرجى تعيين حساب الفائدة الإضافية المستحقة في منتج القرض {0}
+Please set Additional Interest Income Account in Loan Product {0},يرجى تعيين حساب إيراد الفائدة الإضافية في منتج القرض {0}
+Please set Broken Period Interest Recovery Account for the Loan Product {0},يرجى تعيين حساب استرداد فائدة الفترة المنقطعة لمنتج القرض {0}
+Please set Customer Refund Account in Loan Product {0},يرجى تعيين حساب استرداد العميل في منتج القرض {0}
+Please set Interest Accrued Account in Loan Product {0},يرجى تعيين حساب الفائدة المستحقة في منتج القرض {0}
+Please set Interest Income Account in Loan Product {0},يرجى تعيين حساب إيراد الفائدة في منتج القرض {0}
+Please set Payroll Payable Account in Loan Repayment,يرجى تعيين حساب الرواتب المستحقة الدفع في سداد القرض
+Please set Penalty Accrued Account in Loan Product {0},يرجى تعيين حساب الغرامة المستحقة في منتج القرض {0}
+Please set Penalty Income Account in Loan Product {0},يرجى تعيين حساب إيراد الغرامة في منتج القرض {0}
+Please set Write Off Recovery Account in Loan Product {0},يرجى تعيين حساب استرداد الشطب في منتج القرض {0}
+Please set {0} Accrual Account in Loan Product {1},يرجى تعيين حساب استحقاق {0} في منتج القرض {1}
+Please set {0} Receivable Account in Loan Product {1},يرجى تعيين حساب {0} المدين في منتج القرض {1}
+Please set {0} in either Company or Loan Product,يرجى تعيين {0} في الشركة أو في منتج القرض
 Pledge,الرهن
 Pledge Requested,طلب الرهن
 Pledge Status,حالة الرهن
@@ -15267,7 +15267,7 @@ Please fill all required fields for Twilio,يلزم تعبئة جميع الحق
 Twilio,Twilio
 ({0}s),({0} ثانية)
 group_by,تجميع حسب
-Please add partner FLGD Account for Loan Partner {0},يجب إضافة حساب ضمان خسائر التعثر الأولى لشريك القرض {0}
+Please add partner FLGD Account for Loan Partner {0},يرجى إضافة حساب ضمان خسائر التعثر الأولى لشريك القرض {0}
 Annual Gross Earning,مجمل الاستحقاقات السنوية
 Application Date,تاريخ الطلب
 Auto create disbursement on loan booking,إنشاء الصرف تلقائيًا عند تسجيل القرض
@@ -15430,8 +15430,8 @@ Leave details,بيانات الإجازة
 "Default account not found for Deduction Component: ""{0}"".","لم يعثر على الحساب الافتراضي لمكون الاستقطاع: ""{0}""."
 Cost Center is missing for Salary Slip {0} and no default Cost Center in Payroll Entry document.,مركز التكلفة غير محدد في قسيمة الراتب {0} ولا يوجد مركز تكلفة افتراضي في مسير الرواتب.
 Cost Center is missing for Salary Slip {0} or Payroll Entry default for Bank Entry.,مركز التكلفة غير محدد في قسيمة الراتب {0} ولا في مسير الرواتب لإنشاء القيد البنكي.
-Please set the Payroll Clearing Account.,يجب تحديد حساب تسوية الرواتب.
-Please set the Payment Account.,يجب تحديد حساب الدفع.
+Please set the Payroll Clearing Account.,يرجى تحديد حساب تسوية الرواتب.
+Please set the Payment Account.,يرجى تحديد حساب الدفع.
 Set these for {0} before creating the Journal Entry,يجب تحديد ما يلي لـ {0} قبل إنشاء قيد اليومية
 Accounts Bot changed {0} from {1} to {2}. Source file: {3},غير بوت المحاسبة {0} من {1} إلى {2}. ملف المصدر: {3}
 {0} is not a file attached to this Payment Requisition.,{0} ليس ملفًا مرفقًا بطلب الصرف هذا.
@@ -17051,7 +17051,7 @@ You don't have access to anything on this dashboard,لا توجد صلاحية �
 Ask your administrator for access to its reports or document types.,اطلب من مسؤول النظام صلاحية الوصول إلى تقاريرها أو أنواع مستنداتها.
 Dashboard List,قائمة تقارير ذكاء الأعمال
 No dashboard named {0},لا توجد تقارير ذكاء أعمال باسم {0}
-"Check the link, or open one from the dashboard list.",تحقق من الرابط، أو افتح أحد التقارير من قائمة تقارير ذكاء الأعمال.
+"Check the link, or open one from the dashboard list.",يرجى التحقق من الرابط، أو فتح أحد التقارير من قائمة تقارير ذكاء الأعمال.
 Absent Deduction,خصم الغياب
 Assignment Allowance - AFMCO,بدل تكليف - إدارة
 Assignment Allowance - OP,بدل تكليف - تشغيل
@@ -17736,7 +17736,7 @@ Description (LLM-facing),الوصف الذي يقرؤه النموذج اللغ�
 No {0} created,لا توجد سجلات في {0} بعد
 Nothing has been added yet.,لا توجد أي سجلات حتى الآن.
 Clear the filters to see all records.,امسح عوامل التصفية لعرض جميع السجلات.
-Create your first {0} to get started.,أنشئ أول سجل في {0} للبدء.
+Create your first {0} to get started.,يمكن البدء بإنشاء أول سجل في {0}.
 Salary Payment Hold,إيقاف صرف الراتب
 Pay Held Salaries,صرف الرواتب المعلقة
 Payment Hold,إيقاف الصرف
