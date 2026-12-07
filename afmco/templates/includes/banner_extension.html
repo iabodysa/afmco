@@ -14,7 +14,7 @@
 	<div class="afm-box__or" role="separator"><span>{{ _("or") }}</span></div>
 	<div class="afm-box__foot">
 		<p class="afm-box__note">{{ _("This portal is for AFMCO employees only.") }}</p>
-		<p class="afm-box__help"><a href="/helpdesk">{{ _("Help Desk") }}</a></p>
+		<p class="afm-box__help"><a href="/helpdesk">{{ _("Help Desk", context="Login page link") }}</a></p>
 		<p class="afm-box__legal">{{ _("© {0} AFMCO. All rights reserved").format(frappe.utils.nowdate()[:4]) }}</p>
 	</div>
 </template>
