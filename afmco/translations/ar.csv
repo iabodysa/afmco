@@ -800,7 +800,7 @@ Payment Details,تفاصيل الدفع
 Totals,الإجماليات
 Payment Request,طلب الصرف
 Company,الشركة
-Depreciation,إهلاك
+Depreciation,الإهلاك
 Organization,الجهة
 Renewal,التجديد
 Payment Requests,طلبات الصرف
@@ -908,7 +908,7 @@ Employee,الموظف,Iqama Control
 Search by employee number,بحث بالرقم الوظيفي,Iqama Control
 Expiring before,تنتهي قبل,Iqama Control
 Show,عرض,Iqama Control
-With SADAD only,بأرقام سداد فقط,Iqama Control
+With SADAD only,الاقتصار على أرقام سداد,Iqama Control
 Include settled,إظهار المجدّد والمرفوض,Iqama Control
 Updated in the last (minutes),المحدثة خلال آخر (دقائق),Iqama Control
 Renewal Duration,مدة التجديد,Iqama Control
@@ -960,7 +960,7 @@ No records match these filters.,لا سجلات تطابق عوامل التصف
 Pick a record.,يلزم اختيار سجل.,Iqama Control
 Nothing at this step.,لا شيء في هذه الخطوة.,Iqama Control
 Nothing waiting on you today.,لا إجراءات معلقة اليوم.,Iqama Control
-Review only,للمراجعة فقط,Iqama Control
+Review only,للمراجعة دون تعديل,Iqama Control
 Show all records,عرض كل السجلات,Iqama Control
 Showing {0} of {1},عرض {0} من {1},Iqama Control
 Needs action today,يحتاج إجراء اليوم,Iqama Control
@@ -1918,7 +1918,7 @@ Re-.YYYY.-.employee.-.##,Re-.YYYY.-.employee.-.##
 Re2-.YYYY.-.employee.-.##,Re2-.YYYY.-.employee.-.##
 Record,السجل
 Record Details,تفاصيل السجل
-Recruitment,استقدام
+Recruitment,الاستقدام
 Refundable Balance,الرصيد القابل للاسترداد
 Registration Status,حالة التسجيل
 Religion,الديانة
@@ -2049,7 +2049,7 @@ Completed,مكتمل
 Current Index,الفهرس الحالي
 Customize Form,تخصيص النموذج
 Daily,يومي
-Document,مستند
+Document,المستند
 Document Type to Track,نوع المستند المراد تتبعه
 Due Date Based On,تاريخ الاستحقاق بناء على
 Enable Allow Auto Repeat for the doctype {0} in Customize Form,يلزم تفعيل السماح بالتكرار التلقائي لنوع المستند {0} في تخصيص النموذج
@@ -2070,7 +2070,7 @@ New {0}: {1},{0} جديد: {1}
 notified,تلقى الإشعار
 Notify by Email,الإشعار عبر البريد الإلكتروني
 Preview Message,معاينة الرسالة
-Priority,أولوية
+Priority,الأولوية
 Quarterly,ربع سنوي
 Recipients,المستلمون
 Reference Document,المستند المرجعي
@@ -2143,7 +2143,7 @@ Warehouse,المستودع
 A file with same name {} already exists,يوجد ملف بالاسم نفسه {} بالفعل
 A folder cannot have a File URL,لا يمكن أن يكون للمجلد رابط ملف
 Accepted At,وقت القبول
-Action,إجراء
+Action,الإجراء
 Action / Route,الإجراء / المسار
 Action Type,نوع الإجراء
 Action {0} failed on {1} {2}. View it {3},فشل الإجراء {0} على {1} {2}. عرض {3}
@@ -2279,7 +2279,7 @@ Comment By,تعليق بواسطة
 Comment Email,البريد الإلكتروني للمعلق
 Comment Type,نوع التعليق
 Comments and Communications will be associated with this linked document,سترتبط التعليقات والمراسلات بهذا المستند المرتبط
-Communication,مراسلات
+Communication,المراسلات
 Communication Date,تاريخ المراسلة
 Communication Link,رابط المراسلة
 Communication Logs,سجلات المراسلات
@@ -2361,7 +2361,7 @@ Document not Relinked,لم تتم إعادة ربط المستند
 Document Share Key Expiry (in Days),مدة صلاحية مفتاح مشاركة المستند (بالأيام)
 Document Share Report,تقرير مشاركة المستندات
 Document States,حالات المستند
-Document Types (Select Permissions Only),أنواع المستندات (صلاحية التحديد فقط)
+Document Types (Select Permissions Only),أنواع المستندات (الاقتصار على صلاحية التحديد)
 Document Unlocked,تم إلغاء قفل المستند
 Document {0} Already Restored,تمت استعادة المستند {0} مسبقًا
 Documentation URL,رابط التوثيق
@@ -2445,7 +2445,7 @@ For {0} at level {1} in {2} in row {3},لـ {0} في المستوى {1} في {2}
 Force Re-route to Default View,فرض إعادة التوجيه إلى العرض الافتراضي
 Force Stop job,فرض إيقاف المهمة
 Force Web Capture Mode for Uploads,فرض وضع الالتقاط عبر الويب لعمليات الرفع
-Form,نموذج
+Form,النموذج
 Forward,إعادة توجيه
 Generate Keys,إنشاء المفاتيح
 GET,GET
@@ -2547,7 +2547,7 @@ Job is in {0} state and can't be cancelled,المهمة في حالة {0} ولا
 Job Name,اسم المهمة
 Job Status,حالة المهمة
 Keeps track of all communications,يتتبع جميع المراسلات
-Label,تسمية
+Label,التسمية
 Language Code,رمز اللغة
 Last Active,آخر نشاط
 Last IP,آخر IP
@@ -2657,7 +2657,7 @@ OTP Issuer Name,اسم جهة إصدار رمز التحقق لمرة واحدة
 OTP SMS Template,قالب الرسائل النصية لرمز التحقق لمرة واحدة
 OTP SMS Template must contain <code>{0}</code> placeholder to insert the OTP.,يجب أن يحتوي قالب الرسائل النصية لرمز التحقق لمرة واحدة على النص الإرشادي <code>{0}</code> لإدراج رمز التحقق لمرة واحدة.
 Output,المخرجات
-Package,حزمة
+Package,الحزمة
 Package contains disallowed path entry,تحتوي الحزمة على عنصر بمسار غير مسموح به
 Packages,الحزم
 "Packages are lightweight apps (collection of Module Defs) that can be created, imported, or released right from the UI",الحزم هي تطبيقات خفيفة الوزن (مجموعة من تعريفات الوحدات) يمكن إنشاؤها أو استيرادها أو إصدارها مباشرة من واجهة المستخدم
@@ -2668,7 +2668,7 @@ Parent Missing,المستند الرئيسي مفقود
 Password,كلمة المرور
 Password Reset Link Generation Limit,حد إنشاء رابط إعادة تعيين كلمة المرور
 PATCH,PATCH
-Patch,تصحيح
+Patch,التصحيح
 Pending,معلقة
 Percent,نسبة مئوية
 Permission,صلاحية
@@ -2708,13 +2708,13 @@ Print Width,عرض الطباعة
 Proceed,متابعة
 Profile,ملف تعريف
 Profile updated successfully.,تم تحديث ملف التعريف بنجاح.
-Property,خاصية
+Property,الخاصية
 "Provide a list of allowed Doctypes for file uploads. Each line should contain one allowed Doctype. If unset, uploads to all doctypes are allowed. Example: <br>User<br>Item<br>Quotation",قائمة أنواع المستندات المسموح برفع الملفات إليها. يحتوي كل سطر على نوع مستند واحد مسموح به. إذا ترك فارغا، يسمح بالرفع إلى جميع أنواع المستندات. مثال: <br>User<br>Item<br>Quotation
 Provider,مزود الخدمة
 Published,تم النشر
 PUT,PUT
-Queries,استعلامات
-Query,استعلام
+Queries,الاستعلامات
+Query,الاستعلام
 Query Report,تقرير استعلام
 Queue,قائمة الانتظار
 Queued,في قائمة الانتظار
@@ -2771,7 +2771,7 @@ Restored,تمت الاستعادة
 restored {0} as {1},استعيد {0} باسم {1}
 Restrict user from this IP address only. Multiple IP addresses can be added by separating with commas. Also accepts partial IP addresses like (111.111.111),قصر دخول المستخدم على عنوان IP المحدد. يمكن إضافة عدة عناوين IP بفصلها بفواصل. يقبل أيضًا عناوين IP جزئية مثل (111.111.111)
 Right,يمين
-Role,دور
+Role,الدور
 Role 'Desk User' will be given to all system users.,"يمنح دور ""مستخدم المكتب"" لجميع مستخدمي النظام."
 Role and Level,الدور والمستوى
 Role Permission for Page and Report,صلاحية الدور للصفحة والتقرير
@@ -2863,7 +2863,7 @@ Stop,إيقاف
 Stopped,متوقف
 Store Attached PDF Document,تخزين مستند PDF المرفق
 Store the API secret securely. It won't be displayed again.,يلزم حفظ المفتاح السري لواجهة برمجة التطبيقات (API) بشكل آمن، إذ لن يعرض مرة أخرى.
-Stores the JSON of last known versions of various installed apps. It is used to show release notes.,يخزن JSON لآخر الإصدارات المعروفة للتطبيقات المثبتة المختلفة. ويستخدم لعرض ملاحظات الإصدار.
+Stores the JSON of last known versions of various installed apps. It is used to show release notes.,يخزن JSON لآخر الإصدارات المعروفة للتطبيقات المثبتة المختلفة، ويستخدم لعرض ملاحظات الإصدار.
 Strip EXIF tags from uploaded images,إزالة وسوم EXIF من الصور المرفوعة
 "Subject Field type should be Data, Text, Long Text, Small Text, Text Editor",يجب أن يكون نوع حقل الموضوع بيانات، نص، نص طويل، نص صغير، محرر نص
 Submission Queue,قائمة انتظار الاعتماد
@@ -3147,7 +3147,7 @@ All Day,طوال اليوم
 Allocated To,مسند إلى
 Allow Bulk Editing,السماح بالتعديل الجماعي
 Already in the following Users ToDo list:{0},موجود بالفعل في قائمة المهام للمستخدمين التاليين: {0}
-App that produced this notification; used to scope app-specific panels. Derived from the reference document when not set explicitly.,التطبيق الذي أصدر هذا الإشعار؛ يستخدم لتحديد نطاق اللوحات الخاصة بالتطبيق. يستنتج من المستند المرجعي عند عدم تعيينه صراحة.
+App that produced this notification; used to scope app-specific panels. Derived from the reference document when not set explicitly.,التطبيق الذي أصدر هذا الإشعار؛ يستخدم لتحديد نطاق لوحات التطبيق. يستنتج من المستند المرجعي عند عدم تعيينه صراحة.
 Archived,مؤرشف
 "As document sharing is disabled, please give them the required permissions before assigning.",بما أن مشاركة المستندات معطلة، يلزم منح المستخدمين الصلاحيات المطلوبة قبل الإسناد.
 Assigned By,مسند من
@@ -3174,7 +3174,7 @@ Cannot configure Core DocTypes for Global Search.,لا يمكن تهيئة أن�
 Cannot edit filters for standard charts,لا يمكن تعديل عوامل التصفية للمخططات القياسية
 Card Break,فاصل البطاقات
 changed {0},غيّر {0}
-Chart,مخطط
+Chart,المخطط
 Chart Configuration,تهيئة المخطط
 Chart Options,خيارات المخطط
 Chart Source,مصدر المخطط
@@ -3187,7 +3187,7 @@ cleared {0},مسح {0}
 Click table to edit,انقر على الجدول للتعديل
 Cloud settings,إعدادات السحابة
 Comment publicity can only be updated by the original author or a System Manager.,لا يمكن تحديث إتاحة التعليق للعامة إلا من المؤلف الأصلي أو مدير النظام.
-Commit,تثبيت
+Commit,التثبيت
 Committed,مثبّت
 Configure,تهيئة
 Configure search fields,تهيئة حقول البحث
@@ -3224,7 +3224,7 @@ Dynamic Filters JSON,عوامل التصفية الديناميكية JSON
 Dynamic Filters Section,قسم عوامل التصفية الديناميكية
 Edit mode,وضع التعديل
 Element Selector,أداة تحديد العنصر
-Email everyone for <b>{0}</b> notifications? This adds it to every user's email preferences. Users can still opt out individually afterwards.,إرسال بريد إلكتروني للجميع بشأن إشعارات <b>{0}</b>؟ سيضاف ذلك إلى تفضيلات البريد الإلكتروني لكل مستخدم. ويظل بإمكان المستخدمين إلغاء الاشتراك فرديًا لاحقًا.
+Email everyone for <b>{0}</b> notifications? This adds it to every user's email preferences. Users can still opt out individually afterwards.,إرسال بريد إلكتروني للجميع بشأن إشعارات <b>{0}</b>؟ سيضاف ذلك إلى تفضيلات البريد الإلكتروني لكل مستخدم، ويظل بإمكان المستخدمين إلغاء الاشتراك فرديًا لاحقًا.
 Email me for these notification types,إرسال بريد إلكتروني لأنواع الإشعارات هذه
 Email Threads on Assigned Document,سلاسل رسائل البريد الإلكتروني المتعلقة بالمستند المسند
 Enable Email Notifications for All Users,تفعيل إشعارات البريد الإلكتروني لجميع المستخدمين
@@ -3252,9 +3252,9 @@ Following document {0},تتبع المستند {0}
 For example: {} Open,على سبيل المثال: {} مفتوح
 Form Tour,جولة تعريفية بالنموذج
 Form Tour Step,خطوة الجولة التعريفية بالنموذج
-Format,تنسيق
+Format,التنسيق
 Full,كامل
-Function,دالة
+Function,الدالة
 Genderqueer,غير ثنائي الجنس
 Get Backup Encryption Key,جلب مفتاح تشفير النسخ الاحتياطي
 Get notified when an email is received on any of the documents assigned to you.,يرسل إشعار عند استلام بريد إلكتروني بخصوص أي من المستندات المسندة إلى المستخدم.
@@ -3308,7 +3308,7 @@ Mr,السيد
 Mrs,السيدة
 Ms,السيدة
 Must have report permission to access this report.,يلزم توفر صلاحية التقرير للوصول إلى هذا التقرير.
-Need Workspace Manager role to edit private workspace of other users.,يلزم دور مدير مساحة العمل لتعديل مساحة العمل الخاصة بالمستخدمين الآخرين.
+Need Workspace Manager role to edit private workspace of other users.,يلزم دور مدير مساحة العمل لتعديل مساحات العمل الخاصة لمستخدمين آخرين.
 Need Workspace Manager role to edit public workspaces.,يلزم دور مدير مساحة العمل لتعديل مساحات العمل العامة.
 New Document Shared {0},مستند جديد تمت مشاركته {0}
 New Notification,إشعار جديد
@@ -3376,7 +3376,7 @@ Report {0} is disabled,التقرير {0} معطل
 Restrict to Domain,التقييد بالنطاق
 Route History,سجل المسارات
 Save on Completion,حفظ عند الإكمال
-Saving this will export this document as well as the steps linked here as json.,سيؤدي حفظ هذا إلى تصدير هذا المستند والخطوات المرتبطة هنا بصيغة json.
+Saving this will export this document as well as the steps linked here as json.,عند الحفظ يصدر هذا المستند والخطوات المرتبطة به بصيغة JSON.
 Search fields updated.,تم تحديث حقول البحث.
 Seen By,المشاهدون
 Seen By Table,جدول المشاهدين
@@ -3413,7 +3413,7 @@ Subtle,خافت
 System Health Report Failing Jobs,المهام الفاشلة في تقرير صحة النظام
 System Health Report Workers,عمال الخلفية في تقرير صحة النظام
 Tab,علامة تبويب
-Tag,وسم
+Tag,الوسم
 Tag Link,رابط الوسم
 The Bulk Update could not happen due to <b>{0}</b>,تعذر إجراء التحديث الجماعي بسبب <b>{0}</b>
 "The document type selected is a child table, so the parent document type is required.",نوع المستند المحدد جدول فرعي، لذا يلزم تحديد نوع المستند الرئيسي.
@@ -3559,7 +3559,7 @@ Notification: document {0} has no {1} number set (field: {2}),إشعار: لم �
 Notifications and bulk mails will be sent from this outgoing server.,ترسل الإشعارات والرسائل الجماعية من خادم البريد الصادر هذا.
 Notify if unreplied,إشعار عند عدم الرد
 Notify if unreplied for (in mins),إشعار عند عدم الرد خلال (بالدقائق)
-Only Send Records Updated in Last X Hours,إرسال السجلات المحدّثة في آخر X ساعة فقط
+Only Send Records Updated in Last X Hours,الاقتصار على إرسال السجلات المحدّثة في آخر X ساعة
 Optional body of the in-app notification. Supports Jinja.,نص اختياري للإشعار داخل التطبيق. يدعم Jinja.
 Optional: Always send to these ids. Each Email Address on a new row,اختياري: الإرسال دائمًا إلى هذه العناوين. كل عنوان بريد إلكتروني في صف جديد
 Optional: The alert will be sent if this expression is true,اختياري: سيرسل التنبيه إذا كان هذا التعبير صحيحًا
@@ -3777,7 +3777,7 @@ Resource TOS URI,URI شروط خدمة المورد
 Revocation URI,URI الإلغاء
 Revoked,مسحوب
 Salesforce,Salesforce
-Scope,نطاق
+Scope,النطاق
 See the document at {0},انظر المستند في {0}
 Sign ups,إنشاء الحسابات
 Skip Authorization,تخطي التفويض
@@ -3877,7 +3877,7 @@ You need the '{0}' permission on {1} {2} to perform this action.,يلزم توف
 You need write permission on {0} {1} to merge,يلزم توفر صلاحية الكتابة على {0} {1} للدمج
 You need write permission on {0} {1} to rename,يلزم توفر صلاحية الكتابة على {0} {1} لإعادة التسمية
 {0} cannot be amended because it is not cancelled. Please cancel the document before creating an amendment.,لا يمكن إعادة إصدار {0} لأنه غير ملغى. يلزم إلغاء المستند قبل إنشاء إعادة الإصدار.
-{0} is a Virtual DocType and must implement its own delete() method.,{0} نوع مستند ظاهري ويجب أن ينفذ طريقة delete() الخاصة به.
+{0} is a Virtual DocType and must implement its own delete() method.,{0} نوع مستند ظاهري، ويلزم تعريف طريقة delete() فيه.
 {0} must be beginning with '{1}',يجب أن يبدأ {0} بـ '{1}'
 {0} must be equal to '{1}',يجب أن يساوي {0} '{1}'
 {0} must be none of {1},يجب ألا يكون {0} أيّا من {1}
@@ -4352,7 +4352,7 @@ Remove,إزالة
 Remove Filter,إزالة عامل التصفية
 Remove last column,إزالة العمود الأخير
 Remove page break,إزالة فاصل الصفحة
-Repeat,تكرار
+Repeat,التكرار
 Repeats {0},يتكرر {0}
 "Report initiated, click to view status",بدأ إعداد التقرير، انقر لعرض الحالة
 Report with more than 10 columns looks better in Landscape mode.,يفضل عرض التقرير الذي يحتوي على أكثر من 10 أعمدة في الوضع الأفقي.
@@ -4450,7 +4450,7 @@ Toggle Full Width,تبديل العرض
 Toggle Theme,تبديل السمة
 Total:,الإجمالي:
 Totals Row,صف الإجماليات
-Transaction,معاملة
+Transaction,المعاملة
 Translations,الترجمات
 Trigger primary action,تنفيذ الإجراء الرئيسي
 Try Again,إعادة المحاولة
@@ -5008,7 +5008,7 @@ Account Number {0} already used in account {1},رقم الحساب {0} مستخ�
 Account Opening Balance,الرصيد الافتتاحي للحساب
 Account Paid From,الحساب المدفوع منه
 Account Paid To,الحساب المدفوع إليه
-Account Pay Only,يودع في حساب المستفيد فقط
+Account Pay Only,لحساب المستفيد الأول
 Account with child nodes cannot be converted to ledger,لا يمكن تحويل حساب له حسابات فرعية إلى حساب دفتر أستاذ
 Account with child nodes cannot be set as ledger,لا يمكن تعيين حساب له حسابات فرعية كحساب دفتر أستاذ
 Account with existing transaction can not be converted to group.,لا يمكن تحويل حساب عليه معاملات إلى مجموعة.
@@ -5099,7 +5099,7 @@ Allocate Full Amount to Stock Items,تخصيص المبلغ بالكامل لأ�
 Allocate Payment Amount,تخصيص مبلغ الدفعة
 Allocate Payment Request,تخصيص طلب الصرف
 Allocated Entries,القيود المخصصة
-Allocation,تخصيص
+Allocation,التخصيص
 Allow Account Creation Against Child Company,السماح بإنشاء الحساب في الشركة التابعة
 Allow Implicit Pegged Currency Conversion,السماح بالتحويل الضمني للعملة المربوطة
 Allow multi-currency invoices against single party account ,السماح بفواتير متعددة العملات مقابل حساب طرف واحد 
@@ -5177,7 +5177,7 @@ Balance Sheet requires {0} to be synced to DuckDB,تتطلب قائمة المر
 Balance Sheet Summary,ملخص قائمة المركز المالي
 Balance Type,نوع الرصيد
 Balance Type is required for Account Data,نوع الرصيد مطلوب لبيانات الحساب
-Bank,بنك
+Bank,البنك
 Bank / Cash Account,حساب البنك / النقدية
 Bank Account Balance,رصيد الحساب البنكي
 Bank Account No,رقم الحساب البنكي
@@ -5535,7 +5535,7 @@ Duplicate POS Search Fields,حقول بحث نقطة البيع المكررة
 Duplicate vouchers found. Remove the duplicate vouchers to continue to repost.,توجد سندات مكررة. يلزم إزالة السندات المكررة لمتابعة إعادة الترحيل.
 Duplicate {0} found in the table,تم العثور على {0} مكرر في الجدول
 Dynamic Condition,شرط ديناميكي
-"e.g. ""Summer Holiday 2019 Offer 20""","مثال: ""Summer Holiday 2019 Offer 20"""
+"e.g. ""Summer Holiday 2019 Offer 20""","مثال: ""عرض عطلة الصيف 2019 بخصم 20"""
 Edit Tax Withholding Entries,تعديل قيود الاستقطاع الضريبي
 Email couldn't be sent.,تعذّر إرسال البريد الإلكتروني.
 Email:,البريد الإلكتروني:
@@ -5686,7 +5686,7 @@ Group same items,دمج الأصناف المكررة في صف واحد
 Has Item Scanned,تم مسح الصنف ضوئيًا
 Header Text,نص الرأس
 Heads (or groups) against which Accounting Entries are made and balances are maintained.,البنود (أو المجموعات) التي تسجّل عليها القيود المحاسبية وتحفظ أرصدتها.
-Hidden Line (Internal Use Only),سطر مخفي (للاستخدام الداخلي فقط)
+Hidden Line (Internal Use Only),سطر مخفي (مقصور على الاستخدام الداخلي)
 Hidden list maintaining the list of contacts linked to Shareholder,قائمة مخفية تحتفظ بجهات الاتصال المرتبطة بالمساهم
 Hide If Zero,إخفاء إذا كان صفرًا
 Hide Unavailable Items,إخفاء الأصناف غير المتوفرة
@@ -5934,7 +5934,7 @@ Net Total,صافي الإجمالي
 Net Total (Company Currency),صافي الإجمالي (بعملة الشركة)
 New Balance In Base Currency,الرصيد الجديد بالعملة الأساسية
 New Fiscal Year - {0},سنة مالية جديدة - {0}
-New Journal Entry will be posted for the difference amount. The Posting Date can be modified.,سيرحّل قيد يومية جديد بمبلغ الفرق. ويمكن تعديل تاريخ الترحيل.
+New Journal Entry will be posted for the difference amount. The Posting Date can be modified.,سيرحّل قيد يومية جديد بمبلغ الفرق، ويمكن تعديل تاريخ الترحيل.
 New release date should be in the future,يجب أن يكون تاريخ رفع التعليق الجديد في المستقبل
 New {0} pricing rules are created,تم إنشاء {0} من قواعد التسعير الجديدة
 No <strong>Account Data</strong> row found,لم يعثر على صف <strong>بيانات الحساب</strong>
@@ -5978,11 +5978,11 @@ On Previous Row Amount,على مبلغ الصف السابق
 One customer can be part of only single Loyalty Program.,لا ينتمي العميل إلا إلى برنامج ولاء واحد.
 Only 'Payment Entries' made against this advance account are supported.,لا تدعم إلا 'سندات الدفع' المنشأة مقابل حساب الدفعات المقدمة هذا.
 Only CSV and Excel files can be used to for importing data. Please check the file format you are trying to upload,لا يمكن استخدام سوى ملفات CSV وExcel لاستيراد البيانات. يلزم التحقق من صيغة الملف المراد رفعه
-Only Deduct Tax On Excess Amount ,استقطاع الضريبة على المبلغ الزائد فقط 
-Only Include Allocated Payments,تضمين المدفوعات المخصصة فقط
+Only Deduct Tax On Excess Amount ,الاقتصار على استقطاع الضريبة من المبلغ الزائد 
+Only Include Allocated Payments,الاقتصار على تضمين المدفوعات المخصصة
 Only Parent can be of type {0},لا يمكن أن يكون من النوع {0} إلا الحساب الرئيسي
-Only show Customer of these Customer Groups,إظهار عملاء مجموعات العملاء هذه فقط
-Only show Items from these Item Groups,إظهار الأصناف من مجموعات الأصناف هذه فقط
+Only show Customer of these Customer Groups,الاقتصار على إظهار عملاء مجموعات العملاء هذه
+Only show Items from these Item Groups,الاقتصار على إظهار أصناف مجموعات الأصناف هذه
 Opening & Closing,الافتتاح والإقفال
 Opening (Dr),افتتاحي (مدين)
 Opening Accumulated Depreciation,الإهلاك المتراكم الافتتاحي
@@ -6318,7 +6318,7 @@ Reconciliation queue size,حجم قائمة انتظار التسوية
 Recurse Over Qty cannot be less than 0,لا يمكن أن تكون كمية التكرار أقل من 0
 Redeem Loyalty Points,استبدال نقاط الولاء
 Redeemed Points,النقاط المستبدلة
-Redemption,استبدال
+Redemption,الاستبدال
 Redemption Account,حساب الاستبدال
 Redemption Cost Center,مركز تكلفة الاستبدال
 Redemption Date,تاريخ الاستبدال
@@ -6331,7 +6331,7 @@ Reference No is mandatory if you entered Reference Date,رقم المرجع إل
 Reference Number,رقم المرجع
 Reference Row,الصف المرجعي
 Reference Row #,الصف المرجعي #
-References {0} of type {1} had no outstanding amount left before submitting the Payment Entry. Now they have a negative outstanding amount.,المراجع {0} من النوع {1} لم يكن لها أي مبلغ مستحق قبل اعتماد سند الدفع. والآن أصبح لها مبلغ مستحق سالب.
+References {0} of type {1} had no outstanding amount left before submitting the Payment Entry. Now they have a negative outstanding amount.,المراجع {0} من النوع {1} لم يكن لها أي مبلغ مستحق قبل اعتماد سند الدفع، وأصبح لها الآن مبلغ مستحق سالب.
 Refresh Plaid Link,إعادة تحميل رابط Plaid
 Regular,عادي
 Rejected Serial and Batch Bundle,حزمة الرقم التسلسلي والتشغيلة المرفوضة
@@ -6782,7 +6782,7 @@ Utility Expenses,مصروفات المرافق
 UTM Analytics,تحليلات UTM
 Valid from and valid upto fields are mandatory for the cumulative,"حقلا ""صالح من"" و""صالح حتى"" إلزاميان للحد التراكمي"
 Valid From must be after {0} as last GL Entry against the cost center {1} posted on this date,"يجب أن يكون ""صالح من"" بعد {0} لأن آخر قيد في دفتر الأستاذ مقابل مركز التكلفة {1} رحّل في هذا التاريخ"
-Valuation rate for the item as per Sales Invoice (Only for Internal Transfers),سعر تقييم الصنف وفقًا لفاتورة المبيعات (للتحويلات الداخلية فقط)
+Valuation rate for the item as per Sales Invoice (Only for Internal Transfers),سعر تقييم الصنف وفقًا لفاتورة المبيعات (يقتصر على التحويلات الداخلية)
 Value After Depreciation,القيمة بعد الإهلاك
 Value of New Capitalized Asset,قيمة الأصل المرسمل الجديد
 Value of Scrapped Asset,قيمة الأصل المخرّد
@@ -6820,7 +6820,7 @@ Write Off Based On,الشطب بناء على
 Write Off Cost Center,مركز تكلفة الشطب
 Write Off Difference Amount,شطب مبلغ الفرق
 Write Off Entry,قيد شطب
-Writeoff,شطب
+Writeoff,الشطب
 Year End Date,تاريخ نهاية السنة
 Year Name,اسم السنة
 Year Start Date,تاريخ بداية السنة
@@ -6964,7 +6964,7 @@ Completion Date,تاريخ الإنجاز
 Completion Date can not be before Failure Date. Please adjust the dates accordingly.,لا يمكن أن يكون تاريخ الإنجاز قبل تاريخ التعطل. يلزم تعديل التواريخ وفقا لذلك.
 Composite Asset,أصل مركب
 Composite Component,مكون مركب
-Connection,اتصال
+Connection,الاتصال
 Consumed Items Cost,تكلفة الأصناف المستهلكة
 Consumed Stock Items,أصناف المخزون المستهلكة
 "Consumed Stock Items, Consumed Asset Items or Consumed Service Items is mandatory for Capitalization",أصناف المخزون المستهلكة أو الأصول المستهلكة أو الأصناف الخدمية المستهلكة إلزامية للرسملة
@@ -7230,8 +7230,8 @@ Failed to run rules evaluation,فشل تشغيل تقييم القواعد
 Failed to update auto classify transactions settings,فشل تحديث إعدادات التصنيف التلقائي للحركات
 Failed to update rule priorities,فشل تحديث أولويات القواعد
 Filter by amount,التصفية حسب المبلغ
-"For example, if set to 4, the system will try to find matching transactions in other banks 4 days before and after the transaction date. This is because transactions can clear on different days on different bank accounts.",على سبيل المثال، إذا عيّنت القيمة 4، فسيحاول النظام إيجاد الحركات المطابقة في البنوك الأخرى قبل تاريخ الحركة وبعده بـ 4 أيام. ذلك لأن مقاصة الحركات قد تتم في أيام مختلفة في الحسابات البنكية المختلفة.
-"For example, if set to 4, the system will try to find matching transfer transactions in other banks 4 days before and after the transaction date. This is because transactions can clear on different days on different bank accounts.",على سبيل المثال، إذا عيّنت القيمة 4، فسيحاول النظام إيجاد حركات التحويل المطابقة في البنوك الأخرى قبل تاريخ الحركة وبعده بـ 4 أيام. ذلك لأن مقاصة الحركات قد تتم في أيام مختلفة في الحسابات البنكية المختلفة.
+"For example, if set to 4, the system will try to find matching transactions in other banks 4 days before and after the transaction date. This is because transactions can clear on different days on different bank accounts.",على سبيل المثال، عند تعيين القيمة 4 يحاول النظام إيجاد الحركات المطابقة في البنوك الأخرى خلال 4 أيام قبل تاريخ الحركة وبعده، لأن مقاصة الحركات قد تجري في أيام مختلفة بين الحسابات البنكية.
+"For example, if set to 4, the system will try to find matching transfer transactions in other banks 4 days before and after the transaction date. This is because transactions can clear on different days on different bank accounts.",على سبيل المثال، عند تعيين القيمة 4 يحاول النظام إيجاد حركات التحويل المطابقة في البنوك الأخرى خلال 4 أيام قبل تاريخ الحركة وبعده، لأن مقاصة الحركات قد تجري في أيام مختلفة بين الحسابات البنكية.
 "For PDF statements, we auto-detect the tables on each page. You can then confirm each detected table, map its columns, and exclude anything that is not transactions (e.g. ads or summaries). Password-protected PDFs are supported - the password is saved on the bank account and reused.",بالنسبة لكشوف الحساب بصيغة PDF، يكتشف النظام الجداول تلقائيا في كل صفحة. ثم يمكن تأكيد كل جدول مكتشف وتعيين أعمدته واستبعاد كل ما ليس حركات (مثل الإعلانات أو الملخصات). ملفات PDF المحمية بكلمة مرور مدعومة، وتحفظ كلمة المرور في الحساب البنكي ويعاد استخدامها.
 Force Clear,فرض المقاصة
 Force Clear Voucher,فرض مقاصة السند
@@ -7396,7 +7396,7 @@ Select row {0},تحديد الصف {0}
 Set closing balance as per bank statement,تعيين الرصيد الختامي وفق كشف الحساب البنكي
 Set the clearance date for this voucher without reconciling with a bank transaction.,تعيين تاريخ المقاصة لهذا السند دون تسويته مع حركة بنكية.
 Set up rules to automatically classify transactions. Drag and drop rules to reorder their priority.,إعداد القواعد لتصنيف الحركات تلقائيا. يمكن سحب القواعد وإفلاتها لإعادة ترتيب أولويتها.
-Show Only Exact Amount,عرض المبلغ المطابق فقط
+Show Only Exact Amount,الاقتصار على عرض المبلغ المطابق
 Single Account,حساب واحد
 Spent,منصرف
 Split across {} accounts,مقسم على {} حسابات
@@ -7429,7 +7429,7 @@ There is one unreconciled transaction before {0}.,توجد حركة واحدة �
 There was an error while importing the bank statement.,حدث خطأ أثناء استيراد كشف الحساب البنكي.
 There was an error while performing the action.,حدث خطأ أثناء تنفيذ الإجراء.
 There was an error.,حدث خطأ.
-"This can contain ""CR""/""DR"" values or positive/negative values. You could also have a separate column for CR/DR.","يمكن أن يحتوي على القيمتين ""CR""/""DR"" أو على قيم موجبة/سالبة. ويمكن أيضًا تخصيص عمود منفصل لـ CR/DR."
+"This can contain ""CR""/""DR"" values or positive/negative values. You could also have a separate column for CR/DR.","يمكن أن يحتوي على القيمتين ""CR""/""DR"" أو على قيم موجبة/سالبة، ويمكن أيضًا تخصيص عمود منفصل لـ CR/DR."
 This is a formula based value.,هذه قيمة مبنية على صيغة.
 This is auto computed to balance the journal entry.,تحتسب هذه القيمة تلقائيًا لموازنة قيد اليومية.
 This is not a valid formula. Check the variable used in the formula.,هذه صيغة غير صالحة. تحقق من المتغير المستخدم في الصيغة.
@@ -7588,7 +7588,7 @@ For individual supplier,لكل مورد على حدة
 From and To Dates are required.,تاريخ البداية وتاريخ النهاية مطلوبان.
 "Frozen suppliers block new transactions and ledger entries until unfrozen. Only users with the role set in Company's ""Roles Allowed to Set and Edit Frozen Account Entries"" can transact.","يمنع الموردون المجمدون المعاملات الجديدة وقيود دفتر الأستاذ حتى إلغاء تجميدهم. لا يتعامل معهم إلا المستخدمون الذين لديهم الدور المحدد في إعداد الشركة ""الأدوار المسموح لها بتعيين قيود الحسابات المجمدة وتعديلها""."
 General information about your Supplier,معلومات عامة عن المورد
-Get Items from Material Requests against this Supplier,الحصول على الأصناف من طلبات المواد الخاصة بهذا المورد
+Get Items from Material Requests against this Supplier,الحصول على الأصناف من طلبات المواد المرتبطة بهذا المورد
 Get Suppliers By,الحصول على الموردين حسب
 Has Unit Price Items,يحتوي على أصناف بسعر الوحدة
 How often should project be updated of Total Purchase Cost ?,تكرار تحديث إجمالي تكلفة الشراء في المشروع؟
@@ -7686,7 +7686,7 @@ Requested Items to Order and Receive,الأصناف المطلوبة للطلب 
 Requesting Site,الموقع الطالب
 Requestor,مقدم الطلب
 Required By,مطلوب بحلول
-Required Date,مطلوبة بتاريخ
+Required Date,تاريخ الاحتياج
 Required Qty,الكمية اللازمة
 "Reselect, if the chosen address is edited after save",يلزم إعادة التحديد إذا عدل العنوان المختار بعد الحفظ
 "Reselect, if the chosen contact is edited after save",يلزم إعادة التحديد إذا عدلت جهة الاتصال المختارة بعد الحفظ
@@ -8227,7 +8227,7 @@ Please select item code,يلزم تحديد رمز الصنف
 Please select Start Date and End Date for Item {0},يلزم تحديد تاريخ البدء وتاريخ الانتهاء للصنف {0}
 "Reference: {0}, Item Code: {1} and Customer: {2}",المرجع: {0}، رمز الصنف: {1} والعميل: {2}
 "Row {0}: To set {1} periodicity, difference between from and to date must be greater than or equal to {2}",الصف {0}: لتعيين دورية {1}، يجب أن يكون الفرق بين تاريخي البداية والنهاية أكبر من أو يساوي {2}
-Scheduled Date,التاريخ المجدول
+Scheduled Date,تاريخ الجدولة
 Serial No {0} does not belong to Item {1},الرقم التسلسلي {0} لا ينتمي إلى الصنف {1}
 Serial No {0} does not exist,الرقم التسلسلي {0} غير موجود
 Serial No {0} is under maintenance contract upto {1},الرقم التسلسلي {0} مشمول بعقد صيانة حتى {1}
@@ -8445,7 +8445,7 @@ Get Actual Demand,جلب الطلب الفعلي
 Get Finished Goods,جلب المنتجات التامة
 Get Finished Goods for Manufacture,جلب المنتجات التامة للتصنيع
 Get Items for Purchase / Transfer,جلب الأصناف للشراء / النقل
-Get Items for Purchase Only,جلب الأصناف للشراء فقط
+Get Items for Purchase Only,الاقتصار على جلب أصناف الشراء
 Get Material Request,جلب طلب المواد
 Get Material Requests,جلب طلبات المواد
 Get Raw Materials Cost from Consumption Entry,جلب تكلفة المواد الخام من حركة الاستهلاك
@@ -8955,8 +8955,8 @@ Working,قيد العمل
 You are not permitted to create a Task for Project {0},غير مسموح بإنشاء مهمة للمشروع {0}
 You cannot delete Project Type 'External',لا يمكن حذف نوع المشروع 'خارجي'
 {0}%,{0}%
-{0}'s {1} cannot be after {2}'s Expected End Date.,لا يمكن أن يكون {1} الخاص بـ {0} بعد تاريخ الانتهاء المتوقع لـ {2}.
-{0}'s {1} cannot be before {2}'s Expected Start Date.,لا يمكن أن يكون {1} الخاص بـ {0} قبل تاريخ البدء المتوقع لـ {2}.
+{0}'s {1} cannot be after {2}'s Expected End Date.,لا يمكن أن يتجاوز {1} في {0} تاريخ الانتهاء المتوقع لـ {2}.
+{0}'s {1} cannot be before {2}'s Expected Start Date.,لا يمكن أن يسبق {1} في {0} تاريخ البدء المتوقع لـ {2}.
  BOM,قائمة المواد
  Item, صنف
  Phantom Item, صنف وهمي
@@ -9004,7 +9004,7 @@ Either Workstation or Workstation Type is mandatory,يجب تحديد محطة �
 Enable <b>{0}</b> on the Item master to proceed with {1} inspection.,يلزم تفعيل <b>{0}</b> في بيانات الصنف الرئيسية لمتابعة فحص {1}.
 Finished Good Item,صنف المنتج التام
 Finished Good Item Qty,كمية صنف المنتج التام
-"For 'Product Bundle' items, Warehouse, Serial No and Batch No will be considered from the 'Packing List' table. If Warehouse and Batch No are same for all packing items for any 'Product Bundle' item, those values can be entered in the main Item table, values will be copied to 'Packing List' table.",بالنسبة لأصناف 'حزمة المنتجات'، يؤخذ المستودع والرقم التسلسلي ورقم التشغيلة من جدول 'قائمة التعبئة'. وإذا كان المستودع ورقم التشغيلة متطابقين لجميع أصناف التعبئة لأي صنف من 'حزمة المنتجات'، فيمكن إدخال هذه القيم في جدول الأصناف الرئيسي، وستنسخ القيم إلى جدول 'قائمة التعبئة'.
+"For 'Product Bundle' items, Warehouse, Serial No and Batch No will be considered from the 'Packing List' table. If Warehouse and Batch No are same for all packing items for any 'Product Bundle' item, those values can be entered in the main Item table, values will be copied to 'Packing List' table.",بالنسبة لأصناف 'حزمة المنتجات'، يؤخذ المستودع والرقم التسلسلي ورقم التشغيلة من جدول 'قائمة التعبئة'. إذا كان المستودع ورقم التشغيلة متطابقين لجميع أصناف التعبئة لأي صنف من 'حزمة المنتجات'، فيمكن إدخال هذه القيم في جدول الأصناف الرئيسي، وستنسخ القيم إلى جدول 'قائمة التعبئة'.
 "For the new {0} to take effect, would you like to clear the current {1}?",لكي يسري مفعول {0} الجديد، تأكيد مسح {1} الحالي؟,Clear payment terms template and/or payment schedule when due date is changed
 Get Items from Product Bundle,جلب الأصناف من حزمة المنتجات
 How big is the team?,ما حجم الفريق؟
@@ -9190,7 +9190,7 @@ Available Stock,المخزون المتاح
 Available Stock for Packing Items,المخزون المتاح للتعبئة
 Billed Amt,المبلغ المفوتر
 Billing Status,حالة الفوترة
-"Blocks new transactions and further accounting entries on this customer's account. Only users with the role set in Company's ""Roles Allowed to Set and Edit Frozen Account Entries"" can transact.","يحظر المعاملات الجديدة والقيود المحاسبية الإضافية على حساب هذا العميل. ولا يمكن إجراء المعاملات إلا للمستخدمين الذين لديهم الدور المحدد في حقل ""الأدوار المسموح لها بتعيين وتعديل قيود الحسابات المجمدة"" في الشركة."
+"Blocks new transactions and further accounting entries on this customer's account. Only users with the role set in Company's ""Roles Allowed to Set and Edit Frozen Account Entries"" can transact.","يحظر المعاملات الجديدة والقيود المحاسبية الإضافية على حساب هذا العميل، ولا يستطيع إجراء المعاملات إلا المستخدمون الذين لديهم الدور المحدد في حقل ""الأدوار المسموح لها بتعيين وتعديل قيود الحسابات المجمدة"" في الشركة."
 Blocks this customer from being used on any new transaction.,يمنع استخدام هذا العميل في أي معاملة جديدة.
 Bundle Items,أصناف الحزمة
 Bypass credit check at Sales Order,تخطي التحقق من الائتمان عند أمر البيع
@@ -9248,7 +9248,7 @@ Enable discount accounting for selling,تفعيل محاسبة الخصم للم
 "Enable this option to permit the use of negative rates for items in sales transactions. This setting is useful for applying substantial discounts, processing refunds or returns, and handling special promotional pricing.",يتيح تفعيل هذا الخيار استخدام أسعار سالبة للأصناف في معاملات المبيعات. يفيد هذا الإعداد في تطبيق خصومات كبيرة، ومعالجة المبالغ المستردة أو المرتجعات، والتعامل مع التسعير الترويجي الخاص.
 Enable this to block transactions where the selling price is less than the purchase or valuation rate,يحظر تفعيل هذا الخيار المعاملات التي يقل فيها سعر البيع عن سعر الشراء أو سعر التقييم
 Enable tracking sales commissions,تفعيل تتبع عمولات المبيعات
-"Enable Urchin Tracking Module parameters in Quotation, Sales Order, Sales Invoice, POS Invoice, Lead,  and Delivery Note.",تفعيل معلمات Urchin Tracking Module في عرض السعر، وأمر البيع، وفاتورة المبيعات، وفاتورة نقطة البيع، والعميل المحتمل، وسند التسليم.
+"Enable Urchin Tracking Module parameters in Quotation, Sales Order, Sales Invoice, POS Invoice, Lead,  and Delivery Note.",تفعيل معلمات وحدة التتبع في عرض السعر، وأمر البيع، وفاتورة المبيعات، وفاتورة نقطة البيع، والعميل المحتمل، وسند التسليم.
 Enable UTM,تفعيل UTM
 Ensure Delivery Based on Produced Serial No,ضمان التسليم بناء على الرقم التسلسلي المنتج
 Enter amount to be redeemed.,إدخال المبلغ المراد استبداله.
@@ -9426,7 +9426,7 @@ Serial numbers unavailable for Item {0} under warehouse {1}. Please try changing
 Set incoming rate as zero for expired Batch,تعيين سعر الوارد صفرًا للتشغيلة المنتهية الصلاحية
 Set Supplier,تعيين المورد
 Set Warehouse,تعيين المستودع
-Show only the Immediate Upcoming Term,إظهار شرط الدفع القادم مباشرة فقط
+Show only the Immediate Upcoming Term,الاقتصار على إظهار شرط الدفع القادم مباشرة
 Show Return Entries,إظهار قيود الإرجاع
 Skip Delivery Note,تخطي سند التسليم
 SO Qty,كمية أمر البيع
@@ -9450,9 +9450,9 @@ Total Items,إجمالي الأصناف
 Total Message(s),إجمالي الرسائل
 Total Order Considered,إجمالي الأوامر المحتسبة
 Total Picked Quantity {0} is more than ordered qty {1}. You can set the Over Picking Allowance in Stock Settings.,إجمالي الكمية المنتقاة {0} أكبر من الكمية المطلوبة {1}. يمكن ضبط نسبة السماح بالانتقاء الزائد في إعدادات المخزون.
-"Transactions are blocked when the outstanding balance exceeds the credit limit. When Restrict Customer Over Billing is enabled, new invoices are also blocked when the customer's overdue amount exceeds the Overdue Limit.",تحظر المعاملات عندما يتجاوز الرصيد المستحق الحد الائتماني. وعند تفعيل تقييد الفوترة الزائدة للعميل، تحظر الفواتير الجديدة أيضًا عندما يتجاوز المبلغ المتأخر على العميل حد التأخر.
+"Transactions are blocked when the outstanding balance exceeds the credit limit. When Restrict Customer Over Billing is enabled, new invoices are also blocked when the customer's overdue amount exceeds the Overdue Limit.",تحظر المعاملات عندما يتجاوز الرصيد المستحق الحد الائتماني. عند تفعيل تقييد الفوترة الزائدة للعميل، تحظر الفواتير الجديدة أيضًا عندما يتجاوز المبلغ المتأخر على العميل حد التأخر.
 Use prices from Default Price List as fallback,استخدام أسعار قائمة الأسعار الافتراضية بديلًا احتياطيًا
-"Users listed here can log into the customer portal to view their orders, invoices, and deliveries.",يمكن للمستخدمين المدرجين هنا تسجيل الدخول إلى بوابة العملاء لعرض أوامرهم وفواتيرهم وعمليات التسليم الخاصة بهم.
+"Users listed here can log into the customer portal to view their orders, invoices, and deliveries.",يمكن للمستخدمين المدرجين هنا تسجيل الدخول إلى بوابة العملاء لعرض أوامرهم وفواتيرهم وعمليات تسليمهم.
 Valid till date cannot be before transaction date,لا يمكن أن يكون تاريخ انتهاء الصلاحية قبل تاريخ المعاملة
 Validate selling price for Item against purchase or valuation rate,التحقق من سعر بيع الصنف مقابل سعر الشراء أو سعر التقييم
 Validity period of this quotation has ended.,انتهت فترة صلاحية عرض السعر هذا.
@@ -9530,7 +9530,7 @@ Bushel (US Dry Level),بوشل (أمريكي جاف)
 Calorie (It),سعرة حرارية (IT)
 Calorie (Th),سعرة حرارية (Th)
 "Can't change the valuation method, as there are transactions against some items which do not have its own valuation method",لا يمكن تغيير طريقة التقييم، حيث توجد معاملات على بعض الأصناف التي لا تملك طريقة تقييم خاصة بها
-Cannot add child table {0} to deletion list. Child tables are automatically deleted with their parent DocTypes.,لا يمكن إضافة الجدول الفرعي {0} إلى قائمة الحذف. تحذف الجداول الفرعية تلقائيًا مع أنواع المستندات الرئيسية الخاصة بها.
+Cannot add child table {0} to deletion list. Child tables are automatically deleted with their parent DocTypes.,لا يمكن إضافة الجدول الفرعي {0} إلى قائمة الحذف. تحذف الجداول الفرعية تلقائيًا مع أنواع المستندات الرئيسية التابعة لها.
 Cannot delete protected core DocType: {0},لا يمكن حذف نوع المستند الأساسي المحمي: {0}
 Cannot delete virtual DocType: {0}. Virtual DocTypes do not have database tables.,لا يمكن حذف نوع المستند الظاهري: {0}. أنواع المستندات الظاهرية ليس لها جداول في قاعدة البيانات.
 "Cannot disable perpetual inventory, as there are existing Stock Ledger Entries for the company {0}. Please cancel the stock transactions first and try again.",لا يمكن تعطيل الجرد المستمر، لوجود قيود دفتر أستاذ المخزون للشركة {0}. يرجى إلغاء حركات المخزون أولاً ثم المحاولة مرة أخرى.
@@ -9953,7 +9953,7 @@ A Packing Slip can only be created for Draft Delivery Note.,لا يمكن إنش
 A quality inspection must be completed before generating a Delivery Note for this item.,يجب إكمال فحص الجودة قبل إنشاء سند تسليم لهذا الصنف.
 A quality inspection must be completed before generating a Purchase Receipt for this item.,يجب إكمال فحص الجودة قبل إنشاء سند استلام مشتريات لهذا الصنف.
 A separate Purchase Order is created for each Supplier.,ينشأ أمر شراء مستقل لكل مورد.
-Abbreviation,اختصار
+Abbreviation,الاختصار
 Acceptance Criteria Formula,صيغة معيار القبول
 Acceptance Criteria Value,قيمة معيار القبول
 "According to the BOM {0}, the Item '{1}' is missing in the stock entry.",وفقًا لقائمة المواد {0}، الصنف '{1}' غير موجود في حركة المخزون.
@@ -10161,7 +10161,7 @@ Current Valuation Rate,سعر التقييم الحالي
 Customer Items,أصناف العميل
 Customer PO,أمر شراء العميل
 Customer Provided Item Cost,تكلفة الصنف المقدم من العميل
-Customer's Purchase Order No,رقم أمر الشراء الخاص بالعميل
+Customer's Purchase Order No,رقم أمر شراء العميل
 Default BOM,قائمة المواد الافتراضية
 Default BOM ({0}) must be active for this item or its template,يجب أن تكون قائمة المواد الافتراضية ({0}) نشطة لهذا الصنف أو قالبه
 Default Buying Cost Center,مركز التكلفة الافتراضي للشراء
@@ -10299,7 +10299,7 @@ Have default Naming Series for Batch ID?,هل توجد سلسلة ترقيم ا�
 Height (cm),الارتفاع (سم)
 I - J,ط - ي
 I - K,ط - ك
-Identification of the package for the delivery (for print),تعريف الطرد الخاص بالتسليم (للطباعة)
+Identification of the package for the delivery (for print),تعريف طرد التسليم (للطباعة)
 "If blank, parent Warehouse Account or company default will be considered in transactions",إذا كان فارغًا، فسيعتمد حساب المستودع الرئيسي أو الحساب الافتراضي للشركة في المعاملات
 "If checked, picked qty won't automatically be fulfilled on submit of pick list.",في حال تحديده، لن تستوفى الكمية المنتقاة تلقائيًا عند اعتماد قائمة الانتقاء.
 If enabled then system won't apply the pricing rule on the delivery note which will be create from the pick list,في حال تفعيله، لن يطبق النظام قاعدة التسعير على سند التسليم الذي ينشأ من قائمة الانتقاء
@@ -10316,7 +10316,7 @@ If enabled then system won't override the picked qty / batches / serial numbers 
 If more than one package of the same type (for print),إذا وجد أكثر من طرد من النوع نفسه (للطباعة)
 "If not, you can Cancel / Submit this entry",إن لم يكن كذلك، يمكن إلغاء هذا الإدخال أو اعتماده
 "If the item is transacting as a Zero Valuation Rate item in this entry, please enable 'Allow Zero Valuation Rate' in the {0} Item table.",إذا كان الصنف يعامل في هذا الإدخال كصنف بسعر تقييم صفري، فيرجى تفعيل 'السماح بسعر تقييم صفري' في جدول أصناف {0}.
-"If this item has variants, then it cannot be selected in sales orders etc.",إذا كان لهذا الصنف متغيرات، فلا يمكن تحديده في أوامر البيع وغيرها
+"If this item has variants, then it cannot be selected in sales orders etc.",إذا كان لهذا الصنف متغيرات، فلا يمكن تحديده في أوامر البيع وغيرها.
 "Image in the description has been removed. To disable this behavior, uncheck ""{0}"" in {1}.","أزيلت الصورة من الوصف. لتعطيل هذا السلوك، يلزم إلغاء تحديد ""{0}"" في {1}."
 Import in Bulk,استيراد جماعي
 In Production,قيد الإنتاج
@@ -10594,7 +10594,7 @@ Priority cannot be lesser than 1.,لا يمكن أن تكون الأولوية �
 Process Loss,فاقد العملية
 Product Bundle Balance,رصيد حزمة المنتجات
 Product Bundle Component,مكون حزمة المنتجات
-product bundle item row's name in sales order. Also indicates that picked item is to be used for a product bundle,اسم صف صنف حزمة المنتجات في أمر البيع. ويشير أيضًا إلى أن الصنف المنتقى سيستخدم في حزمة منتجات
+product bundle item row's name in sales order. Also indicates that picked item is to be used for a product bundle,اسم صف صنف حزمة المنتجات في أمر البيع، ويشير أيضًا إلى أن الصنف المنتقى سيستخدم في حزمة منتجات
 Product Bundle Parent,الصنف الرئيسي لحزمة المنتجات
 Projected On Hand,الكمية المتوقعة المتوفرة
 Prompt Qty,طلب إدخال الكمية
@@ -10660,7 +10660,7 @@ Reorder level based on Warehouse,حد إعادة الطلب حسب المستو�
 Reorder Qty,كمية إعادة الطلب
 Repost Item Valuation,إعادة ترحيل تقييم الصنف
 Repost Item Valuation restarted for selected failed records.,أعيد تشغيل إعادة ترحيل تقييم الصنف للسجلات الفاشلة المحددة.
-Repost Only Accounting Ledgers,إعادة ترحيل دفاتر الأستاذ المحاسبية فقط
+Repost Only Accounting Ledgers,الاقتصار على إعادة ترحيل دفاتر الأستاذ المحاسبية
 Reposting Data File,ملف بيانات إعادة الترحيل
 Reposting Entries,قيود إعادة الترحيل
 Reposting entries created: {0},قيود إعادة الترحيل المنشأة: {0}
@@ -10842,7 +10842,7 @@ Stock Closing Entry {0} belongs to a closed accounting period. Cancel the Period
 "Stock Closing Entry {0} has been queued for processing, system will take sometime to complete it.",أضيف قيد إقفال المخزون {0} إلى قائمة الانتظار للمعالجة، وسيستغرق النظام بعض الوقت لإكماله.
 Stock Closing Log,سجل إقفال المخزون
 Stock Entries already created for Work Order {0}: {1},تم إنشاء حركات المخزون مسبقًا لأمر العمل {0}: {1}
-"Stock entries exist with the old account. Changing the account may lead to a mismatch between the warehouse closing balance and the account closing balance. The overall closing balance will still match, but not for the specific account.",توجد قيود مخزون بالحساب القديم. قد يؤدي تغيير الحساب إلى عدم تطابق بين الرصيد الختامي للمستودع والرصيد الختامي للحساب. وسيظل الرصيد الختامي الإجمالي متطابقًا، ولكن ليس للحساب المحدد.
+"Stock entries exist with the old account. Changing the account may lead to a mismatch between the warehouse closing balance and the account closing balance. The overall closing balance will still match, but not for the specific account.",توجد قيود مخزون بالحساب القديم. قد يؤدي تغيير الحساب إلى عدم تطابق بين الرصيد الختامي للمستودع والرصيد الختامي للحساب. سيظل الرصيد الختامي الإجمالي متطابقا، ولكن ليس للحساب المحدد.
 Stock Entry (Outward GIT),حركة مخزون (بضاعة صادرة بالطريق)
 Stock Entry Child,سجل فرعي لحركة المخزون
 Stock Entry Detail,تفاصيل حركة المخزون
@@ -10952,7 +10952,7 @@ Transaction Qty,كمية المعاملة
 Transfer Status,حالة النقل
 Transferred,منقول
 Transferred Qty (in Stock UOM),الكمية المنقولة (بوحدة قياس المخزون)
-Transit,بالطريق
+Transit,قيد النقل
 Transit Entry,حركة مخزون بالطريق
 Transport Receipt Date,تاريخ إيصال النقل
 Transport Receipt No,رقم إيصال النقل
@@ -10990,7 +10990,7 @@ Valuation Rate is mandatory if Opening Stock entered,سعر التقييم إل�
 Valuation Rate Missing,سعر التقييم مفقود
 Valuation Rate required for Item {0} at row {1},سعر التقييم مطلوب للصنف {0} في الصف {1}
 Value Based Inspection,فحص قائم على القيمة
-"Value every outward movement at each Serial No's own incoming rate. If unchecked, the item is valued at Moving Average once stock transactions exist. Cannot be enabled once Serial Nos exist for this item.",تقييم كل حركة صادرة بسعر الوارد الخاص بكل رقم تسلسلي. إذا لم يحدد، يقيّم الصنف بالمتوسط المرجح بعد وجود حركات مخزون. لا يمكن تفعيله بعد وجود أرقام تسلسلية لهذا الصنف.
+"Value every outward movement at each Serial No's own incoming rate. If unchecked, the item is valued at Moving Average once stock transactions exist. Cannot be enabled once Serial Nos exist for this item.",تقييم كل حركة صادرة بسعر الوارد لكل رقم تسلسلي. إذا لم يحدد، يقيّم الصنف بالمتوسط المرجح بعد وجود حركات مخزون. لا يمكن تفعيله بعد وجود أرقام تسلسلية لهذا الصنف.
 Variant,متغير
 Variant Based On,المتغير بناء على
 Variant creation has been queued.,تمت إضافة إنشاء المتغيرات إلى قائمة الانتظار.
@@ -11233,7 +11233,7 @@ Out of stock,نفد من المخزون
 Project Progress:,نسبة إنجاز المشروع:
 Qty ,الكمية 
 Quotations: ,عروض الأسعار: 
-Reqd By Date,مطلوبة بتاريخ
+Reqd By Date,تاريخ الاحتياج
 Savings,التوفير
 See All Articles,عرض جميع المقالات
 See all open tickets,عرض جميع التذاكر المفتوحة
@@ -11341,7 +11341,7 @@ years,سنوات
 {0} completed {1} {2},أكمل {0} {1} {2}
 Add Expense,إضافة مصروف
 Add Tax,إضافة ضريبة
-Approval,موافقة
+Approval,الموافقة
 Approved,موافق عليه
 Are you sure you want to delete the attachment,تأكيد حذف المرفق
 Are you sure you want to delete the {0},تأكيد حذف {0}؟
@@ -11542,7 +11542,7 @@ Applicable Salary Components,مكونات الراتب المطبقة
 Applicant for a Job,متقدم لوظيفة
 Applicant Name,اسم مقدم الطلب
 Applicant Rating,تقييم مقدم الطلب
-Application,طلب
+Application,الطلب
 Apply for Public Holiday,تطبيق على العطلات الرسمية
 Apply for Weekend,تطبيق على عطلة نهاية الأسبوع
 Appraisal creation is queued. It may take a few minutes.,إنشاء تقييمات الأداء في قائمة الانتظار. قد يستغرق ذلك بضع دقائق.
@@ -11591,7 +11591,7 @@ Average Feedback Score,متوسط درجة الملاحظات
 Average Rating,متوسط التقييم
 Avg Feedback Score,متوسط درجة الملاحظات
 Avg Utilization,متوسط الاستخدام
-Avg Utilization (Billed Only),متوسط الاستخدام (المفوتر فقط)
+Avg Utilization (Billed Only),متوسط الاستخدام (يقتصر على المفوتر)
 Backdated Leave Application is restricted. Please set the {} in {},طلب الإجازة بتاريخ سابق مقيد. يرجى تعيين {} في {}
 Billed Hours,الساعات المفوترة
 Billed Hours (B),الساعات المفوترة (B)
@@ -11810,7 +11810,7 @@ Incorrect Weightage Allocation,توزيع أوزان غير صحيح
 "Indicates the number of leaves that cannot be encashed from the leave balance. E.g. with a leave balance of 10 and 4 Non-Encashable Leaves, you can encash 6, while the remaining 4 can be carried forward or expired",يحدد عدد الإجازات التي لا يمكن تعويضها نقدا من رصيد الإجازات. مثال: إذا كان رصيد الإجازات 10 والإجازات غير القابلة للتعويض النقدي 4، فيمكن تعويض 6 نقدا، بينما يمكن ترحيل الإجازات الـ4 المتبقية أو انتهاء صلاحيتها
 Insufficient Balance,رصيد غير كاف
 Insufficient leave balance for Leave Type {0},رصيد الإجازات غير كاف لنوع الإجازة {0}
-Interview,مقابلة
+Interview,المقابلة
 Interview Detail,تفاصيل المقابلة
 Interview Details,تفاصيل المقابلة
 Interview Feedback,تقييم المقابلة
@@ -12038,7 +12038,7 @@ Processing Requests,جار معالجة الطلبات
 Processing Requests...,جار معالجة الطلبات...
 Profit,الربح
 Project Profitability,ربحية المشروع
-Promotion,ترقية
+Promotion,الترقية
 Public Holiday Multiplier,معامل العطلات الرسمية
 Publish Applications Received,نشر الطلبات المستلمة
 Publish Salary Range,نشر نطاق الراتب
@@ -12313,11 +12313,11 @@ An Arrear document already exists for employee {0} with salary structure {1} in 
 Annual Taxable Amount,المبلغ السنوي الخاضع للضريبة
 Applicable Earnings Component,مكون الاستحقاقات المطبق
 Are you sure you want to email the selected salary slips?,تأكيد إرسال قسائم الرواتب المحددة بالبريد الإلكتروني؟
-Arrear,فروقات
+Arrear,الفروقات
 Arrear Component,مكون الفروقات
 Arrear Component cannot be set for Salary Components based on taxable salary.,لا يمكن تعيين مكون الفروقات لمكونات الراتب المبنية على الراتب الخاضع للضريبة.
 Arrear Start Date,تاريخ بداية الفروقات
-Arrears,فروقات
+Arrears,الفروقات
 Assign Salary Structure to {0} employee(s)?,إسناد هيكل الراتب إلى {0} من الموظفين؟
 Assign Structure,إسناد الهيكل
 Assigning Salary Structure,جار إسناد هيكل الراتب
@@ -12331,7 +12331,7 @@ Benefit amount of component {0} should be greater than 0,يجب أن يكون م
 Benefit amount {0} for Salary Component {1} should not be greater than maximum benefit amount {2} set in {3},يجب ألا يتجاوز مبلغ الميزة {0} لمكون الراتب {1} الحد الأقصى لمبلغ الميزة {2} المحدد في {3}
 Benefit Details,تفاصيل الميزة
 Benefits,المزايا
-Bonus,مكافأة
+Bonus,المكافأة
 Branch: {0},الفرع: {0}
 Bulk Assignments,إسنادات جماعية
 Bulk Salary Structure Assignment,الإسناد الجماعي لهيكل الراتب
@@ -12393,7 +12393,7 @@ Enter yearly benefit amounts,أدخل مبالغ المزايا السنوية
 Error in formula or condition,خطأ في الصيغة أو الشرط
 Error in formula or condition: {0} in Income Tax Slab,خطأ في الصيغة أو الشرط: {0} في شرائح ضريبة الدخل
 Error while evaluating the {doctype} {doclink} at row {row_id}. <br><br> <b>Error:</b> {error} <br><br> <b>Hint:</b> {description},حدث خطأ أثناء تقييم {doctype} {doclink} في الصف {row_id}. <br><br> <b>الخطأ:</b> {error} <br><br> <b>تلميح:</b> {description}
-Exemption,إعفاء
+Exemption,الإعفاء
 Exemption Proofs,إثباتات الإعفاء
 Exit Details,تفاصيل إنهاء الخدمة
 Expired Leave(s),الإجازات المنتهية
@@ -12422,14 +12422,14 @@ Gross Year To Date(Company Currency),المجمل منذ بداية السنة (
 "If enabled, the component will be considered as a tax component and the amount will be auto-calculated as per the configured income tax slabs",عند التفعيل، يعامل المكون كمكون ضريبي ويحتسب المبلغ تلقائيًا وفق شرائح ضريبة الدخل المعدة
 "If enabled, the component will be considered in the Income Tax Deductions report",عند التفعيل، يدرج المكون في تقرير استقطاعات ضريبة الدخل
 "If enabled, the component will not be displayed in the salary slip if the amount is zero",عند التفعيل، لن يظهر المكون في قسيمة الراتب إذا كان المبلغ صفرًا
-"If enabled, the value specified or calculated in this component will not contribute to the earnings or deductions. However, it's value can be referenced by other components that can be added or deducted. ",عند التفعيل، لن تسهم القيمة المحددة أو المحتسبة في هذا المكون في الاستحقاقات أو الاستقطاعات. ومع ذلك، يمكن الإشارة إلى قيمته من مكونات أخرى يمكن إضافتها أو استقطاعها. 
+"If enabled, the value specified or calculated in this component will not contribute to the earnings or deductions. However, it's value can be referenced by other components that can be added or deducted. ",عند التفعيل، لن تسهم القيمة المحددة أو المحتسبة في هذا المكون في الاستحقاقات أو الاستقطاعات. غير أنه يمكن الإشارة إلى قيمته من مكونات أخرى يمكن إضافتها أو استقطاعها. 
 "If enabled, this component allows to accrue amounts without adding them to earnings. The accrued balance is tracked in the Employee Benefit Ledger and can be paid out later as needed.",عند التفعيل، يتيح هذا المكون استحقاق مبالغ دون إضافتها إلى الاستحقاقات. يتتبّع الرصيد المستحق في دفتر مزايا الموظف ويمكن صرفه لاحقًا حسب الحاجة.
 "If enabled, this component will be included in arrear calculations",عند التفعيل، يدرج هذا المكون في احتساب الفروقات
 "If enabled, total no. of working days will include holidays, and this will reduce the value of Salary Per Day",عند التفعيل، يشمل إجمالي عدد أيام العمل العطلات، مما يقلل قيمة الراتب اليومي
 "If greater than zero, this sets the maximum benefit amount assignable to any employee",إذا كانت القيمة أكبر من صفر، فإنها تحدد الحد الأقصى لمبلغ الميزة الذي يمكن إسناده لأي موظف
 IFSC,IFSC
 "In case of any error during this background process, the system will add a comment about the error on this Payroll Entry and revert to the Submitted status",في حال حدوث أي خطأ أثناء هذه العملية في الخلفية، سيضيف النظام تعليقًا عن الخطأ في مسير الرواتب هذا ويعيده إلى حالة معتمد
-Incentive,حافز
+Incentive,الحافز
 Income from Other Sources,الدخل من مصادر أخرى
 Income Source,مصدر الدخل
 Income Tax Breakup,تفصيل ضريبة الدخل
@@ -12566,7 +12566,7 @@ Sum of benefit amounts {0} exceeds maximum limit of {1},مجموع مبالغ ا
 Sync {0},مزامنة {0}
 Syntax error,خطأ في الصياغة
 Syntax error in condition: {0} in Income Tax Slab,خطأ في الصياغة في الشرط: {0} في شرائح ضريبة الدخل
-Take Exact Completed Years,احتساب السنوات المكتملة فقط
+Take Exact Completed Years,احتساب السنوات المكتملة دون كسور
 Tax Deducted Till Date,الضريبة المستقطعة حتى تاريخه
 Tax Exemption Declaration,إقرار الإعفاء الضريبي
 Tax Setup,إعداد الضرائب
@@ -12720,7 +12720,7 @@ User Remark,ملاحظة المستخدم
 Name,الاسم
 Chargeable,قابل للتحميل
 Unit of Measure (UOM),وحدات القياس
-Feedback,ملاحظات
+Feedback,الملاحظات
 Delete Transactions,حذف المعاملات
 Sales,المبيعات
 Loyalty Program,برنامج الولاء
@@ -12899,9 +12899,9 @@ Pass,تم التحقق,Approver Check
 Blocking,يمنع الاعتماد
 Pending,قيد الانتظار,Approver Check
 Retry,إعادة المحاولة,Approver Check
-No salary slip in the last {0} months,لم يُصرف لهم راتب خلال آخر {0} أشهر
+No salary slip in the last {0} months,لم يصرف لهم راتب خلال الأشهر الأخيرة (عدد الأشهر: {0})
 Employees: {0},عدد الموظفين: {0}
-Last Salary Month,آخر شهر صُرف فيه راتب
+Last Salary Month,آخر شهر صرف فيه راتب
 No salary slip,لا توجد قسيمة راتب
 Open Employee List,فتح قائمة الموظفين
 Hold,معلّق,Employee
@@ -12922,10 +12922,10 @@ Reading attachments,جار قراءة المرفقات
 Review these points in the attachments,راجع هذه النقاط في المرفقات
 Attachments match the request,المرفقات مطابقة للطلب
 Verify attachments,تحقق من المرفقات
-Read {0},قُرئت {0}
+Read {0},تمت القراءة {0}
 Attachments of {0} are not verified.,مرفقات {0} لا تخضع للتحقق.
 Only an approver at the current workflow step can verify the attachments.,التحقق من المرفقات متاح فقط للمعتمد في مرحلة سير العمل الحالية.
-Attachment readings are not kept for {0}.,لا تُحفظ قراءات المرفقات لـ {0}.
+Attachment readings are not kept for {0}.,لا تحفظ قراءات المرفقات لـ {0}.
 Attached without a lock: {0},أرفق بدون قفل: {0},
 Attached separately,مرفق على حدة,
 Cheque No.,رقم الشيك,
@@ -13496,7 +13496,7 @@ Hide this line if amount is zero,إخفاء هذا السطر إذا كان ال
 If <b>Enabled</b> - Reconciliation happens on the <b>Advance Payment posting date</b><br>\nIf <b>Disabled</b> - Reconciliation happens on oldest of 2 Dates: <b>Invoice Date</b> or the <b>Advance Payment posting date</b><br>\n,إذا كان <b>مفعّلاً</b> - تجري المطابقة في <b>تاريخ ترحيل الدفعة المقدمة</b><br>\nإذا كان <b>معطّلاً</b> - تجري المطابقة في أقدم تاريخين من: <b>تاريخ الفاتورة</b> أو <b>تاريخ ترحيل الدفعة المقدمة</b><br>
 "If enabled, formula for <b>Qty to Order</b>: <br>\nRequired Qty (BOM) - <a href=""https://docs.frappe.io/erpnext/user/manual/en/projected-quantity"">Projected Qty</a>. <br> This helps avoid over-ordering.","إذا تم التفعيل، معادلة <b>الكمية المطلوب طلبها</b>: <br>\nالكمية المطلوبة (قائمة المواد) - <a href=""https://docs.frappe.io/erpnext/user/manual/en/projected-quantity"">الكمية المتوقعة</a>. <br> يساعد ذلك على تجنب الطلب الزائد."
 "If enabled, formula for <b>Required Qty</b>: <br>\nRequired Qty (BOM) - <a href=""https://docs.frappe.io/erpnext/user/manual/en/projected-quantity"">Projected Qty</a>. <br> This helps avoid over-ordering.","إذا تم التفعيل، معادلة <b>الكمية المطلوبة</b>: <br>\nالكمية المطلوبة (قائمة المواد) - <a href=""https://docs.frappe.io/erpnext/user/manual/en/projected-quantity"">الكمية المتوقعة</a>. <br> يساعد ذلك على تجنب الطلب الزائد."
-"If enabled, the system will use the inventory account set in the Item Master or Item Group or Brand. Otherwise, it will use the inventory account set in the Warehouse.",في حال تفعيل هذا الخيار، سيستخدم النظام حساب المخزون المحدد في بيانات الصنف الرئيسية أو مجموعة الأصناف أو العلامة التجارية. وإلا، فسيستخدم حساب المخزون المحدد في المستودع.
+"If enabled, the system will use the inventory account set in the Item Master or Item Group or Brand. Otherwise, it will use the inventory account set in the Warehouse.",في حال تفعيل هذا الخيار، سيستخدم النظام حساب المخزون المحدد في بيانات الصنف الرئيسية أو مجموعة الأصناف أو العلامة التجارية، وإلا فسيستخدم حساب المخزون المحدد في المستودع.
 Invalid Price List,قائمة الأسعار غير صالحة
 Invalid Sample Size,حجم العينة غير صالح
 Invalid address,العنوان غير صالح
@@ -14536,7 +14536,7 @@ Collection Percentage,نسبة التحصيل
 Collection at partner's percentage,التحصيل بنسبة الشريك
 Company Collection Percentage,نسبة تحصيل الشركة
 Completed Tenure,المدة المنقضية من القرض
-Corporate Guarantee Only,الضمان المؤسسي فقط
+Corporate Guarantee Only,الضمان المؤسسي دون الإيداع الثابت
 Cost center is mandatory for loans having rate of interest greater than 0,مركز التكلفة إلزامي للقروض التي يكون معدل الفائدة فيها أكبر من 0
 Credit Account is mandatory,الحساب الدائن إلزامي
 Credit Adjustment,تسوية دائنة
@@ -14611,7 +14611,7 @@ FLDG Trigger Date,تاريخ تحفيز ضمان خسائر التعثر الأ�
 FLDG Triggered,تم تحفيز ضمان خسائر التعثر الأولى
 Failed Repayment,سداد فاشل
 Fixed Amount,مبلغ ثابت
-Fixed Deposit Only,الإيداع الثابت فقط
+Fixed Deposit Only,الإيداع الثابت دون الضمان المؤسسي
 "For backdated process loan classification, a Loan account is mandatory.",لمعالجة تصنيف القرض بتاريخ سابق، يجب تحديد حساب القرض.
 Force Update DPD in Loan,فرض تحديث أيام التأخر عن السداد في القرض
 Foreclosure Type,نوع الإغلاق المبكر
@@ -15277,16 +15277,16 @@ Payment Requisition {0} created,تم إنشاء طلب الصرف {0}
 Payment type {0} has no bank file layout.,لا يوجد نموذج ملف بنكي لنوع الدفع {0}.
 Account Holder,صاحب الحساب
 Another person,شخص آخر
-Bank details restored after IBAN Update {0} was cancelled.,أُعيدت بيانات البنك بعد إلغاء تحديث الآيبان {0}.
-IBAN Update {0} was cancelled and the bank details were kept.,أُلغي تحديث الآيبان {0} وبقيت بيانات البنك كما هي.
-IBAN and Bank Name updated via IBAN Update document {0}.,حُدّث الآيبان واسم البنك عبر مستند تحديث الآيبان {0}.
+Bank details restored after IBAN Update {0} was cancelled.,تمت استعادة بيانات البنك بعد إلغاء تحديث الآيبان {0}.
+IBAN Update {0} was cancelled and the bank details were kept.,تم إلغاء تحديث الآيبان {0} مع الإبقاء على بيانات البنك.
+IBAN and Bank Name updated via IBAN Update document {0}.,تم تحديث الآيبان واسم البنك عبر مستند تحديث الآيبان {0}.
 Previous Account Holder Name,اسم صاحب الحساب السابق
 Previous Bank Name,اسم البنك السابق
 Previous IBAN,الآيبان السابق
 Account holder's full name,الاسم الكامل لصاحب الحساب
 Bank: {0},البنك: {0}
 Employee ID number (Iqama or national ID),رقم هوية الموظف (الإقامة أو الهوية الوطنية)
-Fields marked * are required.,الحقول المعلَّمة بـ * إلزامية.
+Fields marked * are required.,الحقول المعلّمة بـ * إلزامية.
 HR reviews the request,تراجع الموارد البشرية الطلب
 How it works,طريقة العمل
 How long should this account be used?,مدة استخدام الحساب
@@ -15354,7 +15354,7 @@ Totals Match,الإجماليات متطابقة
 Tracking,المتابعة
 Contract Year Note,ملاحظة سنة العقد
 Contract year {0}: from {1} to {2},سنة العقد {0}: من {1} إلى {2}
-Unpaid leave from {0} to {1}: {2} days added to the contract year,إجازة بدون راتب من {0} إلى {1}: أُضيف {2} يوم إلى سنة العقد
+Unpaid leave from {0} to {1}: {2} days added to the contract year,إجازة بدون راتب من {0} إلى {1}، وعدد الأيام المضافة إلى سنة العقد: {2}
 Reviewed By,راجعه
 Attendance Drafted OK,مسودة الدوام سليمة
 Attendance Proposed,الدوام المقترح
@@ -15397,17 +15397,17 @@ Inactive employee,موظف غير نشط
 Include in this payroll,ضمّهم إلى هذا المسير
 Included employees return to Active when their salary slip is submitted.,يعود الموظف المضموم على رأس العمل عند اعتماد قسيمة راتبه.
 Joins after this payroll period,يباشر بعد فترة هذا المسير
-Last paid month,آخر شهر صُرف فيه الراتب
+Last paid month,آخر شهر صرف فيه الراتب
 Left before this payroll period,ترك العمل قبل فترة هذا المسير
 More than one Additional Salary overwrites {0} in this period,أكثر من راتب إضافي يستبدل {0} في هذه الفترة
 Must be fixed before submitting,يجب تصحيحه قبل الاعتماد
-Never paid,لم يُصرف له راتب
+Never paid,لم يصرف له راتب
 No holiday list covers this payroll period,لا توجد قائمة عطلات تغطي فترة هذا المسير
 No issues found,لا توجد ملاحظات
-"No payroll cost center, books to {0}",لا يوجد مركز تكلفة رواتب، يُقيَّد على {0}
+"No payroll cost center, books to {0}",لا يوجد مركز تكلفة رواتب، يقيّد على {0}
 No salary structure assignment from {0} or earlier,لا يوجد إسناد هيكل راتب يبدأ في {0} أو قبله
 On Hold for no salary in the last {0} months,معلّقون لعدم صرف رواتبهم خلال آخر {0} أشهر
-Only employees on Hold that this payroll would pay can be included: {0},لا يُضم إلا الموظفون المعلّقون الذين يشملهم هذا المسير: {0}
+Only employees on Hold that this payroll would pay can be included: {0},لا يمكن إدراج إلا الموظفين المعلّقين الذين يشملهم هذا المسير: {0}
 Payroll Check,فحص مسير الرواتب
 Salary Component {0} has no account for {1},مكون الراتب {0} بلا حساب للشركة {1}
 The IBAN certificate file is damaged and cannot be opened. Please attach it again or attach a photo of it.,ملف شهادة الآيبان تالف ولا يمكن فتحه. يلزم إرفاقه مرة أخرى أو إرفاق صورة منه.
@@ -15431,7 +15431,7 @@ The Accounts Bot could not take this answer. Reload the form.,تعذر على ب
 Current draft,المسودة الحالية
 Open Payment Requisition {0},فتح طلب الصرف {0}
 "Attach the client timesheet file and save, then press Start Payroll Bot.","يلزم إرفاق ملف كشف دوام العميل وحفظه، ثم الضغط على زر ""تشغيل مساعد الرواتب""."
-Not created yet,لم يُنشأ بعد
+Not created yet,لم ينشأ بعد
 Show Bot Log,عرض سجل مساعد الرواتب
 Failed to load settings,تعذر تحميل الإعدادات
 Refresh to see changes,يلزم إعادة تحميل الصفحة لعرض التغييرات
@@ -15513,7 +15513,7 @@ Awaiting Journal Entry,بانتظار إنشاء القيد
 Bank payment,الدفع البنكي
 Biller code,رمز المفوتر
 Collapse remark,طي الملاحظة
-Detail,تفصيل
+Detail,التفصيل
 Formatted,منسق
 IBAN is not valid,رقم الآيبان غير صحيح
 IBAN is valid,رقم الآيبان صحيح
@@ -15525,10 +15525,10 @@ Path complete,اكتمل المسار
 Pay to the order of,ادفعوا لأمر
 Payment order,أمر صرف
 Reference numbers,أرقام مرجعية
-Request cancelled,أُلغي الطلب
+Request cancelled,تم إلغاء الطلب
 Request date,تاريخ الطلب
 Request path,مسار الطلب
-Request rejected,رُفض الطلب
+Request rejected,تم رفض الطلب
 Riyals,ريال
 SADAD bill number,رقم فاتورة سداد
 Search in table,بحث في الجدول
@@ -15553,7 +15553,7 @@ Accounts Bot stopped,بوت المحاسبة توقف
 The Accounts Bot created the Journal Entry for Payment Requisition {0}.,أنشأ بوت المحاسبة قيد اليومية لطلب الصرف {0}.
 The Accounts Bot stopped on Payment Requisition {0} and needs your review.,توقف بوت المحاسبة عند طلب الصرف {0} ويحتاج إلى مراجعة.
 Open Journal Entry {0},فتح قيد اليومية {0}
-List,قائمة
+List,القائمة
 Audit and Bot,التدقيق وبوت المحاسبة
 Payroll Bot checks,فحوصات مساعد الرواتب
 {0} days,{0} يوم
@@ -15852,7 +15852,7 @@ In ERPNext, you can maintain a Warehouse in the tree structure, so that location
 Also known as Purchase Request or an Indent, is a document identifying a requirement of a set of items (products or services) for various purposes like procurement, transfer, issue, or manufacturing. Once the Material Request is validated, a purchase manager can take the next actions for purchasing items like requesting RFQ from a supplier or directly placing an order with an identified Supplier.","# تتبّع طلب مواد
 
 
-طلب المواد، ويُعرف أيضًا بطلب الشراء، مستند يحدد الحاجة إلى مجموعة من الأصناف (منتجات أو خدمات) لأغراض مختلفة مثل الشراء أو التحويل أو الصرف أو التصنيع. وبعد اعتماد طلب المواد، يستطيع مدير المشتريات اتخاذ الخطوات التالية لشراء الأصناف، مثل طلب عرض سعر من مورد أو إصدار أمر شراء مباشرة لمورد محدد."
+طلب المواد، ويعرف أيضًا بطلب الشراء، مستند يحدد الحاجة إلى مجموعة من الأصناف (منتجات أو خدمات) لأغراض مختلفة مثل الشراء أو التحويل أو الصرف أو التصنيع. بعد اعتماد طلب المواد، يستطيع مدير المشتريات اتخاذ الخطوات التالية لشراء الأصناف، مثل طلب عرض سعر من مورد أو إصدار أمر شراء مباشرة لمورد محدد."
 "# Update Stock Opening Balance
 It’s an entry to update the stock balance of an item, in a warehouse, on a date and time you are going live on ERPNext.
 
@@ -15922,7 +15922,7 @@ A business or person you buy from. See [Supplier](https://docs.frappe.io/erpnext
 A business or person you sell to. See [Customer](https://docs.frappe.io/erpnext/user/manual/en/customer).,منشأة أو شخص يجري البيع له. المرجع: [عميل](https://docs.frappe.io/erpnext/user/manual/en/customer).
 "A course you run for employees, with its trainer and what it covers. See [Training Program](https://docs.frappe.io/hr/training-program).",دورة مقدمة للموظفين، مع مدربها ومحتواها. المرجع: [برنامج تدريب](https://docs.frappe.io/hr/training-program).
 "A kind of leave, such as casual or sick, and its rules. See [Leave Type](https://docs.frappe.io/hr/leave-type).",نوع من الإجازات، مثل الإجازة العارضة أو المرضية، وقواعده. راجع [نوع الإجازة](https://docs.frappe.io/hr/leave-type).
-"A measurable target for an employee, tracked against a KRA. See [Goal](https://docs.frappe.io/hr/goal).",هدف قابل للقياس لموظف، يُتابَع مقابل مجال النتائج الرئيسي. راجع [الهدف](https://docs.frappe.io/hr/goal).
+"A measurable target for an employee, tracked against a KRA. See [Goal](https://docs.frappe.io/hr/goal).",هدف قابل للقياس لموظف، يتابع مقابل مجال النتائج الرئيسي. راجع [الهدف](https://docs.frappe.io/hr/goal).
 A product or a service you sell. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item).,منتج أو خدمة للبيع. المرجع: [الصنف](https://docs.frappe.io/erpnext/user/manual/en/item).
 A punch from a biometric device or the mobile app. Auto attendance turns these into attendance. See [Employee Checkin](https://docs.frappe.io/hr/employee-checkin).,بصمة من جهاز البصمة أو من تطبيق الجوال، ويحوّلها الحضور التلقائي إلى سجلات حضور. راجع [تسجيل حضور وانصراف](https://docs.frappe.io/hr/employee-checkin).
 A reviewer's ratings and comments on an employee for the cycle. See [Employee Performance Feedback](https://docs.frappe.io/hr/employee-performance-feedback).,تقييمات المراجع وملاحظاته على الموظف خلال الدورة. راجع [ملاحظات أداء الموظف](https://docs.frappe.io/hr/employee-performance-feedback).
@@ -15958,7 +15958,7 @@ Add an item you stock,إضافة صنف مخزن
 Add income tax slabs,إضافة شرائح ضريبة الدخل
 Add the bank account you use,إضافة الحساب المصرفي المستخدم
 Add the people you work with and choose what they can see.,إضافة المستخدمين وتحديد ما يظهر لكل منهم.
-"An area an employee is measured on, such as quality or delivery. See [Appraisal Template](https://docs.frappe.io/hr/appraisal-template).",مجال يُقاس عليه أداء الموظف، مثل الجودة أو التسليم. راجع [قالب تقييم الأداء](https://docs.frappe.io/hr/appraisal-template).
+"An area an employee is measured on, such as quality or delivery. See [Appraisal Template](https://docs.frappe.io/hr/appraisal-template).",مجال يقاس عليه أداء الموظف، مثل الجودة أو التسليم. راجع [قالب تقييم الأداء](https://docs.frappe.io/hr/appraisal-template).
 "An earning or deduction on the salary slip, such as Basic or Provident Fund. See [Salary Component](https://docs.frappe.io/hr/salary-component).",استحقاق أو استقطاع في قسيمة الراتب، مثل الراتب الأساسي أو صندوق الادخار. راجع [مكون الراتب](https://docs.frappe.io/hr/salary-component).
 An employee's claim for money they spent on work. The expense approver approves and submits it. See [Expense Claim](https://docs.frappe.io/hr/expense-claim).,مطالبة الموظف بمبلغ أنفقه على العمل. يوافق عليها مسؤول الموافقة على المصروفات ويعتمدها. راجع [مطالبة مصروف](https://docs.frappe.io/hr/expense-claim).
 An employee's request for time off. Their leave approver approves and submits it. See [Leave Application](https://docs.frappe.io/hr/leave-application).,طلب الموظف للحصول على إجازة. يوافق عليه معتمد إجازاته ثم يعتمده. راجع [طلب إجازة](https://docs.frappe.io/hr/leave-application).
@@ -15972,7 +15972,7 @@ Approval and funding for a work trip before it happens. See [Travel Request](htt
 Approve a leave request,اعتماد طلب إجازة
 Approve an expense claim,اعتماد مطالبة مصروف
 Approve an expense claim and pay the employee back.,اعتماد مطالبة مصروف ورد ما دفعه الموظف.
-Approved claims that have not been paid back yet.,المطالبات المعتمدة التي لم تُصرف بعد.
+Approved claims that have not been paid back yet.,المطالبات المعتمدة التي لم تصرف بعد.
 "Assets, Depreciations, Repairs, and more.",الأصول والإهلاك والإصلاحات وغيرها.
 "Assets, liabilities and equity on any date, straight from your ledger. See [Balance Sheet](https://docs.frappe.io/erpnext/user/manual/en/balance-sheet).",الأصول والالتزامات وحقوق الملكية في أي تاريخ، مباشرة من دفتر الأستاذ. راجع [قائمة المركز المالي](https://docs.frappe.io/erpnext/user/manual/en/balance-sheet).
 Assign Salary Structure,تعيين هيكل الراتب
@@ -16000,7 +16000,7 @@ Check your stock levels,مراجعة مستويات المخزون
 Choose flexible benefits,اختيار المزايا المرنة
 Compare scores across a cycle,مقارنة الدرجات خلال الدورة
 "Compare the results against the goal, and decide what to change. See [Quality Management](https://docs.frappe.io/erpnext/user/manual/en/quality-management).",مقارنة النتائج بالهدف وتحديد ما يلزم تغييره. المرجع: [إدارة الجودة](https://docs.frappe.io/erpnext/user/manual/en/quality-management).
-"Computers, vehicles, furniture: how each kind depreciates, and which accounts it posts to. See [Asset Category](https://docs.frappe.io/erpnext/user/manual/en/asset-category).",الحواسيب والمركبات والأثاث: كيف يُهلك كل نوع، وإلى أي حسابات يُرحَّل. راجع [فئة الأصول](https://docs.frappe.io/erpnext/user/manual/en/asset-category).
+"Computers, vehicles, furniture: how each kind depreciates, and which accounts it posts to. See [Asset Category](https://docs.frappe.io/erpnext/user/manual/en/asset-category).",الحواسيب والمركبات والأثاث: كيفية إهلاك كل نوع، والحسابات التي يرحّل إليها. راجع [فئة الأصول](https://docs.frappe.io/erpnext/user/manual/en/asset-category).
 Configure Account Settings,ضبط إعدادات الحسابات
 Configure Buying Settings.,ضبط إعدادات الشراء.
 Configure Selling Settings.,ضبط إعدادات البيع.
@@ -16217,7 +16217,7 @@ Manage Stock Movements,إدارة حركات المخزون
 Manufacturing module is all set up!,اكتمل إعداد وحدة إدارة التصنيع!
 Mark attendance,تسجيل الحضور
 Match your bank statement,مطابقة كشف الحساب البنكي
-"Money paid before the expense, settled later against the claim. See [Employee Advance](https://docs.frappe.io/hr/employee-advance).",مبلغ يُصرف قبل المصروف، ويُسوّى لاحقًا مقابل المطالبة. راجع [سلفة الموظف](https://docs.frappe.io/hr/employee-advance).
+"Money paid before the expense, settled later against the claim. See [Employee Advance](https://docs.frappe.io/hr/employee-advance).",مبلغ يصرف قبل المصروف، ويسوّى لاحقًا مقابل المطالبة. راجع [سلفة الموظف](https://docs.frappe.io/hr/employee-advance).
 Move stock between warehouses,نقل المخزون بين المستودعات
 "Note down a price a supplier offered, so you can compare suppliers before you order. See [Supplier Quotation](https://docs.frappe.io/erpnext/user/manual/en/supplier-quotation).",تسجيل السعر الذي عرضه المورد لمقارنة الموردين قبل الطلب. المرجع: [عرض سعر مورد](https://docs.frappe.io/erpnext/user/manual/en/supplier-quotation).
 Onboard a new hire,تهيئة موظف جديد
@@ -16294,8 +16294,8 @@ Production Planning,تخطيط الإنتاج
 "Pull in open sales orders and work out what to make, and what to buy, to fill them.",جلب أوامر البيع المفتوحة وتحديد ما يلزم تصنيعه وشراؤه لتلبيتها.
 Purchase an Asset,شراء أصل
 Purchase an Asset Item,شراء صنف أصل
-Puts an employee on a salary structure with their base pay from a date. See [Salary Structure Assignment](https://docs.frappe.io/hr/salary-structure-assignment).,يربط الموظف بهيكل راتب وراتبه الأساسي ابتداءً من تاريخ محدد. راجع [تعيين هيكل الراتب](https://docs.frappe.io/hr/salary-structure-assignment).
-Puts an employee on a shift from a date. See [Shift Assignment](https://docs.frappe.io/hr/shift-assignment).,يعيّن موظفاً على وردية ابتداءً من تاريخ محدد. راجع [تعيين الوردية](https://docs.frappe.io/hr/shift-assignment).
+Puts an employee on a salary structure with their base pay from a date. See [Salary Structure Assignment](https://docs.frappe.io/hr/salary-structure-assignment).,يربط الموظف بهيكل راتب وراتبه الأساسي ابتداء من تاريخ محدد. راجع [تعيين هيكل الراتب](https://docs.frappe.io/hr/salary-structure-assignment).
+Puts an employee on a shift from a date. See [Shift Assignment](https://docs.frappe.io/hr/shift-assignment).,يعيّن موظفا على وردية ابتداء من تاريخ محدد. راجع [تعيين الوردية](https://docs.frappe.io/hr/shift-assignment).
 Quote a price,تقديم عرض سعر
 "Raw materials come out of stock and the finished products go in. From the work order, **Finish** fills this in for you. See [Stock Entry](https://docs.frappe.io/erpnext/user/manual/en/stock-entry).",تخرج المواد الخام من المخزون وتدخل المنتجات التامة. من أمر العمل يعبئ زر **إنهاء** هذه الحركة تلقائيا. المرجع: [حركة مخزون](https://docs.frappe.io/erpnext/user/manual/en/stock-entry).
 Receive goods from a supplier,استلام بضاعة من مورد
@@ -16383,11 +16383,11 @@ The Stock Module is all set up!,اكتمل إعداد وحدة المستودع�
 "The bill your supplier sent, so you know what you owe and when it is due. See [Purchase Invoice](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice).",الفاتورة الواردة من المورد، لمعرفة المبلغ المستحق وموعد سداده. المرجع: [فاتورة مشتريات](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice).
 The days an employee can take of a leave type in a period. See [Leave Allocation](https://docs.frappe.io/hr/leave-allocation).,عدد الأيام التي يحق للموظف أخذها من نوع إجازة معيّن خلال فترة محددة. راجع [تخصيص إجازة](https://docs.frappe.io/hr/leave-allocation).
 "The earnings and deductions that make up a salary, and how each is calculated. See [Salary Structure](https://docs.frappe.io/hr/salary-structure).",الاستحقاقات والاستقطاعات التي يتكون منها الراتب، وطريقة احتساب كل منها. راجع [هيكل الراتب](https://docs.frappe.io/hr/salary-structure).
-The financial year that tax is calculated over. See [Payroll Period](https://docs.frappe.io/hr/payroll-period).,السنة المالية التي تُحسب عليها الضريبة. راجع [فترة الرواتب](https://docs.frappe.io/hr/payroll-period).
+The financial year that tax is calculated over. See [Payroll Period](https://docs.frappe.io/hr/payroll-period).,السنة المالية التي تحسب عليها الضريبة. راجع [فترة الرواتب](https://docs.frappe.io/hr/payroll-period).
 The formal letter that confirms the role and its terms. See [Appointment Letter](https://docs.frappe.io/hr/appointment-letter).,الخطاب الرسمي الذي يؤكد الوظيفة وشروطها. راجع [رسالة التعيين](https://docs.frappe.io/hr/appointment-letter).
 The investments and expenses an employee plans to claim against tax. See [Employee Tax Exemption Declaration](https://docs.frappe.io/hr/employee-tax-exemption-declaration).,الاستثمارات والمصروفات التي ينوي الموظف خصمها من الضريبة. المرجع: [إقرار الإعفاء الضريبي للموظف](https://docs.frappe.io/hr/employee-tax-exemption-declaration).
 "The kind of thing you own, marked as a fixed asset. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item).",الصنف الذي يمثل الأصل المملوك، مع تحديده كأصل ثابت. المرجع: [الصنف](https://docs.frappe.io/erpnext/user/manual/en/item).
-"The parameters to inspect and what counts as a pass, reused on every inspection. See [Quality Inspection Template](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection-template).",المعايير التي تُفحص وشروط النجاح، وتُستخدم في كل فحص. راجع [قالب فحص الجودة](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection-template).
+"The parameters to inspect and what counts as a pass, reused on every inspection. See [Quality Inspection Template](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection-template).",المعايير التي تفحص وشروط النجاح، وتستخدم في كل فحص. راجع [قالب فحص الجودة](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection-template).
 "The people you manage, with their joining date, department and reporting manager. See [Employee](https://docs.frappe.io/hr/employee).",الموظفون مع تاريخ مباشرتهم وقسمهم ومديرهم المباشر. المرجع: [الموظف](https://docs.frappe.io/hr/employee).
 "The raw materials, and how much of each, that go into one unit of your product. Submit it to use it in production. See [BOM](https://docs.frappe.io/erpnext/user/manual/en/bill-of-materials).
 
@@ -16396,7 +16396,7 @@ Sending some of the work to a supplier? See [Subcontracting](https://docs.frappe
 لإسناد جزء من العمل إلى مورد، المرجع: [التعاقد بالباطن](https://docs.frappe.io/erpnext/user/manual/en/subcontracting)."
 "The review period, and the employees and templates in it. See [Appraisal Cycle](https://docs.frappe.io/hr/appraisal-cycle).",فترة التقييم، والموظفون والقوالب المشمولة فيها. راجع [دورة تقييم الأداء](https://docs.frappe.io/hr/appraisal-cycle).
 "The steps your team follows, so it is done the same way every time. See [Quality Management](https://docs.frappe.io/erpnext/user/manual/en/quality-management).",الخطوات التي يتبعها الفريق لإنجاز العمل بالطريقة نفسها في كل مرة. المرجع: [إدارة الجودة](https://docs.frappe.io/erpnext/user/manual/en/quality-management).
-"The tasks to finish when someone joins, reused for every new hire. See [Employee Onboarding](https://docs.frappe.io/hr/employee-onboarding).",المهام التي يجب إنجازها عند انضمام موظف، وتُستخدم لكل موظف جديد. راجع [إعداد الموظف](https://docs.frappe.io/hr/employee-onboarding).
+"The tasks to finish when someone joins, reused for every new hire. See [Employee Onboarding](https://docs.frappe.io/hr/employee-onboarding).",المهام التي يجب إنجازها عند انضمام موظف، وتستخدم لكل موظف جديد. راجع [إعداد الموظف](https://docs.frappe.io/hr/employee-onboarding).
 The tax rate for each range of income. See [Income Tax Slab](https://docs.frappe.io/hr/income-tax-slab).,نسبة الضريبة لكل شريحة دخل. راجع [شرائح ضريبة الدخل](https://docs.frappe.io/hr/income-tax-slab).
 The taxes that fill in on every invoice. We added your country's where we had them; check the rates match what you charge. Purchase taxes live in [Purchase Taxes and Charges Template](/desk/purchase-taxes-and-charges-template). See [Setting Up Taxes](https://docs.frappe.io/erpnext/user/manual/en/setting-up-taxes).,الضرائب التي تعبأ تلقائيا في كل فاتورة. أضيفت ضرائب البلد متى توفرت، ويلزم التحقق من مطابقة النسب للمحتسب فعليا. توجد ضرائب المشتريات في [قالب الضرائب على المشتريات](/desk/purchase-taxes-and-charges-template). المرجع: [إعداد الضرائب](https://docs.frappe.io/erpnext/user/manual/en/setting-up-taxes).
 The terms you offer the applicant. Submit it once they accept. See [Job Offer](https://docs.frappe.io/hr/job-offer).,الشروط المعروضة على المتقدم، ويعتمد العرض بعد موافقته. المرجع: [عرض عمل](https://docs.frappe.io/hr/job-offer).
@@ -16416,14 +16416,14 @@ View Cost Center Tree,عرض شجرة مراكز التكلفة
 View Warehouses,عرض المستودعات
 "We created a few to start with. Rename them, or add the places you actually keep stock. See [Warehouse](https://docs.frappe.io/erpnext/user/manual/en/warehouse).",توجد مستودعات أولية للبدء، ويمكن إعادة تسميتها أو إضافة أماكن حفظ المخزون الفعلية. المرجع: [المستودع](https://docs.frappe.io/erpnext/user/manual/en/warehouse).
 "We set up a standard chart of accounts for your country. See how your accounts are grouped, and rename or add any to match how you report. See [Chart of Accounts](https://docs.frappe.io/erpnext/user/manual/en/chart-of-accounts).",دليل حسابات قياسي معد للبلد. يظهر هنا تجميع الحسابات، ويمكن إعادة تسمية أي حساب أو إضافة حسابات جديدة بما يناسب التقارير. المرجع: [دليل الحسابات](https://docs.frappe.io/erpnext/user/manual/en/chart-of-accounts).
-"What comes out at the end of production, kept in the Products group. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item).",ما ينتج في نهاية التصنيع، ويُحفظ ضمن مجموعة المنتجات. راجع [الصنف](https://docs.frappe.io/erpnext/user/manual/en/item).
+"What comes out at the end of production, kept in the Products group. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item).",ما ينتج في نهاية التصنيع، ويحفظ ضمن مجموعة المنتجات. راجع [الصنف](https://docs.frappe.io/erpnext/user/manual/en/item).
 "What you have in each warehouse, and what it is worth.",الموجود في كل مستودع وقيمته.
 "What you ordered, what has arrived, and what is still to come.",المطلوب والواصل والمتبقي.
 "What you own, where it is, and what it is worth today.",الأصول المملوكة وأماكنها وقيمتها اليوم.
 "When something falls short of the procedure, note what happened, the cause, and what you will do about it. See [Non Conformance](https://docs.frappe.io/erpnext/user/manual/en/non-conformance).",عندما لا يطابق العمل الإجراء، يسجل ما حدث وسببه وإجراء المعالجة. المرجع: [عدم المطابقة](https://docs.frappe.io/erpnext/user/manual/en/non-conformance).
 "When your customer pays, record it here. It is matched against their invoice, so you can see what is still owed. See [Payment Entry](https://docs.frappe.io/erpnext/user/manual/en/payment-entry).",عند دفع العميل تسجل الدفعة هنا، وتطابق مع فاتورته لمعرفة المبلغ المتبقي. المرجع: [سندات القبض والدفع](https://docs.frappe.io/erpnext/user/manual/en/payment-entry).
 "Whether an employee was present, absent or on leave on a day. See [Attendance](https://docs.frappe.io/hr/attendance).",حالة الموظف في يوم معين: حاضر أو غائب أو في إجازة. راجع [الحضور](https://docs.frappe.io/hr/attendance).
-"Who does what, by when. Tasks roll up into the project's progress. See [Task](https://docs.frappe.io/erpnext/user/manual/en/task).",من ينفّذ ماذا، ومتى. تُحتسب المهام ضمن نسبة إنجاز المشروع. راجع [المهمة](https://docs.frappe.io/erpnext/user/manual/en/task).
+"Who does what, by when. Tasks roll up into the project's progress. See [Task](https://docs.frappe.io/erpnext/user/manual/en/task).",من ينفّذ ماذا، ومتى. تحتسب المهام ضمن نسبة إنجاز المشروع. راجع [المهمة](https://docs.frappe.io/erpnext/user/manual/en/task).
 "Who owes you, how much, and for how long. See [Accounts Receivable](https://docs.frappe.io/erpnext/user/manual/en/accounts-receivable).",المدينون والمبالغ ومدة المديونية. المرجع: [الذمم المدينة](https://docs.frappe.io/erpnext/user/manual/en/accounts-receivable).
 "Who you owe, how much, and when each bill is due.",الدائنون والمبالغ ومواعيد استحقاق الفواتير.
 Workflows allow you to define custom rules for the approval process of a particular document in ERPNext. You can also set complex Workflow Rules and set approval conditions.,يتيح سير العمل تحديد قواعد مخصصة لإجراءات اعتماد مستند معين في ERPNext. يمكن أيضا وضع قواعد سير عمل متقدمة وتحديد شروط الاعتماد.
