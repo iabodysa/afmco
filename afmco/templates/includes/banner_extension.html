@@ -8,4 +8,15 @@
 	</div>
 	<p class="afm-login-panel__company">{{ _("Abdullah Fahad Al-Mutairi Co. Ltd.") }}</p>
 </aside>
+<template id="afm-login-box">
+	<p class="afm-box__helper">{{ _("Use your company Google account to continue.") }}</p>
+	<a class="afm-box__forgot" href="https://accounts.google.com/signin/recovery" target="_blank" rel="noopener noreferrer">{{ _("Forgot password?") }}</a>
+	<div class="afm-box__or" role="separator"><span>{{ _("or") }}</span></div>
+	<div class="afm-box__foot">
+		<p class="afm-box__note">{{ _("This portal is for company employees only. Sign in with your company email.") }}</p>
+		<p class="afm-box__help">{{ _("Trouble signing in?") }} <a href="/helpdesk">{{ _("Contact the Help Desk") }}</a></p>
+		<p class="afm-box__legal">&copy; {{ frappe.utils.nowdate()[:4] }} {{ _("All rights reserved") }}</p>
+	</div>
+</template>
+<script src="/assets/afmco/js/login_box.js" defer></script>
 {%- endif -%}

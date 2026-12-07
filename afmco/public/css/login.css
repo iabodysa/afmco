@@ -1,5 +1,5 @@
 @import url("/assets/afmco/css/portal-fonts.css");
-body[data-path="login"] { --lg-accent: #00844E; --lg-hover: #006B3E; --lg-on-accent: #FFFFFF; --lg-dark: #072B1A; --lg-surface: #FFFFFF; --lg-field: #FFFFFF; --lg-line: #D9D5CA; --lg-ink: #141A16; --lg-muted: #5E6661; --lg-link: #00844E; --lg-ring: rgba(0,132,78,.2); --lg-panel: 46%;
+body[data-path="login"] { --lg-accent: #00824E; --lg-hover: #006B3E; --lg-on-accent: #FFFFFF; --lg-dark: #072B1A; --lg-surface: #FFFFFF; --lg-field: #FFFFFF; --lg-line: #D9D5CA; --lg-ink: #141A16; --lg-muted: #5E6661; --lg-link: #00824E; --lg-ring: rgba(0,130,78,.2); --lg-panel: 46%; --lg-control-line: #B8C0BB; --lg-card-line: #E2E6E3;
   --lg-panel-ink: #F1F6F2; --lg-panel-muted: rgba(241,246,242,.72); --lg-panel-line: rgba(241,246,242,.16); --lg-mint: #60D297;
   font-family: Montserrat, Tajawal, "Noto Sans Arabic", -apple-system, "Segoe UI", Arial, sans-serif; background: var(--lg-surface); color: var(--lg-ink); }
 @media (prefers-color-scheme: dark) {
@@ -34,6 +34,23 @@ body[data-path="login"] .btn-login:not(.btn-login-option), body[data-path="login
 body[data-path="login"] .btn-login:not(.btn-login-option):hover, body[data-path="login"] .btn-primary:hover, body[data-path="login"] .login-content .es-button[data-variant="solid"]:hover { background: var(--lg-hover) !important; border-color: var(--lg-hover) !important; }
 body[data-path="login"] .btn-login:focus-visible, body[data-path="login"] .btn-primary:focus-visible, body[data-path="login"] .login-content .es-button:focus-visible { outline: 3px solid var(--lg-ring); outline-offset: 2px; }
 body[data-path="login"] .page-card a:not(.btn):not(.es-button), body[data-path="login"] .forgot-password-message a { color: var(--lg-link); text-decoration-color: var(--lg-line); }
+body[data-path="login"] .login-content.page-card::before { content: ""; display: block; align-self: flex-start; width: 140px; height: 54px; margin: 0; background: url("/files/logo.png") center / 166px 166px no-repeat; }
+body[data-path="login"] .afm-box__helper { margin: 0; font-size: 15px; line-height: 1.6; color: var(--lg-muted); text-wrap: pretty; }
+body[data-path="login"] .login-content .btn-google { display: flex; align-items: center; justify-content: center; gap: 12px; min-height: 50px; height: auto; padding: 8px 14px; border-radius: 10px; line-height: 1.35; white-space: normal; border: 1px solid var(--lg-accent) !important; background: var(--lg-accent) !important; color: var(--lg-on-accent) !important; font-size: 15px; font-weight: 700; }
+body[data-path="login"] .login-content .btn-google:hover { background: var(--lg-hover) !important; border-color: var(--lg-hover) !important; }
+body[data-path="login"] .login-content .btn-google img { box-sizing: border-box; width: 30px; height: 30px; margin: 0; padding: 6px; border-radius: 6px; background: #FFFFFF; }
+body[data-path="login"] .login-content .btn-login-option.btn-login-with-email-link { display: flex; align-items: center; justify-content: center; min-height: 48px; height: auto; padding: 8px 14px; border-radius: 10px; line-height: 1.35; white-space: normal; text-align: center; border: 1px solid var(--lg-control-line) !important; background: var(--lg-surface) !important; color: var(--lg-ink) !important; font-size: 15px; font-weight: 600; }
+body[data-path="login"] .login-content .btn-login-option.btn-login-with-email-link:hover { border-color: var(--lg-accent) !important; color: var(--lg-accent) !important; }
+body[data-path="login"] .login-content .afm-box__forgot { align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; margin-block: -8px -6px; font-size: 14px; font-weight: 600; text-decoration: none; }
+body[data-path="login"] .afm-box__or { display: flex; align-items: center; gap: 14px; font-size: 13px; color: var(--lg-muted); }
+body[data-path="login"] .afm-box__or::before, body[data-path="login"] .afm-box__or::after { content: ""; flex: 1; height: 1px; background: var(--lg-line); }
+body[data-path="login"] .afm-box__foot { display: flex; flex-direction: column; gap: 10px; text-align: start; }
+body[data-path="login"] .afm-box__foot p { margin: 0; }
+body[data-path="login"] .afm-box__note { display: flex; align-items: flex-start; gap: 10px; padding: 12px 14px; border-radius: 10px; font-size: 13.5px; line-height: 1.6; color: var(--lg-ink); text-wrap: pretty; background: rgba(0,130,78,.07); }
+body[data-path="login"] .afm-box__note::before { content: ""; flex: none; width: 18px; height: 18px; margin-block-start: 2px; background: var(--lg-accent); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2 4 5v6c0 5.1 3.4 9.4 8 11 4.6-1.6 8-5.9 8-11V5l-8-3Z'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2 4 5v6c0 5.1 3.4 9.4 8 11 4.6-1.6 8-5.9 8-11V5l-8-3Z'/%3E%3C/svg%3E") center / contain no-repeat; }
+body[data-path="login"] .afm-box__help { font-size: 14px; line-height: 1.5; color: var(--lg-muted); }
+body[data-path="login"] .login-content .afm-box__help a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: none; }
+body[data-path="login"] .afm-box__legal { font-size: 12.5px; line-height: 1.5; color: var(--lg-muted); }
 @media (max-width: 860px) {
   body[data-path="login"] { display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh; }
   body[data-path="login"] .page-content-wrapper { display: block; min-height: 0; }
@@ -47,4 +64,5 @@ body[data-path="login"] .page-card a:not(.btn):not(.es-button), body[data-path="
   body[data-path="login"] .afm-login-panel__title { font-size: 28px; }
   body[data-path="login"] .afm-login-panel__text { font-size: 15px; }
   body[data-path="login"] .afm-login-panel__company { padding-block-start: 16px; }
+  body[data-path="login"] .login-content .btn-google, body[data-path="login"] .login-content .btn-login-option.btn-login-with-email-link { padding-inline: 10px; font-size: 14px; }
 }
