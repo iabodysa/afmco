@@ -284,7 +284,7 @@
    "options": "currency"
   },
   {
-   "depends_on": "eval:doc.iban_holder_name",
+   "depends_on": "eval:doc.bank_ac_no || doc.iban_holder_name",
    "dt": "Employee",
    "fieldname": "iban_holder_name",
    "fieldtype": "Data",
