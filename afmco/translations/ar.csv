@@ -3977,6 +3977,7 @@ Verdana,Verdana
 Will only be shown if section headings are enabled,لن يعرض إلا إذا كانت عناوين الأقسام مفعلة
 You can add dynamic properties from the document by using Jinja templating.,يمكن إضافة خصائص ديناميكية من المستند باستخدام قوالب Jinja.
  You are impersonating as another user., جلسة انتحال هوية مستخدم آخر نشطة.
+You are impersonating as another user.,جلسة انتحال هوية مستخدم آخر نشطة.
 """amended_from"" field must be present to do an amendment.","يجب أن يكون الحقل ""amended_from"" موجودًا لإجراء إعادة إصدار."
 1 month ago,منذ شهر
 1 week ago,منذ أسبوع
@@ -5103,6 +5104,7 @@ Allocation,التخصيص
 Allow Account Creation Against Child Company,السماح بإنشاء الحساب في الشركة التابعة
 Allow Implicit Pegged Currency Conversion,السماح بالتحويل الضمني للعملة المربوطة
 Allow multi-currency invoices against single party account ,السماح بفواتير متعددة العملات مقابل حساب طرف واحد 
+Allow multi-currency invoices against single party account,السماح بفواتير متعددة العملات مقابل حساب طرف واحد
 Allow Or Restrict Dimension,السماح بالبعد أو تقييده
 Allow Partial Payment,السماح بالدفع الجزئي
 Allow Stale Exchange Rates,السماح بأسعار الصرف المتقادمة
@@ -5344,6 +5346,7 @@ Company currencies of both the companies should match for Inter Company Transact
 Company Tax ID,الرقم الضريبي للشركة
 Company {} does not match with POS Profile Company {},الشركة {} لا تطابق شركة ملف نقطة البيع {}
 Conditions will be applied on all the selected items combined. ,ستطبّق الشروط على جميع الأصناف المحددة مجتمعة. 
+Conditions will be applied on all the selected items combined.,ستطبّق الشروط على جميع الأصناف المحددة مجتمعة.
 Configure Chart of Accounts,إعداد دليل الحسابات
 Confirm before resetting posting date,التأكيد قبل إعادة ضبط تاريخ الترحيل
 Consider Accounting Dimensions,احتساب الأبعاد المحاسبية
@@ -5427,6 +5430,7 @@ Customer Ledger Summary,دفتر الأستاذ المختصر للعملاء
 Customer LPO,أمر الشراء المحلي للعميل
 Customer LPO No.,رقم أمر الشراء المحلي للعميل
 Customer Name: ,اسم العميل: 
+Customer Name:,اسم العميل:
 Customer PO Details,تفاصيل أمر الشراء
 Customer Territory,المنطقة البيعية للعميل
 Customer {0} does not belong to project {1},العميل {0} لا ينتمي إلى المشروع {1}
@@ -5434,6 +5438,7 @@ Customer's Item Code,رمز صنف العميل
 Customer's Purchase Order,أمر شراء العميل
 Customer's Purchase Order Date,تاريخ أمر الشراء
 Customer: ,العميل: 
+Customer:,العميل:
 Customers not selected.,لم يتم اختيار العملاء.
 CWIP Account,حساب الأعمال الرأسمالية قيد التنفيذ
 Data fetch method,طريقة جلب البيانات
@@ -5601,6 +5606,7 @@ Financial Report Template,قالب التقرير المالي
 Financial Report Template {0} is disabled,قالب التقرير المالي {0} معطل
 Financial Report Template {0} not found,لم يتم العثور على قالب التقرير المالي {0}
 Financial reports will be generated using GL Entry doctypes (should be enabled if Period Closing Voucher is not posted for all years sequentially or missing) ,تنشأ التقارير المالية باستخدام نوع المستند قيد دفتر الأستاذ (يلزم تفعيله إذا لم يرحّل قيد إقفال الفترة لجميع السنوات بالتسلسل أو كان مفقودًا)
+Financial reports will be generated using GL Entry doctypes (should be enabled if Period Closing Voucher is not posted for all years sequentially or missing),تنشأ التقارير المالية باستخدام نوع المستند قيد دفتر الأستاذ (يلزم تفعيله إذا لم يرحّل قيد إقفال الفترة لجميع السنوات بالتسلسل أو كان مفقودًا)
 Financial Statements,القوائم المالية
 Fiscal Year Details,تفاصيل السنة المالية
 Fixed Assets,الأصول الثابتة
@@ -5979,6 +5985,7 @@ One customer can be part of only single Loyalty Program.,لا ينتمي الع�
 Only 'Payment Entries' made against this advance account are supported.,لا تدعم إلا 'سندات الدفع' المنشأة مقابل حساب الدفعات المقدمة هذا.
 Only CSV and Excel files can be used to for importing data. Please check the file format you are trying to upload,لا يمكن استخدام سوى ملفات CSV وExcel لاستيراد البيانات. يلزم التحقق من صيغة الملف المراد رفعه
 Only Deduct Tax On Excess Amount ,الاقتصار على استقطاع الضريبة من المبلغ الزائد 
+Only Deduct Tax On Excess Amount,الاقتصار على استقطاع الضريبة من المبلغ الزائد
 Only Include Allocated Payments,الاقتصار على تضمين المدفوعات المخصصة
 Only Parent can be of type {0},لا يمكن أن يكون من النوع {0} إلا الحساب الرئيسي
 Only show Customer of these Customer Groups,الاقتصار على إظهار عملاء مجموعات العملاء هذه
@@ -6394,6 +6401,7 @@ Right Child,الفرع الأيمن
 Role allowed to bypass credit limit,الدور المسموح له بتجاوز الحد الائتماني
 Role Allowed to Bypass Over Billing Restriction,الدور المسموح له بتجاوز قيد الفوترة الزائدة
 Role Allowed to over bill ,الدور المسموح له بالفوترة الزائدة 
+Role Allowed to over bill,الدور المسموح له بالفوترة الزائدة
 Role allowed to override stop action,الدور المسموح له بتجاوز إجراء الإيقاف
 Role to Notify on Depreciation Failure,الدور المطلوب إشعاره عند فشل الإهلاك
 Root cannot be edited.,لا يمكن تعديل الجذر.
@@ -6598,6 +6606,7 @@ Supplier Item,صنف المورد
 Supplier Warehouse,مستودع المورد
 Suspected Discount Amount,مبلغ الخصم المشتبه به
 System will notify to increase or decrease quantity or amount ,يرسل النظام إشعارا بزيادة الكمية أو المبلغ أو تقليلهما 
+System will notify to increase or decrease quantity or amount,يرسل النظام إشعارا بزيادة الكمية أو المبلغ أو تقليلهما
 Target Warehouse,المستودع المستهدف
 Tax Amount After Discount Amount,مبلغ الضريبة بعد مبلغ الخصم
 Tax Amount After Discount Amount (Company Currency),مبلغ الضريبة بعد مبلغ الخصم (عملة الشركة)
@@ -6652,6 +6661,7 @@ The original invoice should be consolidated before or along with the return invo
 The parent account {0} does not exists in the uploaded template,الحساب الرئيسي {0} غير موجود في القالب المرفوع
 The Payment Term at row {0} is possibly a duplicate.,قد يكون شرط الدفع في الصف {0} مكررًا.
 "The percentage you are allowed to bill more against the amount ordered. For example, if the order value is $100 for an item and tolerance is set as 10%, then you are allowed to bill up to $110 ",النسبة المئوية المسموح بفوترتها زيادة على المبلغ المطلوب. مثال: إذا كانت قيمة الطلب $100 لصنف ما ونسبة السماح 10%، فيسمح بالفوترة حتى $110 
+"The percentage you are allowed to bill more against the amount ordered. For example, if the order value is $100 for an item and tolerance is set as 10%, then you are allowed to bill up to $110",النسبة المئوية المسموح بفوترتها زيادة على المبلغ المطلوب. مثال: إذا كانت قيمة الطلب $100 لصنف ما ونسبة السماح 10%، فيسمح بالفوترة حتى $110
 The selected change account {} doesn't belongs to Company {}.,حساب الباقي المحدد {} لا يتبع الشركة {}.
 The seller and the buyer cannot be the same,لا يمكن أن يكون البائع والمشتري الطرف نفسه
 The Stock Closing Entry for {0} is not completed yet. Wait for it to complete before submitting the Period Closing Voucher.,قيد إقفال المخزون لـ {0} لم يكتمل بعد. يلزم انتظار اكتماله قبل اعتماد قيد إقفال الفترة.
@@ -7008,6 +7018,7 @@ Frequency of Depreciation (Months),تكرار الإهلاك (أشهر)
 From Employee is required while issuing Asset {0},"حقل ""من الموظف"" مطلوب عند تسليم الأصل {0}"
 Fully Depreciated,مهلك بالكامل
 Has Certificate ,لديه شهادة 
+Has Certificate,لديه شهادة
 Here are the error logs for the aforementioned failed depreciation entries: {0},فيما يلي سجلات الأخطاء لقيود الإهلاك الفاشلة المذكورة أعلاه: {0}
 In Percentage,بالنسبة المئوية
 Insured value,القيمة المؤمّن عليها
@@ -7579,6 +7590,7 @@ Disabled suppliers are hidden from selection in new transactions but remain in h
 Dispatch Address Details,تفاصيل عنوان الإرسال
 Each Transaction,كل معاملة
 Employee ,موظف 
+Employee,الموظف
 Enable to make this supplier selectable as a transporter on Delivery Notes and Stock Entries,يتيح تفعيل هذا الخيار اختيار هذا المورد ناقلا في سندات التسليم وحركات المخزون
 Expires in a week or less,تنتهي صلاحيته خلال أسبوع أو أقل
 Finished Good,المنتج التام
@@ -8063,6 +8075,7 @@ Delete Permanently,حذف نهائي
 Duration in Days,المدة بالأيام
 Email Campaign Error,خطأ في حملة البريد الإلكتروني
 Email Campaign For ,حملة البريد الإلكتروني لـ 
+Email Campaign For,حملة البريد الإلكتروني لـ
 Email Campaign Send Error,خطأ في إرسال حملة البريد الإلكتروني
 Email Verified,تم التحقق من البريد الإلكتروني
 Enable Appointment Booking Through Portal,تفعيل حجز المواعيد عبر البوابة
@@ -8076,6 +8089,7 @@ Frappe CRM Allowed User,المستخدم المسموح له في Frappe CRM
 Frappe CRM data synchronization is not enabled on ERPNext. Contact System Manager of ERPNext.,مزامنة بيانات Frappe CRM غير مفعلة في ERPNext. يلزم التواصل مع مدير النظام في ERPNext.
 From Customer,من العميل
 From Time ,من وقت 
+From Time,من وقت
 Fulfilled,منفذ
 Fulfilment Deadline,الموعد النهائي للتنفيذ
 Fulfilment Details,تفاصيل التنفيذ
@@ -8087,6 +8101,7 @@ Holiday List - {0} is not valid for current date.,قائمة العطلات - {0
 "In row {0} of Appointment Booking Slots: ""To Time"" must be later than ""From Time"".","في الصف {0} من فترات حجز المواعيد: يجب أن يكون ""إلى وقت"" بعد ""من وقت""."
 Industry,القطاع
 "Keep Track of Sales Campaigns. Keep track of Leads, Quotations, Sales Order etc from Campaigns to gauge Return on Investment. ",متابعة حملات المبيعات ومراقبة العملاء المحتملين وعروض الأسعار وأوامر البيع وغيرها من الحملات لتقييم عائد الاستثمار. 
+"Keep Track of Sales Campaigns. Keep track of Leads, Quotations, Sales Order etc from Campaigns to gauge Return on Investment.",متابعة حملات المبيعات ومراقبة العملاء المحتملين وعروض الأسعار وأوامر البيع وغيرها من الحملات لتقييم عائد الاستثمار.
 Lapsed,منتهي
 Last Communication,آخر مراسلة
 Last Communication Date,تاريخ آخر مراسلة
@@ -8492,6 +8507,7 @@ Item {0} cannot be ordered more than {1} against Blanket Order {2}.,لا يمك�
 Item {0} does not exist in the system or has expired,الصنف {0} غير موجود في النظام أو انتهت صلاحيته
 Item {0} is not a subcontracted item,الصنف {0} ليس صنفًا متعاقدًا عليه من الباطن
 Item {0}: {1} qty produced. ,الصنف {0}: تم إنتاج كمية {1}. 
+Item {0}: {1} qty produced.,الصنف {0}: تم إنتاج كمية {1}.
 Items Required,الأصناف المطلوبة
 Items to Manufacture are required to pull the Raw Materials associated with it.,الأصناف المراد تصنيعها مطلوبة لسحب المواد الخام المرتبطة بها.
 Job Capacity,سعة العمل
@@ -8958,6 +8974,7 @@ You cannot delete Project Type 'External',لا يمكن حذف نوع المشر
 {0}'s {1} cannot be after {2}'s Expected End Date.,لا يمكن أن يتجاوز {1} في {0} تاريخ الانتهاء المتوقع لـ {2}.
 {0}'s {1} cannot be before {2}'s Expected Start Date.,لا يمكن أن يسبق {1} في {0} تاريخ البدء المتوقع لـ {2}.
  BOM,قائمة المواد
+BOM,قائمة المواد
  Item, صنف
  Phantom Item, صنف وهمي
  Raw Material, المادة الخام
@@ -9472,6 +9489,7 @@ You don't have enough points to redeem.,النقاط غير كافية للاس�
 You must select a customer before adding an item.,يجب تحديد عميل قبل إضافة صنف.
 "{0}, {1} or {2} are the only allowed options.",{0} أو {1} أو {2} هي الخيارات الوحيدة المسموح بها.
  Default Work In Progress Warehouse ,مستودع الإنتاج تحت التشغيل الافتراضي
+Default Work In Progress Warehouse,مستودع الإنتاج تحت التشغيل الافتراضي
 '{0}' should be in company currency {1}.,يجب أن يكون '{0}' بعملة الشركة {1}.
 A third party distributor / dealer / commission agent / affiliate / reseller who sells the companies products for a commission.,موزع / تاجر / وكيل بالعمولة / شريك تسويق / معيد بيع من طرف ثالث يبيع منتجات الشركة مقابل عمولة.
 Abampere,أبأمبير
@@ -9884,6 +9902,7 @@ Unsubscribe from this Email Digest,إلغاء الاشتراك في ملخص ا�
 UOM Name,اسم وحدة القياس
 Upcoming,قادم
 Upcoming Calendar Events ,أحداث التقويم القادمة 
+Upcoming Calendar Events,أحداث التقويم القادمة
 "Upon enabling this, the JV will be submitted for a different exchange rate.",عند تفعيل هذا الخيار، سيعتمد قيد اليومية بسعر صرف مختلف.
 Upper Income,الدخل المرتفع
 Use Posting Datetime for Naming Documents,استخدام تاريخ ووقت الترحيل لتسمية المستندات
@@ -10260,6 +10279,7 @@ FIFO Queue vs Qty After Transaction Comparison,مقارنة قائمة انتظ�
 FIFO/LIFO Queue,قائمة انتظار الوارد أولاً يصرف أولاً / الوارد أخيرًا يصرف أولاً
 Filter Total Zero Qty,تصفية الكمية الإجمالية الصفرية
 Finished Good Quantity ,كمية المنتج التام 
+Finished Good Quantity,كمية المنتج التام
 "Finished good quantity being consumed ({0} in stock UOM) must equal the quantity to disassemble ({1}). Do not change the UOM, conversion factor or quantity of the finished good row.",يجب أن تساوي كمية المنتج التام المستهلكة ({0} بوحدة قياس المخزون) الكمية المراد تفكيكها ({1}). يجب عدم تغيير وحدة القياس أو معامل التحويل أو كمية صف المنتج التام.
 Fix SABB Entry,إصلاح حزمة الأرقام التسلسلية والتشغيلات
 Fixed Asset Item must be a non-stock item.,يجب أن يكون صنف الأصل الثابت صنفًا غير مخزني.
@@ -10526,6 +10546,7 @@ Parcel Template,قالب الطرد
 Parent Batch,التشغيلة الرئيسية
 Parent Detail docname,اسم مستند التفاصيل الرئيسي
 "Partial stock can be reserved. For example, If you have a Sales Order of 100 units and the Available Stock is 90 units then a Stock Reservation Entry will be created for 90 units. ",يمكن حجز جزء من المخزون. على سبيل المثال، إذا وجد أمر بيع بـ 100 وحدة وكان المخزون المتاح 90 وحدة، فسينشأ سجل حجز مخزون لـ 90 وحدة. 
+"Partial stock can be reserved. For example, If you have a Sales Order of 100 units and the Available Stock is 90 units then a Stock Reservation Entry will be created for 90 units.",يمكن حجز جزء من المخزون. على سبيل المثال، إذا وجد أمر بيع بـ 100 وحدة وكان المخزون المتاح 90 وحدة، فسينشأ سجل حجز مخزون لـ 90 وحدة.
 Partial Stock Reservation,حجز جزئي للمخزون
 Partially Received,مستلم جزئيًا
 Per Day,لكل يوم
@@ -11228,11 +11249,14 @@ Make Quotation,إنشاء عرض سعر
 No description given,لا يوجد وصف
 Not in stock,غير متوفر في المخزون
 Notes: ,ملاحظات: 
+Notes:,ملاحظات:
 Nothing more to show.,لا يوجد المزيد لعرضه.
 Out of stock,نفد من المخزون
 Project Progress:,نسبة إنجاز المشروع:
 Qty ,الكمية 
+Qty,الكمية
 Quotations: ,عروض الأسعار: 
+Quotations:,عروض الأسعار:
 Reqd By Date,تاريخ الاحتياج
 Savings,التوفير
 See All Articles,عرض جميع المقالات
@@ -11457,6 +11481,7 @@ Your password has expired. Please reset your password to continue,انتهت ص�
 {0} updated successfully!,تم تحديث {0} بنجاح!
 {0}d,{0} يوم
  Unlink Payment on Cancellation of Employee Advance, إلغاء ربط الدفعة عند إلغاء سلفة الموظف
+Unlink Payment on Cancellation of Employee Advance,إلغاء ربط الدفعة عند إلغاء سلفة الموظف
 """From Date"" can not be greater than or equal to ""To Date""","لا يمكن أن يكون ""من تاريخ"" أكبر من ""إلى تاريخ"" أو مساويًا له"
 % Utilization (B + NB) / T,% الاستخدام (B + NB) / T
 % Utilization (B / T),% الاستخدام (B / T)
@@ -11639,6 +11664,7 @@ Criteria based on which employee should be rated in Performance Feedback and Sel
 Currency ,العملة 
 Current CTC,التكلفة الإجمالية الحالية على الشركة
 Current Employer ,صاحب العمل الحالي 
+Current Employer,صاحب العمل الحالي
 Current Job Title,المسمى الوظيفي الحالي
 "Currently, there is no {0} leave period for this date to create/update leave allocation.",لا توجد حاليًا فترة إجازات {0} لهذا التاريخ لإنشاء تخصيص الإجازة أو تحديثه.
 Custom Range,نطاق مخصص
@@ -11684,6 +11710,7 @@ Employee records are created using the selected option,تنشأ سجلات ال�
 Employee Referral {0} already exists for email: {1},ترشيح الموظف {0} موجود مسبقًا للبريد الإلكتروني: {1}
 Employee Referrals,ترشيحات الموظفين
 Employee Responsible ,الموظف المسؤول 
+Employee Responsible,الموظف المسؤول
 Employee Retained,تم الاحتفاظ بالموظف
 Employee Transfer cannot be submitted before Transfer Date,لا يمكن اعتماد نقل الموظف قبل تاريخ النقل
 Employee was marked Absent due to missing Employee Checkins.,سجل الموظف غائبًا بسبب عدم وجود بصمات للموظف.
@@ -11770,6 +11797,7 @@ Fleet Management,إدارة الأسطول
 FnF Pending,المخالصة النهائية قيد الانتظار
 "For a day of leave taken, if you still pay (say) 50% of the daily salary, then enter 0.50 in this field.",عند دفع نسبة من الراتب اليومي عن يوم الإجازة المأخوذ (مثلا 50%)، تكون القيمة في هذا الحقل 0.50.
 For Designation ,للمسمى الوظيفي 
+For Designation,للمسمى الوظيفي
 Fraction of Daily Salary per Leave,الجزء الكسري من الراتب اليومي لكل إجازة
 Fractional Cost,التكلفة الجزئية
 From Date must come before To Date,يجب أن يسبق تاريخ البداية تاريخ النهاية
@@ -11861,6 +11889,7 @@ KRA vs Goals,مجالات النتائج الرئيسية مقابل الأهد�
 KRAs,مجالات النتائج الرئيسية
 Last Day,اليوم الأخير
 Last Odometer Value ,آخر قراءة لعداد المسافة 
+Last Odometer Value,آخر قراءة لعداد المسافة
 Late Entries,حالات التأخر في الحضور
 Late Entry & Early Exit Settings for Auto Attendance,إعدادات التأخر في الحضور والانصراف المبكر للحضور التلقائي
 Late Entry By,التأخر في الحضور بمقدار
@@ -12248,7 +12277,8 @@ Weightage (%),الوزن (%)
 "When set to 'Inactive', employees with conflicting active shifts will not be excluded.",عند تعيينه إلى 'غير نشط'، لن يستثنى الموظفون الذين لديهم ورديات نشطة متعارضة.
 Whereas allocation for Compensatory Leaves is automatically created or updated on submission of Compensatory Leave Request.,في حين ينشأ تخصيص الإجازات التعويضية أو يحدّث تلقائيًا عند اعتماد طلب الإجازة التعويضية.
 Why is this Candidate Qualified for this Position?,ما سبب تأهل المرشح لهذه الوظيفة؟
-Work Anniversaries ,الذكرى السنوية للعمل 
+Work Anniversaries ,الذكريات السنوية للعمل 
+Work Anniversaries,الذكريات السنوية للعمل
 Work References,المراجع المهنية
 "Yes, Proceed",نعم، تابع
 You can only plan for upto {0} vacancies and budget {1} for {2} as per staffing plan {3} for parent company {4}.,يمكن التخطيط فقط لما يصل إلى {0} شاغر وموازنة {1} لـ {2} وفقا لخطة التوظيف {3} للشركة الأم {4}.
@@ -12272,6 +12302,7 @@ Your Interview session is rescheduled from {0} {1} - {2} to {3} {4} - {5},أعي
 {0} {1} {2}?,{0} {1} {2}؟
 {0}. Check error log for more details.,{0}. راجع سجل الأخطاء لمزيد من التفاصيل.
 {} ,{} 
+{},{}
 {} Active,{} نشط
 {} Unclaimed,{} غير مطالب به
 {} {} open for this position.,{} {} مفتوحة لهذه الوظيفة.
@@ -12287,6 +12318,7 @@ Employee Advance Account,حساب سلف الموظفين
 "If you are using loans in salary slips, please install the {0} app from Frappe Cloud Marketplace or GitHub to continue using loan integration with payroll.",عند استخدام القروض في قسائم الرواتب، يلزم تثبيت تطبيق {0} من سوق Frappe Cloud أو GitHub لمواصلة استخدام تكامل القروض مع الرواتب.
 WARNING: Loan Management module has been separated from ERPNext.,تحذير: فصلت وحدة إدارة القروض عن ERPNext.
  Salary slips starting on or after this date will be considered for arrear calculations, تحتسب قسائم الرواتب التي تبدأ في هذا التاريخ أو بعده في احتساب الفروقات
+Salary slips starting on or after this date will be considered for arrear calculations,تحتسب قسائم الرواتب التي تبدأ في هذا التاريخ أو بعده في احتساب الفروقات
 <b>Base</b> amount has not been set for the following employee(s): {0},لم يحدّد المبلغ <b>الأساسي</b> للموظفين التاليين: {0}
 "<span class=""h4""><b>Transactions &amp; Reports</b></span>","<span class=""h4""><b>المعاملات والتقارير</b></span>"
 "Account type should be set {0} for payroll payable account {1}, please set and try again",يجب تعيين نوع الحساب {0} لحساب رواتب مستحقة الدفع {1}، يرجى تعيينه ثم المحاولة مرة أخرى
@@ -12401,6 +12433,7 @@ Failure Details,تفاصيل الفشل
 Flexible Benefit,ميزة مرنة
 Flexible Component,المكون المرن
 Fraction of Applicable Earnings ,نسبة الاستحقاقات المطبقة 
+Fraction of Applicable Earnings,نسبة الاستحقاقات المطبقة
 From Date {0} cannot be after Payroll Period end date {1},لا يمكن أن يكون تاريخ البداية {0} بعد تاريخ نهاية فترة الرواتب {1}
 From Date {0} cannot be before Payroll Period start date {1},لا يمكن أن يكون تاريخ البداية {0} قبل تاريخ بداية فترة الرواتب {1}
 From {0} to {1},من {0} إلى {1}
@@ -12423,6 +12456,7 @@ Gross Year To Date(Company Currency),المجمل منذ بداية السنة (
 "If enabled, the component will be considered in the Income Tax Deductions report",عند التفعيل، يدرج المكون في تقرير استقطاعات ضريبة الدخل
 "If enabled, the component will not be displayed in the salary slip if the amount is zero",عند التفعيل، لن يظهر المكون في قسيمة الراتب إذا كان المبلغ صفرًا
 "If enabled, the value specified or calculated in this component will not contribute to the earnings or deductions. However, it's value can be referenced by other components that can be added or deducted. ",عند التفعيل، لن تسهم القيمة المحددة أو المحتسبة في هذا المكون في الاستحقاقات أو الاستقطاعات. غير أنه يمكن الإشارة إلى قيمته من مكونات أخرى يمكن إضافتها أو استقطاعها. 
+"If enabled, the value specified or calculated in this component will not contribute to the earnings or deductions. However, it's value can be referenced by other components that can be added or deducted.",عند التفعيل، لن تسهم القيمة المحددة أو المحتسبة في هذا المكون في الاستحقاقات أو الاستقطاعات. غير أنه يمكن الإشارة إلى قيمته من مكونات أخرى يمكن إضافتها أو استقطاعها.
 "If enabled, this component allows to accrue amounts without adding them to earnings. The accrued balance is tracked in the Employee Benefit Ledger and can be paid out later as needed.",عند التفعيل، يتيح هذا المكون استحقاق مبالغ دون إضافتها إلى الاستحقاقات. يتتبّع الرصيد المستحق في دفتر مزايا الموظف ويمكن صرفه لاحقًا حسب الحاجة.
 "If enabled, this component will be included in arrear calculations",عند التفعيل، يدرج هذا المكون في احتساب الفروقات
 "If enabled, total no. of working days will include holidays, and this will reduce the value of Salary Per Day",عند التفعيل، يشمل إجمالي عدد أيام العمل العطلات، مما يقلل قيمة الراتب اليومي
@@ -12573,6 +12607,7 @@ Tax Setup,إعداد الضرائب
 Taxable Earnings Till Date,الاستحقاقات الخاضعة للضريبة حتى تاريخه
 Taxable Income Relief Threshold Limit,حد الإعفاء للدخل الخاضع للضريبة
 The date on which Salary Component with Amount will contribute for Earnings/Deduction in Salary Slip. ,التاريخ الذي يسهم فيه مكون الراتب ومبلغه في الاستحقاقات/الاستقطاعات في قسيمة الراتب. 
+The date on which Salary Component with Amount will contribute for Earnings/Deduction in Salary Slip.,التاريخ الذي يسهم فيه مكون الراتب ومبلغه في الاستحقاقات/الاستقطاعات في قسيمة الراتب.
 There are no arrear differences between existing and new salary structure components.,لا توجد فروقات بين مكونات هيكل الراتب الحالي والجديد.
 There is no Salary Structure assigned to {0}. First assign a Salary Structure.,لا يوجد هيكل راتب مسند إلى {0}. أسند هيكل راتب أولًا.
 There's no Employee with Salary Structure: {0}. Assign {1} to an Employee to preview Salary Slip,لا يوجد موظف بهيكل الراتب: {0}. أسند {1} إلى موظف لمعاينة قسيمة الراتب
@@ -13076,6 +13111,7 @@ IN,دخول
 "If checked, hides and disables Rounded Total field in Salary Slips",عند التحديد، يخفى حقل الإجمالي المقرب ويعطل في قسائم الرواتب
 "If not checked, the list will have to be added to each Department where it has to be applied.",عند عدم التحديد، يجب إضافة القائمة إلى كل قسم تنطبق عليه.
 "If selected, the value specified or calculated in this component will not contribute to the earnings or deductions. However, it's value can be referenced by other components that can be added or deducted. ",عند التحديد، لن تسهم القيمة المحددة أو المحتسبة في هذا المكون في الاستحقاقات أو الاستقطاعات. مع ذلك، يمكن الإشارة إلى قيمته من مكونات أخرى يمكن إضافتها أو استقطاعها.
+"If selected, the value specified or calculated in this component will not contribute to the earnings or deductions. However, it's value can be referenced by other components that can be added or deducted.",عند التحديد، لن تسهم القيمة المحددة أو المحتسبة في هذا المكون في الاستحقاقات أو الاستقطاعات. مع ذلك، يمكن الإشارة إلى قيمته من مكونات أخرى يمكن إضافتها أو استقطاعها.
 Import Attendance,استيراد الحضور
 In Time,وقت الدخول
 Include holidays in Total no. of Working Days,تضمين العطلات في إجمالي عدد أيام العمل
@@ -13352,6 +13388,7 @@ This tool helps you to update or fix the quantity and valuation of stock in the 
 This value shall be used when no matching Common Code for a record is found.,تستخدم هذه القيمة عند عدم العثور على رمز مشترك مطابق للسجل.
 Timer,المؤقت
 Total Number of Booked Depreciations ,إجمالي عدد الإهلاكات المسجلة
+Total Number of Booked Depreciations,إجمالي عدد الإهلاكات المسجلة
 UPC,رمز المنتج العالمي
 "Under Working Hours table, you can add start and end times for a Workstation. For example, a Workstation may be active from 9 am to 1 pm, then 2 pm to 5 pm. You can also specify the working hours based on shifts. While scheduling a Work Order, the system will check for the availability of the Workstation based on the working hours specified.",تضاف أوقات بدء وانتهاء العمل لمحطة العمل ضمن جدول ساعات العمل. مثال: قد تكون محطة العمل نشطة من 9 صباحا إلى 1 ظهرا، ثم من 2 ظهرا إلى 5 مساء. يمكن أيضا تحديد ساعات العمل حسب الورديات. عند جدولة أمر عمل، يتحقق النظام من توافر محطة العمل حسب ساعات العمل المحددة.
 Unit,الوحدة
@@ -13494,6 +13531,7 @@ From Date cannot be after As On Date,لا يمكن أن يكون تاريخ ال
 "Group the report by Sales Order or by Item, not both.",يجمع التقرير حسب أمر البيع أو حسب الصنف، وليس حسبهما معا.
 Hide this line if amount is zero,إخفاء هذا السطر إذا كان المبلغ صفرا
 If <b>Enabled</b> - Reconciliation happens on the <b>Advance Payment posting date</b><br>\nIf <b>Disabled</b> - Reconciliation happens on oldest of 2 Dates: <b>Invoice Date</b> or the <b>Advance Payment posting date</b><br>\n,إذا كان <b>مفعّلاً</b> - تجري المطابقة في <b>تاريخ ترحيل الدفعة المقدمة</b><br>\nإذا كان <b>معطّلاً</b> - تجري المطابقة في أقدم تاريخين من: <b>تاريخ الفاتورة</b> أو <b>تاريخ ترحيل الدفعة المقدمة</b><br>
+If <b>Enabled</b> - Reconciliation happens on the <b>Advance Payment posting date</b><br>\nIf <b>Disabled</b> - Reconciliation happens on oldest of 2 Dates: <b>Invoice Date</b> or the <b>Advance Payment posting date</b><br>,إذا كان <b>مفعّلاً</b> - تجري المطابقة في <b>تاريخ ترحيل الدفعة المقدمة</b><br>\nإذا كان <b>معطّلاً</b> - تجري المطابقة في أقدم تاريخين من: <b>تاريخ الفاتورة</b> أو <b>تاريخ ترحيل الدفعة المقدمة</b><br>
 "If enabled, formula for <b>Qty to Order</b>: <br>\nRequired Qty (BOM) - <a href=""https://docs.frappe.io/erpnext/user/manual/en/projected-quantity"">Projected Qty</a>. <br> This helps avoid over-ordering.","إذا تم التفعيل، معادلة <b>الكمية المطلوب طلبها</b>: <br>\nالكمية المطلوبة (قائمة المواد) - <a href=""https://docs.frappe.io/erpnext/user/manual/en/projected-quantity"">الكمية المتوقعة</a>. <br> يساعد ذلك على تجنب الطلب الزائد."
 "If enabled, formula for <b>Required Qty</b>: <br>\nRequired Qty (BOM) - <a href=""https://docs.frappe.io/erpnext/user/manual/en/projected-quantity"">Projected Qty</a>. <br> This helps avoid over-ordering.","إذا تم التفعيل، معادلة <b>الكمية المطلوبة</b>: <br>\nالكمية المطلوبة (قائمة المواد) - <a href=""https://docs.frappe.io/erpnext/user/manual/en/projected-quantity"">الكمية المتوقعة</a>. <br> يساعد ذلك على تجنب الطلب الزائد."
 "If enabled, the system will use the inventory account set in the Item Master or Item Group or Brand. Otherwise, it will use the inventory account set in the Warehouse.",في حال تفعيل هذا الخيار، سيستخدم النظام حساب المخزون المحدد في بيانات الصنف الرئيسية أو مجموعة الأصناف أو العلامة التجارية، وإلا فسيستخدم حساب المخزون المحدد في المستودع.
@@ -13518,6 +13556,7 @@ Mapping must be a dictionary of raw material entries to finished goods,يجب أ
 Mapping saved,تم حفظ الربط
 Material Request must be submitted to create Work Orders,يجب اعتماد طلب المواد لإنشاء أوامر العمل
 Minimum quantity should be as per Stock UOM\n\n,يجب أن تكون الكمية الأدنى وفقاً لوحدة قياس المخزون
+Minimum quantity should be as per Stock UOM,يجب أن تكون الكمية الأدنى وفقاً لوحدة قياس المخزون
 No Matching Vouchers Found,لم يتم العثور على سندات مطابقة
 Not permitted for {0},غير مسموح لـ {0}
 Only users with the {0} role can repost GL entries,لا يمكن إعادة ترحيل قيود دفتر الأستاذ العام إلا للمستخدمين الذين لديهم دور {0}
@@ -13561,6 +13600,7 @@ Bulk operation is enqueued in background.,تضاف عملية المعالجة �
 Dark Theme,السمة الداكنة
 Default Redirect URI,رابط إعادة التوجيه الافتراضي
  commented,علّق
+commented,علّق
 % SLA Fulfilled,% الوفاء باتفاقية مستوى الخدمة
 - Default Ticket Status<br>,- حالة التذكرة الافتراضية<br>
 - Ticket Reopen Status<br>,- حالة إعادة فتح التذكرة<br>
@@ -13937,7 +13977,8 @@ Holiday list deleted successfully.,تم حذف قائمة العطلات.
 Holiday list duplicated successfully.,اكتمل نسخ قائمة العطلات.
 Holiday list updated successfully.,تم تحديث قائمة العطلات.
 "I understand, add conditions",متابعة، إضافة الشروط
-"If enabled, anyone will be able to create tickets (without any permission). ",إذا تم التفعيل، يمكن لأي شخص إنشاء التذاكر (دون أي صلاحية).
+"If enabled, anyone will be able to create tickets (without any permission). ",عند التفعيل، يمكن لأي شخص إنشاء التذاكر (دون أي صلاحية).
+"If enabled, anyone will be able to create tickets (without any permission).",عند التفعيل، يمكن لأي شخص إنشاء التذاكر (دون أي صلاحية).
 Ignore Restrictions,تجاهل القيود
 Image removed successfully.,تم حذف الصورة.
 Image updated successfully.,تم تحديث الصورة.
@@ -14440,6 +14481,7 @@ Add to first repayment,الإضافة إلى أول سداد
 Addition Interest Waiver Account is mandatory,حساب التنازل عن الفائدة الإضافية إلزامي
 Additional Interest,الفائدة الإضافية
 Additional Interest Accounts ,حسابات الفائدة الإضافية
+Additional Interest Accounts,حسابات الفائدة الإضافية
 Additional Interest Accrued,الفائدة الإضافية المستحقة
 Additional Interest Amount,مبلغ الفائدة الإضافية
 Additional Interest Income,دخل الفائدة الإضافية
@@ -14483,6 +14525,7 @@ Applicant Type,نوع مقدم الطلب
 Applicant-Wise Loan Security Exposure,التعرض لضمان القرض حسب مقدم الطلب
 Applications,الطلبات
 Auto Write Off Amount ,مبلغ الشطب التلقائي
+Auto Write Off Amount,مبلغ الشطب التلقائي
 Available Amount,المبلغ المتاح
 Available Limit,الحد المتاح
 Available Limit Amount,مبلغ الحد المتاح
@@ -14502,6 +14545,7 @@ Broken Period Interest Days,أيام فائدة الفترة المنقطعة
 Broken Period Interest Recovery Account,حساب استرداد فائدة الفترة المنقطعة
 Bulk Repayment Log,سجل السداد الجماعي
 Cancel Future Accruals and Demands ,إلغاء الاستحقاقات والمطالبات المستقبلية
+Cancel Future Accruals and Demands,إلغاء الاستحقاقات والمطالبات المستقبلية
 Cancel future EMI Demands,إلغاء مطالبات الدفعات الشهرية المستقبلية
 Cancellation Date,تاريخ الإلغاء
 Cannot close loan as there is an outstanding of {0},لا يمكن إقفال القرض لوجود مبلغ مستحق قدره {0}
@@ -14957,6 +15001,7 @@ Repay Over Number of Periods,السداد على عدد من الفترات
 Repayment,السداد
 Repayment Account,حساب السداد
 Repayment Amount must be greater than ,يجب أن يكون مبلغ السداد أكبر من
+Repayment Amount must be greater than,يجب أن يكون مبلغ السداد أكبر من
 Repayment Date On,تاريخ السداد في
 Repayment Frequency,تكرار السداد
 Repayment Info,معلومات السداد
@@ -14998,6 +15043,7 @@ Security Deposit Account,حساب الوديعة التأمينية
 Security Deposit Adjustment,تسوية الوديعة التأمينية
 Security Type,نوع الضمان
 Security Value ,قيمة الضمان
+Security Value,قيمة الضمان
 Select whether the repayment date should be the end of the current month or start of the upcoming month,تحديد ما إذا كان تاريخ السداد نهاية الشهر الحالي أو بداية الشهر القادم
 Selected employee belongs to {0}. Please select an employee from company {1}.,الموظف المحدد يتبع لـ {0}. يلزم اختيار موظف من الشركة {1}.
 Semi-Secured,شبه مضمون
@@ -15026,6 +15072,7 @@ Total Amount Paid,إجمالي المبلغ المدفوع
 Total Charges Paid,إجمالي الرسوم المدفوعة
 Total Charges Payable,إجمالي الرسوم المستحقة
 Total Installments Overdue ,إجمالي الدفعات المتأخرة
+Total Installments Overdue,إجمالي الدفعات المتأخرة
 Total Installments Paid,إجمالي الدفعات المسددة
 Total Installments Raised,إجمالي الدفعات الصادرة
 Total Interest Paid,إجمالي الفائدة المدفوعة
@@ -15104,6 +15151,7 @@ Assignee's updated successfully.,تم تحديث المعيّن إليهم بن�
 Assignees updated successfully.,تم تحديث المعيّن إليهم بنجاح.
 Assignment Rules automatically route tickets to the right team members based on predefined conditions.,توجّه قواعد التعيين التذاكر تلقائياً إلى أعضاء الفريق المناسبين بناء على شروط محددة مسبقاً.
 Auto-generated from the portal view — do not edit directly unless you know what you're doing! ,أنشئ تلقائيا من عرض البوابة. التعديل المباشر غير موصى به!
+Auto-generated from the portal view — do not edit directly unless you know what you're doing!,أنشئ تلقائيا من عرض البوابة. التعديل المباشر غير موصى به!
 Cc,النسخة
 Closed or rated tickets cannot be updated by non-agents,لا يمكن لغير الوكلاء تحديث التذاكر المغلقة أو المقيّمة
 Commented By,المعلّق
@@ -15135,6 +15183,7 @@ Positive,الإيجابي
 Rated Tickets,التذاكر المقيّمة
 Required,المطلوب
 SLAs align your team and customers with defined timelines for a reliable experience. Learn more about SLA ,تنسق اتفاقيات مستوى الخدمة بين الفريق والعملاء عبر جداول زمنية محددة لتجربة موثوقة. معرفة المزيد حول اتفاقية مستوى الخدمة
+SLAs align your team and customers with defined timelines for a reliable experience. Learn more about SLA,تنسق اتفاقيات مستوى الخدمة بين الفريق والعملاء عبر جداول زمنية محددة لتجربة موثوقة. معرفة المزيد حول اتفاقية مستوى الخدمة
 Sent to all of the agents assigned to the ticket whenever a contact has replied.,يرسل إلى جميع الوكلاء المكلفين بالتذكرة عند رد جهة الاتصال.
 Sent to all of the recipients associated with the ticket whenever an agent has replied.,يرسل إلى جميع المستلمين المرتبطين بالتذكرة عند رد الوكيل.
 Sent to the user right after creating an email ticket.,يرسل إلى المستخدم مباشرة بعد إنشاء تذكرة بالبريد الإلكتروني.
@@ -15169,6 +15218,7 @@ Your old conditions will be overwritten. Are you sure you want to save?,ستست
 {0} is already added,{0} مضاف مسبقا
 "Choose how the hourly overtime amount is calculated:\n<ol style=""padding-left:15px;""><li>Fixed Hourly Rate: A fixed, manually entered hourly rate.</li>\n<li>Salary Component-Based:\n\n(Sum of selected component amounts) ÷ (Payment Days) ÷ (Standard Daily Hours)</li></ol>","تحديد طريقة حساب مبلغ العمل الإضافي بالساعة:\n<ol style=""padding-left:15px;""><li>معدل ساعي ثابت: معدل ساعي ثابت يدخل يدويا.</li>\n<li>بناء على عنصر الراتب:\n\n(مجموع مبالغ العناصر المحددة) ÷ (أيام الدفع) ÷ (ساعات العمل اليومية القياسية)</li></ol>"
 Multipliers that adjust the hourly overtime amount for specific scenarios\n\n,معاملات تعدّل مبلغ العمل الإضافي بالساعة في حالات معينة
+Multipliers that adjust the hourly overtime amount for specific scenarios,معاملات تعدّل مبلغ العمل الإضافي بالساعة في حالات معينة
 Adjusted Amount,المبلغ المعدّل
 Adjusted Interest,الفائدة المعدّلة
 All entries on and after this date will be reposted,سيعاد ترحيل جميع القيود من هذا التاريخ فصاعداً
@@ -15179,6 +15229,7 @@ Charge Based On,الرسم حسب
 Day of every month on which the repayment date is considered,يوم من كل شهر يعتمد فيه تاريخ السداد
 Event,الحدث
 Loan To Value Ratio expresses the ratio of the loan amount to the value of the security pledged. A loan security shortfall will be triggered if this falls below the specified value for any loan ,تعبّر نسبة القرض إلى القيمة عن نسبة مبلغ القرض إلى قيمة الضمان المرهون. يؤدي انخفاضها عن القيمة المحددة لأي قرض إلى حدوث عجز في ضمان القرض
+Loan To Value Ratio expresses the ratio of the loan amount to the value of the security pledged. A loan security shortfall will be triggered if this falls below the specified value for any loan,تعبّر نسبة القرض إلى القيمة عن نسبة مبلغ القرض إلى قيمة الضمان المرهون. يؤدي انخفاضها عن القيمة المحددة لأي قرض إلى حدوث عجز في ضمان القرض
 Loans will be marked as NPA when the days past due count exceed this threshold,تصنّف القروض متعثرة عندما يتجاوز عدد أيام التأخر عن السداد هذا الحد
 Manually marked as NPA,مصنّف متعثراً يدوياً
 Member,العضو
@@ -15186,6 +15237,7 @@ Misc,المتنوع
 No. of days from due date until which penalty won't be charged in case of delay in loan repayment,عدد الأيام من تاريخ الاستحقاق التي لا تفرض فيها غرامة في حال تأخر سداد القرض
 Outdated,القديم
 Penalty Interest Rate is levied on the pending amount on a daily basis in case of delayed repayment ,تفرض فائدة الغرامة على المبلغ المعلق يومياً في حال تأخر السداد
+Penalty Interest Rate is levied on the pending amount on a daily basis in case of delayed repayment,تفرض فائدة الغرامة على المبلغ المعلق يومياً في حال تأخر السداد
 Pledged,المرهون
 Principal Adjusted,أصل القرض المعدّل
 Repossessed,مستحوذ عليه
@@ -17628,7 +17680,7 @@ When,التوقيت,Flow Trigger
 Windows / Windshield,النوافذ / الزجاج الأمامي,Vehicle Inspection
 Windshield,الزجاج الأمامي,Vehicle Inspection
 Windshield Image,صورة الزجاج الأمامي,Vehicle Inspection
-Work Anniversaries,الذكرى السنوية للعمل,HR Settings
+Work Anniversaries,الذكريات السنوية للعمل,HR Settings
 Y-O-Y Promotions,الترقيات على أساس سنوي
 Y-O-Y Transfers,عمليات النقل على أساس سنوي
 ZATCA - Company category for CSR Configuration,زاتكا - فئة الشركة لإعداد طلب توقيع الشهادة,Company
