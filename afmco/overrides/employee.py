@@ -6,11 +6,11 @@ from erpnext.setup.doctype.employee.employee import InactiveEmployeeStatusError
 from frappe import _
 from frappe.query_builder import Order
 from frappe.query_builder.functions import Count
-from frappe.utils import add_days, flt, get_first_day, get_link_to_form, get_year_ending, getdate, today
+from frappe.utils import add_days, cstr, flt, get_first_day, get_link_to_form, get_year_ending, getdate, today
 from hrms.utils.holiday_list import get_holiday_list_for_employee
 
 from afmco.people_and_payroll.utils.gov_sync import mark_gov_sync
-from afmco.people_and_payroll.utils.iban import BANK_FIELDS, can_edit_freelancer_bank
+from afmco.people_and_payroll.utils.iban import BANK_FIELDS, can_edit_freelancer_bank, parse_saudi_iban
 from afmco.people_and_payroll.utils.payment_hold import PAYMENT_HOLD, active_payment_hold
 
 HOLD_STATUS = "Hold"
@@ -38,6 +38,8 @@ class AfmcoEmployee:
 	def validate(self):
 		mark_gov_sync(self)
 		self.run_with_core_status(super().validate)
+		if not cstr(self.bank_name).strip() and (bank := parse_saudi_iban(self.bank_ac_no)[2]):
+			self.bank_name = bank
 
 	def after_insert(self):
 		super().after_insert()
