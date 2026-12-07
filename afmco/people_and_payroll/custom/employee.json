@@ -293,7 +293,7 @@
    "module": "People and Payroll",
    "name": "Employee-iban_holder_name",
    "permlevel": "2",
-   "read_only": "1"
+   "read_only": "0"
   },
   {
    "depends_on": "eval:doc.swift_code",
@@ -1498,7 +1498,7 @@
    "name": "Employee-bank_ac_no-read_only",
    "property": "read_only",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Employee",
@@ -1518,7 +1518,7 @@
    "name": "Employee-bank_name-read_only",
    "property": "read_only",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Employee",
