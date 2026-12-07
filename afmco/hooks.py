@@ -38,7 +38,7 @@ app_include_js = [
 	"desk_home.bundle.js",
 ]
 
-web_include_css = "/assets/afmco/css/login.css"
+web_include_css = "afmco_login.bundle.css"
 
 website_redirects = [
 	{

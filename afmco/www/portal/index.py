@@ -64,7 +64,7 @@ def set_site_context(context):
 	context.header_cta = {"href": context.portal_link, "label": context.portal_label}
 	context.site_links = [
 		{"href": "/careers", "label": _("Open jobs")},
-		{"href": "/iban", "label": _("Update your IBAN")},
+		{"href": "/iban", "label": _("IBAN update")},
 		{"href": APEX_URL, "label": _("Apex operations system")},
 	]
 	context.page_links = []
@@ -81,8 +81,8 @@ def get_portal_entry(is_guest, is_website_user):
 	if is_guest:
 		return f"{APP_URL}/login", _("Sign in")
 	if is_website_user:
-		return f"{APP_URL}/me", _("Continue to your account")
-	return f"{APP_URL}/desk", _("Continue to your workspace")
+		return f"{APP_URL}/me", _("Continue to account")
+	return f"{APP_URL}/desk", _("Continue to workspace")
 
 
 def get_portal_image(image, size):
@@ -142,14 +142,14 @@ def get_services():
 			"show": SHOW_EMPLOYEE_APP_CARD,
 		},
 		{
-			"title": _("Your daily work"),
+			"title": _("Daily work"),
 			"href": f"{APP_URL}/desk",
 			"link_label": _("Open the system"),
 			"icon": "my-tasks",
 			"show": True,
 		},
 		{
-			"title": _("Update your IBAN"),
+			"title": _("IBAN update"),
 			"href": "/iban",
 			"link_label": _("Open the form"),
 			"icon": "financial-operations",

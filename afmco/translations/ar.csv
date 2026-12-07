@@ -570,7 +570,7 @@ Trip Locations,مواقع الرحلة
 Trip Notes,ملاحظات الرحلة
 Types (Arabic),الأنواع (عربي)
 Types (English),الأنواع (إنجليزي)
-Update your IBAN,تحديث رقم الآيبان
+IBAN update,تحديث رقم الآيبان
 Umm Al Quwain,أم القيوين
 Unable to calculate contract. Check joining date.,تعذر احتساب العقد. يلزم التحقق من تاريخ المباشرة.
 Uniform Cost (Annual),تكلفة الزي الموحد (سنوية)
@@ -650,8 +650,13 @@ HR Setup,إعداد الموارد البشرية
 Tax & Benefits,الضرائب والمزايا
 Tenure,مدة الخدمة
 Sign In,تسجيل الدخول
-Welcome! Please sign in to continue.,تسجيل الدخول مطلوب للمتابعة.
-Forgot password?,نسيت كلمة المرور؟
+Welcome! Please sign in to continue.,يلزم تسجيل الدخول.
+Send login link,إرسال رابط الدخول
+Javascript is disabled on your browser,JavaScript معطّل في المتصفح
+You need to enable JavaScript for your app to work.,يلزم تمكين JavaScript لتشغيل النظام.
+Forgot password?,استعادة كلمة المرور
+Forgot Password?,استعادة كلمة المرور
+Password recovery,استعادة كلمة المرور
 Username,اسم المستخدم
 Continue,متابعة
 Clear all filters,مسح جميع عوامل التصفية
@@ -759,19 +764,19 @@ The document cannot be approved before the required documents are attached.,لا
 AFMCO Employee Portal,بوابة موظفي أفمكو
 Abdullah Fahad Al-Mutairi Co. Ltd.,شركة عبدالله فهد المطيري المحدودة
 Complaints email,بريد الشكاوى
-Continue to your workspace,المتابعة إلى مساحة العمل
+Continue to workspace,المتابعة إلى مساحة العمل
 Office phone,هاتف المكتب
 This portal is for AFMCO employees only.,هذه البوابة لموظفي أفمكو دون غيرهم.
 Journal Entry Details,تفاصيل قيد اليومية
 Credit Bank Account,حساب البنك الدائن
 Login to Frappe HR,تسجيل الدخول إلى أفمكو
 Close menu,إغلاق القائمة
-Continue to your account,المتابعة إلى الحساب
+Continue to account,المتابعة إلى الحساب
 Help,مساعدة
 Language,اللغة
 "Leave, attendance and salary slips",الإجازات والحضور وقسائم الرواتب
 Main menu,القائمة الرئيسية
-Need help?,هل تلزم المساعدة؟
+Help,المساعدة,Portal section heading
 Open a support ticket,فتح تذكرة دعم
 Open menu,فتح القائمة
 Open the employee app,فتح تطبيق الموظف
@@ -779,8 +784,8 @@ Open the system,فتح النظام
 Services,الخدمات
 Sign in,تسجيل الدخول
 Skip to main content,الانتقال إلى المحتوى الرئيسي
-Services available to you,الخدمات المتاحة
-Your daily work,الأعمال اليومية
+Services,الخدمات المتاحة,Portal section heading
+Daily work,الأعمال اليومية
 Contract Vacation Allowance,بدل إجازة العقد
 End of Service Settlement,تصفية نهاية الخدمة
 Location,الموقع
@@ -1496,8 +1501,7 @@ Batch {0} changed in another session. Reload and try again.,تغيرت الدف�
 Batch {0} is not in the state this action needs.,حالة الدفعة {0} لا تسمح بهذا الإجراء.,SADAD Bulk
 Set a default company first.,يلزم تحديد الشركة الافتراضية أولا.,SADAD Bulk
 Expected exactly one {0} for {1}; found {2}.,المطلوب {0} واحد فقط لـ {1}، والموجود {2}.,SADAD Bulk
-All your services,جميع الخدمات
-in one place,في مكان واحد
+Employee services,خدمات الموظفين
 Employee Status Before Relieving,حالة الموظف قبل إنهاء الخدمة
 Employee Values Before Relieving,قيم الموظف قبل إنهاء الخدمة
 Acted On My Documents,مستنداتي التي اتّخذ عليها إجراء
@@ -1550,7 +1554,7 @@ ToDo,المهام
 Unread Notifications,إشعارات غير مقروءة
 Workflow Action,إجراء سير العمل
 {0} applied,اكتمل تطبيق {0}
-jane@example.com,jane@example.com
+jane@example.com,name@afmco.sa
 Years,سنوات
 Restricts this user to the Payment Requisitions addressed to this approver,يقصر هذا المستخدم على طلبات الصرف الموجهة إلى مسؤول الموافقة هذا
 Salary Slip Custom (Excel),قسائم الرواتب المخصصة (Excel)
@@ -17861,9 +17865,6 @@ Total With VAT,الإجمالي شامل ضريبة القيمة المضافة
 Total With VAT,الإجمالي,Tax Invoice
 "I, the undersigned, hereby acknowledge that I have received the aforementioned amount as a cash custody from the company. I commit to maintaining this custody and exclusively using it for the purposes and requirements specified by the company. I also pledge not to dispose of this custody without prior approval from my direct superior, and to settle the custody within the specified period. My responsibility for it remains until I receive a clearance document regarding it from the relevant administration of the company.",أقر أنا الموقع أدناه، بأنني تسلمت المبلغ المذكور أعلاه كعهدة نقدية من الشركة، وأتعهد بالمحافظة عليها واستخدامها حصرياً للأغراض والمتطلبات التي تحددها الشركة. كما أتعهد بعدم التصرف في هذه العهدة إلا بناء على موافقة مسبقة من مرجعي المباشر، والتزامي بتصفية العهدة خلال المدة المحددة، وتظل مسؤوليتي قائمة عنها حتى استلامي لمستند إخلاء طرف بشأنها من الإدارة المختصة بالشركة.,Petty Cash
 "I, the undersigned, hereby acknowledge that all the liquidation invoices I submit will be authentic and accurate. I bear full responsibility in case any of these invoices are non-compliant with tax requirements, forged, or tampered with, or in case of entering agreements with suppliers involving added commissions or personal benefits without prior written approval from the company. In the event of any such violations, the company reserves the right to notify the relevant official authorities when necessary to claim compensation amounting to one hundred thousand (100,000) Saudi Riyals, in addition to any losses and damages caused to the company.","أقر أنا، الموقع أدناه، بأن جميع فواتير التصفية التي أقدمها ستكون حقيقية وصحيحة. أتحمل كامل المسؤولية في حالة كون أي من هذه الفواتير غير مطابقة للشروط الضريبية أو مزورة أو متلاعب بها، أو في حالة إبرامي لاتفاقات مع الموردين تتضمن إضافة عمولات أو تحقيق استفادات شخصية دون موافقة خطية مسبقة من الشركة. في حال ارتكاب أي من هذه المخالفات، تحتفظ الشركة بالحق في إبلاغ الجهات الرسمية المختصة عند الحاجة لتحصيل تعويض قدره مائة ألف (100,000) ريال سعودي، بالإضافة إلى الخسائر والأضرار التي تسببت للشركة.",Petty Cash
-Use your company Google account to continue.,استخدم حساب الشركة في Google للمتابعة.
+Sign in with the company Google account,الدخول بحساب الشركة في Google
 or,أو
-This portal is for company employees only. Sign in with your company email.,هذه البوابة مخصصة لموظفي الشركة. سجّل الدخول ببريد الشركة.
-Trouble signing in?,تواجه مشكلة في الدخول؟
-Contact the Help Desk,تواصل مع مكتب المساعدة
-All rights reserved,جميع الحقوق محفوظة
+© {0} AFMCO. All rights reserved,© {0} أفمكو. جميع الحقوق محفوظة

@@ -1,4 +1,5 @@
 @import url("/assets/afmco/css/portal-fonts.css");
+@import url("/assets/afmco/css/login_site_logo.css");
 body[data-path="login"] { --lg-accent: #00824E; --lg-hover: #006B3E; --lg-on-accent: #FFFFFF; --lg-dark: #072B1A; --lg-surface: #FFFFFF; --lg-field: #FFFFFF; --lg-line: #D9D5CA; --lg-ink: #141A16; --lg-muted: #5E6661; --lg-link: #00824E; --lg-ring: rgba(0,130,78,.2); --lg-panel: 46%; --lg-control-line: #B8C0BB; --lg-card-line: #E2E6E3;
   --lg-panel-ink: #F1F6F2; --lg-panel-muted: rgba(241,246,242,.72); --lg-panel-line: rgba(241,246,242,.16); --lg-mint: #60D297;
   font-family: Montserrat, Tajawal, "Noto Sans Arabic", -apple-system, "Segoe UI", Arial, sans-serif; background: var(--lg-surface); color: var(--lg-ink); }
@@ -34,7 +35,7 @@ body[data-path="login"] .btn-login:not(.btn-login-option), body[data-path="login
 body[data-path="login"] .btn-login:not(.btn-login-option):hover, body[data-path="login"] .btn-primary:hover, body[data-path="login"] .login-content .es-button[data-variant="solid"]:hover { background: var(--lg-hover) !important; border-color: var(--lg-hover) !important; }
 body[data-path="login"] .btn-login:focus-visible, body[data-path="login"] .btn-primary:focus-visible, body[data-path="login"] .login-content .es-button:focus-visible { outline: 3px solid var(--lg-ring); outline-offset: 2px; }
 body[data-path="login"] .page-card a:not(.btn):not(.es-button), body[data-path="login"] .forgot-password-message a { color: var(--lg-link); text-decoration-color: var(--lg-line); }
-body[data-path="login"] .login-content.page-card::before { content: ""; display: block; align-self: flex-start; width: 140px; height: 54px; margin: 0; background: url("/files/logo.png") center / 166px 166px no-repeat; }
+body[data-path="login"] .login-content.page-card::before { content: ""; display: block; align-self: flex-start; width: 140px; height: 54px; margin: 0; background-position: center; background-size: 166px 166px; background-repeat: no-repeat; }
 body[data-path="login"] .afm-box__helper { margin: 0; font-size: 15px; line-height: 1.6; color: var(--lg-muted); text-wrap: pretty; }
 body[data-path="login"] .login-content .btn-google { display: flex; align-items: center; justify-content: center; gap: 12px; min-height: 50px; height: auto; padding: 8px 14px; border-radius: 10px; line-height: 1.35; white-space: normal; border: 1px solid var(--lg-accent) !important; background: var(--lg-accent) !important; color: var(--lg-on-accent) !important; font-size: 15px; font-weight: 700; }
 body[data-path="login"] .login-content .btn-google:hover { background: var(--lg-hover) !important; border-color: var(--lg-hover) !important; }
