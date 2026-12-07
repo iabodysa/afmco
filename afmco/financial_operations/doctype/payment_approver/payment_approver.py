@@ -47,7 +47,7 @@ class PaymentApprover(Document):
 			grant_user_permission(self.name, self.user)
 
 
-def approver_for_user(user):
+def employee_department(user):
 	if get_user_permissions(user).get("Payment Approver"):
 		return None
 	if "read" not in (get_role_permissions(RESTRICTED_DOCTYPE, user).get("if_owner") or {}):
@@ -55,10 +55,16 @@ def approver_for_user(user):
 	departments = frappe.get_all(
 		"Employee", filters={"user_id": user, "status": "Active"}, pluck="department", limit=2
 	)
-	if len(departments) != 1 or not departments[0]:
+	if len(departments) == 1:
+		return departments[0]
+
+
+def approver_for_user(user):
+	department = employee_department(user)
+	if not department:
 		return None
 	approvers = frappe.get_all(
-		"Payment Approver", filters={"department": departments[0], "active": 1}, pluck="name", limit=2
+		"Payment Approver", filters={"department": department, "active": 1}, pluck="name", limit=2
 	)
 	if len(approvers) == 1:
 		return approvers[0]
