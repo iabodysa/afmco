@@ -135,7 +135,7 @@ def get_holidays():
 def get_services():
 	services = [
 		{
-			"title": _("Leave, attendance and salary slips"),
+			"title": _("Employee affairs"),
 			"href": f"{APP_URL}/hrms",
 			"link_label": _("Open the employee app"),
 			"icon": "people-and-payroll",
