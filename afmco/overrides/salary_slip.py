@@ -74,7 +74,7 @@ class AfmcoSalarySlip:
 			employee.flags.ignore_permissions = True
 			employee.save()
 			employee.add_comment(
-				"Comment",
+				"Info",
 				f"Status returned to {ACTIVE_STATUS} by submitted Salary Slip {self.name}"
 				f" of Payroll Entry {self.payroll_entry} by {frappe.session.user}.",
 			)

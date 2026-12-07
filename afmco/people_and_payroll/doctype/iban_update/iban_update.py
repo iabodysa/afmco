@@ -120,14 +120,14 @@ class IBANUpdate(Document):
 		employee.iban_verified = 1
 		employee.save(ignore_permissions=True)
 		employee.add_comment(
-			"Comment", _("IBAN and Bank Name updated via IBAN Update document {0}.").format(self.name)
+			"Info", _("IBAN and Bank Name updated via IBAN Update document {0}.").format(self.name)
 		)
 
 	def restore_employee_bank_details(self):
 		employee = frappe.get_doc("Employee", self.employee)
 		if employee.bank_ac_no != self.iban or not self.previous_iban:
 			employee.add_comment(
-				"Comment", _("IBAN Update {0} was cancelled and the bank details were kept.").format(self.name)
+				"Info", _("IBAN Update {0} was cancelled and the bank details were kept.").format(self.name)
 			)
 			return
 		employee.bank_ac_no = self.previous_iban
@@ -137,7 +137,7 @@ class IBANUpdate(Document):
 		employee.bank_country = bank_country(self.previous_swift_code)
 		employee.save(ignore_permissions=True)
 		employee.add_comment(
-			"Comment", _("Bank details restored after IBAN Update {0} was cancelled.").format(self.name)
+			"Info", _("Bank details restored after IBAN Update {0} was cancelled.").format(self.name)
 		)
 
 

@@ -93,8 +93,8 @@ def note_leave_application(doc, cancelled=False):
     leave = frappe.get_doc("Leave Application", doc.leave_application)
     if cancelled:
         text = _("Advance leave salary settlement cancelled, no.:", lang="ar")
-        doc.add_comment("Comment", f"{text}\n{doc.name}")
-        leave.add_comment("Comment", f"{text}\n{doc.name}")
+        doc.add_comment("Info", f"{text}\n{doc.name}")
+        leave.add_comment("Info", f"{text}\n{doc.name}")
         return
     days = sum(flt(row.vad) for row in doc.cva or [] if row.status != PAID)
     extra = (
@@ -103,7 +103,7 @@ def note_leave_application(doc, cancelled=False):
         else "\n" + _("Leave Application days: {0}", lang="ar").format(f"{flt(leave.total_leave_days):g}")
     )
     doc.add_comment(
-        "Comment",
+        "Info",
         _(
             "Advance leave salary paid for ({0}) days of the annual leave balance; the leave is recorded under Leave Application no.:",
             lang="ar",
@@ -111,7 +111,7 @@ def note_leave_application(doc, cancelled=False):
         + f"\n{leave.name}{extra}",
     )
     leave.add_comment(
-        "Comment",
+        "Info",
         _(
             "Advance leave salary paid for ({0}) days of the annual leave balance under advance leave salary settlement no.:",
             lang="ar",

@@ -29,7 +29,7 @@ def update_freelancer_bank(employee: str, iban: str, iban_holder_name: str | Non
     )
     doc.save()
     doc.add_comment(
-        "Comment",
+        "Info",
         "<br>".join(
             [_("Freelancer bank details updated."), _("Previous account:"), previous or "-", _("New account:"), iban]
         ),

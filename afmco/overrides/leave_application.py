@@ -290,7 +290,7 @@ def post_signed_adjustment(employee, leave_type, allocation, days, reason, posti
 		)
 		doc.insert()
 		doc.submit()
-		doc.add_comment("Comment", reason)
+		doc.add_comment("Info", reason)
 	if remainder > 0:
 		create_leave_ledger_entry(
 			doc,
@@ -303,9 +303,9 @@ def post_signed_adjustment(employee, leave_type, allocation, days, reason, posti
 			submit=True,
 		)
 	if doc is allocation_doc:
-		allocation_doc.add_comment("Comment", reason)
+		allocation_doc.add_comment("Info", reason)
 	allocation_doc.add_comment(
-		"Comment",
+		"Info",
 		_(
 			"Leave Adjustment {0}: {1} days requested, {2} days adjusted on the allocation, {3} days posted as negative balance",
 			lang="ar",

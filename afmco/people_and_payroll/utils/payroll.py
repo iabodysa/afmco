@@ -158,7 +158,7 @@ def deactivate_employees_without_salary_slip() -> dict[str, object]:
         employee.update(employee_values(months))
         employee.flags.ignore_mandatory = True
         employee.save()
-        employee.add_comment("Comment", comment_for(today, months))
+        employee.add_comment("Info", comment_for(today, months))
 
     def apply(name: str) -> bool:
         slips = frappe.get_all(SALARY_SLIP_DOCTYPE, filters=slip_filters(name, window_start), pluck="name")

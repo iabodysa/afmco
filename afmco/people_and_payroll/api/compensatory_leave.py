@@ -40,6 +40,6 @@ def add_compensatory_leave(employee, days, reason):
 		allocation.insert()
 		allocation.submit()
 	text = _("({0}) days of compensatory leave added, reason:", lang="ar").format(f"{days:g}") + f"\n{reason}"
-	allocation.add_comment("Comment", text)
-	frappe.get_doc("Employee", employee).add_comment("Comment", text)
+	allocation.add_comment("Info", text)
+	frappe.get_doc("Employee", employee).add_comment("Info", text)
 	return allocation.name
