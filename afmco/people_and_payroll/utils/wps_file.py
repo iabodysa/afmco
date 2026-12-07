@@ -51,6 +51,8 @@ SUBMITTED_FIELDS = (
 )
 NUMBER_FIELDS = ("net_pay", "rounded_total", "basic33", "housing33", "other_allowance33", "deduction33")
 NATIONAL_ID = re.compile(r"^[12][0-9]{9}$")
+ARABIC_LETTER = re.compile(r"[\u0600-\u06FF]")
+DEFAULT_ADDRESS = "RUH"
 BANK_FORMATS = ("NCBK", "SIBC")
 DEFAULT_BANK_FORMAT = BANK_FORMATS[0]
 FILE_EXTENSIONS = {"CSV": "csv", "Excel": "xlsx"}
@@ -358,13 +360,23 @@ def bank_file_name(office, corporation_cr, slips, total_net, file_type):
 	year_two_digit = end_date.strftime("%y")
 	cost_center = slips[0].get("cost_center", "") if slips else ""
 	project_name = " - ".join(
-		[part.strip() for part in cost_center.split("-") if not any("\u0600" <= c <= "\u06FF" for c in part)][:2]
+		[part.strip() for part in cost_center.split("-") if not ARABIC_LETTER.search(part)][:2]
 	)
 	return f"{office} {corporation_cr} {len(slips)} {int(total_net)} {halalas} {project_name} {month_abbr} {year_two_digit}.{extension}"
 
 
 def bank_rows(slips, bank_format):
 	if bank_format == "NCBK":
+		addresses = {
+			employee: city.strip()
+			for employee, city in frappe.get_all(
+				"Employee",
+				filters={"name": ["in", list({slip.get("employee") for slip in slips})], "city": ["is", "set"]},
+				fields=["name", "city"],
+				as_list=True,
+			)
+			if city.strip() and not ARABIC_LETTER.search(city)
+		}
 		return EMP_HEADERS_NCBK, [
 			[
 				slip.get("bank_name", ""),
@@ -373,7 +385,7 @@ def bank_rows(slips, bank_format):
 				slip.get("remark", ""),
 				slip.get("iban_holder_name") or slip.get("employee_name", ""),
 				slip.get("employee", ""),
-				"RUH",
+				addresses.get(slip.get("employee")) or DEFAULT_ADDRESS,
 				slip.get("basic33", ""),
 				slip.get("housing33", ""),
 				slip.get("other_allowance33", ""),
