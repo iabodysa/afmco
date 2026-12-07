@@ -22,7 +22,6 @@ body[data-path="login"] .afm-login-panel__title { font-size: clamp(36px, 3.7vw, 
 body[data-path="login"] .afm-login-panel__title span, body[data-path="login"] .afm-login-panel__title em { display: block; }
 body[data-path="login"] .afm-login-panel__title em { font-style: normal; color: var(--lg-mint); }
 body[data-path="login"] .afm-login-panel:lang(ar) .afm-login-panel__title { line-height: 1.32; }
-body[data-path="login"] .afm-login-panel__text { font-size: 17px; line-height: 1.6; color: var(--lg-panel-muted); }
 body[data-path="login"] .afm-login-panel__company { padding-block-start: 20px; border-block-start: 1px solid var(--lg-panel-line); font-size: 13px; line-height: 1.5; color: var(--lg-panel-muted); }
 body[data-path="login"] .login-content.page-card { background: transparent; border: 0; border-radius: 0; box-shadow: none; max-width: 380px; margin-inline: auto; padding: 0 !important; color: var(--lg-ink); }
 body[data-path="login"] .page-card-head .app-logo { display: none; }
@@ -63,7 +62,6 @@ body[data-path="login"] .afm-box__legal { font-size: 12.5px; line-height: 1.5; c
   body[data-path="login"] .afm-login-panel__logo { height: 40px; }
   body[data-path="login"] .afm-login-panel__body { gap: 12px; }
   body[data-path="login"] .afm-login-panel__title { font-size: 28px; }
-  body[data-path="login"] .afm-login-panel__text { font-size: 15px; }
   body[data-path="login"] .afm-login-panel__company { padding-block-start: 16px; }
   body[data-path="login"] .login-content .btn-google, body[data-path="login"] .login-content .btn-login-option.btn-login-with-email-link { padding-inline: 10px; font-size: 14px; }
 }
