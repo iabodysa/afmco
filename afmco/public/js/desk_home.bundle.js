@@ -1,5 +1,7 @@
 const PANEL_LIMIT = 6;
 
+frappe.re_route["team-workspace"] = "desk";
+
 let staff_news = null;
 let alerts_list = null;
 let alerts_live = false;
