@@ -1,19 +1,28 @@
 @import url("/assets/afmco/css/portal-fonts.css");
-body[data-path="login"] { --lg-accent: #00844E; --lg-hover: #006B3E; --lg-on-accent: #FFFFFF; --lg-dark: #072B1A; --lg-surface: #FFFFFF; --lg-field: #FFFFFF; --lg-line: #D9D5CA; --lg-ink: #141A16; --lg-muted: #5E6661; --lg-link: #00844E; --lg-ring: rgba(0,132,78,.2); --lg-panel: 44%; --lg-logo-x: left 44px;
+body[data-path="login"] { --lg-accent: #00844E; --lg-hover: #006B3E; --lg-on-accent: #FFFFFF; --lg-dark: #072B1A; --lg-surface: #FFFFFF; --lg-field: #FFFFFF; --lg-line: #D9D5CA; --lg-ink: #141A16; --lg-muted: #5E6661; --lg-link: #00844E; --lg-ring: rgba(0,132,78,.2); --lg-panel: 46%;
+  --lg-panel-ink: #F1F6F2; --lg-panel-muted: rgba(241,246,242,.72); --lg-panel-line: rgba(241,246,242,.16); --lg-mint: #60D297;
   font-family: Montserrat, Tajawal, "Noto Sans Arabic", -apple-system, "Segoe UI", Arial, sans-serif; background: var(--lg-surface); color: var(--lg-ink); }
-html[dir="rtl"] body[data-path="login"] { --lg-logo-x: right 44px; }
 @media (prefers-color-scheme: dark) {
   body[data-path="login"] { --lg-surface: #101C16; --lg-field: #16251E; --lg-line: #2A3D33; --lg-ink: #E9EEEA; --lg-muted: #9AA8A0; --lg-link: #3DBE85; --lg-ring: rgba(61,190,133,.28); }
 }
-body[data-path="login"] .page-content-wrapper { position: relative; min-height: 100vh; min-height: 100svh; display: flex; align-items: center; background: var(--lg-surface); }
-body[data-path="login"] .page-content-wrapper::before { content: ""; position: absolute; inset-block: 0; inset-inline-start: 0; width: var(--lg-panel);
-  background: url("/assets/afmco/images/portal/afmco-logo-full-white.svg") var(--lg-logo-x) top 40px / auto 72px no-repeat,
-    radial-gradient(circle 260px at 100% 100%, rgba(0,132,78,.9) 0, rgba(0,132,78,.35) 45%, transparent 70%),
-    repeating-linear-gradient(135deg, rgba(236,230,214,.06) 0 1px, transparent 1px 22px), var(--lg-dark); }
-html[dir="rtl"] body[data-path="login"] .page-content-wrapper::before { background: url("/assets/afmco/images/portal/afmco-logo-full-white.svg") var(--lg-logo-x) top 40px / auto 72px no-repeat,
-    radial-gradient(circle 260px at 0 100%, rgba(0,132,78,.9) 0, rgba(0,132,78,.35) 45%, transparent 70%),
-    repeating-linear-gradient(135deg, rgba(236,230,214,.06) 0 1px, transparent 1px 22px), var(--lg-dark); }
-body[data-path="login"] .page-content-wrapper > main.container { max-width: none; width: 100%; margin: 0; padding-block: 48px; padding-inline: calc(var(--lg-panel) + 24px) 24px; }
+body[data-path="login"] .page-content-wrapper { min-height: 100vh; min-height: 100svh; display: flex; align-items: center; background: var(--lg-surface); }
+body[data-path="login"] .page-content-wrapper > main.container { max-width: none; width: 100%; margin: 0; padding-block: 48px; padding-inline: 24px calc(var(--lg-panel) + 24px); }
+body[data-path="login"] .afm-login-panel { position: fixed; inset-block: 0; inset-inline-end: 0; z-index: 1; isolation: isolate; overflow: hidden; box-sizing: border-box; width: var(--lg-panel); display: flex; flex-direction: column; justify-content: space-between; gap: 40px;
+  padding: clamp(36px, 4.6vw, 72px); background: var(--lg-dark); color: var(--lg-panel-ink); text-align: start; }
+body[data-path="login"] .afm-login-panel::before { content: ""; position: absolute; z-index: -1; inset-inline-end: -42%; inset-block-end: -42%; width: 120%; aspect-ratio: 1; border-radius: 50%;
+  background: repeating-radial-gradient(circle at center, transparent 0 38px, rgba(96,210,151,.2) 38px 39px); -webkit-mask-image: radial-gradient(circle at center, #000 0 22%, transparent 68%); mask-image: radial-gradient(circle at center, #000 0 22%, transparent 68%); }
+body[data-path="login"] .afm-login-panel::after { content: ""; position: absolute; z-index: -2; inset-inline-end: -24%; inset-block-end: -24%; width: 72%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle at center, rgba(0,132,78,.62) 0, rgba(0,132,78,.18) 45%, transparent 70%); }
+body[data-path="login"] .afm-login-panel p { margin: 0; }
+body[data-path="login"] .afm-login-panel__logo { display: block; align-self: flex-start; width: auto; height: 60px; }
+body[data-path="login"] .afm-login-panel__body { display: flex; flex-direction: column; gap: 20px; max-width: 30rem; }
+body[data-path="login"] .afm-login-panel__eyebrow { display: flex; align-items: center; gap: 12px; color: var(--lg-mint); font-size: 14px; font-weight: 600; line-height: 1.4; }
+body[data-path="login"] .afm-login-panel__eyebrow::before { content: ""; flex: none; width: 28px; height: 2px; border-radius: 2px; background: currentColor; }
+body[data-path="login"] .afm-login-panel__title { font-size: clamp(36px, 3.7vw, 58px); font-weight: 700; line-height: 1.08; color: var(--lg-panel-ink); text-wrap: balance; }
+body[data-path="login"] .afm-login-panel__title span, body[data-path="login"] .afm-login-panel__title em { display: block; }
+body[data-path="login"] .afm-login-panel__title em { font-style: normal; color: var(--lg-mint); }
+body[data-path="login"] .afm-login-panel:lang(ar) .afm-login-panel__title { line-height: 1.32; }
+body[data-path="login"] .afm-login-panel__text { font-size: 17px; line-height: 1.6; color: var(--lg-panel-muted); }
+body[data-path="login"] .afm-login-panel__company { padding-block-start: 20px; border-block-start: 1px solid var(--lg-panel-line); font-size: 13px; line-height: 1.5; color: var(--lg-panel-muted); }
 body[data-path="login"] .login-content.page-card { background: transparent; border: 0; border-radius: 0; box-shadow: none; max-width: 380px; margin-inline: auto; padding: 0 !important; color: var(--lg-ink); }
 body[data-path="login"] .page-card-head .app-logo { display: none; }
 body[data-path="login"] .page-card-head, body[data-path="login"] .login-content .text-left, body[data-path="login"] .login-content label { text-align: start !important; }
@@ -26,10 +35,16 @@ body[data-path="login"] .btn-login:not(.btn-login-option):hover, body[data-path=
 body[data-path="login"] .btn-login:focus-visible, body[data-path="login"] .btn-primary:focus-visible, body[data-path="login"] .login-content .es-button:focus-visible { outline: 3px solid var(--lg-ring); outline-offset: 2px; }
 body[data-path="login"] .page-card a:not(.btn):not(.es-button), body[data-path="login"] .forgot-password-message a { color: var(--lg-link); text-decoration-color: var(--lg-line); }
 @media (max-width: 860px) {
-  body[data-path="login"] .page-content-wrapper { display: block; }
-  body[data-path="login"] .page-content-wrapper::before { inset-inline: 0; inset-block: 0 auto; width: auto; height: 200px; background-position: center, 0 0, 0 0, 0 0; background-size: auto 64px, auto, auto, auto; }
-  html[dir="rtl"] body[data-path="login"] .page-content-wrapper::before { background-position: center, 0 0, 0 0, 0 0; background-size: auto 64px, auto, auto, auto; }
-  body[data-path="login"] .page-content-wrapper > main.container { position: relative; padding: 176px 0 0; }
-  body[data-path="login"] .page-content-wrapper > main.container > .page_content { min-height: calc(100vh - 176px); min-height: calc(100svh - 176px); margin: 0; padding: 28px 20px 40px; background: var(--lg-surface); border-radius: 22px 22px 0 0; }
-  body[data-path="login"] .login-content.page-card { margin-inline: auto; width: auto; max-width: 380px; min-height: 0 !important; height: auto; }
+  body[data-path="login"] { display: flex; flex-direction: column; min-height: 100vh; min-height: 100svh; }
+  body[data-path="login"] .page-content-wrapper { display: block; min-height: 0; }
+  body[data-path="login"] .page-content-wrapper > main.container { padding: 40px 20px 36px; }
+  body[data-path="login"] .page-content-wrapper > main.container > .page_content { min-height: 0; }
+  body[data-path="login"] .login-content.page-card { width: auto; max-width: 380px; min-height: 0 !important; height: auto; }
+  body[data-path="login"] .afm-login-panel { position: relative; inset: auto; order: 1; flex: 1 0 auto; width: auto; justify-content: flex-start; gap: 22px; padding: 32px 24px 28px; }
+  body[data-path="login"] .afm-login-panel::before { inset-inline-end: -55%; inset-block-end: -70%; width: 150%; }
+  body[data-path="login"] .afm-login-panel__logo { height: 40px; }
+  body[data-path="login"] .afm-login-panel__body { gap: 12px; }
+  body[data-path="login"] .afm-login-panel__title { font-size: 28px; }
+  body[data-path="login"] .afm-login-panel__text { font-size: 15px; }
+  body[data-path="login"] .afm-login-panel__company { padding-block-start: 16px; }
 }
