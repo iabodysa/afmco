@@ -236,7 +236,7 @@ IBAN Certificate,شهادة الآيبان
 IBAN Details,تفاصيل الآيبان
 IBAN Holder Name,اسم صاحب الآيبان
 IBAN Mismatch,عدم تطابق الآيبان
-IBAN Update,تحديث الآيبان
+IBAN Update,تحديث IBAN
 IBAN Verified,الآيبان موثق
 ID,المعرّف
 ID Number,رقم الهوية
@@ -453,7 +453,7 @@ Renewal Fee Amount,مبلغ رسوم التجديد
 Renewal Fee Amount for Advance Payments,مبلغ رسوم التجديد للدفعات المقدمة
 Renewal Fee Amount for Current Year,مبلغ رسوم التجديد للسنة الحالية
 Renewal Overdue,التجديد متأخر
-Renewal Preference updated successfully.,حدثت رغبة التجديد بنجاح.
+Renewal Preference updated successfully.,تم تحديث رغبة التجديد بنجاح.
 Renewal Required,يلزم التجديد
 Renewal Tracking Report (Trial),تقرير متابعة التجديد (تجريبي)
 Repay Unclaimed Amount from Salary,استرداد المبلغ غير المطالب به من الراتب
@@ -704,7 +704,7 @@ Charges,الرسوم
 Loan Repayment Schedule,جدول سداد القرض
 Loan Transfer,تحويل القرض
 Loan Restructure,إعادة هيكلة القرض
-Loan Demand,استحقاق القرض
+Loan Demand,مطالبة القرض
 Loan Write Off,شطب القرض
 DPD Log,سجل أيام التأخر
 Loan Origination,إنشاء القروض
@@ -773,7 +773,7 @@ Close menu,إغلاق القائمة
 Continue to account,المتابعة إلى الحساب
 Help,مساعدة
 Language,اللغة
-"Leave, attendance and salary slips",الإجازات والحضور وقسائم الرواتب
+"Leave, attendance and salary slips",الخدمات الوظيفية
 Employee affairs,شؤون الموظف
 Main menu,القائمة الرئيسية
 Help,المساعدة,Portal section heading
@@ -1664,7 +1664,7 @@ Payment Advice,إشعار دفع
 Voucher Date,تاريخ السند
 Reference / Cheque No.,رقم المرجع / الشيك
 Reference / Cheque Date,تاريخ المرجع / الشيك
-This amount is in full / part settlement of the listed bills,المبلغ سداد كلي أو جزئي للفواتير المذكورة
+This amount is in full / part settlement of the listed bills,المبلغ مدفوع كليًا أو جزئيًا عن الفواتير المذكورة
 Prepared By,المعدّ
 Authorised Signatory,المفوض بالتوقيع
 Received Payment as Above,استلمت المبلغ أعلاه
@@ -2655,7 +2655,7 @@ Original,أصلي
 OTP App,تطبيق رمز التحقق لمرة واحدة
 OTP Issuer Name,اسم جهة إصدار رمز التحقق لمرة واحدة
 OTP SMS Template,قالب الرسائل النصية لرمز التحقق لمرة واحدة
-OTP SMS Template must contain <code>{0}</code> placeholder to insert the OTP.,يجب أن يحتوي قالب الرسائل النصية لرمز التحقق لمرة واحدة على النص الإرشادي <code>{0}</code> لإدراج رمز التحقق لمرة واحدة.
+OTP SMS Template must contain <code>{0}</code> placeholder to insert the OTP.,يجب أن يحتوي قالب الرسائل النصية لرمز التحقق على العنصر النائب <code>{0}</code> لإدراج الرمز.
 Output,المخرجات
 Package,الحزمة
 Package contains disallowed path entry,تحتوي الحزمة على عنصر بمسار غير مسموح به
@@ -3007,7 +3007,7 @@ You have unseen {0},توجد {0} غير مشاهدة
 "You need to have ""Share"" permission","صلاحية ""مشاركة"" مطلوبة"
 You've been invited to join {0},دعوة للانضمام إلى {0}
 Your organization name and address for the email footer.,اسم الجهة وعنوانها لتذييل البريد الإلكتروني.
-Your password has been changed and you might have been logged out of all systems.<br>Please contact the Administrator for further assistance.,غيرت كلمة المرور، وقد تكون جميع الجلسات في الأنظمة أغلقت.<br>للمزيد من المساعدة، يلزم التواصل مع مسؤول النظام.
+Your password has been changed and you might have been logged out of all systems.<br>Please contact the Administrator for further assistance.,تم تغيير كلمة المرور، وقد تكون الجلسات في جميع الأنظمة قد انتهت.<br>لمزيد من المساعدة، يرجى التواصل مع مسؤول النظام.
 Zip file extracts to more than the maximum allowed size of {0} MB,يتجاوز حجم الملف المضغوط بعد فك ضغطه الحد الأقصى المسموح به وهو {0} ميغابايت
 {0} Dashboard,تقارير ذكاء الأعمال لـ {0}
 {0} logged in,سجّل {0} الدخول
@@ -3781,7 +3781,7 @@ Scope,النطاق
 See the document at {0},انظر المستند في {0}
 Sign ups,إنشاء الحسابات
 Skip Authorization,تخطي التفويض
-Slack Webhook URL,رابط Webhook في Slack
+Slack Webhook URL,رابط خطاف ويب Slack
 Social Login Provider,مزود خدمة تسجيل الدخول الاجتماعي
 Something went wrong during the token generation. Click on {0} to generate a new one.,حدث خطأ أثناء إنشاء الرمز المميز. يلزم النقر على {0} لإنشاء رمز جديد.
 SSL/TLS Mode,وضع SSL/TLS
@@ -3806,7 +3806,7 @@ URL that references a logo for the client.,رابط يشير إلى شعار ا�
 Userinfo URI,URI معلومات المستخدم
 Validity,الصلاحية
 "Value of ""None"" implies a public client. In such a case Client Secret is not given to the client and token exchange makes use of PKCE.","تشير القيمة ""لا يوجد"" إلى عميل عام، وفي هذه الحالة لا يعطى المفتاح السري للعميل، ويستخدم تبادل الرموز المميزة بروتوكول PKCE."
-Webhook,Webhook
+Webhook,خطاف الويب
 Webhook Data,بيانات Webhook
 Webhook Header,رأس Webhook
 Webhook Headers,رؤوس Webhook
@@ -4475,7 +4475,7 @@ Use ampersand to match multiple terms,استخدام علامة & لمطابقة
 User Changed,تم تغيير المستخدم
 User Permissions,صلاحيات المستخدم,Button in list view menu
 Validation Error,خطأ في التحقق
-Verify,تحقق
+Verify,التحقق
 Version Updated,تم تحديث الإصدار
 View Documentation,عرض التوثيق
 Visit Frappe Support Portal,زيارة بوابة دعم Frappe
@@ -5022,7 +5022,7 @@ Account {0} is frozen,الحساب {0} مجمد
 Account {0}: Parent account {1} does not exist,الحساب {0}: الحساب الرئيسي {1} غير موجود
 Account {0}: You can not assign itself as parent account,الحساب {0}: لا يمكن تعيين الحساب نفسه حسابًا رئيسيًا له
 Account: <b>{0}</b> is capital Work in progress and can not be updated by Journal Entry,الحساب: <b>{0}</b> هو حساب أعمال رأسمالية تحت التنفيذ ولا يمكن تحديثه بقيد يومية
-Account: {0} is not permitted under Payment Entry,الحساب: {0} غير مسموح به في سند الدفع
+Account: {0} is not permitted under Payment Entry,الحساب: {0} غير مسموح به في سند القبض والدفع
 Accounting Dimension <b>{0}</b> is required for 'Balance Sheet' account {1}.,البعد المحاسبي <b>{0}</b> مطلوب لحساب 'قائمة المركز المالي' {1}.
 Accounting Dimension <b>{0}</b> is required for 'Profit and Loss' account {1}.,البعد المحاسبي <b>{0}</b> مطلوب لحساب 'الربح أو الخسارة' {1}.
 Accounting Dimension Detail,تفاصيل البعد المحاسبي
@@ -5205,7 +5205,7 @@ Bank Transaction Payments,مدفوعات الحركة البنكية
 Bank Transaction Rule,قاعدة الحركة البنكية
 Bank Transaction Rule Accounts,حسابات قاعدة الحركة البنكية
 Bank Transaction Rule Description Conditions,شروط الوصف لقاعدة الحركة البنكية
-Bank Transaction {0} is already fully reconciled,سوّيت الحركة البنكية {0} بالكامل مسبقًا
+Bank Transaction {0} is already fully reconciled,الحركة البنكية {0} مسوّاة بالكامل مسبقًا
 Bank/Cash Account,حساب بنكي/نقدي
 Bank/Cash Account {0} doesn't belong to company {1},الحساب البنكي/النقدي {0} لا ينتمي إلى الشركة {1}
 Base Amount (Company Currency),المبلغ الأساسي (بعملة الشركة)
@@ -5455,7 +5455,7 @@ Debit Note Issued,تم إصدار إشعار مدين
 "Debit Note will update it's own outstanding amount, even if 'Return Against' is specified.","سيحدّث الإشعار المدين مبلغه المستحق، حتى في حال تحديد ""مرتجع مقابل""."
 Debit To,مدين إلى
 Debit to,مدين إلى
-Debit To is required,مدين إلى مطلوب
+Debit To is required,الحساب المدين مطلوب
 Debit-Credit Mismatch,عدم تطابق المدين والدائن
 Debit/Credit,مدين/دائن
 Debtor/Creditor Advance,دفعة مقدمة للمدين/الدائن
@@ -5636,7 +5636,7 @@ From Date and To Date are mandatory,"""من تاريخ"" و""إلى تاريخ""
 From Date and To Date lie in different Fiscal Year,"""من تاريخ"" و""إلى تاريخ"" يقعان في سنتين ماليتين مختلفتين"
 From Date cannot be greater than To Date,"لا يمكن أن يكون ""من تاريخ"" بعد ""إلى تاريخ"""
 From Date must be before To Date,"يجب أن يكون ""من تاريخ"" قبل ""إلى تاريخ"""
-From Date should be within the Fiscal Year. Assuming From Date = {0},"يجب أن يكون ""من تاريخ"" ضمن السنة المالية. سيفترض أن ""من تاريخ"" = {0}"
+From Date should be within the Fiscal Year. Assuming From Date = {0},"يجب أن يكون ""من تاريخ"" ضمن السنة المالية. يعتمد النظام ""من تاريخ"" = {0}"
 From Fiscal Year cannot be greater than To Fiscal Year,"لا يمكن أن تكون ""من سنة مالية"" أكبر من ""إلى سنة مالية"""
 From Folio No,من رقم السجل
 From Reference Date cannot be greater than To Reference Date,"لا يمكن أن يكون ""من تاريخ المرجع"" بعد ""إلى تاريخ المرجع"""
@@ -5721,7 +5721,7 @@ If Income or Expense,إذا كان إيرادًا أو مصروفًا
 If this is checked subsequent new invoices will be created on calendar  month and quarter start dates irrespective of current invoice start date,إذا تم تحديد هذا الخيار، فستنشأ الفواتير الجديدة اللاحقة في تواريخ بداية الشهر الميلادي والربع بغض النظر عن تاريخ بدء الفاتورة الحالية
 If this is unchecked Journal Entries will be saved in a Draft state and will have to be submitted manually,إذا لم يتم تحديد هذا الخيار، فستحفظ قيود اليومية في حالة مسودة وسيتعين اعتمادها يدويًا
 "If this is unchecked, direct GL entries will be created to book deferred revenue or expense",إذا لم يتم تحديد هذا الخيار، فستنشأ قيود دفتر أستاذ مباشرة لتسجيل الإيرادات أو المصروفات المؤجلة
-If this is undesirable please cancel the corresponding Payment Entry.,إذا كان هذا غير مرغوب فيه، يلزم إلغاء سند القبض والدفع المقابل.
+If this is undesirable please cancel the corresponding Payment Entry.,إذا لم يكن ذلك مرغوبا فيه، يلزم إلغاء سند القبض والدفع المقابل.
 "If you {0} {1} quantities of the item {2}, the scheme {3} will be applied on the item.",عند {0} {1} من كمية الصنف {2}، تطبق الخطة {3} على الصنف.
 "If you {0} {1} worth item {2}, the scheme {3} will be applied on the item.",عند {0} ما قيمته {1} من الصنف {2}، تطبق الخطة {3} على الصنف.
 Ignore Account closing balance,تجاهل الرصيد الختامي للحساب
@@ -6272,7 +6272,7 @@ Purchase Invoice,فاتورة مشتريات
 Purchase Invoice Advance,الدفعة المقدمة لفاتورة المشتريات
 Purchase Invoice can be held after submitting.,يمكن تعليق فاتورة المشتريات بعد اعتمادها.
 Purchase Invoice Item,صنف فاتورة المشتريات
-Purchase Invoice Trends,اتجاهات فاتورة المشتريات
+Purchase Invoice Trends,اتجاهات فواتير المشتريات
 Purchase Invoice without any outstanding amount cannot be held.,لا يمكن تعليق فاتورة مشتريات ليس لها مبلغ مستحق.
 Purchase Invoices,فواتير المشتريات
 Purchase Order Item,صنف أمر الشراء
@@ -6674,7 +6674,7 @@ There were issues unlinking payment entry {0}.,حدثت مشكلات أثناء 
 This filter will be applied to Journal Entry.,يطبق عامل التصفية على قيد اليومية.
 This is a root account and cannot be edited.,هذا حساب جذري ولا يمكن تعديله.
 This is done to handle accounting for cases when Purchase Receipt is created after Purchase Invoice,يجرى ذلك لمعالجة محاسبة الحالات التي ينشأ فيها سند استلام المشتريات بعد فاتورة المشتريات
-This Payment Entry is reconciled with {0}. Cancelling will automatically unreconcile it. Do you want to proceed?,سند الدفع هذا مسوى مع {0}. سيؤدي الإلغاء إلى إلغاء التسوية تلقائيا. تأكيد المتابعة؟
+This Payment Entry is reconciled with {0}. Cancelling will automatically unreconcile it. Do you want to proceed?,سند القبض والدفع هذا مسوى مع {0}. سيؤدي الإلغاء إلى إلغاء التسوية تلقائيا. تأكيد المتابعة؟
 This PDF is password protected. Please set the correct statement password on the Bank Account and try again.,ملف PDF هذا محمي بكلمة مرور. يلزم تعيين كلمة مرور الكشف الصحيحة في الحساب البنكي ثم إعادة المحاولة.
 This schedule was created when Asset {0} was restored due to Sales Invoice {1} cancellation.,تم إنشاء هذا الجدول عندما تمت استعادة الأصل {0} بسبب إلغاء فاتورة المبيعات {1}.
 "This section allows the user to set the Body and Closing text of the Dunning Letter for the Dunning Type based on language, which can be used in Print.",يسمح هذا القسم للمستخدم بتعيين النص الأساسي والنص الختامي لخطاب المطالبة لنوع المطالبة بناء على اللغة، ويمكن استخدامه في الطباعة.
@@ -6745,7 +6745,7 @@ Transaction Threshold,حد المعاملة
 "Transaction type column has ""Deposit""/""Withdrawal"" values","عمود نوع الحركة يحتوي على القيم ""Deposit""/""Withdrawal"""
 Transfer Type,نوع التحويل
 Travel Expenses,مصروفات السفر
-Trial Balance for Party,ميزان المراجعة للعملاء والموردين
+Trial Balance for Party,ميزان المراجعة للطرف
 Trial Balance requires {0} to be synced to DuckDB,يتطلب ميزان المراجعة مزامنة {0} مع DuckDB
 Trial Period Start Date,تاريخ بدء الفترة التجريبية
 Trialing,في الفترة التجريبية
@@ -6769,7 +6769,7 @@ Unreconcile Transaction,إلغاء تسوية المعاملة
 Unreconciled Entries,القيود غير المسواة
 Unset Matched Payment Request,إلغاء تعيين طلب الصرف المطابق
 Unsupported Feature,ميزة غير مدعومة
-UOM Conversion Factor,وحدة قياس معامل التحويل
+UOM Conversion Factor,معامل تحويل وحدة القياس
 Update Auto Repeat Reference,تحديث مرجع التكرار التلقائي
 Update Billed Amount in Delivery Note,تحديث المبلغ المفوتر في سند التسليم
 Update Billed Amount in Purchase Receipt,تحديث المبلغ المفوتر في سند استلام المشتريات
@@ -8028,7 +8028,7 @@ Added On,أضيف في
 Adding Lead to Prospect...,جار إضافة العميل المحتمل إلى العميل المرتقب...
 Additional Information,معلومات إضافية
 Advance Booking Days is mandatory for Appointment Scheduling.,أيام الحجز المسبق إلزامية لجدولة المواعيد.
-Agents,الموظفون المكلفون
+Agents,الوكلاء
 All the Comments and Emails will be copied from one document to another newly created document(Lead -> Opportunity -> Quotation) throughout the CRM documents.,تنسخ جميع التعليقات ورسائل البريد الإلكتروني من مستند إلى المستند الجديد المنشأ منه (عميل محتمل -> فرصة -> عرض سعر) عبر مستندات إدارة علاقات العملاء.
 Allowed Users,المستخدمون المسموح لهم
 Allowed Users is not required as Frappe CRM is already installed on the site.,حقل المستخدمين المسموح لهم غير مطلوب لأن Frappe CRM مثبت مسبقًا على الموقع.
@@ -10852,7 +10852,7 @@ Source Warehouse is mandatory for the Item {0}.,المستودع المصدر إ
 Split Batch,تقسيم التشغيلة
 Standard Selling Rate,سعر البيع القياسي
 Stock account where inventory value for this item will be tracked,حساب المخزون الذي ستتتبع فيه قيمة مخزون هذا الصنف
-Stock Ageing,تقرير عمر المخزون
+Stock Ageing,عمر المخزون
 Stock and Account Value Comparison,مقارنة قيمة المخزون والحساب
 Stock and accounting values could not be reconciled by reposting for {0}.,تعذرت مطابقة قيم المخزون والقيم المحاسبية بإعادة الترحيل لـ {0}.
 Stock Capacity,سعة المخزون
@@ -11595,11 +11595,11 @@ At least one interview has to be selected.,يجب اختيار مقابلة وا
 Attempted,تمت المحاولة
 Attendance date {0} can not be less than employee {1}'s joining date: {2},لا يمكن أن يكون تاريخ الحضور {0} قبل تاريخ مباشرة الموظف {1}: {2}
 Attendance for all the employees under this criteria has been marked already.,سجل الحضور مسبقًا لجميع الموظفين ضمن هذه المعايير.
-Attendance for employee {0} is already marked for an overlapping shift {1}: {2},سجل حضور الموظف {0} مسبقًا في وردية متداخلة {1}: {2}
-Attendance for employee {0} is already marked for the date {1}: {2},سجل حضور الموظف {0} مسبقًا في التاريخ {1}: {2}
+Attendance for employee {0} is already marked for an overlapping shift {1}: {2},حضور الموظف {0} مسجل مسبقًا في وردية متداخلة {1}: {2}
+Attendance for employee {0} is already marked for the date {1}: {2},حضور الموظف {0} مسجل مسبقًا في التاريخ {1}: {2}
 Attendance for employee {0} is already marked for the following dates: {1},سجل حضور الموظف {0} مسبقًا في التواريخ التالية: {1}
 Attendance for the following dates will be skipped/overwritten on submission,عند الاعتماد يتخطى النظام الحضور في التواريخ التالية أو يستبدله
-Attendance from {0} to {1} has already been marked for the Employee {2},سجل حضور الموظف {2} مسبقًا من {0} إلى {1}
+Attendance from {0} to {1} has already been marked for the Employee {2},حضور الموظف {2} مسجل مسبقًا من {0} إلى {1}
 Attendance ID,معرف الحضور
 Attendance marked successfully,تم تسجيل الحضور بنجاح
 Attendance not submitted for {0} as {1} is on leave.,لم يعتمد الحضور لـ {0} لأن {1} في إجازة.
@@ -12761,7 +12761,7 @@ Sales,المبيعات
 Loyalty Program,برنامج الولاء
 Sales Person,مندوب المبيعات
 Sell Asset,بيع أصل
-Price List,قائمة الاسعار
+Price List,قائمة الأسعار
 Account No,رقم الحساب
 Total Sales Amount,إجمالي حجم المبيعات
 Customer,العميل
@@ -13413,7 +13413,7 @@ Warnings,التحذيرات
 {0} is a mandatory Accounting Dimension. <br>Please set a value for {0} in Accounting Dimensions section.,{0} بعد محاسبي إلزامي. <br>يجب تحديد قيمة لـ {0} في قسم الأبعاد المحاسبية.
 {0} not allowed to transact with {1}. Please change the Company or add the Company in the 'Allowed To Transact With'-Section in the Customer record.,"لا يسمح لـ {0} بالتعامل مع {1}. يلزم تغيير الشركة أو إضافتها في قسم ""مسموح بالتعامل معه"" في سجل العميل."
 {0} units of {1} are required in {2} with the inventory dimension: {3} on {4} {5} for {6} to complete the transaction.,يلزم {0} وحدة من {1} في {2} مع بعد المخزون: {3} على {4} {5} لـ {6} لإكمال المعاملة.
-{0} {1} has already been partly paid. Please use the 'Get Outstanding Invoice' or the 'Get Outstanding Orders' button to get the latest outstanding amounts.,"سدد جزء من {0} {1}. يلزم استخدام زر ""الحصول على الفاتورة المستحقة"" أو ""الحصول على الطلبات المستحقة"" لجلب أحدث مبلغ مستحق."
+{0} {1} has already been partly paid. Please use the 'Get Outstanding Invoice' or the 'Get Outstanding Orders' button to get the latest outstanding amounts.,"سبق دفع جزء من {0} {1}. يرجى استخدام زر ""الحصول على الفاتورة المستحقة"" أو ""الحصول على الطلبات المستحقة"" لجلب أحدث مبلغ مستحق."
 {0} {1}: Account {2} is a Group Account and group accounts cannot be used in transactions,{0} {1}: الحساب {2} هو حساب مجموعة، ولا يمكن استخدام حسابات المجموعة في المعاملات
 Fw: {0},إعادة توجيه: {0}
 Open Document,فتح المستند
@@ -15430,7 +15430,7 @@ Upcoming official holidays,الإجازات الرسمية القادمة
 There are no open jobs right now.,لا توجد وظائف متاحة حاليًا.
 Paid Annual Leave - 21 days,إجازة سنوية مدفوعة الأجر - 21 يوما
 "Open jobs, salary account updates and leave requests for AFMCO employees.",الوظائف المتاحة وتحديث حساب الراتب وطلبات الإجازة لموظفي شركة عبدالله فهد المطيري للخدمات المساندة.
-See open jobs at AFMCO and apply online.,الوظائف المتاحة لدى شركة عبدالله فهد المطيري للخدمات المساندة والتقديم عبر الإنترنت.
+See open jobs at AFMCO and apply online.,يمكن الاطلاع على الوظائف المتاحة لدى شركة عبدالله فهد المطيري للخدمات المساندة والتقديم عليها عبر الإنترنت.
 Send a request to change the bank account your salary is paid into.,إرسال طلب لتغيير الحساب البنكي الذي يحول إليه الراتب.
 Request annual or sick leave online.,طلب إجازة سنوية أو مرضية عبر الإنترنت.
 Leave details,بيانات الإجازة
@@ -15557,7 +15557,7 @@ Enter the reason of urgency.,يلزم إدخال سبب الاستعجال.
 Journal Entry date {0}: {1},تاريخ قيد اليومية {0}: {1}
 Next Action,الإجراء التالي
 No users,لا يوجد مستخدمون
-This request is already marked as urgent with reason: {0},هذا الطلب محدد مسبقاً كعاجل بالسبب: {0}
+This request is already marked as urgent with reason: {0},تم تصنيف هذا الطلب مسبقًا على أنه عاجل، والسبب: {0}
 Financial Controller,المراقب المالي
 Waiting P.M Approval,بانتظار موافقة مدير المشاريع
 End of Service Benefits,مستحقات نهاية الخدمة
@@ -17937,3 +17937,157 @@ Notification Center,مركز الإشعارات
 Notification,الإشعار,Desk Home
 View All,عرض الكل
 No Notes,لا توجد ملاحظات
+Background Job Activity,نشاط المهام الخلفية
+Employee Transfer,نقل الموظف
+Item-wise Sales Register,سجل المبيعات حسب الصنف
+Open Quality Actions,إجراءات الجودة المفتوحة
+IRS 1099,مصلحة الضرائب الأمريكية 1099
+Sales Invoice Trends,اتجاهات فواتير المبيعات
+Purchase Register,سجل المشتريات
+Production Analytics,تحليلات الإنتاج
+Sales Invoice Additional Fields,الحقول الإضافية لفاتورة المبيعات
+Your Shortcuts,الاختصارات
+الأصناف المستلمة الغير مفوترة,الأصناف المستلمة غير المفوترة
+كتاب المالية,الدفتر المالي
+استاذ عام مختصر,دفتر الأستاذ العام المختصر
+تقرير المشتريات علي مستوي الصنف,تقرير المشتريات على مستوى الصنف
+Webhook Request Log,سجل طلبات خطاف الويب
+ZATCA Integration Log,سجل تكامل هيئة الزكاة والضريبة والجمارك
+سندات التسليم الغير مفوترة,سندات التسليم غير المفوترة
+افتتاح واختتام,الافتتاح والإقفال
+مخطط حسابات المستورد,استيراد مخطط الحسابات
+ZATCA EGS,وحدة إصدار الفواتير لدى هيئة الزكاة والضريبة والجمارك
+اتجهات فاتورة الشراء,اتجاهات فاتورة الشراء
+تقرير الحد الائتماني وارصدة العملاء,تقرير الحد الائتماني وأرصدة العملاء
+ZATCA Invoice Counting Settings,إعدادات ترقيم فواتير هيئة الزكاة والضريبة والجمارك
+ZATCA Phase 1 Business Settings,إعدادات أعمال المرحلة الأولى لهيئة الزكاة والضريبة والجمارك
+طلب الدفع من قبل المورد,طلب الدفع من المورد
+مصطلح الدفع,شروط الدفع
+نقل المشاركة,نقل الأسهم
+فئة حجب الضرائب,فئة الاستقطاع الضريبي
+الماجستير المحاسبة,البيانات الرئيسية للمحاسبة
+بيان تسوية حساب بنكية,بيان تسوية الحساب البنكي
+دفتر الاستاذ المختصر للعملاء,دفتر الأستاذ المختصر للعملاء
+قالب الضريبة البند,قالب ضريبة الصنف
+المدفوعات و الأعمال المصرفية,المدفوعات والأعمال المصرفية
+قالب الضرائب علي المبيعات,قالب الضرائب على المبيعات
+إدارة المشاركة,إدارة الأسهم
+قيد اغلاق الفترة,قيد إغلاق الفترة
+دفع المصالحة,تسوية الدفعات
+Unhandled Email,البريد الإلكتروني غير المعالج
+Employees working on a holiday,الموظفون العاملون في يوم العطلة
+Additional Seller IDs,معرفات البائع الإضافية
+ZATCA Business Settings,إعدادات الأعمال لهيئة الزكاة والضريبة والجمارك
+Item Wise Tax Detail,تفصيل الضريبة حسب الصنف
+Customer PO Details,تفاصيل أمر شراء العميل,Sales Invoice
+Automatic Setup Configuration,التهيئة التلقائية,ZATCA Business Settings
+ِEmployee,الموظف
+CLI,واجهة سطر الأوامر,ZATCA Business Settings
+دفتر الاستاذ العام المختصر,دفتر الأستاذ العام المختصر
+Audit and Bot,التدقيق والمحاسبة الآلية,Payment Requisition
+Integration,التكامل,ZATCA Business Settings
+Address,العنوان
+Seller Details,تفاصيل البائع,ZATCA Business Settings
+Enter Code displayed in OTP App.,يلزم إدخال الرمز المعروض في تطبيق OTP.
+This portal is for AFMCO employees only.,يقتصر الدخول على موظفي شركة عبدالله فهد المطيري للخدمات المساندة.
+Buyer,المشتري
+Sr,التسلسل
+Unit Price,سعر الوحدة
+The link you trying to login is invalid or expired.,الرابط المستخدم لتسجيل الدخول غير صالح أو منتهي الصلاحية.
+Production Secret,السر الإنتاجي,ZATCA Business Settings
+Get Production CSID,الحصول على معرف الشهادة الإنتاجي,ZATCA Business Settings
+Java Home,المجلد الرئيسي لجافا,ZATCA Business Settings
+Compliance Request ID,معرف طلب الامتثال,ZATCA Business Settings
+Manufacturer Part Number,رقم قطعة المصنّع,Purchase Invoice Item
+Services outside scope of tax / Not subject to VAT || {manual entry},التوريدات خارج نطاق الضريبة / غير الخاضعة لضريبة القيمة المضافة || {manual entry},ZATCA Business Settings
+Additional Street,شارع إضافي,ZATCA Business Settings
+Check ZATCA CLI,التحقق من أداة سطر أوامر هيئة الزكاة والضريبة والجمارك,ZATCA Business Settings
+Don't Send Emails,عدم إرسال رسائل البريد الإلكتروني,Data Import
+Street,الشارع,ZATCA Business Settings
+Company Unit,وحدة الشركة,ZATCA Business Settings
+Simplified Tax Invoices,الفواتير الضريبية المبسطة,ZATCA Business Settings
+Gain/Loss Account on Asset Disposal,حساب الربح / الخسارة عند التخلص من الأصول,Company
+Enable ZATCA Integration,تفعيل التكامل مع هيئة الزكاة والضريبة والجمارك,ZATCA Business Settings
+Do not include in total,عدم الإدراج في المجموع,Salary Detail
+Additional IDs,معرفات إضافية,ZATCA Business Settings
+Round Off Cost Center,مركز تكلفة التقريب,Company
+Standard Tax Invoices,الفواتير الضريبية القياسية,ZATCA Business Settings
+Company Email,بريد الشركة الإلكتروني,Employee
+Country Code,رمز الدولة,ZATCA Business Settings
+Security Token,رمز الأمان,ZATCA Business Settings
+Don't Create Loyalty Points,عدم إنشاء نقاط الولاء,Sales Invoice
+Perform Compliance Checks,إجراء فحوصات الامتثال,ZATCA Business Settings
+Always BCC Address,عنوان النسخة المخفية دائمًا,Email Account
+Sync with ZATCA,المزامنة مع هيئة الزكاة والضريبة والجمارك,ZATCA Business Settings
+CSR,طلب توقيع الشهادة,ZATCA Business Settings
+CLI Setup,إعداد أداة سطر الأوامر,ZATCA Business Settings
+Type of Business Transactions,نوع المعاملات التجارية,ZATCA Business Settings
+Company Category,فئة الشركة,ZATCA Business Settings
+Production Request ID,معرف طلب الإنتاج,ZATCA Business Settings
+Live,التشغيل الفعلي,ZATCA Business Settings
+Download and Set Up ZATCA CLI,تنزيل أداة سطر أوامر هيئة الزكاة والضريبة والجمارك وإعدادها,ZATCA Business Settings
+Override CLI Download URL,تجاوز رابط تنزيل أداة سطر الأوامر,ZATCA Business Settings
+Building Number,رقم المبنى,ZATCA Business Settings
+Let the system decide (both),ترك القرار للنظام (كلاهما),ZATCA Business Settings
+CLI Path,مسار أداة سطر الأوامر,ZATCA Business Settings
+Company Unit Serial,الرقم التسلسلي لوحدة الشركة,ZATCA Business Settings
+Override JRE Download URL,تجاوز رابط تنزيل بيئة تشغيل جافا,ZATCA Business Settings
+Validate Generated XML,التحقق من صحة ملف XML المنشأ,ZATCA Business Settings
+Data Import is not allowed for {0}. Enable 'Allow Import' in DocType settings.,"لا يسمح باستيراد البيانات لـ {0}. يلزم تفعيل خيار ""السماح بالاستيراد"" في إعدادات نوع المستند."
+Are you sure you want to revoke this Business Settings and CSID? This cannot be undone.,تأكيد إلغاء إعدادات العمل وشهادة ختم التشفير؟ لا يمكن التراجع عن هذا الإجراء.
+Emails are already being pulled from this account.,هذا الحساب قيد سحب رسائل البريد الإلكتروني منه بالفعل.
+Import template should contain a Header and atleast one row.,يجب أن يحتوي قالب الاستيراد على صف رأس وصف واحد على الأقل من البيانات.
+Compliance API Error,خطأ في واجهة الامتثال البرمجية
+Header/Footer scripts can be used to add dynamic behaviours.,يمكن استخدام برامج الرأس/التذييل النصية لإضافة سلوكيات ديناميكية.
+Gender,الجنس
+"If this email is registered with us, we have sent password reset instructions to it. Please check your inbox.",إذا كان البريد الإلكتروني مسجلا لدى الشركة، فقد أرسلت إليه تعليمات إعادة تعيين كلمة المرور. يرجى مراجعة صندوق الوارد.
+"Here, you can select a senior of this Employee. Based on this, Organization Chart will be populated.",يمكن هنا اختيار المسؤول الأعلى للموظف، وعلى أساسه تملأ بيانات المخطط التنظيمي.
+Image optimized,صورة محسنة
+"Enter First and Last name of Employee, based on Which Full Name will be updated. IN transactions, it will be Full Name which will be fetched.",يحدث الاسم الكامل للموظف بناء على الاسم الأول واسم العائلة. تجلب المعاملات الاسم الكامل.
+Only existing assets,الاقتصار على الأصول الموجودة
+"Once you have set this, the users will only be able access documents (eg. Blog Post) where the link exists (eg. Blogger).",عند ضبط هذا الخيار، يقتصر وصول المستخدمين على المستندات (مثل منشور المدونة) التي يوجد فيها الرابط (مثل الكاتب).
+Note: This will be shared with user.,ملاحظة: يشارك هذا العنصر مع المستخدم.
+Journal Entry for Asset scrapping cannot be cancelled. Please restore the Asset.,لا يمكن إلغاء قيد اليومية لتخريد الأصل. يرجى إعادة الأصل إلى حالته الأصلية.
+Please enable only if the understand the effects of enabling this.,يرجى عدم تفعيل هذا الخيار إلا عند الإلمام بآثار تفعيله.
+Please onboard first to generate a 'Compliance Request ID',يرجى إتمام التسجيل أولا لإنشاء «معرف طلب الامتثال»
+Please configure 'Zatca CLI Path',يرجى ضبط مسار أداة سطر أوامر هيئة الزكاة والضريبة والجمارك
+"PDF printing via ""Raw Print"" is not supported.",طباعة ملفات PDF عبر «الطباعة الخام» غير مدعومة.
+Please enable pop-ups in your browser,يرجى تمكين النوافذ المنبثقة في المتصفح
+Please Onboard first to generate a compliance request ID,يرجى إتمام التسجيل أولا لإنشاء معرف طلب الامتثال
+Please configure 'Fatoora Server URL',يرجى ضبط «عنوان خادم فاتورة»
+Permissions at higher levels are Field Level permissions. All Fields have a Permission Level set against them and the rules defined at that permissions apply to the field. This is useful in case you want to hide or make certain field read-only for certain Roles.,تعرف الصلاحيات في المستويات الأعلى بصلاحيات مستوى الحقل. لكل حقل مستوى صلاحية، وتطبق عليه القواعد المحددة في ذلك المستوى. يفيد ذلك عند الحاجة إلى إخفاء حقل معين أو جعله للقراءة فقط لأدوار محددة.
+Printed on {0},تاريخ الطباعة {0}
+"OAuth has been enabled but not authorised. Please use ""Authorise API Access"" button to do the same.",تم تفعيل OAuth دون منح الإذن. يرجى استخدام زر «منح الإذن بالوصول إلى واجهة برمجة التطبيقات» لإتمام ذلك.
+Opening and Closing balance is not supported for dimension grouped cash flow statement,الرصيدان الافتتاحي والختامي غير مدعومين في كشف التدفق النقدي المجمع حسب البعد
+Onboarding completed successfully,اكتمل التسجيل بنجاح
+{0} format could not be determined from the values in this column. Defaulting to {1}.,تعذر تحديد تنسيق {0} من القيم الموجودة في هذا العمود، وسيعتمد النظام التنسيق الافتراضي {1}.
+This Action Is Not Allowed,الإجراء غير مسموح به
+Sell quantity cannot exceed the asset quantity. Asset {0} has only {1} item(s).,لا يمكن أن تتجاوز كمية البيع كمية الأصل، إذ يقتصر الأصل {0} على {1} عنصر.
+"You are selecting Sync Option as ALL, It will resync all read as well as unread message from server. This may also cause the duplication of Communication (emails).","عند اختيار خيار المزامنة ""الكل"" ستعاد مزامنة جميع الرسائل المقروءة وغير المقروءة من الخادم. قد يؤدي ذلك أيضًا إلى تكرار الرسائل الإلكترونية."
+You cannot enable both the settings '{0}' and '{1}'.,لا يمكن تفعيل الإعدادين '{0}' و'{1}' معًا.
+Security Alert: Your account is being impersonated,تنبيه أمني: حدث انتحال لهوية الحساب
+The reset password link has either been used before or is invalid,رابط إعادة تعيين كلمة المرور مستخدم سابقًا أو غير صالح
+Too many columns. Export the report and print it using a spreadsheet application.,عدد الأعمدة كبير جدًا. يرجى تصدير التقرير وطباعته باستخدام برنامج جداول البيانات.
+Row #{0}: Allocated Amount cannot be greater than Outstanding Amount of Payment Request {1},الصف #{0}: لا يمكن أن يكون المبلغ المخصص أكبر من المبلغ المستحق لطلب الصرف {1}
+This restores the classic layout backup and discards the converted layout. Continue?,سيؤدي ذلك إلى استعادة النسخة الاحتياطية للتخطيط الكلاسيكي والتخلص من التخطيط المحول. تأكيد المتابعة؟
+Production CSID Error,خطأ في شهادة ختم التشفير للإنتاج
+{0} just impersonated as you. They gave this reason: {1},انتحل {0} هوية الحساب، وذكر السبب التالي: {1}
+"{0}: Employee email not found, hence email not sent",{0}: البريد الإلكتروني للموظف غير موجود، لذلك لم يرسل البريد
+Roles can be set for users from their User page.,يمكن تحديد الأدوار للمستخدمين من صفحة المستخدم.
+You cannot Delete a configured ZATCA Business Settings,لا يمكن حذف إعدادات أعمال ZATCA المهيأة
+Show net values in opening and closing columns,عرض القيم الصافية في عمودي الافتتاح والإغلاق
+Show only POS,الاقتصار على نقاط البيع
+This may get printed on multiple pages,قد يمتد هذا على صفحات متعددة عند الطباعة
+Production CSID generated successfully,تم إنشاء شهادة ختم التشفير للإنتاج بنجاح
+Stock cannot be updated because the invoice contains a drop shipping item. Please disable 'Update Stock' or remove the drop shipping item.,"لا يمكن تحديث المخزون لأن الفاتورة تحتوي على صنف شحن مباشر. يرجى تعطيل خيار ""تحديث المخزون"" أو إزالة هذا الصنف."
+{0} is rendered from an HTML file and cannot be converted,{0} معروض من ملف HTML ولا يمكن تحويله
+The classic builder will be removed in version 17.,إزالة المنشئ الكلاسيكي مقررة في الإصدار 17.
+The classic builder will be removed in version 17. Convert this format to the new builder to keep editing it.,إزالة المنشئ الكلاسيكي مقررة في الإصدار 17. يرجى تحويل هذا التنسيق إلى المنشئ الجديد لمواصلة تحريره.
+"Stock ageing data is not available from a snapshot. Uncheck {0}, or turn off {1} for this report.",بيانات تقادم المخزون غير متاحة من اللقطة. يرجى إلغاء تحديد {0} أو إيقاف {1} لهذا التقرير.
+Selected Price List should have buying and selling fields checked.,يجب تحديد خانتي الشراء والبيع في قائمة الأسعار المختارة.
+The column {0} has {1} different date formats. Automatically setting {2} as the default format as it is the most common. Please change other values in this column to this format.,العمود {0} له {1} تنسيقات تاريخ مختلفة. تم تعيين {2} تلقائيًا كتنسيق افتراضي لأنه الأكثر شيوعًا. يرجى تغيير القيم الأخرى في هذا العمود إلى هذا التنسيق.
+Security Alert: Your password has been changed.,تنبيه أمني: تم تغيير كلمة المرور.
+Row No {0}: Warehouse is required. Please set a Default Warehouse for Item {1} and Company {2},رقم الصف {0}: مطلوب تحديد مستودع. يرجى تحديد مستودع افتراضي للصنف {1} والشركة {2}
+Role 'All' will be given to all system + website users.,"دور ""الكل"" ممنوح لجميع مستخدمي النظام والموقع الإلكتروني."
+The fieldname you've specified in Attached To Field is invalid,"اسم الحقل المحدد في حقل ""مرفق بحقل"" غير صالح"
+{0} is rendered from an HTML file and cannot be edited in the builder.,{0} مولد من ملف HTML ولا يمكن تحريره في المنشئ.
