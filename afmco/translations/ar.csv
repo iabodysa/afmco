@@ -18092,3 +18092,9 @@ Role 'All' will be given to all system + website users.,"دور ""الكل"" م�
 The fieldname you've specified in Attached To Field is invalid,"اسم الحقل المحدد في حقل ""مرفق بحقل"" غير صالح"
 {0} is rendered from an HTML file and cannot be edited in the builder.,{0} مولد من ملف HTML ولا يمكن تحريره في المنشئ.
 "Loan Disbursement {0} must be submitted first; it submits this schedule.",يلزم اعتماد صرف القرض {0} أولاً، ويعتمد هذا الجدول معه.
+Employee Debt Account,حساب مديونية الموظف
+Advance,السلفة,Loan Product
+Fine,الغرامة,Loan Product
+Damages,التلفيات,Loan Product
+Loan Product,نوع القرض,Loan
+Tenure,عدد الأقساط,Loan

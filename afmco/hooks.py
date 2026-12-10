@@ -63,6 +63,7 @@ doctype_js = {
 	"Employee Checkin": "public/js/hrms/employee_checkin.js",
 	"Journal Entry": "public/js/erpnext/journal_entry.js",
 	"Leave Application": "public/js/hrms/leave_application.js",
+	"Loan": "public/js/lending/loan.js",
 	"Loan Application": "public/js/lending/loan_application.js",
 	"Loan Restructure": "public/js/lending/loan_restructure.js",
 	"Payroll Entry": "public/js/hrms/payroll_entry.js",

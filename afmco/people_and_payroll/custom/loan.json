@@ -10,7 +10,8 @@
    "label": "employee",
    "module": "People and Payroll",
    "name": "Loan-employee",
-   "options": "Employee"
+   "options": "Employee",
+   "hidden": "1"
   },
   {
    "dt": "Loan",
@@ -59,6 +60,326 @@
    "property": "default",
    "property_type": "Text",
    "value": "Repay Over Number of Periods"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "applicant_type",
+   "module": "People and Payroll",
+   "name": "Loan-applicant_type-default",
+   "property": "default",
+   "property_type": "Text",
+   "value": "Employee"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "applicant_type",
+   "module": "People and Payroll",
+   "name": "Loan-applicant_type-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "applicant",
+   "module": "People and Payroll",
+   "name": "Loan-applicant-label",
+   "property": "label",
+   "property_type": "Data",
+   "value": "Employee"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "company",
+   "module": "People and Payroll",
+   "name": "Loan-company-read_only_depends_on",
+   "property": "read_only_depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.company"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "auto_create_disbursement_on_loan_booking",
+   "module": "People and Payroll",
+   "name": "Loan-auto_create_disbursement_on_loan_booking-default",
+   "property": "default",
+   "property_type": "Text",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "auto_create_disbursement_on_loan_booking",
+   "module": "People and Payroll",
+   "name": "Loan-auto_create_disbursement_on_loan_booking-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "repay_from_salary",
+   "module": "People and Payroll",
+   "name": "Loan-repay_from_salary-default",
+   "property": "default",
+   "property_type": "Text",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "rate_of_interest",
+   "module": "People and Payroll",
+   "name": "Loan-rate_of_interest-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "settlement_date",
+   "module": "People and Payroll",
+   "name": "Loan-settlement_date-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "installment_skip_approver",
+   "module": "People and Payroll",
+   "name": "Loan-installment_skip_approver-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "is_term_loan",
+   "module": "People and Payroll",
+   "name": "Loan-is_term_loan-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "loan_application",
+   "module": "People and Payroll",
+   "name": "Loan-loan_application-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "interest_income_account",
+   "module": "People and Payroll",
+   "name": "Loan-interest_income_account-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "penalty_income_account",
+   "module": "People and Payroll",
+   "name": "Loan-penalty_income_account-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "written_off_amount",
+   "module": "People and Payroll",
+   "name": "Loan-written_off_amount-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "debit_adjustment_amount",
+   "module": "People and Payroll",
+   "name": "Loan-debit_adjustment_amount-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "credit_adjustment_amount",
+   "module": "People and Payroll",
+   "name": "Loan-credit_adjustment_amount-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "refund_amount",
+   "module": "People and Payroll",
+   "name": "Loan-refund_amount-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "excess_amount_paid",
+   "module": "People and Payroll",
+   "name": "Loan-excess_amount_paid-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "cost_center",
+   "module": "People and Payroll",
+   "name": "Loan-cost_center-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "disbursement_account",
+   "module": "People and Payroll",
+   "name": "Loan-disbursement_account-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "payment_account",
+   "module": "People and Payroll",
+   "name": "Loan-payment_account-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "rate_of_interest",
+   "module": "People and Payroll",
+   "name": "Loan-rate_of_interest-default",
+   "property": "default",
+   "property_type": "Text",
+   "value": "0"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "loan_account",
+   "module": "People and Payroll",
+   "name": "Loan-loan_account-label",
+   "property": "label",
+   "property_type": "Data",
+   "value": "Employee Debt Account"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "applicant",
+   "module": "People and Payroll",
+   "name": "Loan-applicant-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.loan_product"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "posting_date",
+   "module": "People and Payroll",
+   "name": "Loan-posting_date-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.applicant"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "loan_amount",
+   "module": "People and Payroll",
+   "name": "Loan-loan_amount-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.applicant && doc.repayment_schedule_type!=\"Line of Credit\""
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "repayment_method",
+   "module": "People and Payroll",
+   "name": "Loan-repayment_method-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.applicant && doc.is_term_loan && doc.repayment_schedule_type != \"Line of Credit\""
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "repayment_periods",
+   "module": "People and Payroll",
+   "name": "Loan-repayment_periods-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.applicant && doc.is_term_loan && doc.repayment_schedule_type != \"Line of Credit\""
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "monthly_repayment_amount",
+   "module": "People and Payroll",
+   "name": "Loan-monthly_repayment_amount-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.applicant && doc.is_term_loan && doc.repayment_schedule_type != \"Line of Credit\""
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "repayment_frequency",
+   "module": "People and Payroll",
+   "name": "Loan-repayment_frequency-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.applicant && doc.is_term_loan && doc.repayment_schedule_type != \"Line of Credit\""
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "repayment_start_date",
+   "module": "People and Payroll",
+   "name": "Loan-repayment_start_date-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.applicant && doc.is_term_loan && doc.repayment_schedule_type != \"Line of Credit\""
   }
  ],
  "sync_on_migrate": 1

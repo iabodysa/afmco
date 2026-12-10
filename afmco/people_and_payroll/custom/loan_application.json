@@ -11,6 +11,17 @@
    "parenttype": "DocType"
   }
  ],
- "property_setters": [],
+ "property_setters": [
+  {
+   "doc_type": "Loan Application",
+   "doctype_or_field": "DocField",
+   "field_name": "applicant_type",
+   "module": "People and Payroll",
+   "name": "Loan Application-applicant_type-default",
+   "property": "default",
+   "property_type": "Text",
+   "value": "Employee"
+  }
+ ],
  "sync_on_migrate": 1
 }
