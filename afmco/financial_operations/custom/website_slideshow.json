@@ -1,0 +1,18 @@
+{
+ "custom_fields": [],
+ "custom_perms": [],
+ "doctype": "Website Slideshow",
+ "property_setters": [
+  {
+   "doc_type": "Website Slideshow",
+   "doctype_or_field": "DocType",
+   "field_name": null,
+   "module": "Financial Operations",
+   "name": "Website Slideshow-main-max_attachments",
+   "property": "max_attachments",
+   "property_type": "Int",
+   "value": "50"
+  }
+ ],
+ "sync_on_migrate": 1
+}
