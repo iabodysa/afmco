@@ -14,7 +14,7 @@ from frappe import _
 from frappe.core.utils import html2text
 from frappe.utils import cstr, flt, get_url, md_to_html
 
-from afmco.people_and_payroll.utils.iban import recorded_swift_codes
+from afmco.people_and_payroll.utils.iban import SAUDI_IBAN, mod97_valid, recorded_swift_codes
 
 PAGE = "wps-file"
 FILE_FIELDS = (
@@ -48,6 +48,7 @@ SUBMITTED_FIELDS = (
 	"start_date",
 	"end_date",
 	"company",
+	"cost_center",
 )
 NUMBER_FIELDS = ("net_pay", "rounded_total", "basic33", "housing33", "other_allowance33", "deduction33")
 NATIONAL_ID = re.compile(r"^[12][0-9]{9}$")
@@ -56,6 +57,8 @@ DEFAULT_ADDRESS = "RUH"
 BANK_FORMATS = ("NCBK", "SIBC")
 DEFAULT_BANK_FORMAT = BANK_FORMATS[0]
 FILE_EXTENSIONS = {"CSV": "csv", "Excel": "xlsx"}
+FILE_CONTENTS = ("both", "cmd", "files")
+BAT_NAME = "generate_wps_files.bat"
 EMP_HEADERS_NCBK = [
 	"Bank",
 	"Account Number",
@@ -71,9 +74,7 @@ EMP_HEADERS_NCBK = [
 ]
 EMP_HEADERS_SIBC = [
 	"Employee",
-	"First Name",
-	"Middle Name",
-	"Last Name",
+	"Employee Name",
 	"Bank Name",
 	"Bank Account No.",
 	"Basic",
@@ -110,6 +111,7 @@ def get_slips(company, payroll_entry):
 			"labor_office_file_number",
 			"end_date",
 			"rounded_total",
+			"cost_center",
 			*FILE_FIELDS,
 		],
 		order_by="name asc",
@@ -123,7 +125,7 @@ def get_slips(company, payroll_entry):
 		)
 	)
 	for slip in slips:
-		slip.cost_center = cost_centers.get(slip.payroll_entry) or ""
+		slip.cost_center = slip.cost_center or cost_centers.get(slip.payroll_entry) or ""
 		for field in NUMBER_FIELDS:
 			slip[field] = flt(slip[field])
 	return slips
@@ -178,6 +180,32 @@ def get_problems(slips):
 	return problems
 
 
+def get_warnings(slips):
+	foreign = recorded_swift_codes(slip.bank_account_no for slip in slips)
+	warnings = []
+	for slip in slips:
+		iban = cstr(slip.bank_account_no).strip()
+		if not iban or iban in foreign:
+			continue
+		if not SAUDI_IBAN.fullmatch(iban):
+			message = _("IBAN is not SA followed by 22 digits", context="WPS File")
+		elif not mod97_valid(iban):
+			message = _("IBAN check digits are wrong", context="WPS File")
+		else:
+			continue
+		warnings.append(
+			{
+				"salary_slip": slip.name,
+				"employee": slip.employee,
+				"employee_name": slip.employee_name,
+				"field": _("IBAN", context="WPS File"),
+				"value": iban,
+				"message": message,
+			}
+		)
+	return warnings
+
+
 def get_file_groups(slips):
 	grouped = group_by_labor_office(slips)
 	offices = [office for office in grouped if office != NO_OFFICE_GROUP]
@@ -208,10 +236,14 @@ def get_file_groups(slips):
 	}
 
 
-def build_file(slips, file_format, archive_name):
-	if file_format not in BANK_FORMATS:
-		frappe.throw(_("Unknown file format {0}", context="WPS File").format(file_format))
-	filename, content = package_files(slips, file_format, "CSV", [], archive_name)
+def build_file(slips, file_format, contents, archive_name):
+	if file_format not in BANK_FORMATS or contents not in FILE_CONTENTS:
+		frappe.throw(_("Unknown file format {0}", context="WPS File").format(f"{file_format} {contents}"))
+	files, bat_script = bank_files(slips, file_format, "CSV", [])
+	if contents == "cmd":
+		filename, content = BAT_NAME, bat_script.encode("utf-8")
+	else:
+		filename, content = zip_files(files, bat_script if contents == "both" else None, archive_name)
 	return {"filename": filename, "content": base64.b64encode(content).decode("ascii")}
 
 
@@ -235,11 +267,16 @@ def package_files(slips, bank_format, file_type, payroll_entries, archive_name):
 	if len(files) == 1 and file_type == "CSV":
 		content = files[0]["content"]
 		return files[0]["filename"], content.encode("utf-8") if isinstance(content, str) else content
+	return zip_files(files, bat_script, archive_name)
+
+
+def zip_files(files, bat_script, archive_name):
 	buffer = io.BytesIO()
 	with zipfile.ZipFile(buffer, "w", zipfile.ZIP_DEFLATED) as archive:
 		for file in files:
 			archive.writestr(file["filename"], file["content"])
-		archive.writestr("generate_wps_files.bat", bat_script.encode("utf-8"))
+		if bat_script:
+			archive.writestr(BAT_NAME, bat_script.encode("utf-8"))
 	return f"{archive_name}_{datetime.now().strftime('%Y%m%d_%H%M%S')}.zip", buffer.getvalue()
 
 
@@ -256,7 +293,7 @@ def fetch_submitted_slips(payroll_entry):
 			limit_page_length=SLIP_BATCH,
 		)
 		for slip in batch:
-			slip["cost_center"] = cost_center
+			slip["cost_center"] = slip.get("cost_center") or cost_center
 		results.extend(batch)
 		if len(batch) < SLIP_BATCH:
 			break
@@ -358,11 +395,16 @@ def bank_file_name(office, corporation_cr, slips, total_net, file_type):
 	halalas = str(int(round((total_net % 1) * 100))).zfill(2)
 	month_abbr = end_date.strftime("%b").upper()
 	year_two_digit = end_date.strftime("%y")
-	cost_center = slips[0].get("cost_center", "") if slips else ""
+	cost_center = majority_cost_center(slips)
 	project_name = " - ".join(
 		[part.strip() for part in cost_center.split("-") if not ARABIC_LETTER.search(part)][:2]
 	)
 	return f"{office} {corporation_cr} {len(slips)} {int(total_net)} {halalas} {project_name} {month_abbr} {year_two_digit}.{extension}"
+
+
+def majority_cost_center(slips):
+	counts = Counter(slip.get("cost_center") for slip in slips if slip.get("cost_center"))
+	return max(counts, key=counts.get) if counts else ""
 
 
 def bank_rows(slips, bank_format):
@@ -395,13 +437,10 @@ def bank_rows(slips, bank_format):
 		]
 	rows = []
 	for slip in slips:
-		first, mid, last = split_name(slip.get("iban_holder_name") or slip.get("employee_name"))
 		rows.append(
 			[
 				slip.get("employee", ""),
-				first,
-				mid,
-				last,
+				cstr(slip.get("iban_holder_name") or slip.get("employee_name")).strip() or "-",
 				slip.get("bank_name", ""),
 				slip.get("bank_account_no", ""),
 				slip.get("basic33", ""),
@@ -413,16 +452,6 @@ def bank_rows(slips, bank_format):
 			]
 		)
 	return EMP_HEADERS_SIBC, rows
-
-
-def split_name(full):
-	if not full:
-		return "-", "-", "-"
-	parts = full.strip().split()
-	first = parts[0] if parts else "-"
-	last = parts[-1] if len(parts) > 1 else "-"
-	mid = " ".join(parts[1:-1]) if len(parts) > 2 else (parts[1] if len(parts) > 1 else "-")
-	return first, mid or "-", last or "-"
 
 
 def make_csv(headers, rows):

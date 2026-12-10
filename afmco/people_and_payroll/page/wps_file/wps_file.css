@@ -42,17 +42,30 @@
 	margin-block-end: var(--margin-sm, 10px);
 }
 
-.wps-file .wps-file-problems ul {
+.wps-file .wps-file-warnings {
+	padding: var(--padding-md, 15px);
+	border: 1px solid var(--yellow-200, #fde68a);
+	border-radius: var(--border-radius-md, 8px);
+	background: var(--yellow-50, #fffbeb);
+}
+
+.wps-file .wps-file-problems ul,
+.wps-file .wps-file-warnings ul {
 	margin: 0;
 	padding-inline-start: var(--padding-lg, 20px);
 }
 
-.wps-file .wps-file-problems li span {
+.wps-file .wps-file-problems li span,
+.wps-file .wps-file-warnings li > * {
 	margin-inline-start: var(--margin-sm, 10px);
 }
 
 .wps-file .wps-file-problem {
 	color: var(--red-600, #c00);
+}
+
+.wps-file .wps-file-warning {
+	color: var(--yellow-700, #b45309);
 }
 
 .wps-file .wps-file-grid {
