@@ -9,8 +9,16 @@ from frappe.query_builder.functions import Count
 from frappe.utils import add_days, cstr, flt, get_first_day, get_link_to_form, get_year_ending, getdate, today
 from hrms.utils.holiday_list import get_holiday_list_for_employee
 
+from afmco.people_and_payroll.doctype.iban_update.iban_update import validate_saudi_iban
 from afmco.people_and_payroll.utils.gov_sync import mark_gov_sync
-from afmco.people_and_payroll.utils.iban import BANK_FIELDS, can_edit_freelancer_bank, parse_saudi_iban, strip_bank_numbers
+from afmco.people_and_payroll.utils.iban import (
+	BANK_FIELDS,
+	can_edit_freelancer_bank,
+	normalise_account,
+	parse_saudi_iban,
+	refresh_draft_slips,
+	strip_bank_numbers,
+)
 from afmco.people_and_payroll.utils.payment_hold import PAYMENT_HOLD, active_payment_hold
 
 HOLD_STATUS = "Hold"
@@ -39,8 +47,19 @@ class AfmcoEmployee:
 		mark_gov_sync(self)
 		strip_bank_numbers(self)
 		self.run_with_core_status(super().validate)
-		if not cstr(self.bank_name).strip() and (bank := parse_saudi_iban(self.bank_ac_no)[2]):
+		account = normalise_account(self.bank_ac_no)
+		if self.bank_account_entered(account) and (account.startswith("SA") or not self.swift_code):
+			self.bank_ac_no = account
+			self.bank_name = validate_saudi_iban(account)
+			self.swift_code = self.bank_country = None
+		elif not cstr(self.bank_name).strip() and (bank := parse_saudi_iban(self.bank_ac_no)[2]):
 			self.bank_name = bank
+
+	def bank_account_entered(self, account):
+		if not account or self.flags.restore_bank_details:
+			return False
+		before = self.get_doc_before_save()
+		return not before or account != normalise_account(before.bank_ac_no)
 
 	def after_insert(self):
 		super().after_insert()
@@ -53,6 +72,10 @@ class AfmcoEmployee:
 		before = self.get_doc_before_save()
 		if before and before.employment_type != FULL_TIME and self.employment_type == FULL_TIME:
 			self.set_up_leave(getdate(today()))
+
+	def on_change(self):
+		if any(self.has_value_changed(field) for field in ("bank_ac_no", "bank_name", "iban_holder_name")):
+			refresh_draft_slips(self.name)
 
 	def set_up_leave(self, start):
 		days = flt(self.number_of_vacation_days_per_year)
