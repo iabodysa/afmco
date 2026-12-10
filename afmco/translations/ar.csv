@@ -18092,3 +18092,4 @@ Role 'All' will be given to all system + website users.,"دور ""الكل"" م�
 The fieldname you've specified in Attached To Field is invalid,"اسم الحقل المحدد في حقل ""مرفق بحقل"" غير صالح"
 {0} is rendered from an HTML file and cannot be edited in the builder.,{0} مولد من ملف HTML ولا يمكن تحريره في المنشئ.
 "Loan Disbursement {0} must be submitted first; it submits this schedule.",يلزم اعتماد صرف القرض {0} أولاً، ويعتمد هذا الجدول معه.
+Row {0}: Total Payment is required for loan {1}. The installment amount or 0 must be entered.,الصف {0}: إجمالي الدفع مطلوب للقرض {1}، ويلزم إدخال مبلغ القسط أو 0.
