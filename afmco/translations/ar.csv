@@ -18091,3 +18091,4 @@ Row No {0}: Warehouse is required. Please set a Default Warehouse for Item {1} a
 Role 'All' will be given to all system + website users.,"دور ""الكل"" ممنوح لجميع مستخدمي النظام والموقع الإلكتروني."
 The fieldname you've specified in Attached To Field is invalid,"اسم الحقل المحدد في حقل ""مرفق بحقل"" غير صالح"
 {0} is rendered from an HTML file and cannot be edited in the builder.,{0} مولد من ملف HTML ولا يمكن تحريره في المنشئ.
+"Loan Disbursement {0} must be submitted first; it submits this schedule.",يلزم اعتماد صرف القرض {0} أولاً، ويعتمد هذا الجدول معه.

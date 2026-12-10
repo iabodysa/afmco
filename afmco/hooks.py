@@ -104,6 +104,7 @@ extend_doctype_class = {
 	"Leave Encashment": "afmco.overrides.employee.AfmcoHoldGuard",
 	"Loan": "afmco.overrides.loan.AfmcoLoan",
 	"Loan Disbursement": "afmco.overrides.employee.AfmcoHoldGuard",
+	"Loan Repayment Schedule": "afmco.overrides.loan_repayment_schedule.AfmcoLoanRepaymentSchedule",
 	"Payroll Entry": "afmco.overrides.payroll_entry.AfmcoPayrollEntry",
 	"Prepared Report": "afmco.overrides.general_ledger_filter.AfmcoPreparedReport",
 	"Report": "afmco.overrides.general_ledger_filter.AfmcoReport",
