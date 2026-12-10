@@ -1,18 +1,18 @@
 {%- if path == "login" -%}
-<aside class="afm-login-panel" aria-label="{{ _('AFMCO Employee Portal') }}">
+<aside class="afm-login-panel" aria-label="{{ _('AFMCO Employee Services Portal') }}">
 	<img class="afm-login-panel__logo" src="/assets/afmco/images/portal/afmco-logo-full-white.svg" alt="" width="139" height="60">
 	<div class="afm-login-panel__body">
-		<p class="afm-login-panel__eyebrow">{{ _("AFMCO Employee Portal") }}</p>
+		<p class="afm-login-panel__eyebrow">{{ _("AFMCO Employee Services Portal") }}</p>
 		<p class="afm-login-panel__title"><span>{{ _("Employee services") }}</span></p>
 	</div>
 	<p class="afm-login-panel__company">{{ _("Abdullah Fahad Al-Mutairi Co. Ltd.") }}</p>
 </aside>
 <template id="afm-login-box">
+	<span class="afm-box__signin">{{ _("Sign in") }}</span>
 	<p class="afm-box__helper">{{ _("Sign in with the company Google account") }}</p>
 	<a class="afm-box__forgot" href="https://accounts.google.com/signin/recovery" target="_blank" rel="noopener noreferrer">{{ _("Password recovery") }}</a>
 	<div class="afm-box__or" role="separator"><span>{{ _("or") }}</span></div>
 	<div class="afm-box__foot">
-		<p class="afm-box__note">{{ _("This portal is for AFMCO employees only.") }}</p>
 		<p class="afm-box__help"><a href="/helpdesk">{{ _("Help Desk", context="Login page link") }}</a></p>
 		<p class="afm-box__legal">{{ _("© {0} AFMCO. All rights reserved").format(frappe.utils.nowdate()[:4]) }}</p>
 	</div>

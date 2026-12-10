@@ -31,7 +31,7 @@ LINE_BREAK_TAGS = re.compile(r"<br\s*/?>|</(?:p|div|li|h[1-6])>", re.IGNORECASE)
 
 def get_context(context):
 	set_site_context(context)
-	context.title = _("AFMCO Employee Portal")
+	context.title = _("AFMCO Employee Services Portal")
 	context.title_prefix = None
 	context.description = _("Open jobs, salary account updates and leave requests for AFMCO employees.")
 	context.page_links = [

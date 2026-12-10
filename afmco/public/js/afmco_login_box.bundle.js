@@ -9,6 +9,10 @@
 	const subtitle = card.querySelector(".page-card-subtitle");
 	card.classList.add("afm-box");
 	if (subtitle) subtitle.replaceWith(part("helper"));
+	social.querySelectorAll(".social-login-buttons a").forEach((button) => {
+		Array.from(button.childNodes).forEach((node) => node.nodeType === Node.TEXT_NODE && node.remove());
+		button.append(part("signin").textContent);
+	});
 	actions.prepend(social);
 	social.after(part("forgot"));
 	if (email) email.before(part("or"));
