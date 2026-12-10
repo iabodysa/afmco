@@ -14,6 +14,7 @@ RETURN_TO_ACTIVE_SAVEPOINT = "afmco_return_to_active"
 
 class AfmcoSalarySlip:
 	def validate(self):
+		self.validate_loan_total_payment()
 		super().validate()
 		if not self.is_payroll_entry_employee():
 			validate_not_on_hold(self.employee)
@@ -42,6 +43,15 @@ class AfmcoSalarySlip:
 				"account",
 				cache=True,
 			)
+
+	def validate_loan_total_payment(self):
+		for row in self.get("loans", []):
+			if row.total_payment in (None, ""):
+				frappe.throw(
+					_(
+						"Row {0}: Total Payment is required for loan {1}. The installment amount or 0 must be entered."
+					).format(row.idx, frappe.bold(row.loan))
+				)
 
 	def is_payroll_entry_employee(self):
 		return bool(

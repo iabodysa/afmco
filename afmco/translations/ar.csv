@@ -18675,3 +18675,4 @@ LOS,منح القروض
 Process Collection Dunning,معالجة مطالبات التحصيل
 Services outside scope of tax / Not subject to VAT,خدمات خارج نطاق الضريبة / غير خاضعة لضريبة القيمة المضافة,Sales Invoice
 Standard 15%,خاضع للنسبة الأساسية 15%,Sales Invoice
+Row {0}: Total Payment is required for loan {1}. The installment amount or 0 must be entered.,الصف {0}: إجمالي الدفع مطلوب للقرض {1}، ويلزم إدخال مبلغ القسط أو 0.
