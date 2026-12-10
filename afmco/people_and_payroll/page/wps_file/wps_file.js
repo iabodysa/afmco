@@ -189,6 +189,55 @@ class WpsFile {
 			frappe.msgprint(__("Select a company and a Payroll Entry", null, "WPS File"));
 			return;
 		}
+		const dialog = new frappe.ui.Dialog({
+			title: __("Issue WPS file", null, "WPS File"),
+			fields: [
+				{
+					fieldtype: "Select",
+					fieldname: "contents",
+					label: __("Download", null, "WPS File"),
+					options: [
+						{ value: "both", label: __("Bank CMD file and salary files", null, "WPS File") },
+						{ value: "cmd", label: __("Bank CMD file only", null, "WPS File") },
+						{ value: "files", label: __("Salary files only (ZIP)", null, "WPS File") },
+					],
+					default: "both",
+					reqd: 1,
+				},
+				{ fieldtype: "HTML", fieldname: "warnings" },
+			],
+			primary_action_label: __("Issue", null, "WPS File"),
+			primary_action: ({ contents }) => {
+				dialog.hide();
+				this.download({ ...args, contents });
+			},
+		});
+		dialog.fields_dict.warnings.$wrapper.html(this.warnings_html(this.result?.warnings || []));
+		dialog.show();
+	}
+
+	warnings_html(warnings) {
+		if (!warnings.length) {
+			return "";
+		}
+		const items = warnings
+			.map(
+				(warning) => `<li>
+					<span>${frappe.utils.escape_html(warning.employee_name || warning.employee)}</span>
+					<span>${frappe.utils.escape_html(warning.employee)}</span>
+					<span>${frappe.utils.escape_html(warning.field)}</span>
+					<bdi>${frappe.utils.escape_html(warning.value)}</bdi>
+					<span class="wps-file-warning">${frappe.utils.escape_html(warning.message)}</span>
+				</li>`
+			)
+			.join("");
+		return `<div class="wps-file"><div class="wps-file-warnings">
+			<div class="wps-file-heading">${__("Warnings", null, "WPS File")}</div>
+			<ul>${items}</ul>
+		</div></div>`;
+	}
+
+	download(args) {
 		frappe.call({ method: `${WPS_API}.download`, type: "GET", args, freeze: true }).then((r) => {
 			this.issued = { filename: r.message.filename, file_format: args.file_format };
 			this.save(r.message);

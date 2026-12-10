@@ -12887,6 +12887,14 @@ Issue the WPS file first,أصدر ملف حماية الأجور أولاً,WPS 
 Email body copied to clipboard,تم نسخ نص البريد الإلكتروني إلى الحافظة,WPS File
 Email Body,نص البريد الإلكتروني,WPS File
 Copy,نسخ,WPS File
+Download,تنزيل,WPS File
+Bank CMD file and salary files,ملف أوامر البنك وملفات الرواتب,WPS File
+Bank CMD file only,ملف أوامر البنك دون ملفات الرواتب,WPS File
+Salary files only (ZIP),ملفات الرواتب مضغوطة دون ملف أوامر البنك,WPS File
+Issue,إصدار,WPS File
+Warnings,التنبيهات,WPS File
+IBAN is not SA followed by 22 digits,رقم الآيبان لا يتكون من SA يليها 22 رقمًا,WPS File
+IBAN check digits are wrong,أرقام التحقق في رقم الآيبان غير صحيحة,WPS File
 Add your notes here,إضافة ملاحظات
 "Employee {0} has End of Service Settlement {1}, so no Advance Leave Salary can be created for this employee.",للموظف {0} تصفية نهاية خدمة {1}، لذلك لا يمكن إنشاء راتب إجازة مقدم لهذا الموظف.
 "Row {0} of the leave allowance table falls in the contract year {1} to {2}, which ends more than 90 days after this request was created.",الصف {0} في جدول بدل الإجازة يقع في سنة العقد من {1} إلى {2}، وهي تنتهي بعد أكثر من 90 يوماً من تاريخ إنشاء هذا الطلب.
