@@ -25,6 +25,8 @@ DOWNSAMPLE_QUALITY = 75
 A4_INCHES = (8.27, 11.69)
 IMAGE_EXTENSIONS = {"png", "jpg", "jpeg", "gif", "bmp", "tif", "tiff", "webp"}
 EXCEL_EXTENSIONS = {"xlsx", "xls"}
+SCRIPT_KEYS = {"/JS", "/AA"}
+PDF_CONTAINERS = (pikepdf.Dictionary, pikepdf.Stream, pikepdf.Array)
 
 
 def pack_file_name(requisition: str) -> str:
@@ -74,6 +76,34 @@ def file_extension(file: dict) -> str:
 	return Path(file.file_name or file.file_url or "").suffix.lower().lstrip(".")
 
 
+def is_script_action(value) -> bool:
+	return isinstance(value, pikepdf.Dictionary) and value.get("/S") == pikepdf.Name.JavaScript
+
+
+def without_scripts(pdf: pikepdf.Pdf) -> int:
+	removed = 0
+	seen = set()
+	pending = [page.obj for page in pdf.pages]
+	while pending:
+		obj = pending.pop()
+		if not isinstance(obj, PDF_CONTAINERS):
+			continue
+		if obj.is_indirect:
+			if obj.objgen in seen:
+				continue
+			seen.add(obj.objgen)
+		if isinstance(obj, pikepdf.Array):
+			pending.extend(obj)
+			continue
+		for key in list(obj.keys()):
+			if key in SCRIPT_KEYS or (key == "/A" and is_script_action(obj[key])):
+				del obj[key]
+				removed += 1
+			else:
+				pending.append(obj[key])
+	return removed
+
+
 def attachment_pdf(file: dict, downsample: bool) -> pikepdf.Pdf | None:
 	extension = file_extension(file)
 	if extension != "pdf" and extension not in IMAGE_EXTENSIONS:
@@ -83,7 +113,11 @@ def attachment_pdf(file: dict, downsample: bool) -> pikepdf.Pdf | None:
 	content = Path(frappe.get_doc("File", file.name).get_full_path()).read_bytes()
 	try:
 		if extension == "pdf":
-			return pikepdf.Pdf.open(io.BytesIO(content))
+			pdf = pikepdf.Pdf.open(io.BytesIO(content))
+			removed = without_scripts(pdf)
+			if removed:
+				frappe.logger("afmco").info({"file": file.name, "scripts_removed": removed})
+			return pdf
 		return image_pdf(content, downsample)
 	except (pikepdf.PdfError, pikepdf.PasswordError, UnidentifiedImageError, OSError):
 		return None

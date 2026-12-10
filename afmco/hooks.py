@@ -77,6 +77,9 @@ doctype_list_js = {
 
 after_install = "afmco.install.after_install"
 after_migrate = "afmco.people_and_payroll.utils.list_view_settings.seed_list_view_settings"
+after_app_uninstall = "afmco.overrides.flow_agent.bind_writer"
+
+flow_agents = ["afmco.overrides.flow_agent.flow_agents"]
 
 permission_query_conditions = {
 	"Payment Requisition": "afmco.financial_operations.doctype.payment_requisition.payment_requisition.get_permission_query_conditions",
@@ -97,6 +100,7 @@ extend_doctype_class = {
 	"Expense Claim": "afmco.overrides.employee.AfmcoHoldGuard",
 	"File": "afmco.overrides.file.AfmcoFile",
 	"Flow Agent": "afmco.overrides.flow_agent.AfmcoFlowAgent",
+	"Flow Model": "afmco.overrides.flow_agent.AfmcoFlowModel",
 	"Flow Session": "afmco.overrides.flow_session.AfmcoFlowSession",
 	"Flow Skill": "afmco.overrides.flow_agent.AfmcoFlowSkill",
 	"Journal Entry": "afmco.overrides.journal_entry.AfmcoJournalEntry",
