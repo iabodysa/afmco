@@ -106,29 +106,9 @@
    "doctype_or_field": "DocField",
    "field_name": "auto_create_disbursement_on_loan_booking",
    "module": "People and Payroll",
-   "name": "Loan-auto_create_disbursement_on_loan_booking-default",
-   "property": "default",
-   "property_type": "Text",
-   "value": "1"
-  },
-  {
-   "doc_type": "Loan",
-   "doctype_or_field": "DocField",
-   "field_name": "auto_create_disbursement_on_loan_booking",
-   "module": "People and Payroll",
    "name": "Loan-auto_create_disbursement_on_loan_booking-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
-  },
-  {
-   "doc_type": "Loan",
-   "doctype_or_field": "DocField",
-   "field_name": "repay_from_salary",
-   "module": "People and Payroll",
-   "name": "Loan-repay_from_salary-default",
-   "property": "default",
-   "property_type": "Text",
    "value": "1"
   },
   {
