@@ -1,0 +1,15 @@
+{
+ "app": "afmco",
+ "bg_color": "gray",
+ "creation": "2026-12-11 12:00:00.000000",
+ "doctype": "Desktop Icon",
+ "icon_type": "App",
+ "label": "Circulars",
+ "link": "https://sites.google.com/afmcoltd.com/afmco-circulars/",
+ "link_type": "External",
+ "logo_url": "/assets/afmco/images/circulars-app-icon.svg",
+ "modified": "2026-12-11 12:00:00.000000",
+ "name": "Circulars",
+ "owner": "Administrator",
+ "standard": 1
+}

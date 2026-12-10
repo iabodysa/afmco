@@ -20,5 +20,5 @@ def get_staff_news():
 	)
 	for item in news:
 		image = item.image or HERO_IMAGE
-		item.thumb_image = get_portal_image(image, "thumb") or image
+		item.card_image = get_portal_image(image, "card") or image
 	return news

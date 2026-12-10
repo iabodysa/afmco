@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Circulars app icon</title>
+  <rect width="128" height="128" rx="28" fill="#0f3d6e"/>
+  <rect x="40" y="22" width="56" height="72" rx="7" fill="#7fb2e5" opacity=".55"/>
+  <rect x="30" y="30" width="58" height="76" rx="7" fill="#f5f8fc"/>
+  <rect x="40" y="43" width="38" height="5" rx="2.5" fill="#0f3d6e"/>
+  <rect x="40" y="55" width="38" height="4" rx="2" fill="#9fb6cf"/>
+  <rect x="40" y="65" width="30" height="4" rx="2" fill="#9fb6cf"/>
+  <rect x="40" y="75" width="22" height="4" rx="2" fill="#9fb6cf"/>
+  <path d="M80 92 75 108 82 104 86 110 89 94Z" fill="#d9962b"/>
+  <path d="M92 92 97 108 90 104 86 110 83 94Z" fill="#c4841f"/>
+  <circle cx="86" cy="86" r="13" fill="#f2b544"/>
+  <circle cx="86" cy="86" r="8.5" fill="none" stroke="#0f3d6e" stroke-width="2.2"/>
+  <path d="m82 86 3 3 5-6" fill="none" stroke="#0f3d6e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

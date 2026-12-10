@@ -1,4 +1,5 @@
 const PANEL_LIMIT = 6;
+const NOTES_ALL_LIMIT = 500;
 
 frappe.re_route["team-workspace"] = "desk";
 
@@ -6,21 +7,46 @@ let staff_news = null;
 let alerts_list = null;
 let alerts_live = false;
 
-function news_item(item) {
-	const heading = frappe.utils.escape_html(__(item.heading || ""));
-	const title = item.url
-		? `<a href="${frappe.utils.escape_html(item.url)}">${heading}</a>`
-		: heading;
+function news_item(item, index) {
 	const text = item.description
-		? `<p class="afmco-desk-news__text">${frappe.utils.escape_html(__(item.description))}</p>`
+		? `<span class="afmco-desk-news__text">${frappe.utils.escape_html(__(item.description))}</span>`
 		: "";
-	return `<li class="afmco-desk-news__item">
-		<img src="${frappe.utils.escape_html(item.thumb_image)}" alt="" loading="lazy" decoding="async">
-		<div class="afmco-desk-news__copy">
-			<h3 class="afmco-desk-news__title">${title}</h3>
-			${text}
-		</div>
+	return `<li>
+		<button type="button" class="afmco-desk-news__item" data-index="${index}">
+			<img src="${frappe.utils.escape_html(item.card_image)}" alt="" loading="lazy" decoding="async">
+			<span class="afmco-desk-news__copy">
+				<span class="afmco-desk-news__title">${frappe.utils.escape_html(__(item.heading || ""))}</span>
+				${text}
+			</span>
+		</button>
 	</li>`;
+}
+
+function show_dialog(title, html, action) {
+	const dialog = new frappe.ui.Dialog({
+		title,
+		fields: [{ fieldtype: "HTML", fieldname: "body" }],
+	});
+	dialog.fields_dict.body.$wrapper.addClass("afmco-desk-dialog").html(html);
+	if (action) {
+		dialog.set_primary_action(__("Open", null, "Desk Home"), () => {
+			dialog.hide();
+			action();
+		});
+	}
+	dialog.show();
+	return dialog;
+}
+
+function show_news(item) {
+	const text = item.description
+		? `<p class="afmco-desk-dialog__text">${frappe.utils.escape_html(__(item.description))}</p>`
+		: "";
+	show_dialog(
+		__(item.heading || ""),
+		`<img class="afmco-desk-dialog__image" src="${frappe.utils.escape_html(item.card_image)}" alt="">${text}`,
+		item.url ? () => window.open(item.url, "_blank", "noopener") : null
+	);
 }
 
 function render_news($container) {
@@ -29,7 +55,11 @@ function render_news($container) {
 	$(`<section class="afmco-desk-block afmco-desk-news" aria-labelledby="afmco-desk-news-title">
 		<h2 id="afmco-desk-news-title" class="afmco-desk-news__head">${__("Company News")}</h2>
 		<ul class="afmco-desk-news__list">${staff_news.map(news_item).join("")}</ul>
-	</section>`).appendTo($container);
+	</section>`)
+		.on("click", ".afmco-desk-news__item", (event) => {
+			show_news(staff_news[$(event.currentTarget).data("index")]);
+		})
+		.appendTo($container);
 }
 
 function panel_action(icon, title, on_click) {
@@ -53,7 +83,7 @@ function panel_action(icon, title, on_click) {
 		});
 }
 
-function make_panel($container, key, title, doctype, $action) {
+function make_panel($container, key, title, view_all, $action) {
 	const header = frappe.ui.panel_header({ title, closable: false });
 	const title_id = `afmco-desk-${key}-title`;
 	header.$title.attr({ id: title_id, role: "heading", "aria-level": 2 });
@@ -63,9 +93,13 @@ function make_panel($container, key, title, doctype, $action) {
 		.attr("aria-labelledby", title_id)
 		.append(header.$header, $list)
 		.append(
-			$(`<a class="list-footer"></a>`)
-				.attr("href", `/desk/${frappe.router.slug(doctype)}`)
-				.text(__("View All"))
+			typeof view_all === "function"
+				? $(`<button type="button" class="list-footer btn btn-link"></button>`)
+						.text(__("View All"))
+						.on("click", view_all)
+				: $(`<a class="list-footer"></a>`)
+						.attr("href", `/desk/${frappe.router.slug(view_all)}`)
+						.text(__("View All"))
 		)
 		.appendTo($container);
 	return $list;
@@ -90,7 +124,7 @@ function alert_link(log) {
 function alert_item(log) {
 	const message = frappe.utils.html2text(log.title || log.subject || "");
 	return `<a class="recent-item notification-item ${log.read ? "" : "unread"}"
-		href="${frappe.utils.escape_html(alert_link(log))}">
+		href="${frappe.utils.escape_html(alert_link(log))}" data-name="${frappe.utils.escape_html(log.name)}">
 		<div class="notification-body">
 			${frappe.avatar(log.from_user, "avatar-medium user-avatar")}
 			<div class="message">
@@ -101,6 +135,37 @@ function alert_item(log) {
 			</div>
 		</div>
 	</a>`;
+}
+
+function open_link(link) {
+	const url = new URL(link, window.location.origin);
+	if (url.origin !== window.location.origin || !frappe.router.is_app_route(url.pathname)) {
+		window.location.assign(url.href);
+		return;
+	}
+	if (url.hash) frappe.route_hash = url.hash;
+	frappe.set_route(url.pathname + url.search);
+}
+
+function show_alert_log(log, $item) {
+	const subject = frappe.utils.html2text(log.subject || "");
+	const has_document = log.link || log.document_type;
+	show_dialog(
+		__("Notification", null, "Desk Home"),
+		`<p class="afmco-desk-dialog__lead">${frappe.utils.escape_html(subject)}</p>
+		<div>${log.email_content || ""}</div>
+		<p class="text-muted">${frappe.datetime.comment_when(log.creation)}</p>`,
+		has_document ? () => open_link(alert_link(log)) : null
+	);
+	if (log.read) return;
+	frappe
+		.xcall("frappe.desk.doctype.notification_log.notification_log.mark_as_read", {
+			docname: log.name,
+		})
+		.then(() => {
+			log.read = 1;
+			$item.removeClass("unread");
+		});
 }
 
 function load_alerts($list) {
@@ -122,7 +187,15 @@ function load_alerts($list) {
 				return;
 			}
 			frappe.update_user_info(result.user_info);
-			$list.html(logs.map(alert_item).join(""));
+			const by_name = Object.fromEntries(logs.map((log) => [log.name, log]));
+			$list
+				.html(logs.map(alert_item).join(""))
+				.off("click")
+				.on("click", ".notification-item", (event) => {
+					event.preventDefault();
+					const $item = $(event.currentTarget);
+					show_alert_log(by_name[$item.data("name")], $item);
+				});
 		});
 }
 
@@ -138,7 +211,8 @@ function render_alerts($container) {
 
 function note_item(note, unseen) {
 	return `<a class="recent-item notification-item ${unseen.has(note.name) ? "unread" : ""}"
-		href="${frappe.utils.escape_html(frappe.utils.get_form_link("Note", note.name))}">
+		href="${frappe.utils.escape_html(frappe.utils.get_form_link("Note", note.name))}"
+		data-name="${frappe.utils.escape_html(note.name)}">
 		<div class="notification-body">
 			<div class="message">
 				<div>${frappe.utils.escape_html(note.title)}</div>
@@ -150,29 +224,70 @@ function note_item(note, unseen) {
 	</a>`;
 }
 
+function unseen_notes() {
+	return new Set(
+		(frappe.boot.notes || []).filter((note) => !note.seen).map((note) => note.name)
+	);
+}
+
+function show_note(name, $item) {
+	frappe.db.get_value("Note", name, ["title", "content"]).then(({ message: note }) => {
+		if (!note) return;
+		const dialog = show_dialog(note.title, note.content || "");
+		dialog.onhide = () => {
+			const boot_note = (frappe.boot.notes || []).find((row) => row.name === name);
+			if (!boot_note || boot_note.seen) return;
+			boot_note.seen = true;
+			$item?.removeClass("unread");
+			frappe.xcall("frappe.desk.doctype.note.note.mark_as_seen", { note: name });
+		};
+	});
+}
+
+function bind_notes($list) {
+	return $list.off("click").on("click", ".notification-item", (event) => {
+		event.preventDefault();
+		const $item = $(event.currentTarget);
+		show_note($item.data("name"), $item);
+	});
+}
+
+function get_notes(limit) {
+	return frappe.db.get_list("Note", {
+		fields: ["name", "title", "creation"],
+		order_by: "creation desc",
+		limit,
+	});
+}
+
+function show_all_notes() {
+	get_notes(NOTES_ALL_LIMIT).then((notes) => {
+		const unseen = unseen_notes();
+		const dialog = show_dialog(
+			__("Notes"),
+			`<div class="afmco-desk-panel__list">${(notes || [])
+				.map((note) => note_item(note, unseen))
+				.join("")}</div>`
+		);
+		bind_notes(dialog.fields_dict.body.$wrapper);
+	});
+}
+
 function render_notes($container) {
 	if (!frappe.model.can_read("Note")) return;
 	const add_label = __("Add {0}", [__("Note")]);
 	const $add = frappe.model.can_create("Note")
 		? panel_action("plus", add_label, () => frappe.new_doc("Note"))
 		: null;
-	const $list = make_panel($container, "notes", __("Notes"), "Note", $add);
-	frappe.db
-		.get_list("Note", {
-			fields: ["name", "title", "creation"],
-			order_by: "creation desc",
-			limit: PANEL_LIMIT,
-		})
-		.then((notes) => {
-			if (!notes?.length) {
-				show_empty($list, "sticky-note", __("No Notes"));
-				return;
-			}
-			const unseen = new Set(
-				(frappe.boot.notes || []).filter((note) => !note.seen).map((note) => note.name)
-			);
-			$list.html(notes.map((note) => note_item(note, unseen)).join(""));
-		});
+	const $list = make_panel($container, "notes", __("Notes"), show_all_notes, $add);
+	get_notes(PANEL_LIMIT).then((notes) => {
+		if (!notes?.length) {
+			show_empty($list, "sticky-note", __("No Notes"));
+			return;
+		}
+		const unseen = unseen_notes();
+		bind_notes($list).html(notes.map((note) => note_item(note, unseen)).join(""));
+	});
 }
 
 $(document).on("desktop_screen", (event, { desktop }) => {

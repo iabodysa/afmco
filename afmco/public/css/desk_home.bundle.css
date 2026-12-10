@@ -109,7 +109,13 @@ body.desktop-page .afmco-desk-news__list {
 body.desktop-page .afmco-desk-news__item {
 	display: flex;
 	flex-direction: column;
+	width: 100%;
+	height: 100%;
+	padding: 0;
 	overflow: hidden;
+	font: inherit;
+	text-align: start;
+	cursor: pointer;
 	background-color: var(--card-bg);
 	border: 1px solid var(--border-color);
 	border-radius: var(--radius-lg);
@@ -125,10 +131,21 @@ body.desktop-page .afmco-desk-news__item img {
 }
 
 body.desktop-page .afmco-desk-news__copy {
+	display: block;
 	padding: 12px 14px 14px;
 }
 
+body.desktop-page .afmco-desk-news__item:hover {
+	border-color: var(--border-color-dark, var(--border-color));
+}
+
+body.desktop-page .afmco-desk-news__item:focus-visible {
+	outline: 2px solid var(--primary);
+	outline-offset: 2px;
+}
+
 body.desktop-page .afmco-desk-news__title {
+	display: block;
 	margin: 0;
 	font-size: var(--text-base);
 	font-weight: 600;
@@ -136,9 +153,6 @@ body.desktop-page .afmco-desk-news__title {
 	color: var(--text-color);
 }
 
-body.desktop-page .afmco-desk-news__title a {
-	color: inherit;
-}
 
 body.desktop-page .afmco-desk-news__text {
 	display: -webkit-box;
@@ -195,4 +209,36 @@ body.desktop-page .modal.desktop-modal .desktop-modal-body > .icons-container > 
 
 body.desktop-page .desktop-navbar {
 	background-color: var(--bg-color);
+}
+
+.afmco-desk-dialog__image {
+	display: block;
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	margin-bottom: 12px;
+	object-fit: cover;
+	border-radius: var(--radius-md);
+	background-color: var(--subtle-fg);
+}
+
+.afmco-desk-dialog__lead {
+	margin-bottom: 8px;
+	font-weight: 600;
+	color: var(--heading-color);
+}
+
+.afmco-desk-dialog__text {
+	white-space: pre-line;
+	overflow-wrap: anywhere;
+	color: var(--text-color);
+}
+
+.afmco-desk-dialog .afmco-desk-panel__list {
+	max-height: 60vh;
+	overflow-y: auto;
+}
+
+.afmco-desk-dialog .notification-body .message {
+	min-width: 0;
+	overflow-wrap: anywhere;
 }
