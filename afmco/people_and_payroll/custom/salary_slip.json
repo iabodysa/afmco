@@ -989,16 +989,6 @@
    "property": "permlevel",
    "property_type": "Int",
    "value": "1"
-  },
-  {
-   "doc_type": "Salary Slip",
-   "doctype_or_field": "DocField",
-   "field_name": "currency",
-   "module": "People and Payroll",
-   "name": "Salary Slip-currency-default",
-   "property": "default",
-   "property_type": "Link",
-   "value": "SAR"
   }
  ],
  "sync_on_migrate": 1

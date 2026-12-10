@@ -364,26 +364,6 @@
    "property": "hidden",
    "property_type": "Check",
    "value": "1"
-  },
-  {
-   "doc_type": "Payroll Entry",
-   "doctype_or_field": "DocField",
-   "field_name": "currency",
-   "module": "People and Payroll",
-   "name": "Payroll Entry-currency-default",
-   "property": "default",
-   "property_type": "Link",
-   "value": "SAR"
-  },
-  {
-   "doc_type": "Payroll Entry",
-   "doctype_or_field": "DocField",
-   "field_name": "exchange_rate",
-   "module": "People and Payroll",
-   "name": "Payroll Entry-exchange_rate-default",
-   "property": "default",
-   "property_type": "Float",
-   "value": "1"
   }
  ],
  "sync_on_migrate": 1
