@@ -2,6 +2,7 @@
 # For license information, please see license.txt
 
 import frappe
+from frappe import _
 
 from afmco.people_and_payroll.doctype.temporary_iban.temporary_iban import get_payment_bank
 from afmco.overrides.employee import HOLD_STATUS, validate_not_on_hold
@@ -75,8 +76,9 @@ class AfmcoSalarySlip:
 			employee.save()
 			employee.add_comment(
 				"Info",
-				f"Status returned to {ACTIVE_STATUS} by submitted Salary Slip {self.name}"
-				f" of Payroll Entry {self.payroll_entry} by {frappe.session.user}.",
+				_("Status returned to {0} by submitted Salary Slip {1} of Payroll Entry {2} by {3}.", lang="ar").format(
+					_(ACTIVE_STATUS, lang="ar"), self.name, self.payroll_entry, frappe.session.user
+				),
 			)
 		except Exception:
 			frappe.db.rollback(save_point=RETURN_TO_ACTIVE_SAVEPOINT)

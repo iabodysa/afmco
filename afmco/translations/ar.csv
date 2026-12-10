@@ -1484,7 +1484,7 @@ The batch has no lines.,الدفعة ليس فيها بنود.,SADAD Bulk
 Rows without an account: {0},بنود بلا حساب: {0},SADAD Bulk
 Debit does not equal credit for: {0},المدين لا يساوي الدائن في: {0},SADAD Bulk
 "Please set type, period and bank payment date first.",يلزم تحديد نوع الرسوم والمدة وتاريخ الدفع البنكي أولا.,SADAD Bulk
-SADAD Setup holds {0} rows for {1} with period {2}; exactly one is required.,يحتوي إعداد سداد على {0} صف للنوع {1} بمدة {2}، والمطلوب صف واحد بالتحديد.,SADAD Bulk
+SADAD Setup holds {0} rows for {1} with period {2}; exactly one is required.,عدد الصفوف في إعداد سداد للنوع {1} بمدة {2} هو {0}، والمطلوب صف واحد بالتحديد.,SADAD Bulk
 No data in employeelist.,قائمة الموظفين فارغة.,SADAD Bulk
 Listed more than once; added once.,مكرر في القائمة، وأضيف مرة واحدة.,SADAD Bulk
 No read access to Iqama Renewal Tracking.,لا توجد صلاحية قراءة متابعة تجديد الإقامات.,SADAD Bulk
@@ -1918,7 +1918,7 @@ Re-.YYYY.-.employee.-.##,Re-.YYYY.-.employee.-.##
 Re2-.YYYY.-.employee.-.##,Re2-.YYYY.-.employee.-.##
 Record,السجل
 Record Details,تفاصيل السجل
-Recruitment,الاستقدام
+Recruitment,التوظيف
 Refundable Balance,الرصيد القابل للاسترداد
 Registration Status,حالة التسجيل
 Religion,الديانة
@@ -2802,7 +2802,7 @@ Select,تحديد
 select,تحديد
 Select atleast 2 actions,يرجى تحديد إجراءين على الأقل
 Select Document Type or Role to start.,يرجى تحديد نوع المستند أو الدور للبدء.
-Select Document Types to set which User Permissions are used to limit access.,يرجى تحديد أنواع المستندات لتعيين صلاحيات المستخدم التي تقيد الوصول.
+Select Document Types to set which User Permissions are used to limit access.,يرجى تحديد أنواع المستندات لتعيين صلاحيات المستخدم المطبقة في تقييد الوصول.
 Select Transaction,حدد المعاملة
 Send Notifications For Documents Followed By Me,إرسال إشعارات للمستندات التي أتابعها
 Send Notifications For Email Threads,إرسال إشعارات لسلاسل رسائل البريد الإلكتروني
@@ -3850,7 +3850,7 @@ Name cannot contain special characters like {0},لا يمكن أن يحتوي ا
 Naming Series mandatory,سلسلة الترقيم إلزامية
 No permission to read {0},لا توجد صلاحية لقراءة {0}
 Not a valid Workflow Action,إجراء سير العمل غير صالح
-Only draft documents can be discarded,يقتصر التجاهل على المستندات المسودة
+Only draft documents can be discarded,يقتصر التجاهل على المستندات التي حالتها مسودة
 Only the Administrator can delete a standard DocType.,لا يمكن إلا لمسؤول النظام حذف نوع مستند قياسي.
 Options not set for link field {0},لم تحدد خيارات لحقل الرابط {0}
 "Please check the value of ""Fetch From"" set for field {0}","يلزم التحقق من قيمة ""الجلب من"" المحددة للحقل {0}"
@@ -4096,7 +4096,7 @@ Deadlock Occurred,حدث قفل متبادل
 Decimal Separator must be '.' when Quoting is set to Non-numeric,يجب أن يكون الفاصل العشري '.' عند ضبط علامات التنصيص على غير رقمي
 Delete Row,حذف الصف
 Delete Table,حذف الجدول
-Delete {0} items permanently?,حذف {0} عناصر نهائياً؟,Title of confirmation dialog
+Delete {0} items permanently?,حذف العناصر المحددة نهائياً ({0})؟,Title of confirmation dialog
 Deleted!,تم الحذف!
 Deleting {0} records...,جار حذف {0} سجلات...
 Deleting {0}...,جار حذف {0}...
@@ -4526,7 +4526,7 @@ You've logged in as another user from another tab. Refresh this page to continue
 {0} Naming Series,سلسلة ترقيم {0}
 {0} of {1} ({2} rows with children),{0} من {1} ({2} صفوف مع الصفوف الفرعية)
 {0} records are not automatically deleted.,لا تحذف سجلات {0} تلقائيًا.
-{0} records will be exported,ستصدر {0} سجلات
+{0} records will be exported,عدد السجلات المراد تصديرها: {0}
 {0} Report,تقرير {0}
 {0} Reports,تقارير {0}
 {0} results found,تم العثور على {0} نتائج
@@ -5721,7 +5721,7 @@ If Income or Expense,إذا كان إيرادًا أو مصروفًا
 If this is checked subsequent new invoices will be created on calendar  month and quarter start dates irrespective of current invoice start date,إذا تم تحديد هذا الخيار، فستنشأ الفواتير الجديدة اللاحقة في تواريخ بداية الشهر الميلادي والربع بغض النظر عن تاريخ بدء الفاتورة الحالية
 If this is unchecked Journal Entries will be saved in a Draft state and will have to be submitted manually,إذا لم يتم تحديد هذا الخيار، فستحفظ قيود اليومية في حالة مسودة وسيتعين اعتمادها يدويًا
 "If this is unchecked, direct GL entries will be created to book deferred revenue or expense",إذا لم يتم تحديد هذا الخيار، فستنشأ قيود دفتر أستاذ مباشرة لتسجيل الإيرادات أو المصروفات المؤجلة
-If this is undesirable please cancel the corresponding Payment Entry.,إذا لم يكن ذلك مرغوبا فيه، يلزم إلغاء سند القبض والدفع المقابل.
+If this is undesirable please cancel the corresponding Payment Entry.,إذا لم يكن ذلك مطلوبا، يرجى إلغاء سند القبض والدفع المقابل.
 "If you {0} {1} quantities of the item {2}, the scheme {3} will be applied on the item.",عند {0} {1} من كمية الصنف {2}، تطبق الخطة {3} على الصنف.
 "If you {0} {1} worth item {2}, the scheme {3} will be applied on the item.",عند {0} ما قيمته {1} من الصنف {2}، تطبق الخطة {3} على الصنف.
 Ignore Account closing balance,تجاهل الرصيد الختامي للحساب
@@ -5984,7 +5984,7 @@ On Previous Row Amount,على مبلغ الصف السابق
 One customer can be part of only single Loyalty Program.,لا ينتمي العميل إلا إلى برنامج ولاء واحد.
 Only 'Payment Entries' made against this advance account are supported.,لا تدعم إلا 'سندات الدفع' المنشأة مقابل حساب الدفعات المقدمة هذا.
 Only CSV and Excel files can be used to for importing data. Please check the file format you are trying to upload,لا يمكن استخدام سوى ملفات CSV وExcel لاستيراد البيانات. يلزم التحقق من صيغة الملف المراد رفعه
-Only Deduct Tax On Excess Amount ,الاقتصار على استقطاع الضريبة من المبلغ الزائد 
+Only Deduct Tax On Excess Amount ,الاقتصار على استقطاع الضريبة من المبلغ الزائد
 Only Deduct Tax On Excess Amount,الاقتصار على استقطاع الضريبة من المبلغ الزائد
 Only Include Allocated Payments,الاقتصار على تضمين المدفوعات المخصصة
 Only Parent can be of type {0},لا يمكن أن يكون من النوع {0} إلا الحساب الرئيسي
@@ -6338,7 +6338,7 @@ Reference No is mandatory if you entered Reference Date,رقم المرجع إل
 Reference Number,رقم المرجع
 Reference Row,الصف المرجعي
 Reference Row #,الصف المرجعي #
-References {0} of type {1} had no outstanding amount left before submitting the Payment Entry. Now they have a negative outstanding amount.,المراجع {0} من النوع {1} لم يكن لها أي مبلغ مستحق قبل اعتماد سند الدفع، وأصبح لها الآن مبلغ مستحق سالب.
+References {0} of type {1} had no outstanding amount left before submitting the Payment Entry. Now they have a negative outstanding amount.,المراجع {0} من النوع {1} لم يكن لها أي مبلغ مستحق قبل اعتماد سند القبض والدفع، وأصبح لها الآن مبلغ مستحق سالب.
 Refresh Plaid Link,إعادة تحميل رابط Plaid
 Regular,عادي
 Rejected Serial and Batch Bundle,حزمة الرقم التسلسلي والتشغيلة المرفوضة
@@ -6477,7 +6477,7 @@ Sales Invoice Timesheet,سجل ساعات العمل لفاتورة المبيع
 Sales Order,أمر البيع
 Sales Order Item,صنف أمر البيع
 Sales Order {0} is not submitted,أمر البيع {0} غير معتمد
-Sales Partner ,شريك المبيعات 
+Sales Partner ,شريك مبيعات
 Sales Partner Item,صنف شريك المبيعات
 Sales Partners Commission,عمولة شركاء المبيعات
 Sales Return,مرتجع مبيعات
@@ -7017,8 +7017,8 @@ Finance Books,الدفاتر المالية
 Frequency of Depreciation (Months),تكرار الإهلاك (أشهر)
 From Employee is required while issuing Asset {0},"حقل ""من الموظف"" مطلوب عند تسليم الأصل {0}"
 Fully Depreciated,مهلك بالكامل
-Has Certificate ,لديه شهادة 
-Has Certificate,لديه شهادة
+Has Certificate ,وجود شهادة
+Has Certificate,وجود شهادة
 Here are the error logs for the aforementioned failed depreciation entries: {0},فيما يلي سجلات الأخطاء لقيود الإهلاك الفاشلة المذكورة أعلاه: {0}
 In Percentage,بالنسبة المئوية
 Insured value,القيمة المؤمّن عليها
@@ -8100,8 +8100,8 @@ Holiday List - {0} is not valid for current date.,قائمة العطلات - {0
 "In Minutes (min: 15 mins, max: 60 mins)",بالدقائق (الحد الأدنى: 15 دقيقة، الحد الأقصى: 60 دقيقة)
 "In row {0} of Appointment Booking Slots: ""To Time"" must be later than ""From Time"".","في الصف {0} من فترات حجز المواعيد: يجب أن يكون ""إلى وقت"" بعد ""من وقت""."
 Industry,القطاع
-"Keep Track of Sales Campaigns. Keep track of Leads, Quotations, Sales Order etc from Campaigns to gauge Return on Investment. ",متابعة حملات المبيعات ومراقبة العملاء المحتملين وعروض الأسعار وأوامر البيع وغيرها من الحملات لتقييم عائد الاستثمار. 
-"Keep Track of Sales Campaigns. Keep track of Leads, Quotations, Sales Order etc from Campaigns to gauge Return on Investment.",متابعة حملات المبيعات ومراقبة العملاء المحتملين وعروض الأسعار وأوامر البيع وغيرها من الحملات لتقييم عائد الاستثمار.
+"Keep Track of Sales Campaigns. Keep track of Leads, Quotations, Sales Order etc from Campaigns to gauge Return on Investment. ",متابعة حملات المبيعات، وما يرتبط بها من عملاء محتملين وعروض أسعار وأوامر بيع وغيرها، لتقييم عائد الاستثمار.
+"Keep Track of Sales Campaigns. Keep track of Leads, Quotations, Sales Order etc from Campaigns to gauge Return on Investment.",متابعة حملات المبيعات، وما يرتبط بها من عملاء محتملين وعروض أسعار وأوامر بيع وغيرها، لتقييم عائد الاستثمار.
 Lapsed,منتهي
 Last Communication,آخر مراسلة
 Last Communication Date,تاريخ آخر مراسلة
@@ -9265,7 +9265,7 @@ Enable discount accounting for selling,تفعيل محاسبة الخصم للم
 "Enable this option to permit the use of negative rates for items in sales transactions. This setting is useful for applying substantial discounts, processing refunds or returns, and handling special promotional pricing.",يتيح تفعيل هذا الخيار استخدام أسعار سالبة للأصناف في معاملات المبيعات. يفيد هذا الإعداد في تطبيق خصومات كبيرة، ومعالجة المبالغ المستردة أو المرتجعات، والتعامل مع التسعير الترويجي الخاص.
 Enable this to block transactions where the selling price is less than the purchase or valuation rate,يحظر تفعيل هذا الخيار المعاملات التي يقل فيها سعر البيع عن سعر الشراء أو سعر التقييم
 Enable tracking sales commissions,تفعيل تتبع عمولات المبيعات
-"Enable Urchin Tracking Module parameters in Quotation, Sales Order, Sales Invoice, POS Invoice, Lead,  and Delivery Note.",تفعيل معلمات وحدة التتبع في عرض السعر، وأمر البيع، وفاتورة المبيعات، وفاتورة نقطة البيع، والعميل المحتمل، وسند التسليم.
+"Enable Urchin Tracking Module parameters in Quotation, Sales Order, Sales Invoice, POS Invoice, Lead,  and Delivery Note.",تفعيل معلمات UTM في عرض السعر، وأمر البيع، وفاتورة المبيعات، وفاتورة نقطة البيع، والعميل المحتمل، وسند التسليم.
 Enable UTM,تفعيل UTM
 Ensure Delivery Based on Produced Serial No,ضمان التسليم بناء على الرقم التسلسلي المنتج
 Enter amount to be redeemed.,إدخال المبلغ المراد استبداله.
@@ -11796,8 +11796,8 @@ Fixed Hourly Rate,أجر ساعة ثابت
 Fleet Management,إدارة الأسطول
 FnF Pending,المخالصة النهائية قيد الانتظار
 "For a day of leave taken, if you still pay (say) 50% of the daily salary, then enter 0.50 in this field.",عند دفع نسبة من الراتب اليومي عن يوم الإجازة المأخوذ (مثلا 50%)، تكون القيمة في هذا الحقل 0.50.
-For Designation ,للمسمى الوظيفي 
-For Designation,للمسمى الوظيفي
+For Designation ,المسمى الوظيفي
+For Designation,المسمى الوظيفي
 Fraction of Daily Salary per Leave,الجزء الكسري من الراتب اليومي لكل إجازة
 Fractional Cost,التكلفة الجزئية
 From Date must come before To Date,يجب أن يسبق تاريخ البداية تاريخ النهاية
@@ -11850,7 +11850,7 @@ Interview Reminder Notification Template,قالب إشعار التذكير با
 Interview Rescheduled successfully,تمت إعادة جدولة المقابلة بنجاح
 Interview Round,جولة مقابلات
 Interview Round {0} is only applicable for the Designation {1},جولة المقابلات {0} لا تنطبق إلا على المسمى الوظيفي {1}
-Interview Round {0} is only for Designation {1}. Job Applicant has applied for the role {2},جولة المقابلات {0} لا تنطبق إلا على المسمى الوظيفي {1}، بينما تقدم المتقدم للوظيفة إلى الوظيفة {2}
+Interview Round {0} is only for Designation {1}. Job Applicant has applied for the role {2},جولة المقابلات {0} لا تنطبق إلا على المسمى الوظيفي {1}، بينما قدم المتقدم طلبه لوظيفة {2}
 Interview Scheduled Date,تاريخ المقابلة المجدول
 Interview Status,حالة المقابلة
 Interview Summary,ملخص المقابلة
@@ -12277,8 +12277,8 @@ Weightage (%),الوزن (%)
 "When set to 'Inactive', employees with conflicting active shifts will not be excluded.",عند تعيينه إلى 'غير نشط'، لن يستثنى الموظفون الذين لديهم ورديات نشطة متعارضة.
 Whereas allocation for Compensatory Leaves is automatically created or updated on submission of Compensatory Leave Request.,في حين ينشأ تخصيص الإجازات التعويضية أو يحدّث تلقائيًا عند اعتماد طلب الإجازة التعويضية.
 Why is this Candidate Qualified for this Position?,ما سبب تأهل المرشح لهذه الوظيفة؟
-Work Anniversaries ,الذكريات السنوية للعمل 
-Work Anniversaries,الذكريات السنوية للعمل
+Work Anniversaries ,الذكرى السنوية للخدمة
+Work Anniversaries,الذكرى السنوية للخدمة
 Work References,المراجع المهنية
 "Yes, Proceed",نعم، تابع
 You can only plan for upto {0} vacancies and budget {1} for {2} as per staffing plan {3} for parent company {4}.,يمكن التخطيط فقط لما يصل إلى {0} شاغر وموازنة {1} لـ {2} وفقا لخطة التوظيف {3} للشركة الأم {4}.
@@ -12318,7 +12318,7 @@ Employee Advance Account,حساب سلف الموظفين
 "If you are using loans in salary slips, please install the {0} app from Frappe Cloud Marketplace or GitHub to continue using loan integration with payroll.",عند استخدام القروض في قسائم الرواتب، يلزم تثبيت تطبيق {0} من سوق Frappe Cloud أو GitHub لمواصلة استخدام تكامل القروض مع الرواتب.
 WARNING: Loan Management module has been separated from ERPNext.,تحذير: فصلت وحدة إدارة القروض عن ERPNext.
  Salary slips starting on or after this date will be considered for arrear calculations, تحتسب قسائم الرواتب التي تبدأ في هذا التاريخ أو بعده في احتساب الفروقات
-Salary slips starting on or after this date will be considered for arrear calculations,تحتسب قسائم الرواتب التي تبدأ في هذا التاريخ أو بعده في احتساب الفروقات
+Salary slips starting on or after this date will be considered for arrear calculations,تؤخذ قسائم الرواتب التي تبدأ في هذا التاريخ أو بعده في الاعتبار عند احتساب الفروقات
 <b>Base</b> amount has not been set for the following employee(s): {0},لم يحدّد المبلغ <b>الأساسي</b> للموظفين التاليين: {0}
 "<span class=""h4""><b>Transactions &amp; Reports</b></span>","<span class=""h4""><b>المعاملات والتقارير</b></span>"
 "Account type should be set {0} for payroll payable account {1}, please set and try again",يجب تعيين نوع الحساب {0} لحساب رواتب مستحقة الدفع {1}، يرجى تعيينه ثم المحاولة مرة أخرى
@@ -12432,8 +12432,8 @@ Expired Leave(s),الإجازات المنتهية
 Failure Details,تفاصيل الفشل
 Flexible Benefit,ميزة مرنة
 Flexible Component,المكون المرن
-Fraction of Applicable Earnings ,نسبة الاستحقاقات المطبقة 
-Fraction of Applicable Earnings,نسبة الاستحقاقات المطبقة
+Fraction of Applicable Earnings ,نسبة الاستحقاقات المنطبقة
+Fraction of Applicable Earnings,نسبة الاستحقاقات المنطبقة
 From Date {0} cannot be after Payroll Period end date {1},لا يمكن أن يكون تاريخ البداية {0} بعد تاريخ نهاية فترة الرواتب {1}
 From Date {0} cannot be before Payroll Period start date {1},لا يمكن أن يكون تاريخ البداية {0} قبل تاريخ بداية فترة الرواتب {1}
 From {0} to {1},من {0} إلى {1}
@@ -12504,7 +12504,7 @@ No applicable Earning component found in last salary slip for Gratuity Rule: {0}
 No applicable Earning components found for Gratuity Rule: {0},لم يعثر على مكونات استحقاق مطبقة لقاعدة مكافأة نهاية الخدمة: {0}
 No applicable slab found for the calculation of gratuity amount as per the Gratuity Rule: {0},لم يعثر على شريحة مطبقة لاحتساب مبلغ مكافأة نهاية الخدمة وفق قاعدة مكافأة نهاية الخدمة: {0}
 No arrear components found in the existing salary slips.,لم يعثر على مكونات فروقات في قسائم الرواتب الحالية.
-No arrear components found in the salary slip. Ensure Arrear Component is checked in the Salary Component master.,لم يعثر على مكونات فروقات في قسيمة الراتب. يلزم تحديد مكون الفروقات في سجل مكون الراتب.
+No arrear components found in the salary slip. Ensure Arrear Component is checked in the Salary Component master.,لم يتم العثور على مكونات فروقات في قسيمة الراتب. يلزم تحديد مكون الفروقات في سجل مكون الراتب.
 No arrear details found,لم يعثر على تفاصيل فروقات
 No employees found,لم يعثر على موظفين
 No employees found for the mentioned criteria:<br>Company: {0}<br> Currency: {1}<br>Payroll Payable Account: {2},لم يعثر على موظفين وفق المعايير المذكورة:<br>الشركة: {0}<br> العملة: {1}<br>حساب رواتب مستحقة الدفع: {2}
@@ -12888,8 +12888,8 @@ Email Body,نص البريد الإلكتروني,WPS File
 Copy,نسخ,WPS File
 Download,تنزيل,WPS File
 Bank CMD file and salary files,ملف أوامر البنك وملفات الرواتب,WPS File
-Bank CMD file only,ملف أوامر البنك دون ملفات الرواتب,WPS File
-Salary files only (ZIP),ملفات الرواتب مضغوطة دون ملف أوامر البنك,WPS File
+Bank CMD file only,الاقتصار على ملف أوامر البنك,WPS File
+Salary files only (ZIP),الاقتصار على ملفات الرواتب (ZIP),WPS File
 Issue,إصدار,WPS File
 Warnings,التنبيهات,WPS File
 IBAN is not SA followed by 22 digits,رقم الآيبان لا يتكون من SA يليها 22 رقمًا,WPS File
@@ -12942,9 +12942,9 @@ Pass,تم التحقق,Approver Check
 Blocking,يمنع الاعتماد
 Pending,قيد الانتظار,Approver Check
 Retry,إعادة المحاولة,Approver Check
-No salary slip in the last {0} months,لم يصرف لهم راتب خلال الأشهر الأخيرة (عدد الأشهر: {0})
+No salary slip in the last {0} months,لا توجد قسيمة راتب خلال الأشهر الأخيرة (عدد الأشهر: {0})
 Employees: {0},عدد الموظفين: {0}
-Last Salary Month,آخر شهر صرف فيه راتب
+Last Salary Month,آخر شهر لصرف الراتب
 No salary slip,لا توجد قسيمة راتب
 Open Employee List,فتح قائمة الموظفين
 Hold,معلّق,Employee
@@ -12965,7 +12965,7 @@ Reading attachments,جار قراءة المرفقات
 Review these points in the attachments,يرجى مراجعة هذه النقاط في المرفقات
 Attachments match the request,المرفقات مطابقة للطلب
 Verify attachments,تحقق من المرفقات
-Read {0},تمت القراءة {0}
+Read {0},تمت قراءة {0}
 Attachments of {0} are not verified.,مرفقات {0} لا تخضع للتحقق.
 Only an approver at the current workflow step can verify the attachments.,التحقق من المرفقات متاح فقط للمعتمد في مرحلة سير العمل الحالية.
 Attachment readings are not kept for {0}.,لا تحفظ قراءات المرفقات لـ {0}.
@@ -13052,7 +13052,7 @@ Daily Work Summary Replies,ردود ملخص العمل اليومي
 Date is repeated,التاريخ مكرر
 Debit A/C Number,رقم حساب الخصم
 Deduct Tax For Unsubmitted Tax Exemption Proof,خصم الضريبة عن إثبات الإعفاء الضريبي غير المعتمد
-Default Bank / Cash account will be automatically updated in Salary Journal Entry when this mode is selected.,يحدث الحساب البنكي أو النقدي الافتراضي تلقائيًا في قيد اليومية للرواتب عند اختيار هذا الوضع.
+Default Bank / Cash account will be automatically updated in Salary Journal Entry when this mode is selected.,يحدّث النظام الحساب البنكي أو النقدي الافتراضي تلقائياً في قيد اليومية للرواتب عند اختيار طريقة الدفع هذه.
 Department Approver,المخول بالموافقة في القسم
 Designation Skill,مهارة المسمى الوظيفي
 Early Exit Grace Period,فترة السماح للانصراف المبكر
@@ -13564,7 +13564,7 @@ Mapping must be a dictionary of raw material entries to finished goods,يجب أ
 Mapping saved,تم حفظ الربط
 Material Request must be submitted to create Work Orders,يجب اعتماد طلب المواد لإنشاء أوامر العمل
 Minimum quantity should be as per Stock UOM\n\n,يجب أن تكون الكمية الأدنى وفقاً لوحدة قياس المخزون
-Minimum quantity should be as per Stock UOM,يجب أن تكون الكمية الأدنى وفقاً لوحدة قياس المخزون
+Minimum quantity should be as per Stock UOM,يجب أن تتوافق الكمية الدنيا مع وحدة قياس المخزون
 No Matching Vouchers Found,لم يتم العثور على سندات مطابقة
 Not permitted for {0},غير مسموح لـ {0}
 Only users with the {0} role can repost GL entries,لا يمكن إعادة ترحيل قيود دفتر الأستاذ العام إلا للمستخدمين الذين لديهم دور {0}
@@ -13604,7 +13604,7 @@ fieldname,اسم الحقل
 {0} is not a valid reference field for {1},{0} ليس حقل مرجع صالحًا لـ {1}
 Access Token,رمز الوصول
 Allow editing after submit,السماح بالتعديل بعد الاعتماد
-Bulk operation is enqueued in background.,تضاف عملية المعالجة الجماعية إلى قائمة الانتظار في الخلفية.
+Bulk operation is enqueued in background.,تمت إضافة عملية المعالجة الجماعية إلى قائمة الانتظار في الخلفية.
 Dark Theme,السمة الداكنة
 Default Redirect URI,رابط إعادة التوجيه الافتراضي
  commented,علّق
@@ -13619,7 +13619,7 @@ commented,علّق
 1 person reacted to your comment,تفاعل شخص واحد مع التعليق
 3 Months,3 أشهر
 6 Months,6 أشهر
-<br>Please update HD Settings to use a different status before disabling this status.,<br>يلزم تحديث إعدادات الدعم الفني لاستخدام حالة مختلفة قبل تعطيل هذه الحالة.
+<br>Please update HD Settings to use a different status before disabling this status.,<br>يرجى تحديث إعدادات الدعم الفني لاستخدام حالة مختلفة قبل تعطيل هذه الحالة.
 <br>Please update the SLA(s) to use a different status before disabling this status.,<br>يلزم تحديث اتفاقية (اتفاقيات) مستوى الخدمة لاستخدام حالة مختلفة قبل تعطيل هذه الحالة.
 "<div class=""ql-editor read-mode""><p>Let us know if we solved your issue well. It’ll help us serve you better next time.</p></div>","<div class=""ql-editor read-mode""><p>يتيح التقييم معرفة ما إذا كانت المشكلة قد حلت بالشكل المناسب، ويساعد على تحسين الخدمة مستقبلا.</p></div>"
 "<span class=""h3"" style=""""><a href=""/helpdesk"">Visit Helpdesk</a></span>","<span class=""h3"" style=""""><a href=""/helpdesk"">زيارة الدعم الفني</a></span>"
@@ -13660,7 +13660,7 @@ Agents will no longer be able to view and create saved replies with global scope
 All SLAs on track,جميع اتفاقيات مستوى الخدمة ضمن المسار
 All Time,كل الوقت
 All Views,جميع العروض
-All comments and emails from both tickets will be merged into the selected ticket,تدمج جميع التعليقات والرسائل من كلا التذكرتين في التذكرة المحددة
+All comments and emails from both tickets will be merged into the selected ticket,تدمج جميع التعليقات ورسائل البريد الإلكتروني من كلا التذكرتين في التذكرة المحددة
 All your assigned tickets have been responded to,لا توجد تذاكر معينة بانتظار الرد
 Allow anyone to create tickets,السماح لأي شخص بإنشاء تذاكر
 Allow users to react to comments with emojis,السماح للمستخدمين بالتفاعل مع التعليقات باستخدام الرموز التعبيرية
@@ -14442,7 +14442,7 @@ back to email event list,رجوع إلى قائمة أحداث البريد
 changes from,تغييرات من
 customize {0},تخصيص {0}
 emails/ comments,رسائل البريد/التعليقات
-from this email onwards will be moved to new ticket.,ينقل ما يرد من هذا البريد فصاعدًا إلى تذكرة جديدة.
+from this email onwards will be moved to new ticket.,الواردة من هذا البريد فصاعداً ستنقل إلى تذكرة جديدة.
 has made a call,أجرى مكالمة
 has reached out,تواصل
 has reopened the ticket,أعاد فتح التذكرة
@@ -14933,7 +14933,7 @@ Pending Principal Amount,مبلغ أصل القرض المعلق
 Pending Principal: {0},أصل القرض المعلق: {0}
 Pending principal amount for loan {0} is {1},مبلغ أصل القرض المعلق للقرض {0} هو {1}
 Please add customer refund account in Loan Product,يرجى إضافة حساب استرداد العميل في منتج القرض
-Please add partner Payable Account for Loan Partner {0},يرجى إضافة حساب الدفع المستحق للشريك لشريك القرض {0}
+Please add partner Payable Account for Loan Partner {0},يرجى إضافة حساب الذمم الدائنة لشريك القرض {0}
 Please enter Repayment Periods,يلزم إدخال عدد فترات السداد
 Please enter monthly repayment amount,يلزم إدخال مبلغ السداد الشهري
 Please enter repayment Amount,يلزم إدخال مبلغ السداد
@@ -14953,7 +14953,7 @@ Please set Penalty Accrued Account in Loan Product {0},يرجى تعيين حس�
 Please set Penalty Income Account in Loan Product {0},يرجى تعيين حساب إيراد الغرامة في منتج القرض {0}
 Please set Write Off Recovery Account in Loan Product {0},يرجى تعيين حساب استرداد الشطب في منتج القرض {0}
 Please set {0} Accrual Account in Loan Product {1},يرجى تعيين حساب استحقاق {0} في منتج القرض {1}
-Please set {0} Receivable Account in Loan Product {1},يرجى تعيين حساب {0} المدين في منتج القرض {1}
+Please set {0} Receivable Account in Loan Product {1},يرجى تعيين حساب الذمم المدينة المتعلق بـ{0} في منتج القرض {1}
 Please set {0} in either Company or Loan Product,يرجى تعيين {0} في الشركة أو في منتج القرض
 Pledge,الرهن
 Pledge Requested,طلب الرهن
@@ -15079,8 +15079,8 @@ To Branch,إلى الفرع
 Total Amount Paid,إجمالي المبلغ المدفوع
 Total Charges Paid,إجمالي الرسوم المدفوعة
 Total Charges Payable,إجمالي الرسوم المستحقة
-Total Installments Overdue ,إجمالي الدفعات المتأخرة
-Total Installments Overdue,إجمالي الدفعات المتأخرة
+Total Installments Overdue ,إجمالي الأقساط المتأخرة
+Total Installments Overdue,إجمالي الأقساط المتأخرة
 Total Installments Paid,إجمالي الدفعات المسددة
 Total Installments Raised,إجمالي الدفعات الصادرة
 Total Interest Paid,إجمالي الفائدة المدفوعة
@@ -15378,7 +15378,7 @@ salary account,حساب الراتب
 Temporary account from {0} to {1},حساب مؤقت من {0} إلى {1}
 Enter your ID number and new IBAN,إدخال رقم الهوية والآيبان الجديد
 Attach your IBAN certificate,إرفاق شهادة الآيبان
-This bank is not available for salary payments yet. Please contact HR.,البنك غير متاح حاليًا لإيداع الرواتب. يلزم التواصل مع الموارد البشرية.
+This bank is not available for salary payments yet. Please contact HR.,البنك غير متاح حالياً لإيداع الرواتب. يرجى التواصل مع الموارد البشرية.
 "Please check the ID number. If it is correct, please contact HR.",يلزم التأكد من رقم الهوية، وإذا كان صحيحا يلزم التواصل مع الموارد البشرية.
 IBAN certificate from your bank,شهادة الآيبان من البنك
 "PDF, JPG or PNG, up to {0} MB.",PDF أو JPG أو PNG، بحد أقصى {0} ميغابايت.
@@ -15982,7 +15982,7 @@ A business or person you buy from. See [Supplier](https://docs.frappe.io/erpnext
 A business or person you sell to. See [Customer](https://docs.frappe.io/erpnext/user/manual/en/customer).,منشأة أو شخص يجري البيع له. المرجع: [عميل](https://docs.frappe.io/erpnext/user/manual/en/customer).
 "A course you run for employees, with its trainer and what it covers. See [Training Program](https://docs.frappe.io/hr/training-program).",دورة مقدمة للموظفين، مع مدربها ومحتواها. المرجع: [برنامج تدريب](https://docs.frappe.io/hr/training-program).
 "A kind of leave, such as casual or sick, and its rules. See [Leave Type](https://docs.frappe.io/hr/leave-type).",نوع من الإجازات، مثل الإجازة العارضة أو المرضية، وقواعده. راجع [نوع الإجازة](https://docs.frappe.io/hr/leave-type).
-"A measurable target for an employee, tracked against a KRA. See [Goal](https://docs.frappe.io/hr/goal).",هدف قابل للقياس لموظف، يتابع مقابل مجال النتائج الرئيسي. راجع [الهدف](https://docs.frappe.io/hr/goal).
+"A measurable target for an employee, tracked against a KRA. See [Goal](https://docs.frappe.io/hr/goal).",هدف قابل للقياس لموظف، ويقاس تقدمه في إطار مجال النتائج الرئيسي. راجع [الهدف](https://docs.frappe.io/hr/goal).
 A product or a service you sell. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item).,منتج أو خدمة للبيع. المرجع: [الصنف](https://docs.frappe.io/erpnext/user/manual/en/item).
 A punch from a biometric device or the mobile app. Auto attendance turns these into attendance. See [Employee Checkin](https://docs.frappe.io/hr/employee-checkin).,بصمة من جهاز البصمة أو من تطبيق الجوال، ويحوّلها الحضور التلقائي إلى سجلات حضور. راجع [تسجيل حضور وانصراف](https://docs.frappe.io/hr/employee-checkin).
 A reviewer's ratings and comments on an employee for the cycle. See [Employee Performance Feedback](https://docs.frappe.io/hr/employee-performance-feedback).,تقييمات المراجع وملاحظاته على الموظف خلال الدورة. راجع [ملاحظات أداء الموظف](https://docs.frappe.io/hr/employee-performance-feedback).
@@ -17956,12 +17956,12 @@ ZATCA Integration Log,سجل تكامل هيئة الزكاة والضريبة �
 سندات التسليم الغير مفوترة,سندات التسليم غير المفوترة
 افتتاح واختتام,الافتتاح والإقفال
 مخطط حسابات المستورد,استيراد مخطط الحسابات
-ZATCA EGS,وحدة إصدار الفواتير لدى هيئة الزكاة والضريبة والجمارك
+ZATCA EGS,وحدة إصدار الفواتير الإلكترونية لدى هيئة الزكاة والضريبة والجمارك
 اتجهات فاتورة الشراء,اتجاهات فاتورة الشراء
 تقرير الحد الائتماني وارصدة العملاء,تقرير الحد الائتماني وأرصدة العملاء
 ZATCA Invoice Counting Settings,إعدادات ترقيم فواتير هيئة الزكاة والضريبة والجمارك
 ZATCA Phase 1 Business Settings,إعدادات أعمال المرحلة الأولى لهيئة الزكاة والضريبة والجمارك
-طلب الدفع من قبل المورد,طلب الدفع من المورد
+طلب الدفع من قبل المورد,طلب الصرف المقدم من المورد
 مصطلح الدفع,شروط الدفع
 نقل المشاركة,نقل الأسهم
 فئة حجب الضرائب,فئة الاستقطاع الضريبي
@@ -17994,12 +17994,12 @@ Buyer,المشتري
 Sr,التسلسل
 Unit Price,سعر الوحدة
 The link you trying to login is invalid or expired.,الرابط المستخدم لتسجيل الدخول غير صالح أو منتهي الصلاحية.
-Production Secret,السر الإنتاجي,ZATCA Business Settings
-Get Production CSID,الحصول على معرف الشهادة الإنتاجي,ZATCA Business Settings
+Production Secret,الرمز السري للإنتاج,ZATCA Business Settings
+Get Production CSID,الحصول على معرف ختم التشفير للإنتاج,ZATCA Business Settings
 Java Home,المجلد الرئيسي لجافا,ZATCA Business Settings
 Compliance Request ID,معرف طلب الامتثال,ZATCA Business Settings
 Manufacturer Part Number,رقم قطعة المصنّع,Purchase Invoice Item
-Services outside scope of tax / Not subject to VAT || {manual entry},التوريدات خارج نطاق الضريبة / غير الخاضعة لضريبة القيمة المضافة || {manual entry},ZATCA Business Settings
+Services outside scope of tax / Not subject to VAT || {manual entry},الخدمات خارج نطاق الضريبة / غير الخاضعة لضريبة القيمة المضافة || {manual entry},ZATCA Business Settings
 Additional Street,شارع إضافي,ZATCA Business Settings
 Check ZATCA CLI,التحقق من أداة سطر أوامر هيئة الزكاة والضريبة والجمارك,ZATCA Business Settings
 Don't Send Emails,عدم إرسال رسائل البريد الإلكتروني,Data Import
@@ -18034,7 +18034,7 @@ Company Unit Serial,الرقم التسلسلي لوحدة الشركة,ZATCA Bu
 Override JRE Download URL,تجاوز رابط تنزيل بيئة تشغيل جافا,ZATCA Business Settings
 Validate Generated XML,التحقق من صحة ملف XML المنشأ,ZATCA Business Settings
 Data Import is not allowed for {0}. Enable 'Allow Import' in DocType settings.,"لا يسمح باستيراد البيانات لـ {0}. يلزم تفعيل خيار ""السماح بالاستيراد"" في إعدادات نوع المستند."
-Are you sure you want to revoke this Business Settings and CSID? This cannot be undone.,تأكيد إلغاء إعدادات العمل وشهادة ختم التشفير؟ لا يمكن التراجع عن هذا الإجراء.
+Are you sure you want to revoke this Business Settings and CSID? This cannot be undone.,تأكيد إلغاء إعدادات الأعمال ومعرف ختم التشفير؟ لا يمكن التراجع عن هذا الإجراء.
 Emails are already being pulled from this account.,هذا الحساب قيد سحب رسائل البريد الإلكتروني منه بالفعل.
 Import template should contain a Header and atleast one row.,يجب أن يحتوي قالب الاستيراد على صف رأس وصف واحد على الأقل من البيانات.
 Compliance API Error,خطأ في واجهة الامتثال البرمجية
@@ -18042,8 +18042,8 @@ Header/Footer scripts can be used to add dynamic behaviours.,يمكن استخد
 Gender,الجنس
 "If this email is registered with us, we have sent password reset instructions to it. Please check your inbox.",إذا كان البريد الإلكتروني مسجلا لدى الشركة، فقد أرسلت إليه تعليمات إعادة تعيين كلمة المرور. يرجى مراجعة صندوق الوارد.
 "Here, you can select a senior of this Employee. Based on this, Organization Chart will be populated.",يمكن هنا اختيار المسؤول الأعلى للموظف، وعلى أساسه تملأ بيانات المخطط التنظيمي.
-Image optimized,صورة محسنة
-"Enter First and Last name of Employee, based on Which Full Name will be updated. IN transactions, it will be Full Name which will be fetched.",يحدث الاسم الكامل للموظف بناء على الاسم الأول واسم العائلة. تجلب المعاملات الاسم الكامل.
+Image optimized,تم تحسين الصورة
+"Enter First and Last name of Employee, based on Which Full Name will be updated. IN transactions, it will be Full Name which will be fetched.",يلزم إدخال الاسم الأول واسم العائلة للموظف، ويحدث النظام الاسم الكامل بناء عليهما، وهو الاسم الذي تجلبه المعاملات.
 Only existing assets,الاقتصار على الأصول الموجودة
 "Once you have set this, the users will only be able access documents (eg. Blog Post) where the link exists (eg. Blogger).",عند ضبط هذا الخيار، يقتصر وصول المستخدمين على المستندات (مثل منشور المدونة) التي يوجد فيها الرابط (مثل الكاتب).
 Note: This will be shared with user.,ملاحظة: يشارك هذا العنصر مع المستخدم.
@@ -18059,10 +18059,10 @@ Permissions at higher levels are Field Level permissions. All Fields have a Perm
 Printed on {0},تاريخ الطباعة {0}
 "OAuth has been enabled but not authorised. Please use ""Authorise API Access"" button to do the same.",تم تفعيل OAuth دون منح الإذن. يرجى استخدام زر «منح الإذن بالوصول إلى واجهة برمجة التطبيقات» لإتمام ذلك.
 Opening and Closing balance is not supported for dimension grouped cash flow statement,الرصيدان الافتتاحي والختامي غير مدعومين في كشف التدفق النقدي المجمع حسب البعد
-Onboarding completed successfully,اكتمل التسجيل بنجاح
+Onboarding completed successfully,تم إكمال التسجيل بنجاح
 {0} format could not be determined from the values in this column. Defaulting to {1}.,تعذر تحديد تنسيق {0} من القيم الموجودة في هذا العمود، وسيعتمد النظام التنسيق الافتراضي {1}.
 This Action Is Not Allowed,الإجراء غير مسموح به
-Sell quantity cannot exceed the asset quantity. Asset {0} has only {1} item(s).,لا يمكن أن تتجاوز كمية البيع كمية الأصل، إذ يقتصر الأصل {0} على {1} عنصر.
+Sell quantity cannot exceed the asset quantity. Asset {0} has only {1} item(s).,لا يمكن أن تتجاوز كمية البيع كمية الأصل، إذ تقتصر كمية الأصل {0} على {1}.
 "You are selecting Sync Option as ALL, It will resync all read as well as unread message from server. This may also cause the duplication of Communication (emails).","عند اختيار خيار المزامنة ""الكل"" ستعاد مزامنة جميع الرسائل المقروءة وغير المقروءة من الخادم. قد يؤدي ذلك أيضًا إلى تكرار الرسائل الإلكترونية."
 You cannot enable both the settings '{0}' and '{1}'.,لا يمكن تفعيل الإعدادين '{0}' و'{1}' معًا.
 Security Alert: Your account is being impersonated,تنبيه أمني: حدث انتحال لهوية الحساب
@@ -18070,25 +18070,27 @@ The reset password link has either been used before or is invalid,رابط إع�
 Too many columns. Export the report and print it using a spreadsheet application.,عدد الأعمدة كبير جدًا. يرجى تصدير التقرير وطباعته باستخدام برنامج جداول البيانات.
 Row #{0}: Allocated Amount cannot be greater than Outstanding Amount of Payment Request {1},الصف #{0}: لا يمكن أن يكون المبلغ المخصص أكبر من المبلغ المستحق لطلب الصرف {1}
 This restores the classic layout backup and discards the converted layout. Continue?,سيؤدي ذلك إلى استعادة النسخة الاحتياطية للتخطيط الكلاسيكي والتخلص من التخطيط المحول. تأكيد المتابعة؟
-Production CSID Error,خطأ في شهادة ختم التشفير للإنتاج
+Production CSID Error,خطأ في معرف ختم التشفير للإنتاج
 {0} just impersonated as you. They gave this reason: {1},انتحل {0} هوية الحساب، وذكر السبب التالي: {1}
-"{0}: Employee email not found, hence email not sent",{0}: البريد الإلكتروني للموظف غير موجود، لذلك لم يرسل البريد
+"{0}: Employee email not found, hence email not sent",{0}: البريد الإلكتروني للموظف غير موجود، لذلك لم يتم إرسال البريد
 Roles can be set for users from their User page.,يمكن تحديد الأدوار للمستخدمين من صفحة المستخدم.
-You cannot Delete a configured ZATCA Business Settings,لا يمكن حذف إعدادات أعمال ZATCA المهيأة
+You cannot Delete a configured ZATCA Business Settings,لا يمكن حذف إعدادات الأعمال المهيأة لهيئة الزكاة والضريبة والجمارك
 Show net values in opening and closing columns,عرض القيم الصافية في عمودي الافتتاح والإغلاق
 Show only POS,الاقتصار على نقاط البيع
 This may get printed on multiple pages,قد يمتد هذا على صفحات متعددة عند الطباعة
-Production CSID generated successfully,تم إنشاء شهادة ختم التشفير للإنتاج بنجاح
+Production CSID generated successfully,تم إنشاء معرف ختم التشفير للإنتاج بنجاح
 Stock cannot be updated because the invoice contains a drop shipping item. Please disable 'Update Stock' or remove the drop shipping item.,"لا يمكن تحديث المخزون لأن الفاتورة تحتوي على صنف شحن مباشر. يرجى تعطيل خيار ""تحديث المخزون"" أو إزالة هذا الصنف."
-{0} is rendered from an HTML file and cannot be converted,{0} معروض من ملف HTML ولا يمكن تحويله
+{0} is rendered from an HTML file and cannot be converted,{0} مولد من ملف HTML ولا يمكن تحويله
 The classic builder will be removed in version 17.,إزالة المنشئ الكلاسيكي مقررة في الإصدار 17.
 The classic builder will be removed in version 17. Convert this format to the new builder to keep editing it.,إزالة المنشئ الكلاسيكي مقررة في الإصدار 17. يرجى تحويل هذا التنسيق إلى المنشئ الجديد لمواصلة تحريره.
 "Stock ageing data is not available from a snapshot. Uncheck {0}, or turn off {1} for this report.",بيانات تقادم المخزون غير متاحة من اللقطة. يرجى إلغاء تحديد {0} أو إيقاف {1} لهذا التقرير.
 Selected Price List should have buying and selling fields checked.,يجب تحديد خانتي الشراء والبيع في قائمة الأسعار المختارة.
-The column {0} has {1} different date formats. Automatically setting {2} as the default format as it is the most common. Please change other values in this column to this format.,العمود {0} له {1} تنسيقات تاريخ مختلفة. تم تعيين {2} تلقائيًا كتنسيق افتراضي لأنه الأكثر شيوعًا. يرجى تغيير القيم الأخرى في هذا العمود إلى هذا التنسيق.
+The column {0} has {1} different date formats. Automatically setting {2} as the default format as it is the most common. Please change other values in this column to this format.,عدد تنسيقات التاريخ المختلفة في العمود {0}: {1}. تم تعيين {2} تلقائيًا كتنسيق افتراضي لأنه الأكثر شيوعًا. يرجى تغيير القيم الأخرى في هذا العمود إلى هذا التنسيق.
 Security Alert: Your password has been changed.,تنبيه أمني: تم تغيير كلمة المرور.
 Row No {0}: Warehouse is required. Please set a Default Warehouse for Item {1} and Company {2},رقم الصف {0}: مطلوب تحديد مستودع. يرجى تحديد مستودع افتراضي للصنف {1} والشركة {2}
 Role 'All' will be given to all system + website users.,"دور ""الكل"" ممنوح لجميع مستخدمي النظام والموقع الإلكتروني."
-The fieldname you've specified in Attached To Field is invalid,"اسم الحقل المحدد في حقل ""مرفق بحقل"" غير صالح"
+The fieldname you've specified in Attached To Field is invalid,"اسم الحقل المحدد في حقل ""مرفق بالحقل"" غير صالح"
 {0} is rendered from an HTML file and cannot be edited in the builder.,{0} مولد من ملف HTML ولا يمكن تحريره في المنشئ.
-"Loan Disbursement {0} must be submitted first; it submits this schedule.",يلزم اعتماد صرف القرض {0} أولاً، ويعتمد هذا الجدول معه.
+Loan Disbursement {0} must be submitted first; it submits this schedule.,يلزم اعتماد صرف القرض {0} أولاً، إذ يؤدي اعتماده إلى اعتماد هذا الجدول.
+Status returned to {0} by submitted Salary Slip {1} of Payroll Entry {2} by {3}.,أعيدت الحالة إلى {0} باعتماد قسيمة الراتب {1} من مسير الرواتب {2} بواسطة {3}.
+Status updated to {0} on {1}: no salary slip in the last {2} months.,تم تحديث الحالة إلى {0} بتاريخ {1}: لا توجد قسيمة راتب خلال الأشهر الأخيرة (عدد الأشهر: {2}).

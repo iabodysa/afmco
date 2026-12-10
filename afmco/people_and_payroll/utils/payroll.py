@@ -52,7 +52,11 @@ def employee_values(months: int) -> dict[str, str]:
 
 
 def comment_for(today: str, months: int) -> str:
-    return f"Status updated to {HOLD_STATUS} on {today} due to {reason_for(months)}."
+    from frappe import _
+
+    return _("Status updated to {0} on {1}: no salary slip in the last {2} months.", lang="ar").format(
+        _(HOLD_STATUS, lang="ar", context="Employee"), today, months
+    )
 
 
 def process_deactivations(names: Iterable[str], apply: Callable[[str], bool]) -> dict[str, object]:

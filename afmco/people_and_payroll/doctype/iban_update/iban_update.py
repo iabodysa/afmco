@@ -13,7 +13,6 @@ from afmco.people_and_payroll.utils.iban import (
 	INTERNATIONAL,
 	bank_country,
 	get_current_temporary_ibans,
-	refresh_draft_slips,
 	validate_international_account,
 )
 
@@ -64,10 +63,6 @@ class IBANUpdate(Document):
 		else:
 			self.update_employee_bank_details()
 
-	def on_submit(self):
-		if self.workflow_state == APPROVED:
-			refresh_draft_slips(self.employee)
-
 	def on_cancel(self):
 		before = self.get_doc_before_save()
 		if not before or before.workflow_state != APPROVED:
@@ -79,7 +74,6 @@ class IBANUpdate(Document):
 				temporary_iban.cancel()
 		else:
 			self.restore_employee_bank_details()
-		refresh_draft_slips(self.employee)
 
 	def open_temporary_iban(self):
 		period = self.duration == TEMPORARY
@@ -120,14 +114,14 @@ class IBANUpdate(Document):
 		employee.iban_verified = 1
 		employee.save(ignore_permissions=True)
 		employee.add_comment(
-			"Info", _("IBAN and Bank Name updated via IBAN Update document {0}.").format(self.name)
+			"Info", _("IBAN and Bank Name updated via IBAN Update document {0}.", lang="ar").format(self.name)
 		)
 
 	def restore_employee_bank_details(self):
 		employee = frappe.get_doc("Employee", self.employee)
 		if employee.bank_ac_no != self.iban or not self.previous_iban:
 			employee.add_comment(
-				"Info", _("IBAN Update {0} was cancelled and the bank details were kept.").format(self.name)
+				"Info", _("IBAN Update {0} was cancelled and the bank details were kept.", lang="ar").format(self.name)
 			)
 			return
 		employee.bank_ac_no = self.previous_iban
@@ -135,9 +129,10 @@ class IBANUpdate(Document):
 		employee.iban_holder_name = self.previous_holder
 		employee.swift_code = self.previous_swift_code
 		employee.bank_country = bank_country(self.previous_swift_code)
+		employee.flags.restore_bank_details = True
 		employee.save(ignore_permissions=True)
 		employee.add_comment(
-			"Info", _("Bank details restored after IBAN Update {0} was cancelled.").format(self.name)
+			"Info", _("Bank details restored after IBAN Update {0} was cancelled.", lang="ar").format(self.name)
 		)
 
 
