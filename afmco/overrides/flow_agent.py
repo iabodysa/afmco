@@ -50,9 +50,7 @@ class AfmcoFlowAgent:
 
 	def render_instructions(self):
 		prompt = enabled_skill_text(SYSTEM_PROMPT_SKILL) if self.name == ASSISTANT_AGENT_NAME else ""
-		if prompt:
-			return render_with(self, prompt)
-		instructions = super().render_instructions()
+		instructions = render_with(self, prompt) if prompt else super().render_instructions()
 		rules = enabled_skill_text(REPLY_RULES_SKILL)
 		return f"{instructions}\n\n{rules}" if rules else instructions
 
