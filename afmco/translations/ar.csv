@@ -761,12 +761,11 @@ Rate PerDay - Hour,السعر لكل يوم - ساعة
 Exemption Reason Code,رمز سبب الإعفاء
 You cannot create more than {0} drafts. Submit or delete one of your current drafts.,لا يمكن إنشاء أكثر من {0} مسودة. يلزم اعتماد إحدى المسودات الحالية أو حذفها.
 The document cannot be approved before the required documents are attached.,لا يمكن الموافقة على المستند قبل إرفاق المستندات المطلوبة.
-AFMCO Employee Portal,بوابة موظفي شركة عبدالله فهد المطيري للخدمات المساندة
+AFMCO Employee Services Portal,بوابة خدمات موظفي شركة عبدالله فهد المطيري للخدمات المساندة
 Abdullah Fahad Al-Mutairi Co. Ltd.,شركة عبدالله فهد المطيري للخدمات المساندة
 Complaints email,بريد الشكاوى
 Continue to workspace,المتابعة إلى مساحة العمل
 Office phone,هاتف المكتب
-This portal is for AFMCO employees only.,يقتصر الدخول على موظفي شركة عبدالله فهد المطيري للخدمات المساندة.
 Journal Entry Details,تفاصيل قيد اليومية
 Credit Bank Account,حساب البنك الدائن
 Login to Frappe HR,تسجيل الدخول إلى نظام شركة عبدالله فهد المطيري للخدمات المساندة

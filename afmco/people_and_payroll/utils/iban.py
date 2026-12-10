@@ -44,6 +44,8 @@ BIC = re.compile(r"[A-Z]{4}([A-Z]{2})[A-Z0-9]{2}(?:[A-Z0-9]{3})?")
 IBAN_SHAPE = re.compile(r"([A-Z]{2})\d{2}[A-Z0-9]{11,30}")
 FOREIGN_ACCOUNT = re.compile(r"[A-Z0-9]{5,34}")
 SEPARATORS = re.compile(r"[\s\-_]+")
+WHITESPACE = re.compile(r"\s+")
+BANK_NUMBER_FIELDS = ("bank_ac_no", "iban")
 
 MISSING = "missing"
 SHAPE = "shape"
@@ -51,6 +53,12 @@ CHECKSUM = "checksum"
 BANK_CODE = "bank_code"
 INTERNATIONAL = "International"
 SLIP_BANK_FIELDS = ("bank_name", "bank_account_no", "iban_holder_name", "temporary_iban")
+
+
+def strip_bank_numbers(doc):
+	for field in BANK_NUMBER_FIELDS:
+		if value := doc.get(field):
+			doc.set(field, WHITESPACE.sub("", value))
 
 
 def normalise_account(value) -> str:
