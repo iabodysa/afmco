@@ -262,6 +262,16 @@
    "property": "options",
    "property_type": "Text",
    "value": "Earning\nDeduction\nEmployer Contribution"
+  },
+  {
+   "doc_type": "Additional Salary",
+   "doctype_or_field": "DocField",
+   "field_name": "currency",
+   "module": "People and Payroll",
+   "name": "Additional Salary-currency-default",
+   "property": "default",
+   "property_type": "Link",
+   "value": "SAR"
   }
  ],
  "sync_on_migrate": 1
