@@ -18094,3 +18094,584 @@ The fieldname you've specified in Attached To Field is invalid,"اسم الحق�
 Loan Disbursement {0} must be submitted first; it submits this schedule.,يلزم اعتماد صرف القرض {0} أولاً، إذ يؤدي اعتماده إلى اعتماد هذا الجدول.
 Status returned to {0} by submitted Salary Slip {1} of Payroll Entry {2} by {3}.,أعيدت الحالة إلى {0} باعتماد قسيمة الراتب {1} من مسير الرواتب {2} بواسطة {3}.
 Status updated to {0} on {1}: no salary slip in the last {2} months.,تم تحديث الحالة إلى {0} بتاريخ {1}: لا توجد قسيمة راتب خلال الأشهر الأخيرة (عدد الأشهر: {2}).
+A new payment request was created,تم إنشاء طلب صرف جديد
+A new repayment request was created,تم إنشاء طلب سداد جديد
+Account & Transaction Audit,تدقيق الحساب والمعاملة
+An error occurred while retrieving previous leave data.,لم يتم جلب بيانات الإجازات السابقة لحدوث خطأ.
+Attention,تنبيه
+"Based on the End of Service Reason, it appears the employee <strong>does not qualify</strong> for a ticket allowance. Currently, the ticket allowance is set to <strong>{0}</strong>.",بناء على سبب انتهاء الخدمة، يتبين أن الموظف <strong>غير مستحق</strong> لبدل التذكرة. قيمة بدل التذكرة الحالية <strong>{0}</strong>.
+Do you still wish to proceed with allocating the ticket allowance?,متابعة احتساب بدل التذكرة رغم ذلك؟
+Do you wish to continue?,متابعة الإجراء؟
+Enter SADAD Number & Exemption Status,إدخال رقم سداد وحالة الإعفاء
+Error creating Payment Request for:,لم يتم إنشاء طلب الصرف لكل من:
+Fix & Remove Spaces,تصحيح وإزالة المسافات
+Found {0} previous leave settlements for this employee:,تسويات الإجازات السابقة للموظف، وعددها {0}:
+Important Notice,إشعار مهم
+No previous leaves exist for this employee.,لا توجد إجازات سابقة للموظف.
+Payment Request Created,تم إنشاء طلب الصرف
+Please note that contract period start dates are repeated. Please review the data and make sure the dates do not overlap so the procedure is correct.,تواريخ بداية فترات العقد مكررة. يرجى مراجعة البيانات والتحقق من عدم تداخل التواريخ لضمان صحة الإجراء.
+Previous Leave Update,تحديث الإجازات السابقة
+SAR,ريال
+Settlement No. {0}: from {1} to {2},التسوية رقم {0}: من {1} إلى {2}
+"The duration of the employee's service is less than two years, which may affect certain calculations and entitlements.",مدة خدمة الموظف أقل من سنتين، وقد يؤثر ذلك في بعض الاحتسابات والمستحقات.
+The employee is entitled to end-of-service benefits based on service duration due to other resignation reasons.,يستحق الموظف مكافأة نهاية الخدمة حسب مدة الخدمة، لاستقالته لأسباب أخرى.
+"The employee is entitled to full end-of-service benefits due to contract termination, mutual agreement, or force majeure.",يستحق الموظف مكافأة نهاية الخدمة كاملة لإنهاء العقد أو لانتهائه باتفاق الطرفين أو بسبب القوة القاهرة.
+The employee is entitled to full end-of-service benefits due to resignation under Article 81 of the Labor Law.,يستحق الموظف مكافأة نهاية الخدمة كاملة لاستقالته وفق المادة 81 من نظام العمل.
+The employee is entitled to full end-of-service benefits due to resignation with service exceeding 10 years.,يستحق الموظف مكافأة نهاية الخدمة كاملة لاستقالته بعد خدمة تزيد على 10 سنوات.
+The employee is entitled to one-third of the end-of-service benefits due to resignation with service between 2 and 5 years.,يستحق الموظف ثلث مكافأة نهاية الخدمة لاستقالته بعد خدمة تتراوح بين 2 و5 سنوات.
+The employee is entitled to two-thirds of the end-of-service benefits due to resignation with service between 5 and 10 years.,يستحق الموظف ثلثي مكافأة نهاية الخدمة لاستقالته بعد خدمة تتراوح بين 5 و10 سنوات.
+The employee is not entitled to end-of-service benefits due to resignation with less than 2 years of service.,لا يستحق الموظف مكافأة نهاية الخدمة لاستقالته بعد خدمة تقل عن سنتين.
+The employee is not entitled to end-of-service benefits due to resignation within six months of marriage or three months after childbirth.,لا يستحق الموظف مكافأة نهاية الخدمة لاستقالته خلال ستة أشهر من الزواج أو خلال ثلاثة أشهر من الولادة.
+The employee is not entitled to end-of-service benefits due to termination under Article 80 of the Labor Law.,لا يستحق الموظف مكافأة نهاية الخدمة لفسخ عقده وفق المادة 80 من نظام العمل.
+This action is irreversible once confirmed.,لا يمكن التراجع عن الإجراء بعد تأكيده.
+WPS,حماية الأجور
+iQama Renewal Payment Management,مدفوعات تجديد الإقامة
+Vacation Allowance,بدل الإجازة
+Amount Excl. VAT,المبلغ غير شامل ضريبة القيمة المضافة
+Commercial Registration,السجل التجاري
+Extra Hours,الساعات الإضافية
+Invoice Remark,ملاحظة الفاتورة
+Purchase Order Number,رقم أمر الشراء
+Seller,البائع
+Supply Date,تاريخ التوريد
+Tax Invoice,فاتورة ضريبية
+This QR code is encoded as per ZATCA e-invoicing requirements,رمز الاستجابة السريعة مرمّز وفق متطلبات الفوترة الإلكترونية الصادرة عن هيئة الزكاة والضريبة والجمارك
+Total (Excluding VAT),الإجمالي (غير شامل ضريبة القيمة المضافة)
+Total Discounts,إجمالي الخصومات
+Total inclusive of VAT,الإجمالي شامل ضريبة القيمة المضافة
+Total Taxable Amount (Excluding VAT),إجمالي المبلغ الخاضع للضريبة (غير شامل ضريبة القيمة المضافة)
+Total VAT,إجمالي ضريبة القيمة المضافة
+VAT,ضريبة القيمة المضافة
+Additional Discount per Stock Unit,الخصم الإضافي لكل وحدة مخزون,Purchase Invoice Item
+Additional Discount per Stock Unit,الخصم الإضافي لكل وحدة مخزون,Sales Invoice Item
+Payment Term Discount,خصم شرط الدفع,Payment Entry Reference
+Support,الدعم الفني
+Account Name cannot be empty,لا يمكن ترك اسم الحساب فارغا
+Account {0} and Party Type {1} have different account types,الحساب {0} ونوع الطرف {1} مختلفان في نوع الحساب
+Add Account,إضافة حساب
+Books Closed Through,تاريخ إقفال الدفاتر
+Cannot add an open task under completed Parent Task {0}.,لا يمكن إضافة مهمة مفتوحة تحت المهمة الرئيسية المكتملة {0}.
+Cannot assign a disabled Department,لا يمكن تعيين قسم معطل
+Cannot change Report Type of {0} from {1} to {2} because the account or its child accounts have ledger entries.,لا يمكن تغيير نوع تقرير الحساب {0} من {1} إلى {2} لوجود قيود دفتر الأستاذ على الحساب أو حساباته الفرعية.
+Cannot create Intercompany Sales Invoice. Purchase Invoice {0} already has Sales Invoice {1}.,لا يمكن إنشاء فاتورة مبيعات بين الشركات. فاتورة المشتريات {0} مرتبطة مسبقا بفاتورة المبيعات {1}.
+Cannot create Intercompany {0}. All items in the source {1} have already been fully ordered. Please check the existing linked {2}s.,لا يمكن إنشاء {0} بين الشركات. سبق طلب جميع أصناف المصدر {1} بالكامل. يرجى مراجعة مستندات {2} المرتبطة القائمة.
+Cannot create Intercompany {0}. {1} {2} was created from {0} {3}.,لا يمكن إنشاء {0} بين الشركات. سبق إنشاء {1} {2} من {0} {3}.
+Cannot delete {0} while {1} records exist,لا يمكن حذف {0} مع وجود سجلات {1}
+"Cannot merge into {0}. Its balance after the merge would be in {1}, but its Balance must be is {2}.",لا يمكن الدمج في {0}. سيكون رصيده بعد الدمج {1}، بينما يجب أن يكون رصيده {2}.
+Credit Manager,مدير الائتمان
+Delivery Note {0} is closed and cannot be invoiced,إشعار التسليم {0} مغلق ولا يمكن فوترته
+Dunning {0} has already been settled through Dunning {1}.,سبقت تسوية المطالبة {0} من خلال المطالبة {1}.
+Invalid Accounts,حسابات غير صالحة
+Invalid Parent Task,مهمة رئيسية غير صالحة
+Invalid Project,مشروع غير صالح
+"Merging is only possible if following properties are same in both records. Is Group, Root Type, Company, Account Currency and, for ledger accounts, Account Type",لا يمكن الدمج إلا إذا تطابقت الخصائص التالية في السجلين: مجموعة، والنوع الرئيسي، والشركة، وعملة الحساب، ونوع الحساب للحسابات غير التجميعية
+Missing POS Fields,حقول نقطة البيع الناقصة
+Parent Task {0} is not in Project {1}. Pick a group task of the same project.,المهمة الرئيسية {0} لا تتبع المشروع {1}. يرجى اختيار مهمة مجموعة من المشروع نفسه.
+Please make sure you really want to delete all the transactions for {0}. Your master data will remain as it is. Naming series counters will not be reset. This action cannot be undone.,يرجى تأكيد حذف جميع حركات {0}. تبقى البيانات الرئيسية كما هي، ولا يعاد ضبط عدادات سلاسل الترقيم. لا يمكن التراجع عن هذا الإجراء.
+"Posting date and time must be on the same day as, and at or after, the start of POS Opening Entry {0}: {1}.",يجب أن يقع تاريخ الترحيل ووقته في يوم بدء قيد افتتاح نقطة البيع {0} نفسه، وألا يسبق وقت البدء: {1}.
+Progress % for a task must be between 0 and 100.,يجب أن تكون نسبة إنجاز المهمة بين 0 و100.
+Purchase Receipt {0} is closed and cannot be invoiced,سند استلام المشتريات {0} مغلق ولا يمكن إصدار فاتورة له
+Role Allowed to Close Books & Make Changes to Closed Periods,الدور المسموح له بإقفال الدفاتر وتعديل الفترات المقفلة
+Row #{0}: Asset {1} cannot be sold before its last depreciation entry dated {2},الصف #{0}: لا يمكن بيع الأصل {1} قبل آخر قيد إهلاك له بتاريخ {2}
+Row #{0}: Asset {1} is already added in another row,الصف #{0}: الأصل {1} مضاف في صف آخر
+Row #{0}: Asset {1} must be submitted,الصف #{0}: يجب اعتماد الأصل {1}
+"Row #{0}: Delivery Note {1} was created from Sales Invoice {2}, which already bills it",الصف #{0}: سند التسليم {1} منشأ من فاتورة المبيعات {2}، وقد سبقت فوترته فيها
+Row #{0}: Dunning charges must have a negative deduction amount.,الصف #{0}: يجب أن يكون مبلغ الخصم لرسوم المطالبة بالسداد سالبا.
+Row #{0}: Dunning charges must use the income account {1} configured on Dunning {2}.,الصف #{0}: يجب أن تستخدم رسوم المطالبة بالسداد حساب الإيرادات {1} المحدد في المطالبة بالسداد {2}.
+Row #{0}: Dunning charges require a Receive payment from a Customer.,الصف #{0}: تتطلب رسوم المطالبة بالسداد سند قبض من عميل.
+Row #{0}: Dunning {1} belongs to a different company.,الصف #{0}: المطالبة بالسداد {1} تتبع شركة أخرى.
+Row #{0}: Dunning {1} belongs to a different customer.,الصف #{0}: المطالبة بالسداد {1} تتبع عميلا آخر.
+Row #{0}: Dunning {1} must be submitted.,الصف #{0}: يجب اعتماد المطالبة بالسداد {1}.
+Row {0}: Select the time log of Timesheet {1} that this amount bills,الصف {0}: يرجى اختيار بند الوقت من سجل ساعات العمل {1} الذي يقابله هذا المبلغ في الفوترة
+Row {0}: The same time log of Timesheet {1} is added more than once,الصف {0}: بند الوقت نفسه من سجل ساعات العمل {1} مضاف أكثر من مرة
+Row {0}: Timesheet {1} has no unbilled billable time logs,الصف {0}: لا توجد في سجل ساعات العمل {1} بنود وقت قابلة للفوترة لم تفوتر بعد
+Row {0}: {1} is not a valid Party Type,الصف {0}: نوع الطرف {1} غير صالح
+Schedule Conflict,تعارض الجدول الزمني
+Task {0} has child tasks in another project. Move them out of this group first.,للمهمة {0} مهام فرعية في مشروع آخر. يرجى نقلها خارج المجموعة أولا.
+There are no overdue payments to include in this Dunning.,لا توجد دفعات متأخرة لإدراجها في المطالبة بالسداد.
+User {0} is disabled. Only a user who can edit Users can enable it.,المستخدم {0} معطل. لا يملك تفعيله إلا مستخدم لديه صلاحية تعديل المستخدمين.
+You are not permitted to link or update User {0},لا تتوفر صلاحية ربط المستخدم {0} أو تحديثه
+{0} are mandatory in POS Settings,يلزم تعبئة الحقول {0} في إعدادات نقطة البيع
+{0} is mandatory in POS Settings,يلزم تعبئة الحقل {0} في إعدادات نقطة البيع
+{0} is not a valid Party Type,نوع الطرف {0} غير صالح
+{0} must be a non-group Cost Center of {1},يجب أن يكون {0} مركز تكلفة غير تجميعي يتبع {1}
+{0} must be a Transit Warehouse,يجب أن يكون {0} مستودع عبور
+{0} was moved after the task it depends on. {1},تم نقل المهمة {0} إلى ما بعد المهمة التي تعتمد عليها. {1}
+{0}: {1} has an invalid {2},{0}: قيمة {2} في {1} غير صالحة
+Adjustment during the period,التسوية خلال الفترة
+Brands,العلامات التجارية
+Convert company currency amounts to account currency at the exchange rate on To Date,تحويل مبالغ عملة الشركة إلى عملة الحساب بسعر الصرف في «إلى تاريخ»
+GL Balance (Account Currency),رصيد دفتر الأستاذ العام (عملة الحساب)
+How was this calculated?,كيف احتسبت القيمة؟
+Payment Ledger Balance (Account Currency),رصيد دفتر المدفوعات (عملة الحساب)
+Value of Assets Consumed in Capitalization,قيمة الأصول المستهلكة في الرسملة
+You are not permitted to view {0},لا تتوفر صلاحية عرض {0}
+Incoming Bills,الفواتير الواردة
+Incoming Payment,المقبوضات
+Outgoing Bills,الفواتير الصادرة
+Outgoing Payment,المدفوعات
+Reports &amp; Masters,التقارير والبيانات الرئيسية
+Subcontracting Inward and Outward,التعاقد من الباطن الوارد والصادر
+Cost Center and Budgeting,مراكز التكلفة والموازنات التقديرية
+Subscription Management,إدارة الاشتراكات
+Open ToDos,المهام المفتوحة
+Overdue Sales Invoices,فواتير المبيعات المتأخرة
+Enable Combobox Fields (Beta),تفعيل حقول مربع التحرير والسرد (تجريبي),System Settings
+Enable MCP,تفعيل بروتوكول سياق النموذج,System Settings
+Print Format Editor,محرر تنسيق الطباعة,Print Format
+Show Assigned To,إظهار المسند إليه,Kanban Board
+Show Tags on Cards,إظهار الوسوم على البطاقات,Kanban Board
+Use Classic Charts,استخدام الرسوم البيانية التقليدية,System Settings
+Use Kanban v2 (New Experience),استخدام الإصدار الثاني من كانبان (التجربة الجديدة),Kanban Board
+Row Data,بيانات الصف,Data Import Skipped Row
+Row Numbers,أرقام الصفوف,Data Import Value Mapping
+No. of Rows,عدد الصفوف,Data Import Value Mapping
+Server Name,اسم الخادم,System Settings
+Value in File,القيمة في الملف,Data Import Value Mapping
+Welcome Workspace,مساحة العمل الترحيبية
+"""{0}"" does not match any field. Map it in the Preview step, otherwise it will be ignored.","لا يطابق ""{0}"" أي حقل. يرجى ربطه في خطوة المعاينة، وإلا فسيتجاهله الاستيراد."
+"""{0}"" is not a valid date. Use {1}","قيمة التاريخ ""{0}"" غير صالحة. يرجى استخدام الصيغة {1}"
+"""{0}"" is not a valid datetime. Use {1}","قيمة التاريخ والوقت ""{0}"" غير صالحة. يرجى استخدام الصيغة {1}"
+"""{0}"" is not a valid number, or could mean two numbers. Write it like {1}","الرقم ""{0}"" غير صالح أو يحتمل قراءتين. يرجى كتابته بالصيغة {1}"
+"""{0}"" is not a valid {1} — {2}","القيمة ""{0}"" غير صالحة بوصفها {1} — {2}"
+"""{0}"" is not valid — {1}","القيمة ""{0}"" غير صالحة — {1}"
+"""{0}"" is not valid. Use duration format: d h m s","القيمة ""{0}"" غير صالحة. يرجى استخدام صيغة المدة: d h m s"
++{0} more,و{0} غيرها
+".csv, .xlsx up to {0} MB",ملف بصيغة CSV أو XLSX بحجم لا يتجاوز {0} ميجابايت
+1 row,صف واحد
+"A 16-character password you create in your Google Account, not your Gmail password. Needs 2-Step Verification.",كلمة مرور مكونة من 16 خانة تنشأ في حساب Google، وهي غير كلمة مرور Gmail. يتطلب إنشاؤها تفعيل التحقق بخطوتين.
+A shared workspace needs a module other than {0}.,يلزم ربط مساحة العمل المشتركة بوحدة غير {0}.
+A standard Kanban Board cannot be private,لا يمكن جعل لوحة كانبان القياسية خاصة
+A standard Kanban Board cannot be renamed,لا يمكن إعادة تسمية لوحة كانبان القياسية
+A standard Kanban Board must use Kanban v2,يجب أن تعمل لوحة كانبان القياسية بالإصدار الثاني من كانبان
+A standard workspace belongs to the module that ships it.,تتبع مساحة العمل القياسية الوحدة التي توفرها.
+Access added.,تمت إضافة الصلاحية.
+Add Email Account,إضافة حساب بريد إلكتروني
+Add Frappe as an app,إضافة Frappe ضمن التطبيقات
+Add to {0} Users,إضافة إلى {0} من المستخدمين
+Add User to {0},إضافة مستخدم إلى {0}
+Add {0} Access to {1},إضافة صلاحية {0} إلى {1}
+All ({0}),الكل ({0})
+"All users, or the group that has the support mailbox.",جميع المستخدمين، أو المجموعة التي لديها صندوق بريد الدعم الفني.
+Allowed: {0},المسموح به: {0}
+Already imported row {0},سبق استيراد الصف {0}
+App password,كلمة مرور التطبيق
+applied the editor draft,طبق مسودة المحرر
+Board name is required,اسم اللوحة مطلوب
+Bulk role assignment is limited to 500 users at a time.,يقتصر الإسناد الجماعي للأدوار على 500 مستخدم في المرة الواحدة.
+Bulk role unassignment is limited to 500 users at a time.,يقتصر إلغاء الإسناد الجماعي للأدوار على 500 مستخدم في المرة الواحدة.
+Cannot change the provider of this sign-in identifier.,لا يمكن تغيير مزود معرف تسجيل الدخول.
+Cannot change the sign-in identifier for the frappe provider.,لا يمكن تغيير معرف تسجيل الدخول لدى المزود Frappe.
+Choose who can connect mailboxes,تحديد من يحق له ربط صناديق البريد
+"Choose who can connect mailboxes (all users, or the group with the support mailbox)",تحديد من يحق له ربط صناديق البريد (جميع المستخدمين، أو المجموعة التي لديها صندوق بريد الدعم الفني)
+Choose your email provider,اختيار مزود البريد الإلكتروني
+Circular parent reference for {0},مرجع دائري للسجل الأصل في {0}
+Click Configure new app and search for Frappe,يرجى النقر على خيار إعداد تطبيق جديد ثم البحث عن Frappe
+Click Configure new app and search for this client ID.,يرجى النقر على خيار إعداد تطبيق جديد ثم البحث عن معرف العميل الظاهر.
+Click Configure new app and search for this client ID: {0},يرجى النقر على خيار إعداد تطبيق جديد ثم البحث عن معرف العميل: {0}
+Click on the {0} menu to edit,يرجى النقر على قائمة {0} للتعديل
+Client ID copied,تم نسخ معرف العميل
+Clients sign in with OAuth: they open this site's login and ask you to allow access. Configure this in {0}.,تسجل التطبيقات العميلة الدخول عبر OAuth: تفتح صفحة تسجيل الدخول في الموقع وتطلب الموافقة على منح الوصول. يمكن ضبط ذلك من {0}.
+Column name is required,اسم العمود مطلوب
+Column warnings,تنبيهات الأعمدة
+Connect Gmail,ربط Gmail
+Connect mailbox,ربط صندوق البريد
+Connect MCP clients to {0}.,يرجى ربط التطبيقات العميلة لبروتوكول سياق النموذج بالعنوان {0}.
+Connected for receiving only,متصل ويقتصر على الاستلام
+Connected {0},تم ربط {0}
+Connected {0} for receiving only,تم ربط {0} بحيث يقتصر على الاستلام
+Copy client ID,نسخ معرف العميل
+Copy steps for your admin,نسخ الخطوات لإرسالها إلى مسؤول النظام
+Could not load import file,لم يتم تحميل ملف الاستيراد
+Could not load this section. Please refresh the page.,لم يتم تحميل هذا القسم. يرجى تحديث الصفحة.
+Couldn't connect. Please try again.,لم يتم الاتصال. يرجى المحاولة مرة أخرى.
+Create New User,إنشاء مستخدم جديد
+Custom Block,المكوّن المخصص
+Custom email,بريد إلكتروني بإعدادات مخصصة
+DocTypes this role can access.,أنواع المستندات المتاحة لهذا الدور.
+Download Failed Rows,تنزيل الصفوف التي تعذر استيرادها
+Download Skipped Rows,تنزيل الصفوف المتخطاة
+Draft data must be an object,يجب أن تكون بيانات المسودة من نوع كائن
+Duplicate ID {0} in rows {1},المعرف {0} مكرر في الصفوف {1}
+Duplicate Label,تسمية مكررة
+"Duplicate {0} labels: {1}. Labels are used to tell widgets apart when a workspace is saved, so each {0} needs a unique label.",تسميات مكررة في {0}: {1}. تميز التسميات العناصر عن بعضها عند حفظ مساحة العمل، لذا يلزم لكل عنصر من نوع {0} تسمية فريدة.
+Enter a password.,يرجى إدخال كلمة المرور.
+Failed ({0}),غير ناجحة ({0})
+Failed to add access.,لم يتم إضافة صلاحية الوصول.
+Failed to add user.,لم يتم إضافة المستخدم.
+Failed to create user.,لم يتم إنشاء المستخدم.
+Failed to load import file,لم يتم تحميل ملف الاستيراد
+Failed to load the import wizard bundle.,لم يتم تحميل حزمة معالج الاستيراد.
+Failed to load the import wizard. Please hard-refresh and try again.,لم يتم تحميل معالج الاستيراد. يرجى إعادة تحميل الصفحة بالكامل ثم المحاولة مرة أخرى.
+Fetching latest status...,جلب أحدث حالة...
+Filter import log,تصفية سجل الاستيراد
+Finishing up...,استكمال الخطوات الأخيرة...
+"For more information, see {0}.",لمزيد من المعلومات، يرجى الاطلاع على {0}.
+Frappe wasn't allowed to read and send your email. Sign in again and allow access to your mail.,لم يحصل Frappe على إذن قراءة البريد الإلكتروني وإرساله. يرجى تسجيل الدخول مرة أخرى ومنح صلاحية الوصول إلى البريد.
+Give the version a name,يرجى تسمية الإصدار
+Go to list,الانتقال إلى القائمة
+How to create one,طريقة الإنشاء
+How to turn it on,طريقة التفعيل
+IMAP is turned off for this mailbox. Turn it on in your mail settings or ask your admin.,بروتوكول IMAP غير مفعل في صندوق البريد هذا. يرجى تفعيله من إعدادات البريد أو التواصل مع مسؤول النظام.
+Import could not start. Please resolve the errors in the import file.,لم يتم بدء الاستيراد. يرجى معالجة الأخطاء الواردة في ملف الاستيراد.
+Import failed,لم يتم الاستيراد
+Import is running. Progress updates will appear shortly.,الاستيراد قيد التنفيذ. يظهر تقدم العملية خلال لحظات.
+Import log,سجل الاستيراد
+Imported,تم الاستيراد
+"Importing or updating {0} of {1}, {2}",استيراد أو تحديث {0} من {1}، {2}
+Importing row {0} of {1},استيراد الصف {0} من {1}
+Importing your data,استيراد البيانات
+Inserted,تمت الإضافة
+Install it:,طريقة التثبيت:
+Invalid group field,حقل التجميع غير صالح
+Invalid Submission Queue Timeout,مهلة قائمة انتظار الاعتماد غير صالحة
+Job was not running; status updated.,لم تكن المهمة قيد التشغيل؛ تم تحديث الحالة.
+JS renders in the browser. Jinja renders on the server.,يعالج المتصفح قالب JS. يعالج الخادم قالب Jinja.
+"Keep Row {0}, Skip Rest",الإبقاء على الصف {0} وتخطي البقية
+Last modified by,صاحب آخر تعديل
+Last modified on,تاريخ آخر تعديل
+Leave empty to grant {0} directly.,يمنح الدور {0} مباشرة عند ترك هذا الحقل دون قيمة.
+Live activity updates will appear here.,تظهر هنا تحديثات النشاط الفورية.
+Loading import log,تحميل سجل الاستيراد
+Loading import preview...,تحميل معاينة الاستيراد...
+Loading tree preview...,تحميل معاينة الشجرة...
+Mailbox connected,تم ربط صندوق البريد
+Mailbox reconnected,تمت إعادة ربط صندوق البريد
+Mapping warnings,تنبيهات المطابقة
+Microsoft doesn't let this mailbox send email from other apps. Replies go out from your default outgoing account.,لا تسمح Microsoft لصندوق البريد هذا بإرسال البريد من تطبيقات أخرى. ترسل الردود من حساب الإرسال الافتراضي.
+Microsoft doesn't let this mailbox send email from other apps. Replies go out from {0}.,لا تسمح Microsoft لصندوق البريد هذا بإرسال البريد من تطبيقات أخرى. ترسل الردود من {0}.
+"Microsoft doesn't let this mailbox send email from other apps. To send, connect a work Microsoft 365 account.",لا تسمح Microsoft لصندوق البريد هذا بإرسال البريد من تطبيقات أخرى. لإتمام الإرسال، يلزم ربط حساب Microsoft 365 تابع لجهة العمل.
+Module is required for a standard Kanban Board,يلزم تحديد الوحدة في لوحة كانبان القياسية
+New Print Format,تنسيق طباعة جديد
+No documents added.,لا توجد مستندات مضافة.
+No documents found.,لا توجد مستندات.
+No failed log entries,لا توجد سجلات غير ناجحة
+No pages found.,لا توجد صفحات.
+No preview data for this row,لا توجد بيانات معاينة لهذا الصف
+No reports found.,لا توجد تقارير.
+No Role Profiles include this role.,لا توجد ملفات تعريف أدوار تتضمن هذا الدور.
+No rows were imported,لم يتم استيراد أي صف
+No successful log entries,لا توجد سجلات ناجحة
+No users have this role.,لا يوجد مستخدمون مسند إليهم هذا الدور.
+No workspaces found.,لا توجد مساحات عمل.
+"None of the columns in your file match {0}. Check that it is the right file; if it is, map its columns to {0} fields in the next step.",لا يتطابق أي من أعمدة الملف مع {0}. يرجى مراجعة الملف المرفوع، وعند صحته يرجى مطابقة أعمدته مع حقول {0} في الخطوة التالية.
+Not your workspace,مساحة عمل تابعة لمستخدم آخر
+Only a new Kanban Board can be made standard,لا يمكن تعيين لوحة كانبان كلوحة قياسية إلا عند إنشائها
+Only if Creator,قصر الصلاحية على منشئ المستند
+"Only members of this site's Frappe Cloud team can connect a mailbox. Log in to Frappe Cloud in this browser, then try again.",يقتصر ربط صندوق البريد على أعضاء فريق Frappe Cloud لهذا الموقع. يرجى تسجيل الدخول إلى Frappe Cloud في هذا المتصفح ثم المحاولة مرة أخرى.
+Open API controls in the Admin console,فتح صفحة عناصر التحكم في واجهات برمجة التطبيقات ضمن وحدة تحكم المشرف
+Open Gmail settings,فتح إعدادات Gmail
+Open Google Admin console,فتح وحدة تحكم المشرف في Google
+Open {0} (Security > API controls > Manage Third-Party App Access),فتح {0} (الأمان > عناصر التحكم في واجهات برمجة التطبيقات > إدارة وصول تطبيقات الجهات الخارجية)
+Or skip rows instead,أو تخطي الصفوف بدلاً من ذلك
+Pages this role can access.,الصفحات المتاحة لهذا الدور.
+Parent {0} not found in file,السجل الأصل {0} غير موجود في الملف
+PDF Generator set to Chromium: {0},تم ضبط مولد ملفات PDF على Chromium: {0}
+Permission row not found after conversion. Please refresh.,صف الصلاحية غير موجود بعد التحويل. يرجى تحديث الصفحة.
+Pick a module,اختيار الوحدة
+"Please allow Frappe to access Gmail for our team (one-time, about 2 minutes):",يرجى منح Frappe صلاحية الوصول إلى Gmail لفريق العمل (لمرة واحدة، المدة التقريبية: 2 دقيقة):
+Please attach an import file or provide a Google Sheets URL.,يرجى إرفاق ملف الاستيراد أو إدخال رابط جداول بيانات Google.
+Please select Document Type and Import Type.,يرجى اختيار نوع المستند ونوع الاستيراد.
+"Please {0}, click on the three dots (⋯) and select Manage to configure it.",يرجى {0}، ثم النقر على النقاط الثلاث (⋯) واختيار «إدارة» لإعدادها.
+Preparing import...,تجهيز الاستيراد...
+Progress summary,ملخص التقدم
+Quick List,القائمة السريعة
+Recent activity,النشاط الأخير
+Reconnect,إعادة الربط
+Reconnected {0},تمت إعادة ربط {0}
+Remove from {0} Users,إزالة من المستخدمين (العدد: {0})
+Remove Roles,إزالة الأدوار
+Remove this role's access to {0}?,إزالة صلاحية وصول هذا الدور إلى {0}؟
+Remove {0} from this role?,إزالة {0} من هذا الدور؟
+Reports this role can access.,التقارير المتاحة لهذا الدور.
+Role assignment for {0} users has been queued in the background.,تمت جدولة إسناد الأدوار في الخلفية لعدد {0} من المستخدمين.
+Role Managed by Role Profile,دور تابع لملف تعريف الدور
+Role Profiles that include this role.,ملفات تعريف الأدوار التي تتضمن هذا الدور.
+Role removal for {0} users has been queued in the background.,تمت جدولة إزالة الأدوار في الخلفية لعدد {0} من المستخدمين.
+Roles must be a list of string identifiers.,يجب أن تكون الأدوار قائمة من المعرفات النصية.
+Roles successfully added to {0} users.,تمت إضافة الأدوار بنجاح لعدد {0} من المستخدمين.
+Roles successfully removed from {0} users.,تمت إزالة الأدوار بنجاح من عدد {0} من المستخدمين.
+Row errors,أخطاء الصفوف
+Row validation failed,لم يتم التحقق من صحة الصف
+Row {0} failed,لم تتم معالجة الصف {0}
+rows {0},الصفوف {0}
+Save the Letter Head to preview your changes.,يرجى حفظ رأس الرسالة لمعاينة التعديلات.
+Save the role first to view this information.,يرجى حفظ الدور أولا لعرض هذه المعلومات.
+Save your changes before importing.,يرجى حفظ التعديلات قبل الاستيراد.
+saved version {0},حفظ الإصدار {0}
+Select records to update roles,يرجى تحديد السجلات لتحديث الأدوار
+"Select Trusted and click Continue, then click Finish on the review screen",يرجى اختيار «موثوق به» والنقر على «متابعة»، ثم النقر على «إنهاء» في شاشة المراجعة
+"Select Trusted and click Continue, then click Finish on the review screen.",يرجى اختيار «موثوق به» والنقر على «متابعة»، ثم النقر على «إنهاء» في شاشة المراجعة.
+Set access to Trusted,ضبط الوصول على «موثوق به»
+Set up manually,الإعداد اليدوي
+Set your first password from a signed-in browser.,يرجى تعيين كلمة المرور الأولى من متصفح سبق تسجيل الدخول فيه.
+"Ship as files in an app, tracked in git.",حفظ التنسيق على هيئة ملفات ضمن تطبيق مع تتبعها في Git.
+Shortcut,الاختصار
+Show what your admin needs,عرض المطلوب من مسؤول النظام
+Sign in to this site:,تسجيل الدخول إلى هذا الموقع:
+Sign-in took too long. Please try again.,انتهت مهلة تسجيل الدخول. يرجى المحاولة مرة أخرى.
+Sign-in was cancelled.,تم إلغاء تسجيل الدخول.
+Skip every row that has one of these values. Skipped rows are not imported.,تخطي كل صف يحمل إحدى هذه القيم. الصفوف المتخطاة مستبعدة من الاستيراد.
+Skip Row,تخطي الصف
+Skipped row {0},تم تخطي الصف {0}
+"Some columns have invalid values. Map them to valid values below, or skip the rows that have them. Affected columns: {0}.",تحتوي بعض الأعمدة على قيم غير صالحة. يرجى مطابقتها بقيم صالحة أدناه، أو تخطي الصفوف التي تحملها. الأعمدة المتأثرة: {0}.
+Sr. No,التسلسل
+Standard Kanban Boards can only be changed in developer mode,لا يمكن تعديل لوحات كانبان القياسية إلا في وضع المطور
+Standard Kanban Boards can only be deleted in developer mode,لا يمكن حذف لوحات كانبان القياسية إلا في وضع المطور
+Standard workspaces can't be edited directly. Your changes are saved as a customization.,لا يمكن تعديل مساحات العمل القياسية مباشرة. تحفظ التعديلات في صورة تخصيص.
+Standard workspaces cannot be deleted. Reset to standard instead.,لا يمكن حذف مساحات العمل القياسية. يرجى إعادة تعيينها إلى الوضع القياسي بدلا من حذفها.
+Start the import before opening the Import step.,يرجى بدء الاستيراد قبل فتح خطوة الاستيراد.
+Start with,البدء من
+Started by,المستخدم المنفذ
+Started on,تاريخ البدء
+Starting import...,بدء الاستيراد...
+Steps copied,تم نسخ الخطوات
+Success ({0}),نجاح ({0})
+Successfully inserted {0},تم إدراج {0} بنجاح
+Successfully inserted {0} and updated {1} out of {2} records.,تم بنجاح إدراج {0} وتحديث {1} من السجلات البالغ عددها {2}.
+Templating,القوالب
+The File URL does not belong to this File record,لا ينتمي رابط الملف إلى سجل الملف هذا
+The Print Format Editor is visual. HTML is hand-written.,محرر تنسيق الطباعة أداة مرئية. أما تنسيق HTML فيكتب يدويا.
+Then use it:,ثم استخدامه:
+This file is attached to a protected document and cannot be changed or deleted.,هذا الملف مرفق بمستند محمي، ولا يمكن تعديله أو حذفه.
+"This is a one-time step. Send these steps to your admin, or follow them if you are the admin.",تنفذ هذه الخطوة مرة واحدة. يرجى إرسال الخطوات إلى مسؤول النظام، أو تنفيذها مباشرة إذا كان المستخدم هو المسؤول.
+This mailbox can't send email from other apps. Please use a work mailbox.,لا يدعم صندوق البريد هذا الإرسال من تطبيقات أخرى. يرجى استخدام صندوق بريد العمل.
+This mailbox is already connected.,صندوق البريد هذا مرتبط مسبقا.
+This mailbox was signed out. Reconnect it to sign in again.,تم تسجيل الخروج من صندوق البريد هذا. يرجى إعادة ربطه لتسجيل الدخول مجددا.
+This role does not have access to any pages.,ليس لهذا الدور صلاحية الوصول إلى أي صفحة.
+This role does not have access to any reports.,ليس لهذا الدور صلاحية الوصول إلى أي تقرير.
+This role does not have access to any workspaces.,ليس لهذا الدور صلاحية الوصول إلى أي مساحة عمل.
+This row has fewer cells than the header — check for missing commas or columns,عدد خلايا هذا الصف أقل من صف العناوين؛ يرجى التحقق من الفواصل أو الأعمدة الناقصة
+This row has more cells than the header — check for extra commas or columns,عدد خلايا هذا الصف أكبر من صف العناوين؛ يرجى التحقق من الفواصل أو الأعمدة الزائدة
+This version does not belong to {0},لا ينتمي هذا الإصدار إلى {0}
+Toggle error details,إظهار تفاصيل الخطأ أو إخفاؤها
+Too many redirects while fetching {0},تجاوز عدد عمليات إعادة التوجيه الحد المسموح به أثناء جلب {0}
+Total rows,إجمالي الصفوف
+Try again,إعادة المحاولة
+Undo Skip,التراجع عن التخطي
+Undo skip,التراجع عن التخطي
+Undo Skip Duplicates,التراجع عن تخطي السجلات المكررة
+Upsert,الإدراج أو التحديث
+"Use 'Download Failed Rows' on the Failed metric, fix the errors and import again.",يرجى استخدام «تنزيل الصفوف التي تعذر استيرادها» من مؤشر الفشل، ثم تصحيح الأخطاء وإعادة الاستيراد.
+Use 'Download Skipped Rows' on the Skipped metric to export the skipped rows.,يرجى استخدام «تنزيل الصفوف المتخطاة» من مؤشر التخطي لتصدير الصفوف المتخطاة.
+User added.,تمت إضافة المستخدم.
+User created.,تم إنشاء المستخدم.
+Users must be a list of string identifiers.,يلزم أن يكون المستخدمون قائمة من المعرفات النصية.
+Users who have this role.,المستخدمون الحاصلون على هذا الدور.
+visit the workspace,الانتقال إلى مساحة العمل
+We do not allow editing of this document.,لا يسمح بتعديل هذا المستند.
+Workspaces this role can access.,مساحات العمل التي يحق لهذا الدور الوصول إليها.
+You already have a password. Change it from your settings.,كلمة المرور معينة مسبقا. يرجى تغييرها من الإعدادات.
+You are not allowed to print with {0},لا توجد صلاحية للطباعة باستخدام {0}
+You can continue other work while this runs. Progress updates will appear here.,يمكن مواصلة الأعمال الأخرى أثناء التنفيذ. تظهر مستجدات التقدم هنا.
+You can only create a private workspace for yourself.,يقتصر الإنشاء على مساحة عمل خاصة بالمستخدم نفسه.
+You need the Workspace Manager role to create a workspace others can see.,يتطلب إنشاء مساحة عمل يراها الآخرون دور «مدير مساحة العمل».
+You need the Workspace Manager role to delete this workspace.,يتطلب حذف مساحة العمل هذه دور «مدير مساحة العمل».
+You need the Workspace Manager role to make a workspace public.,يتطلب جعل مساحة العمل عامة دور «مدير مساحة العمل».
+You need the Workspace Manager role to manage this workspace.,يتطلب إدارة مساحة العمل هذه دور «مدير مساحة العمل».
+You need the Workspace Manager role to move this workspace.,يتطلب نقل مساحة العمل هذه دور «مدير مساحة العمل».
+You signed in to a different mailbox. Sign in to this account's mailbox.,تم تسجيل الدخول إلى صندوق بريد مختلف. يرجى تسجيل الدخول إلى صندوق بريد هذا الحساب.
+"You signed in with another account. That isn't {0}, so it wasn't added. Sign in with {0}, or set up manually.",تم تسجيل الدخول بحساب آخر غير {0}، ولذا لم تتم إضافته. يرجى تسجيل الدخول باستخدام {0}، أو الإعداد يدويا.
+"You signed in with another Google account. Sign in with {0}, or set up manually.",تم تسجيل الدخول بحساب Google آخر. يرجى تسجيل الدخول باستخدام {0}، أو الإعداد يدويا.
+Your admin must approve Frappe first.,يلزم أن يوافق مسؤول النظام على تطبيق Frappe أولا.
+Your Microsoft 365 admin must approve Frappe first.,يلزم أن يوافق مسؤول Microsoft 365 على تطبيق Frappe أولا.
+Your password was changed by {0},غيّر {0} كلمة المرور
+Zip file contains more than the maximum allowed {0} files,يتجاوز عدد الملفات في الملف المضغوط الحد الأقصى المسموح به ({0})
+{0} cannot be more than {1} seconds (1 hour),لا يمكن أن يتجاوز {0} مدة {1} ثانية (ساعة واحدة)
+{0} has changed since you opened it. Refresh to get the latest version.,تغير {0} بعد فتحه. يرجى تحديث الصفحة لعرض أحدث إصدار.
+{0} has children but Is Group is 0 — parent must be a group node,يحتوي {0} على عناصر فرعية مع أن قيمة «مجموعة» تساوي 0؛ يلزم أن يكون العنصر الأصل عقدة مجموعة
+{0} is not a classic print format,ليس {0} تنسيق طباعة تقليديا
+{0} is not a module you can assign a workspace to.,لا يمكن ربط مساحة عمل بالوحدة {0}.
+{0} is not a valid condition: {1},الشرط {0} غير صالح: {1}
+"{0} is rendered from an HTML file, so this format starts from the standard layout",{0} مبني على ملف HTML، لذا يبدأ هذا التنسيق من التخطيط القياسي
+{0} is the default print format for {1}. Disabling it will remove it as the default. Do you want to continue?,{0} هو تنسيق الطباعة الافتراضي لنوع المستند {1}. يؤدي تعطيله إلى إلغاء تعيينه افتراضيا. تأكيد المتابعة؟
+{0} must be text,يلزم أن تكون قيمة {0} نصا
+{0} sign-in isn't available right now. You can still set it up manually.,تسجيل الدخول عبر {0} غير متاح حاليا. يمكن إعداده يدويا.
+{0} size exceeded the maximum allowed size.,تجاوز حجم {0} الحد الأقصى المسموح به.
+{0}'s roles come from the Role Profile {1}. Edit that to change this.,أدوار {0} مستمدة من ملف تعريف الدور {1}. يرجى تعديله لتغيير الأدوار.
+Data Import Skipped Row,الصف المتخطى في استيراد البيانات
+Data Import Value Mapping,مطابقة قيم استيراد البيانات
+Kanban Board Field,حقل لوحة كانبان
+Kanban Board Group Field,حقل التجميع في لوحة كانبان
+Document Permissions,صلاحيات المستندات,Role
+Tree Preview,معاينة الهيكل الشجري,Data Import
+Submission Queue Timeout,مهلة قائمة انتظار الاعتماد,System Settings
+Agent Instructions,تعليمات الوكيل,System Settings
+Back to Profile,العودة إلى الملف التعريفي
+Change photo,تغيير الصورة
+Could not prepare the PDF for printing. Try Download PDF.,تعذر تجهيز ملف PDF للطباعة. يرجى استخدام «تنزيل PDF».
+Current values,القيم الحالية
+Keep classic dashboards. You can switch later in System Settings.,الإبقاء على تقارير ذكاء الأعمال التقليدية. يمكن التحويل لاحقا من إعدادات النظام.
+Not set,غير محدد
+Paper Size,مقاس الورق
+Personal Info,المعلومات الشخصية
+Pick columns,اختيار الأعمدة
+Preparing PDF...,جار تجهيز ملف PDF...
+Print report,طباعة التقرير
+Set as Default Format,اعتماده تنسيقا افتراضيا
+Standard is used when no default is set,يعتمد التنسيق القياسي عند عدم تحديد تنسيق افتراضي
+Switch dashboards for everyone?,تحويل تقارير ذكاء الأعمال لجميع المستخدمين؟
+Switch for everyone,التحويل لجميع المستخدمين
+View profile,عرض الملف التعريفي
+Report Print,طباعة التقرير
+Please set at least one filter: User or DocType,يرجى تحديد عامل تصفية واحد على الأقل: المستخدم أو نوع المستند
+Access,الوصول,Print Format
+Card and Preview Fields,حقول البطاقة والمعاينة,Kanban Board
+MCP Settings,إعدادات بروتوكول سياق النموذج,System Settings
+New Kanban,كانبان جديد,Kanban Board
+Value Mappings,مطابقة القيم,Data Import
+Footer Date,تاريخ التذييل,Kanban Board
+Paper Size,مقاس الورق,Print Format
+Classic,التقليدية,System Settings
+Insert or Update Records,إدراج السجلات أو تحديثها,Data Import
+Modified,تاريخ التعديل,Kanban Board
+Receipt 58 mm,إيصال 58 مليمتر,Print Format
+Receipt 80 mm,إيصال 80 مليمتر,Print Format
+Audits,عمليات التدقيق
+Automation Flow,مسار التشغيل الآلي
+Automation Trigger Queue,قائمة انتظار مشغلات التشغيل الآلي
+Background Job,المهمة الخلفية
+Health Report,تقرير السلامة
+AI Agents,وكلاء الذكاء الاصطناعي,System Settings
+Card Fields,حقول البطاقة,Kanban Board
+Preview Fields,حقول المعاينة,Kanban Board
+Swimlanes,المسارات الأفقية,Kanban Board
+No active user found with email address {0},لا يوجد مستخدم نشط بعنوان البريد الإلكتروني {0}
+Reset link emailed,تم إرسال رابط إعادة التعيين بالبريد الإلكتروني
+Scheduled Jobs,المهام المجدولة
+Notifications By Type,الإشعارات حسب النوع
+"Dear employee,<br><br>It seems you've found yourself in the wrong place – but hey, that's okay! We've all been there. Remember that one time the printer decided to become our new receptionist? We had to remind it that its real talent lies in making sure we all get our documents!<br><br>So, let's get you back on track.<br><br>Here are some quick links to help you navigate to where you need to be:<br><br>- <b>Self-Service System (HRMS)</b>: You can access the HR portal through <a href=""/hrms/"">Self-Service System (HRMS)</a>. This is your one-stop shop for everything HR-related. <b>Want to request leave?</b> You can do it there. <b>Need to check your payroll slip or update your personal information?</b> Yep, you can find it there too.<br><br>- <b>Helpdesk - My Tickets</b>: Got an issue that needs sorting out? Whether it's a technical problem or a general question, head over to the <a href=""/helpdesk/my-tickets"">Helpdesk - My Tickets</a> to raise a ticket and get the help you need. We're always here to assist you, and even if it's something small – like the coffee machine trying to work its way into management again – we're just one ticket away from getting it solved!<br><br><h3>We Stand by You</h3>We understand that work can come with its ups and downs. Life isn’t always smooth sailing, and we want you to know that <b>AFMCO is here for you</b> – not just as an employer, but as your partner. If you're facing challenges or need someone to listen, we're committed to standing by your side.<br><br>Have a concern about management, a colleague, a specific process, or any of your rights? You can raise a ticket confidently. <b>We guarantee complete confidentiality</b> and take every report seriously, whether it’s about workplace fairness, a particular grievance, or reporting misconduct or potential corruption. We assure you that your input is valued, and we'll do everything we can to address it in a timely and effective manner.<br><br>Remember, this is <b>your workplace</b>. Together, we thrive, and together, we overcome challenges. So, if there's anything on your mind, <b>don’t hesitate to let us know</b>. We’re in this journey together, and you are an essential part of our success.<br><br>Thank you for being an incredible part of our team. Now, let’s navigate to where you need to be and keep making things happen – one successful day at a time!","الزملاء الكرام،<br><br>يبدو أن هذه الصفحة ليست الوجهة المقصودة، وهو أمر وارد للجميع.<br><br>المهم هو الوصول إلى الوجهة الصحيحة.<br><br>فيما يلي روابط مختصرة إلى الخدمات المتاحة:<br><br>- <b>نظام الخدمة الذاتية</b>: تتاح بوابة الموارد البشرية عبر <a href=""/hrms/"">نظام الخدمة الذاتية</a>، وهي المرجع الموحد لجميع خدمات الموارد البشرية. <b>طلب الإجازة</b> يقدم من خلالها، و<b>الاطلاع على قسيمة الراتب وتحديث البيانات الشخصية</b> متاحان فيها كذلك.<br><br>- <b>الدعم الفني - تذاكري</b>: تستقبل صفحة <a href=""/helpdesk/my-tickets"">الدعم الفني - تذاكري</a> طلبات المساعدة في المشكلات الفنية والاستفسارات العامة عبر فتح تذكرة. يحرص فريق الدعم على المساعدة في أي طلب مهما صغر، فتذكرة واحدة تكفي لبدء معالجته.<br><br><h3>المساندة الدائمة</h3>لا يخلو العمل من الصعوبات، ولا تسير الظروف دائما على ما يرام، و<b>شركة عبدالله فهد المطيري للخدمات المساندة سند لموظفيها</b> بصفتها شريكا لهم لا جهة عمل فحسب. تلتزم الشركة بالوقوف إلى جانب أي موظف يواجه صعوبة أو يحتاج إلى من يستمع إليه.<br><br>يستطيع الموظف الذي لديه ملاحظة على الإدارة أو على زميل أو على إجراء معين أو على أي حق من حقوقه أن يفتح تذكرة بثقة تامة. <b>تضمن الشركة السرية التامة</b>، وتتعامل بجدية مع أي بلاغ، سواء تعلق بالعدالة في بيئة العمل أو بتظلم محدد أو بالإبلاغ عن مخالفة أو شبهة فساد. تحظى أي ملاحظة بالتقدير، وتبذل الشركة ما في وسعها لمعالجتها في الوقت المناسب وبصورة فعالة.<br><br>فبيئة العمل هي <b>بيئة الموظفين جميعا</b>، وبالتكاتف يتحقق النجاح وتذلل الصعوبات. لذا <b>ترحب الشركة بأي ملاحظة يطرحها الموظف</b>، فالمسيرة مشتركة، والموظف شريك أساسي في النجاح.<br><br>تشكر الشركة منسوبيها على إسهامهم المتميز في فريق العمل، متطلعة إلى مزيد من الإنجاز يوما بعد يوم!"
+Document Number,رقم المستند,Employee Document
+Verified On,تاريخ التحقق,Employee Document
+Amount Exceeds Available Balance,تجاوز المبلغ للرصيد المتاح
+Are you sure you want to expire this allocation?,تأكيد إنهاء صلاحية هذا التخصيص؟
+Assignment Failed,لم يتم الإسناد
+Attendance marked successfully.,تم تسجيل الحضور بنجاح.
+Bulk attendance marking is already in progress for employee {0}. You can monitor the job status {1},تسجيل الحضور الجماعي للموظف {0} قيد التنفيذ حاليا. يمكن متابعة حالة المهمة {1}
+Bulk attendance marking is queued with a background job. It may take a while. You can monitor the job status {0},تمت إضافة تسجيل الحضور الجماعي إلى قائمة انتظار المهام الخلفية، وقد يستغرق ذلك بعض الوقت. يمكن متابعة حالة المهمة {0}
+Cannot create Salary Slip: no active Salary Structure is assigned to employee {0}.,لا يمكن إنشاء قسيمة الراتب: لا يوجد هيكل راتب نشط مسند إلى الموظف {0}.
+Employee Advance {0} has {1} available for return. {2} has already been scheduled for deduction in {3}.,يتوفر في سلفة الموظف {0} مبلغ {1} قابل للإرجاع. سبقت جدولة مبلغ {2} للخصم في {3}.
+Employee must be a non-empty string.,يجب أن تكون قيمة الموظف نصا غير فارغ.
+Employee {0} does not belong to Company {1},لا يتبع الموظف {0} الشركة {1}
+From and to dates are mandatory for recurring type additional salaries.,يلزم تحديد تاريخ البداية وتاريخ النهاية في الرواتب الإضافية من النوع المتكرر.
+Leave policy could not be assigned to the following employees:,لم يتم إسناد سياسة الإجازة إلى الموظفين التالية أسماؤهم:
+Overwrite Salary Structure Amount is disabled as the Salary Component: {0} not part of the Salary Structure: {1},خيار استبدال مبلغ هيكل الراتب معطل، لأن مكون الراتب {0} ليس ضمن هيكل الراتب {1}
+Payroll date is mandatory for non-recurring type additional salaries.,يلزم تحديد تاريخ الرواتب في الرواتب الإضافية من النوع غير المتكرر.
+Please set employee's total cost to company to see CTC breakup.,يرجى تحديد إجمالي التكلفة على الشركة للموظف لعرض تفصيل التكلفة على الشركة.
+See CTC Break-up,عرض تفصيل التكلفة على الشركة
+The amount exceeds the available balance for Employee Advance {0}. Available amount for return: {1}.,يتجاوز المبلغ الرصيد المتاح في سلفة الموظف {0}. المبلغ المتاح للإرجاع: {1}.
+The Assigned Salary Structure {0} for the employee {1} does not have a Salary Component configured for Salary Slip based on Timesheet.,لا يتضمن هيكل الراتب {0} المسند إلى الموظف {1} مكون راتب مهيأ لقسيمة الراتب المبنية على سجل ساعات العمل.
+The Assigned Salary Structure {0} for the employee {1} is not configured for Salary Slip based on Timesheet.,هيكل الراتب {0} المسند إلى الموظف {1} غير مهيأ لقسيمة الراتب المبنية على سجل ساعات العمل.
+Unmarked days must be a list of dates.,يجب أن تكون الأيام غير المسجلة قائمة تواريخ.
+You do not have access to Employee {0},لا تتوفر صلاحية الوصول إلى الموظف {0}
+Employee Document,مستند الموظف
+Employee Profile Section,قسم ملف الموظف
+Annual CTC,التكلفة السنوية على الشركة
+Assignment Date:,تاريخ الإسناد:
+CTC Missing for Employee,عدم تحديد التكلفة على الشركة للموظف
+Income Tax Slab:,شريحة ضريبة الدخل:
+Missing value for filters,عدم تحديد قيم عوامل التصفية
+Please set cost to company(CTC) for employee {0} in the {1},يرجى تحديد التكلفة على الشركة للموظف {0} في {1}
+Please set {0} to get CTC report,يرجى تحديد {0} لعرض تقرير التكلفة على الشركة
+Salary Structure:,هيكل الراتب:
+You are not permitted to access the CTC report of another employee.,لا يسمح بالاطلاع على تقرير التكلفة على الشركة لموظف آخر.
+Section Type,نوع القسم,Employee Profile Section
+Cover,الغلاف,Employee Profile Section
+Headline,العنوان الرئيسي,Employee Profile Section
+Automatic VAT Account Configuration,التهيئة التلقائية لحساب ضريبة القيمة المضافة,ZATCA Business Settings
+Block Invoice on Invalid XML,حظر الفاتورة عند عدم صلاحية ملف XML,ZATCA Business Settings
+Enable Branch Configuration,تفعيل تهيئة الفروع,ZATCA Business Settings
+ZATCA,هيئة الزكاة والضريبة والجمارك
+Please wait. Checking ZATCA CLI version...,يرجى الانتظار. جار التحقق من إصدار أداة سطر الأوامر لهيئة الزكاة والضريبة والجمارك...
+ZATCA Return Against Reference,مرجع المرتجع (هيئة الزكاة والضريبة والجمارك)
+Linked Tax Account,حساب الضريبة المرتبط,ZATCA Business Settings
+ZATCA Integration Status,حالة التكامل مع هيئة الزكاة والضريبة والجمارك
+Zatca Integration Details,تفاصيل التكامل مع هيئة الزكاة والضريبة والجمارك
+Fatoora Server,خادم منصة فاتورة,ZATCA Business Settings
+ZATCA Tax Category,فئة الضريبة حسب هيئة الزكاة والضريبة والجمارك,ZATCA Business Settings
+Exempt from Tax || Qualified Supply of Goods in Duty Free area,معفى من الضريبة || التوريد المؤهل للسلع في الأسواق الحرة,ZATCA Business Settings
+Sandbox,بيئة الاختبار,ZATCA Business Settings
+Simulation,بيئة المحاكاة,ZATCA Business Settings
+Additional Fields,الحقول الإضافية
+VAT Account Configuration,تهيئة حساب ضريبة القيمة المضافة,ZATCA Business Settings
+Accepted Invoices,الفواتير المقبولة
+Accepted With Warnings invoices,الفواتير المقبولة مع تحذيرات
+Rejected Invoices,الفواتير المرفوضة
+Invoice Integration Statistics,إحصائيات تكامل الفواتير
+Configuration &amp; Transactions,إدارة الفوترة الإلكترونية
+ZATCA Integration,التكامل مع هيئة الزكاة والضريبة والجمارك
+Business Configuration,تهيئة المنشأة
+e-invoicing-sync,مزامنة الفوترة الإلكترونية
+Zatca Integration Summary,ملخص التكامل مع هيئة الزكاة والضريبة والجمارك
+ZATCA Phase 2 Business Settings,إعدادات المنشأة في المرحلة الثانية من الفوترة الإلكترونية
+ZATCA Reports,تقارير هيئة الزكاة والضريبة والجمارك
+ZATCA Tax Category,فئة الضريبة حسب هيئة الزكاة والضريبة والجمارك
+Post Restructure Charge (No Existing Demand),ترحيل رسم إعادة الهيكلة (دون مطالبة قائمة),Loan Restructure Charges
+Balance Charges,الرسوم المتبقية,Loan Restructure Charges
+Capitalize Amount,مبلغ الرسملة,Loan Restructure Charges
+Charges Waiver Amount,مبلغ التنازل عن الرسوم,Loan Restructure Charges
+Opening Additional Outstanding,الرصيد الافتتاحي المستحق من المبالغ الإضافية,Loan Import Details
+Opening Charge Outstanding,الرصيد الافتتاحي المستحق من الرسوم,Loan Import Details
+Opening Interest Outstanding,الرصيد الافتتاحي المستحق من الفائدة,Loan Import Details
+Opening Penalty Outstanding,الرصيد الافتتاحي المستحق من الغرامة,Loan Import Details
+Opening Principal Outstanding,الرصيد الافتتاحي المستحق من أصل القرض,Loan Import Details
+Restructure Charge Amount (No Existing Demand),مبلغ رسم إعادة الهيكلة (دون مطالبة قائمة),Loan Restructure Charges
+Loan Disbursement ID,معرف صرف القرض,Loan Import Details
+Installment Date,تاريخ القسط,Loan Skipped Installment
+Amount paid ({0}) cannot be greater than available security deposit ({1}),لا يجوز أن يتجاوز المبلغ المدفوع ({0}) الوديعة التأمينية المتاحة ({1})
+"Amount Paid must equal the sum of Principal, Interest, Penalty, Charges, Unbooked Interest, and Unbooked Penalty.",يجب أن يساوي المبلغ المدفوع مجموع أصل القرض والفائدة والغرامة والرسوم والفائدة غير المقيدة والغرامة غير المقيدة.
+"Bank Transaction {0} is from {1} {2}, not from the applicant of Loan {3}",الحركة البنكية {0} صادرة من {1} {2} وليست من مقدم طلب القرض {3}
+Capitalize amount for charge {0} cannot be negative,لا يجوز أن يقل مبلغ رسملة الرسم {0} عن صفر
+Capitalize amount for charge {0} cannot exceed overdue amount {1},لا يجوز أن يتجاوز مبلغ رسملة الرسم {0} المبلغ المتأخر {1}
+Charge Payment needs the charges to pay against. Use Edit in Full Page to select them before submitting.,يتطلب دفع الرسم تحديد الرسوم المراد دفعها. يرجى تحديدها عبر التعديل في صفحة كاملة قبل الاعتماد.
+Charge {0} does not exist in unpaid demands,الرسم {0} غير موجود ضمن المطالبات غير المسددة
+Charge {0} with overdue amount {1} is missing from the charges table. Please refresh the page to get latest charges.,الرسم {0} بمبلغ متأخر قدره {1} غير موجود في جدول الرسوم. يرجى تحديث الصفحة لعرض أحدث الرسوم.
+Cost Center {0} does not belong to company {1},مركز التكلفة {0} لا يتبع الشركة {1}
+Disbursed Amount cannot be more than {0} as per loan limit or assigned security value,لا يجوز أن يتجاوز المبلغ المصروف {0} بحسب حد القرض أو قيمة الضمان المخصصة
+Flat Interest Rate loans can only have monthly and yearly repayment frequency,يقتصر تكرار السداد في القروض ذات معدل الفائدة الثابت على التكرار الشهري والسنوي
+Flat Interest Rate loans cannot have 'Repay Fixed Amount per Period' repayment method,لا يجوز اختيار طريقة السداد 'سداد مبلغ ثابت لكل فترة' في القروض ذات معدل الفائدة الثابت
+Full Settlement cannot be backdated. The value date {0} cannot be earlier than the last repayment value date {1} ({2}).,لا يجوز تسجيل التسوية الكاملة بتاريخ سابق. لا يجوز أن يسبق تاريخ القيمة {0} تاريخ قيمة آخر سداد {1} ({2}).
+Installment Skip Request,طلب تأجيل القسط
+Loan Disbursement {0} is not a submitted disbursement of Loan {1},صرف القرض {0} ليس من عمليات الصرف المعتمدة للقرض {1}
+Loan Repayment can only be created against a deposit,لا يجوز إنشاء سداد القرض إلا مقابل وديعة
+Loan Security Ledger,دفتر أستاذ ضمان القرض
+Loan {0} does not belong to the company of Bank Account {1},القرض {0} لا يتبع شركة الحساب البنكي {1}
+Loan {0} does not exist,القرض {0} غير موجود
+Loan {0} must be submitted,يجب اعتماد القرض {0}
+"Loan {0}: Cannot post {1} after Full Settlement. Only Interest, Penalty, or Charges Waiver can be posted after a Full Settlement.",القرض {0}: لا يجوز ترحيل {1} بعد التسوية الكاملة. يقتصر الترحيل بعد التسوية الكاملة على التنازل عن الفائدة أو الغرامة أو الرسوم.
+Maximum Loan Amount is mandatory for secured Loans without a Loan Application,الحد الأقصى لمبلغ القرض إلزامي في القروض المضمونة غير المرتبطة بطلب قرض
+Migration Date is mandatory for imported loans,تاريخ نقل البيانات إلزامي في القروض المستوردة
+Mode of Payment {0} does not exist,طريقة الدفع {0} غير موجودة
+Monthly Repayment Amount is mandatory for term loans,مبلغ السداد الشهري إلزامي في القروض لأجل
+Not permitted to view one or more of the selected loans,لا تتوفر صلاحية عرض قرض أو أكثر من القروض المحددة
+Opening entry for imported loan {0},قيد افتتاحي للقرض المستورد {0}
+Opening Principal Outstanding {0} cannot be more than the principal due before the Migration Date ({1}). Enter only the overdue principal.,لا يجوز أن يتجاوز الرصيد الافتتاحي المستحق من أصل القرض {0} أصل القرض المستحق قبل تاريخ نقل البيانات ({1}). يرجى الاقتصار على إدخال أصل القرض المتأخر.
+"Payable Charges can only be added if Charge Payment, or for Charges Waiver/Capitalization during Loan Restructure",لا يجوز إضافة الرسوم المستحقة الدفع إلا عند دفع الرسم، أو للتنازل عن الرسوم أو رسملتها أثناء إعادة هيكلة القرض
+Please set Loan Account for the Loan Product {0},يرجى تحديد حساب القرض في منتج القرض {0}
+Please set Payment Account for the Loan Product {0},يرجى تحديد حساب الدفع في منتج القرض {0}
+Please set the receivable accounts in Loan Product {0},يرجى تحديد حسابات الذمم المدينة في منتج القرض {0}
+Posting Date and Reference Date must be valid dates,يجب أن يكون تاريخ الترحيل وتاريخ المرجع تاريخين صحيحين
+Reference Number cannot be longer than 140 characters,لا يجوز أن يزيد عدد أحرف رقم المرجع على 140
+Repayment Start Date is mandatory for imported loans,تاريخ بدء السداد إلزامي في القروض المستوردة
+Repayment Start Date {0} cannot be before Disbursement Date {1},لا يجوز أن يسبق تاريخ بدء السداد {0} تاريخ الصرف {1}
+Repayment Type {0} cannot be created from a Bank Transaction,لا يجوز إنشاء سداد من النوع {0} من حركة بنكية
+Row {0}: Repayment Start Date is mandatory for imported loans,الصف {0}: تاريخ بدء السداد إلزامي في القروض المستوردة
+The amount paid ({0}) cannot be greater than the payable amount ({1}) for Security Deposit Adjustment repayments.,لا يجوز أن يتجاوز المبلغ المدفوع ({0}) المبلغ المستحق الدفع ({1}) في عمليات السداد من نوع تسوية الوديعة التأمينية.
+"Total overdue amount for charge {0} is {1}, but table shows {2}. Please remove the duplicate charges and refresh the page.",يبلغ إجمالي المبلغ المتأخر للرسم {0} ما قيمته {1}، بينما يعرض الجدول {2}. يرجى إزالة الرسوم المكررة وتحديث الصفحة.
+Waiver amount for charge {0} cannot exceed overdue amount {1},لا يجوز أن يتجاوز مبلغ التنازل عن الرسم {0} المبلغ المتأخر {1}
+Loan Restructure Charges,رسوم إعادة هيكلة القرض
+Loan Skipped Installment,قسط القرض المؤجل
+Installment Skip Request,طلب تأجيل القسط,Loan Restructure
+Installments to Skip,الأقساط المطلوب تأجيلها,Loan Restructure
+Treatment of charge,طريقة معالجة الرسم,Loan Disbursement Charge
+Billed Separately,فوترة منفصلة,Loan Disbursement Charge
+Installment Skip,تأجيل القسط,Loan Restructure
+Loan Restructure Charges,رسوم إعادة هيكلة القرض,Loan Restructure
+Skipped Installments,الأقساط المؤجلة,Loan Restructure
+Collections,التحصيل
+Dunning Rule,قاعدة المطالبة بالسداد
+Loan Document Type,نوع مستند القرض
+LOS,منح القروض
+Process Collection Dunning,معالجة مطالبات التحصيل
+Services outside scope of tax / Not subject to VAT,خدمات خارج نطاق الضريبة / غير خاضعة لضريبة القيمة المضافة,Sales Invoice
+Standard 15%,خاضع للنسبة الأساسية 15%,Sales Invoice
