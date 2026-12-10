@@ -189,6 +189,11 @@ class WpsFile {
 			frappe.msgprint(__("Select a company and a Payroll Entry", null, "WPS File"));
 			return;
 		}
+		const kinds = [
+			{ value: "both", label: __("Bank CMD file and salary files", null, "WPS File") },
+			{ value: "cmd", label: __("Bank CMD file only", null, "WPS File") },
+			{ value: "files", label: __("Salary files only (ZIP)", null, "WPS File") },
+		].filter((kind) => args.file_format !== "SIBC" || kind.value === "files");
 		const dialog = new frappe.ui.Dialog({
 			title: __("Issue WPS file", null, "WPS File"),
 			fields: [
@@ -196,12 +201,8 @@ class WpsFile {
 					fieldtype: "Select",
 					fieldname: "contents",
 					label: __("Download", null, "WPS File"),
-					options: [
-						{ value: "both", label: __("Bank CMD file and salary files", null, "WPS File") },
-						{ value: "cmd", label: __("Bank CMD file only", null, "WPS File") },
-						{ value: "files", label: __("Salary files only (ZIP)", null, "WPS File") },
-					],
-					default: "both",
+					options: kinds,
+					default: kinds[0].value,
 					reqd: 1,
 				},
 				{ fieldtype: "HTML", fieldname: "warnings" },
