@@ -92,7 +92,7 @@ SAIB_HEADERS = [
 SAIB_SHEET = "Sheet1"
 SAIB_AMOUNT_COLUMNS = (0, 8, 9, 10, 11)
 SAIB_TEXT_COLUMNS = (1, 12)
-SAIB_CELL_FORMATS = [{"num_format": "0.00"}, {"num_format": "@"}]
+SAIB_CELL_FORMATS = [{"num_format": "General"}, {"num_format": "@"}]
 SAIB_DESCRIPTION = "Salary %b %y"
 NO_OFFICE_GROUP = "NO_LABOR_OFFICE"
 SLIP_BATCH = 1_000
@@ -465,9 +465,13 @@ def bank_rows(slips, bank_format):
 	rows = []
 	for slip in slips:
 		iban = cstr(slip.get("bank_account_no")).strip()
+		net = int(flt(slip.get("net_pay"), 2))
+		basic = int(flt(slip.get("basic33"), 2))
+		housing = int(flt(slip.get("housing33"), 2))
+		deduction = int(flt(slip.get("deduction33"), 2))
 		rows.append(
 			[
-				flt(slip.get("net_pay"), 2),
+				net,
 				iban,
 				" ".join(cstr(slip.get("iban_holder_name") or slip.get("employee_name")).split()) or "-",
 				"",
@@ -475,10 +479,10 @@ def bank_rows(slips, bank_format):
 				"",
 				(BANK_CODES.get(iban[4:6], "") if SAUDI_IBAN.fullmatch(iban) else ""),
 				description,
-				flt(slip.get("basic33"), 2),
-				flt(slip.get("housing33"), 2),
-				flt(slip.get("other_allowance33"), 2),
-				flt(slip.get("deduction33"), 2),
+				basic,
+				housing,
+				net - basic - housing + deduction,
+				deduction,
 				cstr(slip.get("employee")).strip(),
 			]
 		)
