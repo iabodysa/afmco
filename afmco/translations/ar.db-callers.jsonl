@@ -826,3 +826,27 @@ fmt:jsonl|keys:key,caller|key:ar.csv source string whose live caller sits only i
 {"key": "Total With VAT", "caller": "Print Format:html"}
 {"key": "I, the undersigned, hereby acknowledge that I have received the aforementioned amount as a cash custody from the company. I commit to maintaining this custody and exclusively using it for the purposes and requirements specified by the company. I also pledge not to dispose of this custody without prior approval from my direct superior, and to settle the custody within the specified period. My responsibility for it remains until I receive a clearance document regarding it from the relevant administration of the company.", "caller": "Print Format:html"}
 {"key": "I, the undersigned, hereby acknowledge that all the liquidation invoices I submit will be authentic and accurate. I bear full responsibility in case any of these invoices are non-compliant with tax requirements, forged, or tampered with, or in case of entering agreements with suppliers involving added commissions or personal benefits without prior written approval from the company. In the event of any such violations, the company reserves the right to notify the relevant official authorities when necessary to claim compensation amounting to one hundred thousand (100,000) Saudi Riyals, in addition to any losses and damages caused to the company.", "caller": "Print Format:html"}
+{"key": "الأصناف المستلمة الغير مفوترة", "caller": "Workspace:links.label"}
+{"key": "كتاب المالية", "caller": "Workspace:links.label"}
+{"key": "استاذ عام مختصر", "caller": "Workspace:links.label"}
+{"key": "تقرير المشتريات علي مستوي الصنف", "caller": "Workspace:links.label"}
+{"key": "سندات التسليم الغير مفوترة", "caller": "Workspace:links.label"}
+{"key": "افتتاح واختتام", "caller": "Workspace:links.label"}
+{"key": "مخطط حسابات المستورد", "caller": "Workspace:links.label"}
+{"key": "اتجهات فاتورة الشراء", "caller": "Workspace:links.label"}
+{"key": "تقرير الحد الائتماني وارصدة العملاء", "caller": "Workspace:links.label"}
+{"key": "طلب الدفع من قبل المورد", "caller": "Workspace:links.label"}
+{"key": "مصطلح الدفع", "caller": "Workspace:links.label"}
+{"key": "نقل المشاركة", "caller": "Workspace:links.label"}
+{"key": "فئة حجب الضرائب", "caller": "Workspace:links.label"}
+{"key": "الماجستير المحاسبة", "caller": "Workspace:links.label"}
+{"key": "بيان تسوية حساب بنكية", "caller": "Workspace:links.label"}
+{"key": "دفتر الاستاذ المختصر للعملاء", "caller": "Workspace:links.label"}
+{"key": "قالب الضريبة البند", "caller": "Workspace:links.label"}
+{"key": "المدفوعات و الأعمال المصرفية", "caller": "Workspace:links.label"}
+{"key": "قالب الضرائب علي المبيعات", "caller": "Workspace:links.label"}
+{"key": "إدارة المشاركة", "caller": "Workspace:links.label"}
+{"key": "قيد اغلاق الفترة", "caller": "Workspace:links.label"}
+{"key": "دفع المصالحة", "caller": "Workspace:links.label"}
+{"key": "ِEmployee", "caller": "Workspace:links.label"}
+{"key": "دفتر الاستاذ العام المختصر", "caller": "Workspace:links.label"}

@@ -107,7 +107,10 @@ def pay_held_salaries(names):
 	journal_entry = build_release_entry(holds, slips, entries)
 	journal_entry.insert()
 	file_name, content = package_files(
-		[{**slip, "cost_center": entries[slip.payroll_entry].cost_center or ""} for slip in slips],
+		[
+			{**slip, "cost_center": slip.cost_center or entries[slip.payroll_entry].cost_center or ""}
+			for slip in slips
+		],
 		DEFAULT_BANK_FORMAT,
 		"CSV",
 		[],

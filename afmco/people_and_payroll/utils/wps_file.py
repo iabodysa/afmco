@@ -289,6 +289,7 @@ def fetch_submitted_slips(payroll_entry):
 			"Salary Slip",
 			filters={"payroll_entry": payroll_entry, "docstatus": 1, "payment_hold": 0, "hold": 0},
 			fields=list(SUBMITTED_FIELDS),
+			order_by="name asc",
 			limit_start=start,
 			limit_page_length=SLIP_BATCH,
 		)
@@ -353,7 +354,7 @@ def build_bank_files(grouped, bank_format, file_type):
 		slips = [slip for slip in slips if slip.get("net_pay") and slip["net_pay"] > 0]
 		if not slips:
 			continue
-		total_net = sum(slip.get("net_pay", 0) for slip in slips)
+		total_net = flt(sum(slip.get("net_pay", 0) for slip in slips), 2)
 		corporation = ""
 		corporation_cr = ""
 		if office != NO_OFFICE_GROUP:
@@ -392,14 +393,14 @@ def bank_file_name(office, corporation_cr, slips, total_net, file_type):
 		end_date = datetime.strptime(end_date, "%Y-%m-%d")
 	elif not end_date:
 		end_date = datetime.now()
-	halalas = str(int(round((total_net % 1) * 100))).zfill(2)
+	riyals, halalas = divmod(round(total_net * 100), 100)
 	month_abbr = end_date.strftime("%b").upper()
 	year_two_digit = end_date.strftime("%y")
 	cost_center = majority_cost_center(slips)
 	project_name = " - ".join(
 		[part.strip() for part in cost_center.split("-") if not ARABIC_LETTER.search(part)][:2]
 	)
-	return f"{office} {corporation_cr} {len(slips)} {int(total_net)} {halalas} {project_name} {month_abbr} {year_two_digit}.{extension}"
+	return f"{office} {corporation_cr} {len(slips)} {riyals} {halalas:02d} {project_name} {month_abbr} {year_two_digit}.{extension}"
 
 
 def majority_cost_center(slips):
@@ -440,7 +441,7 @@ def bank_rows(slips, bank_format):
 		rows.append(
 			[
 				slip.get("employee", ""),
-				cstr(slip.get("iban_holder_name") or slip.get("employee_name")).strip() or "-",
+				" ".join(cstr(slip.get("iban_holder_name") or slip.get("employee_name")).split()) or "-",
 				slip.get("bank_name", ""),
 				slip.get("bank_account_no", ""),
 				slip.get("basic33", ""),

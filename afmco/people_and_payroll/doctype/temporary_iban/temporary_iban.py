@@ -12,6 +12,7 @@ from afmco.people_and_payroll.utils.iban import (
 	get_current_temporary_ibans,
 	is_current,
 	refresh_draft_slips,
+	strip_bank_numbers,
 	validate_international_account,
 )
 
@@ -25,6 +26,7 @@ class TemporaryIBAN(Document):
 		return int(self.docstatus == 1 and is_current(self, getdate(nowdate())))
 
 	def validate(self):
+		strip_bank_numbers(self)
 		self.validate_period()
 		if self.account_type == INTERNATIONAL:
 			self.bank_name = validate_international_account(self)
