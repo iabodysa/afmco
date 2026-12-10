@@ -56,7 +56,6 @@ class PaymentRequisition(Document):
 			and not refusal,
 		)
 		self.set_onload("accounts_bot_viewer", bool(roles.intersection(ACCOUNTS_BOT_VIEWER_ROLES)))
-		self.set_onload("own_approver", approver_for_user(frappe.session.user))
 		if roles.intersection(ACCOUNTS_BOT_VIEWER_ROLES):
 			self.set_onload("accounts_bot_choice", accounts_bot_choice.open_choice(self.name))
 		receipt_role = bool(roles.intersection(RECEIPT_READ_ROLES)) and not self.receipt_read_refusal()
@@ -401,11 +400,10 @@ class PaymentRequisition(Document):
 		return approver_for_user(frappe.session.user)
 
 	def set_own_approver(self):
-		approver = approver_for_user(frappe.session.user)
-		if not approver or self.payment_approver == approver:
+		if self.payment_approver:
 			return
-		before = self.get_doc_before_save()
-		if self.payment_approver and not (before and before.payment_approver == approver):
+		approver = approver_for_user(self.owner or frappe.session.user)
+		if not approver:
 			return
 		self.payment_approver = approver
 		self.role = frappe.db.get_value("Payment Approver", approver, "roles")

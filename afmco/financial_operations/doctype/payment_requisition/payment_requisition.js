@@ -11,7 +11,6 @@ frappe.ui.form.on('Payment Requisition', {
 		if (!frm.is_new() || frm.doc.payment_approver) return;
 		frm.call('own_approver').then(({ message }) => {
 			if (!message || frm.doc.payment_approver) return;
-			frm.doc.__onload = { ...(frm.doc.__onload || {}), own_approver: message };
 			frm.set_value('payment_approver', message);
 		});
 	},

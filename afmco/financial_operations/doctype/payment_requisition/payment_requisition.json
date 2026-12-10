@@ -77,6 +77,7 @@
  ],
  "fields": [
   {
+   "depends_on": "eval:!doc.__islocal && doc.workflow_state != 'Pending'",
    "fieldname": "summary_tab",
    "fieldtype": "Tab Break",
    "label": "Summary"
@@ -272,7 +273,7 @@
    "link_filters": "[[\"Payment Approver\",\"active\",\"=\",1]]",
    "no_copy": 1,
    "options": "Payment Approver",
-   "read_only_depends_on": "eval:(doc.workflow_state != 'Pending' && doc.workflow_state != 'Financial Controller') || (!!doc.payment_approver && doc.payment_approver === (doc.__onload || {}).own_approver)"
+   "read_only_depends_on": "eval:doc.workflow_state != 'Pending' && doc.workflow_state != 'Financial Controller'"
   },
   {
    "fieldname": "section_beneficiary_employee",
@@ -531,7 +532,7 @@
    "link_fieldname": "expense_request_cf"
   }
  ],
- "modified": "2026-12-07 18:00:00.000000",
+ "modified": "2026-12-11 12:00:00.000000",
  "module": "Financial Operations",
  "name": "Payment Requisition",
  "naming_rule": "By \"Naming Series\" field",

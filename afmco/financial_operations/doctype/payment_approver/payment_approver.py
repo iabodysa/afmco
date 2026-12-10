@@ -59,7 +59,31 @@ def employee_department(user):
 		return departments[0]
 
 
+def approver_usage(user):
+	used = frappe.get_all(
+		"Payment Requisition",
+		filters={"owner": user, "payment_approver": ("is", "set")},
+		pluck="payment_approver",
+		order_by="creation desc",
+		limit=50,
+	)
+	if not used:
+		return []
+	active = set(
+		frappe.get_all("Payment Approver", filters={"name": ("in", used), "active": 1}, pluck="name")
+	)
+	usage = {}
+	for rank, approver in enumerate(used):
+		if approver in active:
+			count, latest = usage.get(approver, (0, rank))
+			usage[approver] = (count + 1, latest)
+	return sorted(usage, key=lambda approver: (-usage[approver][0], usage[approver][1]))
+
+
 def approver_for_user(user):
+	usage = approver_usage(user)
+	if usage:
+		return usage[0]
 	department = employee_department(user)
 	if not department:
 		return None
