@@ -18713,3 +18713,9 @@ Exempted,معفى,Sales Invoice
 WeasyPrint is deprecated and cannot be selected for a new format. Use Chrome instead.,توقف دعم محرك WeasyPrint، ولا يمكن اختياره لتنسيق جديد. يرجى استخدام محرك Chrome بدلا منه.
 WeasyPrint cannot render this format: {0}. Switch the PDF Renderer to Chrome.,يتعذر على محرك WeasyPrint إخراج هذا التنسيق للأسباب التالية: {0}. يرجى تغيير مولد ملفات PDF إلى Chrome.
 {0} will be removed in version 17. Switch to Chrome.,يتوقف دعم محرك {0} اعتبارا من الإصدار 17. يرجى التحويل إلى محرك Chrome.
+Employee Debt Account,حساب مديونية الموظف
+Advance,السلفة,Loan Product
+Fine,الغرامة,Loan Product
+Damages,التلفيات,Loan Product
+Loan Product,نوع القرض,Loan
+Tenure,عدد الأقساط,Loan

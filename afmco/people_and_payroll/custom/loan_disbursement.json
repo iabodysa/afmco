@@ -1,0 +1,48 @@
+{
+ "custom_fields": [],
+ "doctype": "Loan Disbursement",
+ "links": [],
+ "property_setters": [
+  {
+   "doc_type": "Loan Disbursement",
+   "doctype_or_field": "DocField",
+   "field_name": "mode_of_payment",
+   "module": "People and Payroll",
+   "name": "Loan Disbursement-mode_of_payment-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan Disbursement",
+   "doctype_or_field": "DocField",
+   "field_name": "bank_account",
+   "module": "People and Payroll",
+   "name": "Loan Disbursement-bank_account-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan Disbursement",
+   "doctype_or_field": "DocField",
+   "field_name": "disbursement_account",
+   "module": "People and Payroll",
+   "name": "Loan Disbursement-disbursement_account-read_only",
+   "property": "read_only",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan Disbursement",
+   "doctype_or_field": "DocField",
+   "field_name": "withhold_security_deposit",
+   "module": "People and Payroll",
+   "name": "Loan Disbursement-withhold_security_deposit-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  }
+ ],
+ "sync_on_migrate": 1
+}
