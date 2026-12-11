@@ -2,9 +2,20 @@ frappe.listview_settings['Payment Requisition'] = {
     add_fields: ["if_it__urgent"],
 
     onload: function(listview) {
-        if (listview.sort_by === 'status_field') {
-            listview.sort_by = listview.meta.sort_field || 'modified';
-            listview.sort_selector.set_value(listview.sort_by, listview.sort_order);
+        const set_sort = listview.sort_selector.set_value.bind(listview.sort_selector);
+        listview.sort_selector.set_value = (sort_by, sort_order) => {
+            if (sort_by === 'status_field') {
+                sort_by = listview.meta.sort_field || 'modified';
+                listview.sort_by = sort_by;
+            }
+            set_sort(sort_by, sort_order);
+        };
+        const on_sort_change = listview.on_sort_change.bind(listview);
+        listview.on_sort_change = (sort_by, sort_order) => {
+            on_sort_change(listview.sort_selector.sort_by, sort_order);
+        };
+        if ([listview.sort_by, listview.sort_selector.sort_by].includes('status_field')) {
+            listview.sort_selector.set_value('status_field', listview.sort_order);
         }
         let btn = listview.page.add_inner_button(__('Show Archive'), function() {
             frappe.call({

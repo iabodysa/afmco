@@ -14,7 +14,7 @@ from frappe import _
 from frappe.core.utils import html2text
 from frappe.utils import cstr, flt, get_url, md_to_html
 
-from afmco.people_and_payroll.utils.iban import SAUDI_IBAN, mod97_valid, recorded_swift_codes
+from afmco.people_and_payroll.utils.iban import BANK_CODES, SAUDI_IBAN, mod97_valid, recorded_swift_codes
 
 PAGE = "wps-file"
 FILE_FIELDS = (
@@ -56,7 +56,9 @@ ARABIC_LETTER = re.compile(r"[\u0600-\u06FF]")
 DEFAULT_ADDRESS = "RUH"
 BANK_FORMATS = ("NCBK", "SIBC")
 DEFAULT_BANK_FORMAT = BANK_FORMATS[0]
+SAIB_FORMAT = BANK_FORMATS[1]
 FILE_EXTENSIONS = {"CSV": "csv", "Excel": "xlsx"}
+BANK_FILE_TYPES = {SAIB_FORMAT: "Excel"}
 FILE_CONTENTS = ("both", "cmd", "files")
 BAT_NAME = "generate_wps_files.bat"
 EMP_HEADERS_NCBK = [
@@ -72,18 +74,26 @@ EMP_HEADERS_NCBK = [
 	"Other Earnings",
 	"Deductions",
 ]
-EMP_HEADERS_SIBC = [
-	"Employee",
-	"Employee Name",
-	"Bank Name",
-	"Bank Account No.",
-	"Basic",
-	"Housing",
-	"Other Allowance",
-	"Deduction",
-	"Net Pay",
-	"Remark",
+SAIB_HEADERS = [
+	"Net Salary",
+	"Beneficiary Account",
+	"Beneficiary Name ",
+	"Beneficiary Address 1",
+	"Beneficiary Address 2",
+	"Beneficiary Address 3",
+	"Beneficiary Bank",
+	"Payment Description (Optional)",
+	"Basic Salary",
+	"Housing Allowance",
+	"Other Earnings",
+	"Deductions",
+	"Beneficiary ID",
 ]
+SAIB_SHEET = "Sheet1"
+SAIB_AMOUNT_COLUMNS = (0, 8, 9, 10, 11)
+SAIB_TEXT_COLUMNS = (1, 12)
+SAIB_CELL_FORMATS = [{"num_format": "General"}, {"num_format": "@"}]
+SAIB_DESCRIPTION = "Salary %b %y"
 NO_OFFICE_GROUP = "NO_LABOR_OFFICE"
 SLIP_BATCH = 1_000
 PAYROLL_SETTINGS = "Payroll Settings"
@@ -237,7 +247,11 @@ def get_file_groups(slips):
 
 
 def build_file(slips, file_format, contents, archive_name):
-	if file_format not in BANK_FORMATS or contents not in FILE_CONTENTS:
+	if (
+		file_format not in BANK_FORMATS
+		or contents not in FILE_CONTENTS
+		or (file_format in BANK_FILE_TYPES and contents != "files")
+	):
 		frappe.throw(_("Unknown file format {0}", context="WPS File").format(f"{file_format} {contents}"))
 	files, bat_script = bank_files(slips, file_format, "CSV", [])
 	if contents == "cmd":
@@ -248,10 +262,12 @@ def build_file(slips, file_format, contents, archive_name):
 
 
 def bank_files(slips, bank_format, file_type, payroll_entries):
-	files, bat_blocks = build_bank_files(group_by_labor_office(slips), bank_format, file_type)
+	files, bat_blocks = build_bank_files(
+		group_by_labor_office(slips), bank_format, BANK_FILE_TYPES.get(bank_format, file_type)
+	)
 	if not files:
 		frappe.throw(_("No salary slips with net pay in this payroll entry", context="WPS File"))
-	return files, build_bat_script(bat_blocks, payroll_entries)
+	return files, build_bat_script(bat_blocks, payroll_entries) if bat_blocks else None
 
 
 def build_payroll_entry_file(payroll_entry, bank_format, file_type):
@@ -289,6 +305,7 @@ def fetch_submitted_slips(payroll_entry):
 			"Salary Slip",
 			filters={"payroll_entry": payroll_entry, "docstatus": 1, "payment_hold": 0, "hold": 0},
 			fields=list(SUBMITTED_FIELDS),
+			order_by="name asc",
 			limit_start=start,
 			limit_page_length=SLIP_BATCH,
 		)
@@ -353,7 +370,7 @@ def build_bank_files(grouped, bank_format, file_type):
 		slips = [slip for slip in slips if slip.get("net_pay") and slip["net_pay"] > 0]
 		if not slips:
 			continue
-		total_net = sum(slip.get("net_pay", 0) for slip in slips)
+		total_net = flt(sum(slip.get("net_pay", 0) for slip in slips), 2)
 		corporation = ""
 		corporation_cr = ""
 		if office != NO_OFFICE_GROUP:
@@ -368,7 +385,12 @@ def build_bank_files(grouped, bank_format, file_type):
 				corporation_cr = corps[0].get("cr", "")
 		filename = bank_file_name(office, corporation_cr, slips, total_net, file_type)
 		headers, rows = bank_rows(slips, bank_format)
-		content = make_csv(headers, rows) if file_type == "CSV" else make_xlsx(headers, rows)
+		if bank_format == SAIB_FORMAT:
+			content = make_saib_xlsx(rows)
+		elif file_type == "CSV":
+			content = make_csv(headers, rows)
+		else:
+			content = make_xlsx(headers, rows)
 		files.append(
 			{
 				"filename": filename,
@@ -381,25 +403,29 @@ def build_bank_files(grouped, bank_format, file_type):
 				"rows": rows,
 			}
 		)
-		bat_blocks.append(bat_block(filename, rows, bank_format))
+		if bank_format not in BANK_FILE_TYPES:
+			bat_blocks.append(bat_block(filename, rows))
 	return files, bat_blocks
 
 
 def bank_file_name(office, corporation_cr, slips, total_net, file_type):
 	extension = FILE_EXTENSIONS[file_type]
-	end_date = slips[0].get("end_date") if slips else datetime.now()
-	if isinstance(end_date, str):
-		end_date = datetime.strptime(end_date, "%Y-%m-%d")
-	elif not end_date:
-		end_date = datetime.now()
-	halalas = str(int(round((total_net % 1) * 100))).zfill(2)
+	end_date = slips_end_date(slips)
+	riyals, halalas = divmod(round(total_net * 100), 100)
 	month_abbr = end_date.strftime("%b").upper()
 	year_two_digit = end_date.strftime("%y")
 	cost_center = majority_cost_center(slips)
 	project_name = " - ".join(
 		[part.strip() for part in cost_center.split("-") if not ARABIC_LETTER.search(part)][:2]
 	)
-	return f"{office} {corporation_cr} {len(slips)} {int(total_net)} {halalas} {project_name} {month_abbr} {year_two_digit}.{extension}"
+	return f"{office} {corporation_cr} {len(slips)} {riyals} {halalas:02d} {project_name} {month_abbr} {year_two_digit}.{extension}"
+
+
+def slips_end_date(slips):
+	end_date = slips[0].get("end_date") if slips else datetime.now()
+	if isinstance(end_date, str):
+		return datetime.strptime(end_date, "%Y-%m-%d")
+	return end_date or datetime.now()
 
 
 def majority_cost_center(slips):
@@ -435,23 +461,32 @@ def bank_rows(slips, bank_format):
 			]
 			for slip in slips
 		]
+	description = slips_end_date(slips).strftime(SAIB_DESCRIPTION)
 	rows = []
 	for slip in slips:
+		iban = cstr(slip.get("bank_account_no")).strip()
+		net = int(flt(slip.get("net_pay"), 2))
+		basic = int(flt(slip.get("basic33"), 2))
+		housing = int(flt(slip.get("housing33"), 2))
+		deduction = int(flt(slip.get("deduction33"), 2))
 		rows.append(
 			[
-				slip.get("employee", ""),
-				cstr(slip.get("iban_holder_name") or slip.get("employee_name")).strip() or "-",
-				slip.get("bank_name", ""),
-				slip.get("bank_account_no", ""),
-				slip.get("basic33", ""),
-				slip.get("housing33", ""),
-				slip.get("other_allowance33", ""),
-				slip.get("deduction33", ""),
-				slip.get("net_pay", ""),
-				slip.get("remark", ""),
+				net,
+				iban,
+				" ".join(cstr(slip.get("iban_holder_name") or slip.get("employee_name")).split()) or "-",
+				"",
+				"",
+				"",
+				(BANK_CODES.get(iban[4:6], "") if SAUDI_IBAN.fullmatch(iban) else ""),
+				description,
+				basic,
+				housing,
+				net - basic - housing + deduction,
+				deduction,
+				cstr(slip.get("employee")).strip(),
 			]
 		)
-	return EMP_HEADERS_SIBC, rows
+	return SAIB_HEADERS, rows
 
 
 def make_csv(headers, rows):
@@ -466,11 +501,24 @@ def make_xlsx(headers, rows):
 	return frappe_make_xlsx([headers, *rows], "WPS").getvalue()
 
 
-def bat_block(filename, rows, bank_format):
-	headers = EMP_HEADERS_NCBK if bank_format == "NCBK" else EMP_HEADERS_SIBC
+def make_saib_xlsx(rows):
+	from frappe.utils.xlsxutils import make_xlsx as frappe_make_xlsx
+
+	cell_styles = {
+		(row, column): [style]
+		for row in range(1, len(rows) + 1)
+		for style, columns in enumerate((SAIB_AMOUNT_COLUMNS, SAIB_TEXT_COLUMNS))
+		for column in columns
+	}
+	return frappe_make_xlsx(
+		[SAIB_HEADERS, *rows], SAIB_SHEET, styles={"styles": SAIB_CELL_FORMATS, "cell_styles": cell_styles}
+	).getvalue()
+
+
+def bat_block(filename, rows):
 	commands = [
 		f'echo Creating file: "%dir_name%\\{filename}"',
-		f'echo {",".join(headers)} > "%dir_name%\\{filename}"',
+		f'echo {",".join(EMP_HEADERS_NCBK)} > "%dir_name%\\{filename}"',
 	]
 	for row in rows:
 		line = ",".join(f'"{value}"' for value in row)

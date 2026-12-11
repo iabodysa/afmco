@@ -13,6 +13,7 @@ from afmco.people_and_payroll.utils.iban import (
 	INTERNATIONAL,
 	bank_country,
 	get_current_temporary_ibans,
+	strip_bank_numbers,
 	validate_international_account,
 )
 
@@ -40,6 +41,7 @@ class IBANUpdate(Document):
 	def validate(self):
 		if frappe.flags.in_install or frappe.flags.in_migrate:
 			return
+		strip_bank_numbers(self)
 		if self.account_type == INTERNATIONAL:
 			validate_international_account(self)
 			self.bank_name = None

@@ -4,7 +4,12 @@
 import frappe
 from frappe import _
 from frappe.model.document import Document
-from frappe.permissions import add_user_permission, get_role_permissions, get_user_permissions
+from frappe.permissions import (
+	add_user_permission,
+	filter_allowed_docs_for_doctype,
+	get_role_permissions,
+	get_user_permissions,
+)
 
 RESTRICTED_DOCTYPE = "Payment Requisition"
 
@@ -69,8 +74,14 @@ def approver_usage(user):
 	)
 	if not used:
 		return []
+	permitted = filter_allowed_docs_for_doctype(
+		get_user_permissions(user).get("Payment Approver", []), RESTRICTED_DOCTYPE, with_default_doc=False
+	)
+	candidates = [approver for approver in used if approver in permitted] if permitted else used
+	if not candidates:
+		return []
 	active = set(
-		frappe.get_all("Payment Approver", filters={"name": ("in", used), "active": 1}, pluck="name")
+		frappe.get_all("Payment Approver", filters={"name": ("in", candidates), "active": 1}, pluck="name")
 	)
 	usage = {}
 	for rank, approver in enumerate(used):

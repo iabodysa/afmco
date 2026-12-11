@@ -12,10 +12,10 @@ function news_item(item, index) {
 		? `<span class="afmco-desk-news__text">${frappe.utils.escape_html(__(item.description))}</span>`
 		: "";
 	return `<li>
-		<button type="button" class="afmco-desk-news__item" data-index="${index}">
+		<button type="button" class="afmco-desk-news__item" data-index="${index}" aria-labelledby="afmco-desk-news-${index}-title">
 			<img src="${frappe.utils.escape_html(item.card_image)}" alt="" loading="lazy" decoding="async">
 			<span class="afmco-desk-news__copy">
-				<span class="afmco-desk-news__title">${frappe.utils.escape_html(__(item.heading || ""))}</span>
+				<span id="afmco-desk-news-${index}-title" class="afmco-desk-news__title">${frappe.utils.escape_html(__(item.heading || ""))}</span>
 				${text}
 			</span>
 		</button>
@@ -192,7 +192,9 @@ function load_alerts($list) {
 				.html(logs.map(alert_item).join(""))
 				.off("click")
 				.on("click", ".notification-item", (event) => {
+					if (event.ctrlKey || event.metaKey || event.shiftKey || event.button !== 0) return;
 					event.preventDefault();
+					event.stopPropagation();
 					const $item = $(event.currentTarget);
 					show_alert_log(by_name[$item.data("name")], $item);
 				});
@@ -209,8 +211,8 @@ function render_alerts($container) {
 	});
 }
 
-function note_item(note, unseen) {
-	return `<a class="recent-item notification-item ${unseen.has(note.name) ? "unread" : ""}"
+function note_item(note) {
+	return `<a class="recent-item notification-item"
 		href="${frappe.utils.escape_html(frappe.utils.get_form_link("Note", note.name))}"
 		data-name="${frappe.utils.escape_html(note.name)}">
 		<div class="notification-body">
@@ -224,31 +226,19 @@ function note_item(note, unseen) {
 	</a>`;
 }
 
-function unseen_notes() {
-	return new Set(
-		(frappe.boot.notes || []).filter((note) => !note.seen).map((note) => note.name)
-	);
-}
-
-function show_note(name, $item) {
+function show_note(name) {
 	frappe.db.get_value("Note", name, ["title", "content"]).then(({ message: note }) => {
-		if (!note) return;
-		const dialog = show_dialog(note.title, note.content || "");
-		dialog.onhide = () => {
-			const boot_note = (frappe.boot.notes || []).find((row) => row.name === name);
-			if (!boot_note || boot_note.seen) return;
-			boot_note.seen = true;
-			$item?.removeClass("unread");
-			frappe.xcall("frappe.desk.doctype.note.note.mark_as_seen", { note: name });
-		};
+		if (!note?.title) return;
+		show_dialog(note.title, note.content || "");
 	});
 }
 
 function bind_notes($list) {
 	return $list.off("click").on("click", ".notification-item", (event) => {
+		if (event.ctrlKey || event.metaKey || event.shiftKey || event.button !== 0) return;
 		event.preventDefault();
-		const $item = $(event.currentTarget);
-		show_note($item.data("name"), $item);
+		event.stopPropagation();
+		show_note($(event.currentTarget).data("name"));
 	});
 }
 
@@ -262,11 +252,10 @@ function get_notes(limit) {
 
 function show_all_notes() {
 	get_notes(NOTES_ALL_LIMIT).then((notes) => {
-		const unseen = unseen_notes();
 		const dialog = show_dialog(
 			__("Notes"),
 			`<div class="afmco-desk-panel__list">${(notes || [])
-				.map((note) => note_item(note, unseen))
+				.map(note_item)
 				.join("")}</div>`
 		);
 		bind_notes(dialog.fields_dict.body.$wrapper);
@@ -285,8 +274,7 @@ function render_notes($container) {
 			show_empty($list, "sticky-note", __("No Notes"));
 			return;
 		}
-		const unseen = unseen_notes();
-		bind_notes($list).html(notes.map((note) => note_item(note, unseen)).join(""));
+		bind_notes($list).html(notes.map(note_item).join(""));
 	});
 }
 

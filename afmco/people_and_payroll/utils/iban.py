@@ -44,7 +44,12 @@ BIC = re.compile(r"[A-Z]{4}([A-Z]{2})[A-Z0-9]{2}(?:[A-Z0-9]{3})?")
 IBAN_SHAPE = re.compile(r"([A-Z]{2})\d{2}[A-Z0-9]{11,30}")
 FOREIGN_ACCOUNT = re.compile(r"[A-Z0-9]{5,34}")
 SEPARATORS = re.compile(r"[\s\-_]+")
-WHITESPACE = re.compile(r"\s+")
+WHITESPACE = re.compile(
+	r"[\s\u00ad\u034f\u0600-\u0605\u061c\u06dd\u070f\u0890\u0891\u08e2\u115f\u1160\u180b-\u180f"
+	r"\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u206f\u3164\ufe00-\ufe0f\ufeff\uffa0\ufff9-\ufffb"
+	r"\U000110bd\U000110cd\U00013430-\U0001343f\U0001bca0-\U0001bca3\U0001d173-\U0001d17a"
+	r"\U000e0001\U000e0020-\U000e007f\U000e0100-\U000e01ef]+"
+)
 BANK_NUMBER_FIELDS = ("bank_ac_no", "iban")
 
 MISSING = "missing"

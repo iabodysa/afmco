@@ -135,10 +135,6 @@ body.desktop-page .afmco-desk-news__copy {
 	padding: 12px 14px 14px;
 }
 
-body.desktop-page .afmco-desk-news__item:hover {
-	border-color: var(--border-color-dark, var(--border-color));
-}
-
 body.desktop-page .afmco-desk-news__item:focus-visible {
 	outline: 2px solid var(--primary);
 	outline-offset: 2px;
