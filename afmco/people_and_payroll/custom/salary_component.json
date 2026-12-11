@@ -24,6 +24,16 @@
    "property": "translated_doctype",
    "property_type": "Check",
    "value": "1"
+  },
+  {
+   "doc_type": "Salary Component",
+   "doctype_or_field": "DocField",
+   "field_name": "is_tax_applicable",
+   "module": "People and Payroll",
+   "name": "Salary Component-is_tax_applicable-default",
+   "property": "default",
+   "property_type": "Text",
+   "value": "0"
   }
  ],
  "sync_on_migrate": 1

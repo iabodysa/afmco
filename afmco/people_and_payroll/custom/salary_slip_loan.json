@@ -1,0 +1,27 @@
+{
+ "custom_fields": [],
+ "doctype": "Salary Slip Loan",
+ "property_setters": [
+  {
+   "doc_type": "Salary Slip Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "interest_amount",
+   "module": "People and Payroll",
+   "name": "Salary Slip Loan-interest_amount-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Salary Slip Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "interest_income_account",
+   "module": "People and Payroll",
+   "name": "Salary Slip Loan-interest_income_account-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  }
+ ],
+ "sync_on_migrate": 1
+}

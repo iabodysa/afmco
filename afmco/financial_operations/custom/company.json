@@ -112,6 +112,17 @@
   }
  ],
  "doctype": "Company",
- "property_setters": [],
+ "property_setters": [
+  {
+   "doc_type": "Company",
+   "doctype_or_field": "DocField",
+   "field_name": "interest_day_count_convention",
+   "module": "Financial Operations",
+   "name": "Company-interest_day_count_convention-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  }
+ ],
  "sync_on_migrate": 1
 }

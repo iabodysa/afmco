@@ -421,6 +421,26 @@
    "property": "depends_on",
    "property_type": "Code",
    "value": "eval:doc.loan_product"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "penalty_charges_rate",
+   "module": "People and Payroll",
+   "name": "Loan-penalty_charges_rate-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "total_interest_payable",
+   "module": "People and Payroll",
+   "name": "Loan-total_interest_payable-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
   }
  ],
  "sync_on_migrate": 1

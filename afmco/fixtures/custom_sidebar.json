@@ -36,5 +36,25 @@
    }
   ],
   "user": ""
+ },
+ {
+  "doctype": "Custom Sidebar",
+  "header_icon": null,
+  "label": null,
+  "modified": "2026-12-12 12:00:00.000000",
+  "module": "Loan Management",
+  "name": "lm4ia7c2qx",
+  "sidebar_items": [
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Interest Accrual",
+    "link_type": "DocType",
+    "type": "Link"
+   }
+  ],
+  "user": ""
  }
 ]

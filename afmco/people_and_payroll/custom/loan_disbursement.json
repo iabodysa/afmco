@@ -42,6 +42,26 @@
    "property": "hidden",
    "property_type": "Check",
    "value": "1"
+  },
+  {
+   "doc_type": "Loan Disbursement",
+   "doctype_or_field": "DocField",
+   "field_name": "broken_period_interest",
+   "module": "People and Payroll",
+   "name": "Loan Disbursement-broken_period_interest-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan Disbursement",
+   "doctype_or_field": "DocField",
+   "field_name": "broken_period_interest_days",
+   "module": "People and Payroll",
+   "name": "Loan Disbursement-broken_period_interest_days-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
   }
  ],
  "sync_on_migrate": 1

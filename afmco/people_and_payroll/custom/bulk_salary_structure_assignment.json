@@ -1,0 +1,17 @@
+{
+ "custom_fields": [],
+ "doctype": "Bulk Salary Structure Assignment",
+ "property_setters": [
+  {
+   "doc_type": "Bulk Salary Structure Assignment",
+   "doctype_or_field": "DocField",
+   "field_name": "income_tax_slab",
+   "module": "People and Payroll",
+   "name": "Bulk Salary Structure Assignment-income_tax_slab-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  }
+ ],
+ "sync_on_migrate": 1
+}

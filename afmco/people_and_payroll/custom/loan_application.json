@@ -21,6 +21,26 @@
    "property": "default",
    "property_type": "Text",
    "value": "Employee"
+  },
+  {
+   "doc_type": "Loan Application",
+   "doctype_or_field": "DocField",
+   "field_name": "rate_of_interest",
+   "module": "People and Payroll",
+   "name": "Loan Application-rate_of_interest-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Loan Application",
+   "doctype_or_field": "DocField",
+   "field_name": "total_payable_interest",
+   "module": "People and Payroll",
+   "name": "Loan Application-total_payable_interest-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
   }
  ],
  "sync_on_migrate": 1

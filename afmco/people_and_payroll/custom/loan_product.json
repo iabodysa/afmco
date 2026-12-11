@@ -1,0 +1,67 @@
+{
+ "custom_fields": [],
+ "doctype": "Loan Product",
+ "property_setters": [
+  {
+   "doc_type": "Loan Product",
+   "doctype_or_field": "DocField",
+   "field_name": "rate_of_interest",
+   "module": "People and Payroll",
+   "name": "Loan Product-rate_of_interest-default",
+   "property": "default",
+   "property_type": "Text",
+   "value": "0"
+  },
+  {
+   "doc_type": "Loan Product",
+   "doctype_or_field": "DocField",
+   "field_name": "penalty_interest_rate",
+   "module": "People and Payroll",
+   "name": "Loan Product-penalty_interest_rate-default",
+   "property": "default",
+   "property_type": "Text",
+   "value": "0"
+  },
+  {
+   "doc_type": "Loan Product",
+   "doctype_or_field": "DocField",
+   "field_name": "suspense_interest_income",
+   "module": "People and Payroll",
+   "name": "Loan Product-suspense_interest_income-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.rate_of_interest"
+  },
+  {
+   "doc_type": "Loan Product",
+   "doctype_or_field": "DocField",
+   "field_name": "penalty_suspense_account",
+   "module": "People and Payroll",
+   "name": "Loan Product-penalty_suspense_account-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.penalty_interest_rate"
+  },
+  {
+   "doc_type": "Loan Product",
+   "doctype_or_field": "DocField",
+   "field_name": "additional_interest_accounts_section",
+   "module": "People and Payroll",
+   "name": "Loan Product-additional_interest_accounts_section-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.rate_of_interest"
+  },
+  {
+   "doc_type": "Loan Product",
+   "doctype_or_field": "DocField",
+   "field_name": "no_interest_till_month_end",
+   "module": "People and Payroll",
+   "name": "Loan Product-no_interest_till_month_end-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.rate_of_interest && doc.repayment_schedule_type == \"Line of Credit\""
+  }
+ ],
+ "sync_on_migrate": 1
+}
