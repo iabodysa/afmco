@@ -91,6 +91,16 @@ has_permission = {
 	"File": "afmco.financial_operations.utils.journal_entry_dossier.file_permission",
 }
 
+override_doctype_dashboards = {
+	"Loan": "afmco.overrides.loan_dashboard.hide_connections",
+	"Loan Application": "afmco.overrides.loan_dashboard.hide_connections",
+	"Loan Demand": "afmco.overrides.loan_dashboard.hide_connections",
+	"Loan Disbursement": "afmco.overrides.loan_dashboard.hide_connections",
+	"Loan Product": "afmco.overrides.loan_dashboard.hide_connections",
+	"Loan Repayment Schedule": "afmco.overrides.loan_dashboard.hide_connections",
+	"Loan Restructure": "afmco.overrides.loan_dashboard.hide_connections",
+}
+
 extend_doctype_class = {
 	"Additional Salary": "afmco.overrides.employee.AfmcoHoldGuard",
 	"Comment": "afmco.overrides.comment.AfmcoComment",

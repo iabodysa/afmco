@@ -47,12 +47,390 @@
   "sidebar_items": [
    {
     "added": 0,
+    "child": 0,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Lending",
+    "link_type": "Workspace",
+    "type": "Link"
+   },
+   {
+    "added": 0,
     "child": 1,
     "doctype": "Sidebar Item",
     "hidden": 1,
     "link_to": "Loan Interest Accrual",
     "link_type": "DocType",
     "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Application",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Security",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Security Type",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Security Price",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Security Assignment",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Security Deposit",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Security Release",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Security Shortfall",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Process Loan Security Shortfall",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Write Off",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Refund",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Adjustment",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Balance Adjustment",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Transfer",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Partner",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Classification",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan NPA Log",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Dunning Rule",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Collection Case",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Collection Case Log",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Document Type",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Purpose",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Lead",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Sanctioned Loan Amount",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Freeze Log",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Limit Change Log",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Accrual Repost",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Repayment Repost",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Bulk Repayment Log",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Process Loan Accounting",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Process Loan Restructure Limit",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Process Loan Statement of Accounts",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Lending Telemetry Milestone",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Installment Skip Request",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Process Loan Demand",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Process Loan Interest Accrual",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Process Loan Classification",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Days Past Due Log",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Process Collection Dunning",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 1,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "link_to": "Loan Restructure Limit Log",
+    "link_type": "DocType",
+    "type": "Link"
+   },
+   {
+    "added": 0,
+    "child": 0,
+    "doctype": "Sidebar Item",
+    "hidden": 1,
+    "key": "7835a121e9",
+    "label": "Security Management",
+    "type": "Section Break"
    }
   ],
   "user": ""
