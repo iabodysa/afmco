@@ -66,28 +66,37 @@ frappe.provide('afmco.accounts_bot_choice');
         if (!open.size && !shownDone && waiting.length) showDone(waiting.shift());
     }
 
+    function alertCreated(done) {
+        const $message = $('<span></span>').text(
+            __('The Accounts Bot created the Journal Entry for Payment Requisition {0}.', [done.pr])
+        );
+        if (done.journal_entry) {
+            $('<a class="ml-1"></a>')
+                .attr('href', frappe.utils.get_form_link('Journal Entry', done.journal_entry))
+                .text(__('Open Journal Entry {0}', [done.journal_entry]))
+                .appendTo($message);
+        }
+        frappe.show_alert({ message: $('<div></div>').append($message).html(), indicator: 'green' }, 10);
+    }
+
     function showDone(done) {
+        if (done.status === JOURNAL_ENTRY_CREATED) {
+            alertCreated(done);
+            return;
+        }
         if (open.size || shownDone) {
             waiting.push(done);
             return;
         }
-        const created = done.status === JOURNAL_ENTRY_CREATED;
         const dialog = new frappe.ui.Dialog({
-            title: created ? __('Accounts Bot finished') : __('Accounts Bot stopped'),
+            title: __('Accounts Bot stopped'),
             fields: [{ fieldname: 'done', fieldtype: 'HTML' }],
         });
         const $body = dialog.fields_dict.done.$wrapper;
         $('<p class="mb-0"></p>')
-            .text(
-                created
-                    ? __('The Accounts Bot created the Journal Entry for Payment Requisition {0}.', [done.pr])
-                    : __('The Accounts Bot stopped on Payment Requisition {0} and needs your review.', [done.pr])
-            )
+            .text(__('The Accounts Bot stopped on Payment Requisition {0} and needs your review.', [done.pr]))
             .appendTo($body);
         formLink($body, DOCTYPE, done.pr, __('Open Payment Requisition {0}', [done.pr]), dialog);
-        if (created && done.journal_entry) {
-            formLink($body, 'Journal Entry', done.journal_entry, __('Open Journal Entry {0}', [done.journal_entry]), dialog);
-        }
         dialog.onhide = () => {
             if (shownDone && shownDone.dialog === dialog) shownDone = null;
             nextDone();

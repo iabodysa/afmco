@@ -68,11 +68,6 @@ def expected_finish(name: str, payment_type: str | None):
 	return add_to_date(get_datetime(press.creation), seconds=seconds).replace(microsecond=0)
 
 
-def announce_expected_finish(requisition) -> None:
-	if finish := expected_finish(requisition.name, requisition.payment_type):
-		frappe.msgprint(_("The Accounts Bot expects to finish by {0}.").format(finish.strftime("%H:%M")))
-
-
 def announce_finish(name: str, status: str) -> None:
 	user = accounts_bot_choice.presser(name)
 	if not user:

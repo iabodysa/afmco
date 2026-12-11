@@ -6,6 +6,7 @@ import re
 
 import frappe
 from frappe import _
+from frappe.desk.form.utils import update_comment
 from frappe.model.document import Document
 from erpnext import get_default_company
 from frappe.utils import add_days, escape_html, flt, getdate, money_in_words, now, strip_html, today
@@ -42,6 +43,8 @@ SAUDI_IBAN = re.compile(r"SA\d{22}")
 STOP_QUESTION_TAG = "[accounts-bot-stop-question q="
 STOP_QUESTION = re.compile(r"^\[accounts-bot-stop-question q=([A-Za-z0-9_.-]+)\]$")
 STOP_ANSWER_LIMIT = 500
+FILLED_FIELDS_MARKER = "data-accounts-bot-filled-fields"
+FILLED_FIELD_LINE = re.compile(r'<li data-fieldname="([a-z_]+)">(.*?)</li>', re.S)
 
 
 class PaymentRequisition(Document):
@@ -281,23 +284,45 @@ class PaymentRequisition(Document):
 			else:
 				changes[fieldname], sources[fieldname] = value, source
 		self.refuse_journal_entry_locked(changes)
-		before = {fieldname: self.get(fieldname) for fieldname in changes}
 		if changes:
 			self.db_set(dict(changes), update_modified=True, notify=True)
 			self.save_version()
-		for fieldname, source in sources.items():
-			self.add_comment(
-				"Info",
-				_("Accounts Bot changed {0} from {1} to {2}. Source file: {3}").format(
-					_(self.meta.get_label(fieldname)),
-					*(escape_html(str(v)) if v else "-" for v in (before[fieldname], changes[fieldname], source)),
-				),
-			)
+		if sources:
+			self.record_filled_fields(sources)
 		return {
 			"written": list(sources),
 			"skipped": skipped,
 			"pending": [],
 		}
+
+	def record_filled_fields(self, sources: dict) -> None:
+		comment = frappe.db.get_value(
+			"Comment",
+			{
+				"comment_type": "Info",
+				"reference_doctype": self.doctype,
+				"reference_name": self.name,
+				"owner": frappe.session.user,
+				"content": ("like", f"%{FILLED_FIELDS_MARKER}%"),
+			},
+			["name", "content"],
+			as_dict=True,
+			order_by="creation desc",
+		)
+		lines = dict(FILLED_FIELD_LINE.findall(comment.content)) if comment else {}
+		for fieldname, source in sources.items():
+			lines[fieldname] = _("{0}, source file: {1}").format(
+				_(self.meta.get_label(fieldname)), escape_html(source) if source else "-"
+			)
+		content = (
+			f'<div {FILLED_FIELDS_MARKER}="1"><p>{_("Payment fields filled by the Accounts Bot")}</p><ul>'
+			+ "".join(f'<li data-fieldname="{fieldname}">{line}</li>' for fieldname, line in lines.items())
+			+ "</ul></div>"
+		)
+		if comment:
+			update_comment(comment.name, content)
+		else:
+			self.add_comment("Info", content)
 
 	def bank_account_keep_reason(self, current: str) -> str | None:
 		company = frappe.db.get_single_value("Global Defaults", "default_company")
