@@ -13267,7 +13267,6 @@ Timestamp,الطابع الزمني
 '{0}' is a reserved name and cannot be used as a line reference,'{0}' اسم محجوز ولا يمكن استخدامه كمرجع للسطر
 "<div class=""text-muted text-center"">{0}</div>","<div class=""text-muted text-center"">{0}</div>"
 <div>\n<h3> All dimensions in centimeter only </h3>\n</div>,<div>\n<h3> جميع الأبعاد بالسنتيمتر فقط </h3>\n</div>
-"<span class=""h4""><b>Your Shortcuts\n\t\t\t\n\t\t\n\t\t\t\n\t\t\n\t\t\t\n\t\t</b></span>","<span class=""h4""><b>الاختصارات\n\t\t\t\n\t\t\n\t\t\t\n\t\t\n\t\t\t\n\t\t</b></span>"
 Account {0} does not belong to Company {1},الحساب {0} لا ينتمي إلى الشركة {1}
 All raw materials are already mapped to finished goods,جميع المواد الخام مربوطة مسبقاً بالمنتجات التامة
 Allowed Dimension,البعد المسموح به
