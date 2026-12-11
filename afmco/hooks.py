@@ -165,6 +165,7 @@ jinja = {
 }
 
 override_whitelisted_methods = {
+	"frappe.flow.api.attach_file": "afmco.overrides.api.flow_attachment.attach_file",
 	"upload_file": "afmco.financial_operations.api.upload.upload_file",
 	"frappe.handler.upload_file": "afmco.financial_operations.api.upload.upload_file",
 	"toggle_archive_view": "afmco.financial_operations.api.expense_request.toggle_archive_view",

@@ -18468,3 +18468,5 @@ Loan Product,نوع القرض,Loan
 Tenure,عدد الأقساط,Loan
 Payment fields filled by the Accounts Bot,حقول الدفع التي عبأها بوت المحاسبة
 "{0}, source file: {1}",{0}، ملف المصدر: {1}
+You can only attach files you uploaded.,يقتصر الإرفاق على الملفات المرفوعة من المستخدم نفسه.
+Not permitted to use this file.,لا تتوفر صلاحية استخدام هذا الملف.
