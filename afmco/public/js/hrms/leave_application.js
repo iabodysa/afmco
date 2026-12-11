@@ -130,7 +130,6 @@ frappe.ui.form.on('Leave Application', {
     rejoin_after_leave: function(frm) {
         const shown = (fieldname, fieldtype, label, value) =>
             ({ fieldname, fieldtype, label, read_only: 1, default: value });
-        const result_fields = ['days_late', 'working_days_late', 'days_early'];
         const dialog = new frappe.ui.Dialog({
             title: __('Rejoin After Leave', null, 'Leave Application'),
             fields: [
@@ -149,9 +148,9 @@ frappe.ui.form.on('Leave Application', {
                 shown('return_type', 'Data', __('Return Type')),
                 { fieldtype: 'Column Break' },
                 shown('days_taken', 'Int', __('Days Taken')),
-                { ...shown('days_late', 'Int', __('Days Late')), hidden: 1 },
-                { ...shown('working_days_late', 'Int', __('Working Days Late')), hidden: 1 },
-                { ...shown('days_early', 'Int', __('Days Early')), hidden: 1 }
+                { ...shown('days_late', 'Int', __('Days Late')), depends_on: 'eval:doc.days_late' },
+                { ...shown('working_days_late', 'Int', __('Working Days Late')), depends_on: 'eval:doc.working_days_late' },
+                { ...shown('days_early', 'Int', __('Days Early')), depends_on: 'eval:doc.days_early' }
             ],
             primary_action_label: __('Save'),
             primary_action: ({ resumption_date }) => frappe.call({
@@ -175,7 +174,6 @@ frappe.ui.form.on('Leave Application', {
                 args: { leave_application: frm.doc.name, resumption_date }
             }).then(({ message }) => {
                 dialog.set_values({ ...message, return_type: __(message.return_type) });
-                result_fields.forEach((fieldname) => dialog.set_df_property(fieldname, 'hidden', !message[fieldname]));
             });
         };
         dialog.show();

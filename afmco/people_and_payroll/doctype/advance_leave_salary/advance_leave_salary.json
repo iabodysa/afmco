@@ -275,12 +275,14 @@
   {
    "fieldname": "duration_of_service",
    "fieldtype": "Data",
-   "label": "Duration of service ( Days )"
+   "label": "Duration of service ( Days )",
+   "read_only": 1
   },
   {
    "fieldname": "dos_years",
    "fieldtype": "Data",
-   "label": "Duration of service (years)"
+   "label": "Duration of service (years)",
+   "read_only": 1
   },
   {
    "fieldname": "column_break_salary",
@@ -295,7 +297,8 @@
   {
    "fieldname": "salary_per_day",
    "fieldtype": "Currency",
-   "label": "Salary Per Day"
+   "label": "Salary Per Day",
+   "read_only": 1
   },
   {
    "fieldname": "column_break_vacation_days",
@@ -310,7 +313,8 @@
   {
    "fieldname": "cva_total",
    "fieldtype": "Currency",
-   "label": "Advance Leave Salary Amount"
+   "label": "Advance Leave Salary Amount",
+   "read_only": 1
   },
   {
    "fieldname": "column_break_deductions",
@@ -319,12 +323,14 @@
   {
    "fieldname": "deductions",
    "fieldtype": "Currency",
-   "label": "Deductions"
+   "label": "Deductions",
+   "read_only": 1
   },
   {
    "fieldname": "amount",
    "fieldtype": "Currency",
-   "label": "Amount"
+   "label": "Amount",
+   "read_only": 1
   },
   {
    "fieldname": "hr_procedures",

@@ -157,12 +157,6 @@ async function makeBankEntry(frm) {
                     default: defaults.apply_fees,
                     onchange: function() {
                         const apply = dialog.get_value('apply_fees');
-                        dialog.fields_dict.fees_per_transfer.toggle(apply);
-                        dialog.fields_dict.total_fees.toggle(apply);
-                        dialog.fields_dict.vat_amount.toggle(apply);
-                        dialog.fields_dict.bank_fees_account.toggle(apply);
-                        dialog.fields_dict.vat_account.toggle(apply);
-                        
                         if (apply) {
                             calculateTotals();
                         }
@@ -173,7 +167,7 @@ async function makeBankEntry(frm) {
                     fieldname: 'fees_per_transfer',
                     fieldtype: 'Currency',
                     default: defaults.fees_per_transfer,
-                    hidden: !defaults.apply_fees,
+                    depends_on: 'eval:doc.apply_fees',
                     onchange: function() {
                         calculateTotals();
                     }
@@ -193,21 +187,21 @@ async function makeBankEntry(frm) {
                     fieldname: 'total_fees',
                     fieldtype: 'Currency',
                     read_only: 0,
-                    hidden: !defaults.apply_fees
+                    depends_on: 'eval:doc.apply_fees'
                 },
                 {
                     label: __('VAT Amount (15%)'),
                     fieldname: 'vat_amount',
                     fieldtype: 'Currency',
                     read_only: 0,
-                    hidden: !defaults.apply_fees
+                    depends_on: 'eval:doc.apply_fees'
                 },
                 {
                     label: __('Bank Fees Account'),
                     fieldname: 'bank_fees_account',
                     fieldtype: 'Link',
                     options: 'Account',
-                    hidden: !defaults.apply_fees,
+                    depends_on: 'eval:doc.apply_fees',
                     reqd: 1,
                     default: defaults.bank_fees_account,
                     get_query: function() {
@@ -225,7 +219,7 @@ async function makeBankEntry(frm) {
                     fieldname: 'vat_account',
                     fieldtype: 'Link',
                     options: 'Account',
-                    hidden: !defaults.apply_fees,
+                    depends_on: 'eval:doc.apply_fees',
                     reqd: 1,
                     default: defaults.vat_account,
                     get_query: function() {

@@ -11,9 +11,6 @@ frappe.ui.form.on('End of Service Settlement', {
   },
   term: fill_ticket_allowance,
   before_save: function(frm) {
-      ['salary_per_day', 'duration_of_service', 'dos_years', 'cva_total','total_eos', 'deductions', 'amount'].forEach(field => {
-      frm.set_df_property(field, 'read_only', 0);
-    });
     adjust_ticket_allowance(frm);
   },
   validate: function(frm) {
@@ -40,9 +37,6 @@ frappe.ui.form.on('End of Service Settlement', {
         renderEOSCalculations(frm);
         showEosCalculationDetails(frm);
         frm.user_confirmed = false;
-      ['salary_per_day', 'duration_of_service', 'dos_years', 'cva_total','total_eos', 'deductions', 'amount'].forEach(field => {
-      frm.set_df_property(field, 'read_only', 1);
-    });
     frm.add_custom_button(__('WhatsApp'), function() {
             if (frm.doc.cell_number && frm.doc.cell_number.length >= 9) {
                 var modified_number = frm.doc.cell_number.slice(-9);

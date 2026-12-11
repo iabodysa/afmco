@@ -208,7 +208,8 @@
    "default": "0",
    "fieldname": "dos_years",
    "fieldtype": "Data",
-   "label": "Duration of service (years)"
+   "label": "Duration of service (years)",
+   "read_only": 1
   },
   {
    "fetch_from": "employee.basic_wage",
@@ -220,7 +221,8 @@
    "default": "0",
    "fieldname": "salary_per_day",
    "fieldtype": "Currency",
-   "label": "Salary Per Day"
+   "label": "Salary Per Day",
+   "read_only": 1
   },
   {
    "fieldname": "column_break_vacation",
@@ -237,13 +239,15 @@
    "default": "0",
    "fieldname": "cva_total",
    "fieldtype": "Currency",
-   "label": "Advance Leave Salary Amount"
+   "label": "Advance Leave Salary Amount",
+   "read_only": 1
   },
   {
    "fieldname": "total_eos",
    "fieldtype": "Currency",
    "label": "Total EOS",
-   "precision": "0"
+   "precision": "0",
+   "read_only": 1
   },
   {
    "fieldname": "column_break_totals",
@@ -258,13 +262,15 @@
    "default": "0",
    "fieldname": "deductions",
    "fieldtype": "Currency",
-   "label": "Debt Owed by Employee"
+   "label": "Debt Owed by Employee",
+   "read_only": 1
   },
   {
    "default": "0",
    "fieldname": "amount",
    "fieldtype": "Currency",
-   "label": "Total Amount"
+   "label": "Total Amount",
+   "read_only": 1
   },
   {
    "fieldname": "accounting_procedures_section",
@@ -438,7 +444,8 @@
    "default": "0",
    "fieldname": "duration_of_service",
    "fieldtype": "Data",
-   "label": "Duration of service ( Days )"
+   "label": "Duration of service ( Days )",
+   "read_only": 1
   },
   {
    "fieldname": "column_break_months",

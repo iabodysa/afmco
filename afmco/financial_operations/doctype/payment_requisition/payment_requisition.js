@@ -789,7 +789,6 @@ function validateAndDisplayBankAccountAlert(frm) {
     const cleaned_account_no = raw_account_no.replace(/[\s\-_]+/g, '').toUpperCase();
 
     if (!raw_account_no.trim()) {
-        frm.set_df_property('account_no', 'hidden', 0);
         frm.set_df_property('account_no', 'description', `
             <div class="text-muted small mt-1">
                 <i class="fa fa-info-circle mx-1 text-warning"></i> ${__('Account number field is empty.')}
@@ -806,7 +805,6 @@ function validateAndDisplayBankAccountAlert(frm) {
     const has_formatting_issue = raw_account_no !== cleaned_account_no;
 
     if (is_cleaned_valid && has_formatting_issue) {
-        frm.set_df_property('account_no', 'hidden', 0);
         frm.set_df_property('account_no', 'description', `
             <div class="d-flex align-items-center justify-content-between mt-1 p-2 bg-light border border-warning rounded">
                 <span class="text-warning small font-weight-bold">
@@ -844,7 +842,6 @@ function validateAndDisplayBankAccountAlert(frm) {
             fieldWrapper.find('.form-control').css('border-color', '#28a745');
         }
     } else {
-        frm.set_df_property('account_no', 'hidden', 0);
         frm.set_df_property('account_no', 'description', `
             <div class="text-danger small mt-1 font-weight-bold">
                 <i class="fa fa-exclamation-triangle mx-1"></i> ${__('Please verify the accuracy of the IBAN to avoid errors during banking transactions.')}

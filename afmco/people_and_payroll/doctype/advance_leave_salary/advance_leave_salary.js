@@ -741,9 +741,6 @@ frappe.ui.form.on('Advance Leave Salary', {
             frm.add_custom_button(__('Cancel Request', null, 'Advance Leave Salary'), () => Cancel_Request(frm)).addClass('btn-danger');
         }
         
-    ['salary_per_day', 'duration_of_service', 'dos_years', 'cva_total', 'deductions', 'amount'].forEach(field => {
-      frm.set_df_property(field, 'read_only', 1);
-    });
     if (frm.doc.workflow_state === 'Approved' && frm.doc.pr_status == 'PR Not Created') {
       frm.add_custom_button(__('Create PR'), async () => {
         const expenseRequest = frappe.model.get_new_doc('Payment Requisition');
@@ -835,11 +832,6 @@ frappe.ui.form.on('Advance Leave Salary', {
             frappe.msgprint(__('A new repayment request was created', null, 'Advance Leave Salary'));
         });
     },
-  before_save: async function(frm) {
-    ['salary_per_day', 'duration_of_service', 'dos_years', 'cva_total', 'deductions', 'amount'].forEach(field => {
-      frm.set_df_property(field, 'read_only', 0);
-    });
-  },
   
 });
 function checkPreviousVacations_old(frm) {
