@@ -299,7 +299,7 @@ Loading documents...,جار تحميل المستندات...
 Loan,القرض
 Loan Classification Range,نطاق تصنيف القروض
 Loan Classification Ranges,نطاقات تصنيف القروض
-Loan IRAC Provisioning Configuration,إعدادات مخصصات تصنيف أصول القروض
+Loan IRAC Provisioning Configuration,إعدادات مخصصات القروض وفق إثبات الإيراد وتصنيف الأصول
 Loan Settings,إعدادات القروض
 Localization Costs (Months),تكاليف التوطين (أشهر)
 Location Title,اسم الموقع
@@ -650,7 +650,7 @@ HR Setup,إعداد الموارد البشرية
 Tax & Benefits,الضرائب والمزايا
 Tenure,مدة الخدمة
 Sign In,تسجيل الدخول
-Welcome! Please sign in to continue.,يلزم تسجيل الدخول.
+Welcome! Please sign in to continue.,مرحبا، يرجى تسجيل الدخول للمتابعة.
 Send login link,إرسال رابط الدخول
 Javascript is disabled on your browser,JavaScript معطّل في المتصفح
 You need to enable JavaScript for your app to work.,يلزم تمكين JavaScript لتشغيل النظام.
@@ -6445,8 +6445,8 @@ Row #{}: The original Invoice {} of return invoice {} is not consolidated.,ال�
 Row #{}: You cannot add positive quantities in a return invoice. Please remove item {} to complete the return.,الصف #{}: لا يمكن إضافة كميات موجبة في فاتورة الإرجاع. يلزم إزالة الصنف {} لإتمام عملية الإرجاع.
 Row #{}: {},الصف #{}: {}
 Row #{}: {} {} does not exist.,الصف #{}: {} {} غير موجود.
-Row {0}: Advance against Customer must be credit,الصف {0}: يجب أن تكون الدفعة المقدمة مقابل العميل دائنة
-Row {0}: Advance against Supplier must be debit,الصف {0}: يجب أن تكون الدفعة المقدمة مقابل المورد مدينة
+Row {0}: Advance against Customer must be credit,الصف {0}: يجب أن تكون السلفة مقابل العميل دائنة
+Row {0}: Advance against Supplier must be debit,الصف {0}: يجب أن تكون السلفة مقابل المورد مدينة
 Row {0}: Credit entry can not be linked with a {1},الصف {0}: لا يمكن ربط قيد دائن بـ {1}
 Row {0}: Exchange Rate is mandatory,الصف {0}: سعر الصرف إلزامي
 Row {0}: Expense Head changed to {1} as no Purchase Receipt is created against Item {2}.,الصف {0}: تم تغيير بند المصروف إلى {1} لعدم إنشاء سند استلام المشتريات مقابل الصنف {2}.
@@ -10876,7 +10876,7 @@ Stock Ledger Entries and GL Entries are reposted for the selected Purchase Recei
 Stock Ledger Entry,قيد دفتر أستاذ المخزون
 Stock Ledger ID,معرّف دفتر أستاذ المخزون
 Stock Ledger Invariant Check,التحقق من ثبات دفتر أستاذ المخزون
-Stock Ledger Variance,فروقات دفتر أستاذ المخزون
+Stock Ledger Variance,فرق دفتر أستاذ المخزون
 Stock Ledgers won’t be reposted.,لن يعاد ترحيل دفاتر أستاذ المخزون.
 Stock Levels,مستويات المخزون
 Stock Levels HTML,تفاصيل مستويات المخزون
@@ -12902,8 +12902,8 @@ Corporation,الشركة
 View open jobs,عرض الوظائف المتاحة
 Careers at AFMCO,الوظائف لدى شركة عبدالله فهد المطيري للخدمات المساندة
 Open jobs,الوظائف المتاحة
-Apply now,قدّم الآن
-Join,انضم إلى
+Apply now,التقديم الآن
+Join,الانضمام إلى
 the AFMCO family,أسرة الشركة
 Jobs open now,الوظائف المتاحة حاليًا
 Closes on {0},آخر موعد للتقديم {0}
@@ -12949,7 +12949,7 @@ No salary slip,لا توجد قسيمة راتب
 Open Employee List,فتح قائمة الموظفين
 Hold,معلّق,Employee
 Employees on Hold,الموظفون المعلّقون
-Could not be put on Hold: {0},تعذّر تحويلهم إلى معلّق: {0}
+Could not be put on Hold: {0},لم يتم تعليق الموظفين: {0}
 Employees on Hold for no salary slip in the last {0} months,موظفون معلّقون لعدم صرف رواتبهم خلال آخر {0} أشهر
 Transactions cannot be created for an Employee on Hold {0}.,لا يمكن إنشاء معاملات لموظف معلّق {0}.
 Auditor,مدقق الحسابات
@@ -15053,7 +15053,7 @@ Security Type,نوع الضمان
 Security Value ,قيمة الضمان
 Security Value,قيمة الضمان
 Select whether the repayment date should be the end of the current month or start of the upcoming month,تحديد ما إذا كان تاريخ السداد نهاية الشهر الحالي أو بداية الشهر القادم
-Selected employee belongs to {0}. Please select an employee from company {1}.,الموظف المحدد يتبع لـ {0}. يلزم اختيار موظف من الشركة {1}.
+Selected employee belongs to {0}. Please select an employee from company {1}.,ينتمي الموظف المحدد إلى {0}. يرجى اختيار موظف من الشركة {1}.
 Semi-Secured,شبه مضمون
 Servicer Fee,رسوم خدمة القرض
 Settlement Date,تاريخ التسوية
