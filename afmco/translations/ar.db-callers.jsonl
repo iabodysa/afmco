@@ -975,3 +975,6 @@ fmt:jsonl|keys:key,caller|key:ar.csv source string whose live caller sits only i
 {"key": "دفع المصالحة", "caller": "Workspace:links.label"}
 {"key": "ِEmployee", "caller": "Workspace:links.label"}
 {"key": "دفتر الاستاذ العام المختصر", "caller": "Workspace:links.label"}
+{"key": " BOM", "caller": "DocField+DocType"}
+{"key": " Is Subcontracted", "caller": "DocField"}
+{"key": " Item", "caller": "DocField+DocType+Workspace Link+Workspace Shortcut"}

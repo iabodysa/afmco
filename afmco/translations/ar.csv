@@ -30,7 +30,6 @@ Allow Cancel,السماح بالإلغاء
 Amount of expense,مبلغ المصروف
 Amount that has been paid against this advance,المبلغ المدفوع مقابل هذه السلفة
 An error occurred in {0}. Please check the console for more details.,حدث خطأ في {0}. يرجى مراجعة وحدة التحكم لمزيد من التفاصيل.
-An error occurred while checking salary slips or adding buttons. Please check console for details.,حدث خطأ أثناء فحص قسائم الرواتب أو إضافة الأزرار. يرجى مراجعة وحدة التحكم للتفاصيل.
 An error occurred while creating the Journal Entry:,حدث خطأ أثناء إنشاء قيد اليومية:
 An error occurred while creating the Payment Request. Please try again.,حدث خطأ أثناء إنشاء طلب الصرف. يرجى المحاولة مرة أخرى.
 An error occurred:,حدث خطأ:
@@ -661,7 +660,6 @@ Username,اسم المستخدم
 Continue,متابعة
 Clear all filters,مسح جميع عوامل التصفية
 Role Permissions,صلاحيات الأدوار
-Saved Filters,عوامل التصفية المحفوظة
 Filter,تصفية
 Created On,تاريخ الإنشاء
 ID,المعرّف,Label of name column in report
@@ -713,7 +711,6 @@ Loan Security Assignment,تخصيص ضمان القرض
 Loan Security Release,الإفراج عن ضمان القرض
 Material Planning,تخطيط المواد
 Quality Action,إجراء معالجة الجودة
-Review and Action,المراجعة والإجراء
 Sales Order Trends,اتجاهات أوامر البيع
 POS Opening Entry,قيد افتتاح نقطة البيع
 POS Closing Entry,قيد إقفال نقطة البيع
@@ -773,7 +770,6 @@ Close menu,إغلاق القائمة
 Continue to account,المتابعة إلى الحساب
 Help,مساعدة
 Language,اللغة
-"Leave, attendance and salary slips",الخدمات الوظيفية
 Employee affairs,شؤون الموظف
 Main menu,القائمة الرئيسية
 Help,المساعدة,Portal section heading
@@ -1327,16 +1323,11 @@ Other Details,تفاصيل أخرى,Employee Profile
 Employment Type,نوع التوظيف,Employee Profile
 Marital Status,الحالة الاجتماعية,Employee Profile
 Designation,المسمى الوظيفي,Employee Profile
-Salary Certificate,خطاب تعريف بالراتب,Employee
-"We, {0}, certify that the employee whose details are shown below works for us:",نفيدكم نحن {0} بأن الموظف الموضحة بياناته أدناه يعمل لدينا:,Employee
 Employee Number,الرقم الوظيفي,Employee
 Employee Name,اسم الموظف,Employee
 Designation,المسمى الوظيفي,Employee
 Monthly Salary,الراتب الشهري,Employee
-{0} Saudi Riyals,{0} ريال سعودي,Employee
-This certificate was issued at the employee's request without any liability on the company.,هذا التعريف صدر بناء على طلب الموظف دون أدنى مسؤولية على الشركة.,Employee
 Important Notice,إشعار مهم,Employee
-The employee has an outstanding debt of {0} Saudi Riyals.,الموظف عليه مديونية بقيمة {0} ريال سعودي.,Employee
 Rejoin After Leave,المباشرة بعد الإجازة,Leave Application
 WPS Salary File,ملف رواتب حماية الأجور
 WPS Salary File,ملف رواتب حماية الأجور,WPS File
@@ -1998,7 +1989,6 @@ vacation days per year,أيام الإجازة في السنة
 App {} is not installed,التطبيق {} غير مثبت
 Cache Cleared,ذاكرة التخزين المؤقت ممسوحة
 Document Type is not submittable,نوع المستند غير قابل للاعتماد
-Either key or IP flag is required.,يلزم تحديد المفتاح أو علامة IP.
 "Failed to decode token, please provide a valid base64-encoded token.",تعذّر فك ترميز الرمز المميز، يرجى تقديم رمز مميز صالح بترميز base64.
 Guests are not allowed to upload files for {0} Doctype,لا يسمح للزوار برفع الملفات إلى نوع المستند {0}
 Logged Out,سجل الخروج
@@ -2139,7 +2129,6 @@ User Id,معرف المستخدم
 Warehouse,المستودع
 """Parent"" signifies the parent table in which this row must be added","""Parent"" يشير إلى الجدول الرئيسي الذي يجب أن يضاف إليه هذا الصف"
 '{0}' not allowed for type {1} in row {2},'{0}' غير مسموح به للنوع {1} في الصف {2}
-"<span class=""h2"">Hi,</span>","<span class=""h2"">مرحبًا،</span>"
 A file with same name {} already exists,يوجد ملف بالاسم نفسه {} بالفعل
 A folder cannot have a File URL,لا يمكن أن يكون للمجلد رابط ملف
 Accepted At,وقت القبول
@@ -2152,7 +2141,6 @@ Add a New Role,إضافة دور جديد
 Add Roles,إضافة أدوار
 Add User Permissions,إضافة صلاحيات المستخدم
 Additional Permissions,صلاحيات إضافية
-Administrator accessed {0} on {1} via IP Address {2}.,وصل مسؤول النظام إلى {0} في {1} عبر عنوان IP {2}.
 After Cancel,بعد الإلغاء
 After Save (Submitted Document),بعد الحفظ (المستند المعتمد)
 After Submit,بعد الاعتماد
@@ -2467,7 +2455,6 @@ Home/Test Folder 1/Test Folder 3,Home/Test Folder 1/Test Folder 3
 Home/Test Folder 2,Home/Test Folder 2
 Hourly,بالساعة
 Hourly Long,بالساعة (مهام طويلة)
-"I guess you don't have access to any workspace yet, but you can create one just for yourself. Click on the <b>Create Workspace</b> button to create one.<br>",لا توجد صلاحية وصول إلى أي مساحة عمل حتى الآن، ويمكن إنشاء مساحة عمل خاصة عبر زر <b>إنشاء مساحة عمل</b>.<br>
 icon,أيقونة
 "If Apply Strict User Permission is checked and User Permission is defined for a DocType for a User, then all the documents where value of the link is blank, will not be shown to that User","إذا تم تحديد ""تطبيق صلاحية المستخدم الصارمة"" وتم تعريف صلاحية المستخدم لنوع مستند لمستخدم، فلن تعرض لذلك المستخدم جميع المستندات التي تكون فيها قيمة الرابط فارغة"
 "If checked, <i>Prepared Report</i> will not be enabled automatically on slow runs.",عند التحديد، لن يفعّل <i>التقرير المعد مسبقًا</i> تلقائيًا عند بطء التشغيل.
@@ -2498,7 +2485,6 @@ In Days,بالأيام
 In Filter,في التصفية
 In Global Search,في البحث على مستوى النظام
 In Grid View,في عرض الشبكة
-In List Filter,في تصفية القائمة
 In Minutes,بالدقائق
 In Progress,قيد التنفيذ
 In seconds,بالثواني
@@ -2581,7 +2567,6 @@ Logs to Clear,السجلات المراد مسحها
 Make Attachment Public (by default),جعل المرفق عامًا (افتراضيًا)
 Make sure to configure a Social Login Key before disabling to prevent lockout,يلزم إعداد مفتاح تسجيل الدخول الاجتماعي قبل التعطيل لتجنب حظر الوصول
 Mandatory:,إلزامي:
-Mapping column {0} to field {1},ربط العمود {0} بالحقل {1}
 Mark as Read,تحديد كمقروء
 Mark as Spam,تحديد كبريد عشوائي
 Mark as Unread,تحديد كغير مقروء
@@ -2720,7 +2705,6 @@ Queue,قائمة الانتظار
 Queued,في قائمة الانتظار
 queued,في قائمة الانتظار
 Queued At,وقت الإضافة إلى قائمة الانتظار
-Queued for Submission. You can track the progress over {0}.,أضيف إلى قائمة الانتظار للاعتماد. يمكن تتبع التقدم عبر {0}.
 Quick Help for Setting Permissions,مساعدة سريعة لضبط الصلاحيات
 Rate limit for email link login,حد معدل تسجيل الدخول عبر رابط البريد الإلكتروني
 Raw Method,الطريقة الخام
@@ -2902,7 +2886,6 @@ There is some problem with the file url: {0},توجد مشكلة في رابط �
 There must be atleast one permission rule.,يجب أن توجد قاعدة صلاحية واحدة على الأقل.
 These values will be automatically updated in transactions and also will be useful to restrict permissions for this user on transactions containing these values.,ستحدّث هذه القيم تلقائيًا في المعاملات، وتفيد أيضًا في تقييد صلاحيات هذا المستخدم على المعاملات التي تحتوي على هذه القيم.
 Third Party Authentication,مصادقة الطرف الثالث
-This document has already been queued for submission. You can track the progress over {0}.,أضيف هذا المستند مسبقا إلى قائمة الانتظار للاعتماد. يمكن متابعة التقدم عبر {0}.
 This is a virtual doctype and data is cleared periodically.,هذا نوع مستند ظاهري، وتمسح بياناته دوريًا.
 This is the number of the last created transaction with this prefix,هذا هو رقم آخر معاملة أنشئت بهذه البادئة
 This PDF cannot be uploaded as it contains unsafe content.,لا يمكن رفع ملف PDF هذا لاحتوائه على محتوى غير آمن.
@@ -3288,7 +3271,6 @@ Last Modified On,آخر تعديل في
 Last Quarter,الربع الماضي
 Last Week,الأسبوع الماضي
 Leave blank to repeat always,يترك فارغا للتكرار دائما
-Let's set up your account,إعداد الحساب
 Liked,أعجب به
 Link Cards,بطاقات الروابط
 Link To,الربط بـ
@@ -3345,7 +3327,6 @@ Pass,مقبول
 Pending Jobs,المهام المعلقة
 Pie,دائري
 pink,وردي
-Please click Edit on the Workspace for best results,"للحصول على أفضل النتائج، يلزم النقر على ""تعديل"" في مساحة العمل"
 Please create chart first,يلزم إنشاء المخطط أولا
 Please select Document Type first.,يلزم تحديد نوع المستند أولا.
 Please set the following documents in this Dashboard as standard first.,يلزم أولا تعيين المستندات التالية في تقارير ذكاء الأعمال هذه كمستندات قياسية.
@@ -3392,7 +3373,6 @@ Set Number of Backups,تعيين عدد النسخ الاحتياطية
 set {0} to,عيّن {0} إلى
 set {0} to {1} in row #{2},عيّن {0} إلى {1} في الصف #{2}
 Setting up Global Search documents.,جار إعداد مستندات البحث الشامل.
-Setting up your system,جار إعداد النظام
 Show Board,إظهار اللوحة
 Show First Document Tour,إظهار الجولة التعريفية للمستند الأول
 Show Form Tour,إظهار الجولة التعريفية للنموذج
@@ -3404,7 +3384,6 @@ Show Tour,عرض الجولة التعريفية
 Show Values over Chart,عرض القيم فوق المخطط
 Solid,مصمت
 Start Date Field,حقل تاريخ البدء
-starting the setup...,جار بدء الإعداد...
 Stats,الإحصاءات
 Stats Time Interval,الفاصل الزمني للإحصاءات
 submitted this document,اعتمد هذا المستند
@@ -3427,7 +3406,6 @@ Type Name,اسم النوع
 Unsupported file format: {0},صيغة الملف غير مدعومة: {0}
 Update Settings,تحديث الإعدادات
 updated {0},حدّث {0}
-Updating global settings,جار تحديث الإعدادات العامة
 Updating search index,جار تحديث فهرس البحث
 Updating {0},جار تحديث {0}
 URL,الرابط
@@ -3442,8 +3420,6 @@ visible_types must be a list,يجب أن تكون visible_types قائمة
 Visit Desktop,زيارة سطح المكتب
 What the recipient receives by email when this notification fires. Mirrors Title/Description by default; set these to make the email differ from the in-app text.,ما يتلقاه المستلم عبر البريد الإلكتروني عند إطلاق هذا الإشعار. يطابق العنوان والوصف افتراضيا؛ تعيين هذه الحقول يجعل البريد الإلكتروني مختلفا عن النص داخل التطبيق.
 Which view of the associated DocType should this shortcut take you to?,أي طريقة عرض لنوع المستند المرتبط ينتقل إليها هذا الاختصار؟
-Will be your login ID,يستخدم معرفا لتسجيل الدخول
-Workspace added to desktop,تمت إضافة مساحة العمل إلى سطح المكتب
 Wrapping up,جار الإنهاء
 X Field,حقل X
 Y Field,حقل Y
@@ -3458,7 +3434,6 @@ You don't have permission to print: {0},لا توجد صلاحية للطباع�
 You last edited this document,آخر تعديل على هذا المستند بواسطة المستخدم الحالي
 You need the Workspace Manager role to edit this workspace.,يلزم دور مدير مساحة العمل لتعديل مساحة العمل هذه.
 Your assignment on {0} {1} has been removed by {2},أزال {2} إسناد المستخدم في {0} {1}
-Your Country,الدولة
 {0} assigned a new task {1} {2} to you,أسند {0} مهمة جديدة {1} {2} إلى المستخدم
 {0} assigned {1}: {2},أسند {0} {1}: {2}
 {0} does not exist,{0} غير موجود
@@ -3550,7 +3525,6 @@ Message Examples,أمثلة الرسائل
 Minutes Offset,إزاحة الدقائق
 Missing Filters Required,عوامل تصفية مطلوبة مفقودة
 no failed attempts,لا توجد محاولات فاشلة
-"Not allowed to attach {0} document, please enable Allow Print For {0} in Print Settings","غير مسموح بإرفاق مستند {0}، ويلزم تمكين ""السماح بالطباعة لـ {0}"" في إعدادات الطباعة"
 Not Sent,لم يرسل
 Notification Message,رسالة الإشعار
 Notification Recipient,مستلم الإشعار
@@ -3899,7 +3873,6 @@ B3,B3
 B4,B4
 B5,B5
 B6,B6
-Both DocType and Name required,نوع المستند والاسم مطلوبان
 chrome,chrome
 Create New,إنشاء جديد
 Custom CSS,CSS مخصص
@@ -3935,7 +3908,6 @@ Letter Head Image,صورة الترويسة
 Letter Head in HTML,الترويسة بصيغة HTML
 Letter Head Scripts,البرامج النصية للترويسة
 Monospace,Monospace
-Name of the new Print Format,اسم تنسيق الطباعة الجديد
 No Preview,لا توجد معاينة
 No Printer is Available.,لا توجد طابعة متاحة.
 Please attach an image file to set HTML for Letter Head.,يلزم إرفاق ملف صورة لتعيين رمز HTML للترويسة.
@@ -3953,16 +3925,13 @@ Printer Mapping,مطابقة الطابعة
 Printer mapping not set.,لم يتم تعيين مطابقة الطابعة.
 Raw Commands,الأوامر الخام
 Refresh,إعادة تحميل
-Refresh Print Preview,إعادة تحميل معاينة الطباعة
 Remove Field,إزالة الحقل
 Right,يمين,alignment
 Scripts,البرامج النصية
 Section Heading,عنوان القسم
-Select a DocType to make a new format,تحديد نوع المستند لإنشاء تنسيق جديد
 Select Document Type,تحديد نوع المستند
 Select Network Printer,تحديد طابعة الشبكة
 Select Print Format,تحديد تنسيق الطباعة
-Select Print Format to Edit,تحديد تنسيق الطباعة المراد تعديله
 Select Table Columns for {0},تحديد أعمدة الجدول لـ {0}
 Send Email Print Attachments as PDF (Recommended),إرسال مرفقات الطباعة في البريد الإلكتروني بصيغة PDF (موصى به)
 Server IP,عنوان IP للخادم
@@ -3972,12 +3941,9 @@ Standard Print Style cannot be changed. Please duplicate to edit.,لا يمكن 
 Style Settings,إعدادات النمط
 Tabloid,Tabloid
 The following Header Script will add the current date to an element in 'Header HTML' with class 'header-content',"سيضيف البرنامج النصي التالي لرأس الصفحة التاريخ الحالي إلى عنصر في ""رأس HTML"" يحمل الفئة ""header-content""."
-Use the new Print Format Builder,استخدام منشئ تنسيق الطباعة الجديد
 Verdana,Verdana
 Will only be shown if section headings are enabled,لن يعرض إلا إذا كانت عناوين الأقسام مفعلة
 You can add dynamic properties from the document by using Jinja templating.,يمكن إضافة خصائص ديناميكية من المستند باستخدام قوالب Jinja.
- You are impersonating as another user., جلسة انتحال هوية مستخدم آخر نشطة.
-You are impersonating as another user.,جلسة انتحال هوية مستخدم آخر نشطة.
 """amended_from"" field must be present to do an amendment.","يجب أن يكون الحقل ""amended_from"" موجودًا لإجراء إعادة إصدار."
 1 month ago,منذ شهر
 1 week ago,منذ أسبوع
@@ -3989,10 +3955,8 @@ About,حول
 Add a {0} Chart,إضافة مخطط {0}
 Add attachment,إضافة مرفق
 Add Child,إضافة عنصر فرعي
-Add CSS,إضافة CSS
 Add multiple,إضافة متعددة
 Add new tab,إضافة علامة تبويب جديدة
-Add section above,إضافة قسم أعلاه
 Add section below,إضافة قسم أدناه
 Add Series Prefix,إضافة بادئة السلسلة
 Add to Dashboard,إضافة إلى تقارير ذكاء الأعمال
@@ -4014,7 +3978,6 @@ Archived Columns,الأعمدة المؤرشفة
 Are you sure you want to clear the assignments?,تأكيد مسح الإسنادات؟
 Are you sure you want to delete all {0} rows?,تأكيد حذف جميع الصفوف البالغ عددها {0}؟
 Are you sure you want to log out?,تأكيد تسجيل الخروج؟
-Are you sure you want to remove the {0} filter?,تأكيد إزالة عامل التصفية {0}؟
 Assign,إسناد
 Assign a user,إسناد إلى مستخدم
 Assign To,إسناد إلى
@@ -4026,13 +3989,11 @@ Attempting Connection to QZ Tray...,جار محاولة الاتصال بـ QZ T
 Attempting to launch QZ Tray...,جار محاولة تشغيل QZ Tray...
 Auto Repeat created for this document,تم إنشاء تكرار تلقائي لهذا المستند
 Automatically applied a filter for recent data. You can disable this behavior from the list view settings.,عامل تصفية للبيانات الحديثة مطبق تلقائيا. يمكن تعطيل هذا السلوك من إعدادات عرض القائمة.
-"Awesome, now try making an entry yourself",يمكن الآن إنشاء إدخال جديد
 B,مليار,Number system
 Back,رجوع
 Background Print (required for >25 documents),طباعة في الخلفية (مطلوبة لأكثر من 25 مستندًا)
 BCC,نسخة مخفية,Email Recipients
 Beginning with,يبدأ بـ
-Billing Contact,جهة اتصال الفوترة
 Blank Template,قالب فارغ
 Bulk Edit,التعديل الجماعي
 Bulk Edit {0},تعديل جماعي لـ {0}
@@ -4047,7 +4008,6 @@ Cannot remove ID field,لا يمكن إزالة حقل المعرّف
 Cannot submit {0}.,لا يمكن اعتماد {0}.
 Capture,التقاط
 Card Label,تسمية البطاقة
-Change Letter Head,تغيير الترويسة
 Check the Error Log for details.,التفاصيل متاحة في سجل الأخطاء.
 Checking one moment,جار التحقق
 Choose a block or continue typing,اختيار كتلة أو متابعة الكتابة
@@ -4078,9 +4038,7 @@ Could not generate PDF,تعذر إنشاء ملف PDF
 Count Customizations,تخصيصات العدد
 Create a new document,إنشاء مستند جديد,Description of a list view shortcut
 Create a new {0},إنشاء {0} جديد
-Create Letter Head,إنشاء ترويسة
 Create New,إنشاء جديد,Create a new document from list view
-Create Saved Filter,إنشاء عامل تصفية محفوظ
 Created By You,أنشأه المستخدم الحالي
 Creating {0},جار إنشاء {0}
 Ctrl + Up,Ctrl + السهم لأعلى
@@ -4125,7 +4083,6 @@ Drop files here,إفلات الملفات هنا
 Duplicate,إنشاء نسخة
 Duplicate current row,إنشاء نسخة من الصف الحالي
 Duplicate field,إنشاء نسخة من الحقل
-Duplicate Filter Name,اسم عامل تصفية مكرر
 Duplicate row,إنشاء نسخة من الصف
 Duplicate rows,إنشاء نسخة من الصفوف
 Duplicate {0} rows,إنشاء نسخة من {0} صفوف
@@ -4137,7 +4094,6 @@ Edit DocType,تعديل نوع المستند
 Edit DocType,تعديل نوع المستند,Button in list view menu
 Edit Filter,تعديل عامل التصفية
 Edit Filters,تعديل التصفية
-Edit Letter Head,تعديل الترويسة
 Edit Letter Head Footer,تعديل تذييل الترويسة
 Edit Number Card,تعديل بطاقة الرقم
 Edit Onboarding,تعديل الإعداد الأولي
@@ -4161,8 +4117,6 @@ Expand,توسيع
 Export all {0} rows?,هل تريد تصدير جميع الصفوف وعددها {0}؟
 Export not allowed. You need {0} role to export.,التصدير غير مسموح به. يلزم دور {0} للتصدير.
 Export {0} records,تصدير {0} سجلات
-Field Orientation (Left-Right),اتجاه الحقل (يسار-يمين)
-Field Orientation (Top-Down),اتجاه الحقل (من الأعلى إلى الأسفل)
 Field Template,قالب الحقل
 fieldname on the document e.g.,اسم الحقل في المستند، مثلًا
 File upload failed.,فشل رفع الملف.
@@ -4172,13 +4126,11 @@ Fiscal Year (requires ERPNext to be installed),السنة المالية (يتط
 Fit,احتواء
 Folder name should not include '/' (slash),يجب ألا يتضمن اسم المجلد '/' (شرطة مائلة)
 Follow,تتبع
-Followed by,يتتبعه
 Following fields have missing values,توجد قيم مفقودة في الحقول التالية
 Following fields have missing values:,توجد قيم مفقودة في الحقول التالية:
 Forum,المنتدى
 found,تم العثور عليها
 Frappe Framework Version,إصدار Frappe Framework
-Frappe Light,النمط الفاتح
 Frappe Support,دعم Frappe
 Function Based On,الدالة بناء على
 Further sub-groups can only be created under records marked as 'Group',"لا يمكن إنشاء مجموعات فرعية إضافية إلا ضمن السجلات المصنفة على أنها ""مجموعة"""
@@ -4191,17 +4143,10 @@ Go Back,رجوع
 Go to previous record,الانتقال إلى السجل السابق
 Google Drive,Google Drive
 h,س,Hours (Field: Duration)
-Heading 1,عنوان 1
-Heading 2,عنوان 2
-Heading 3,عنوان 3
-Heading 4,عنوان 4
-Heading 5,عنوان 5
-Heading 6,عنوان 6
 Home,الرئيسية
 ID (name),المعرّف (الاسم)
 Image View,عرض الصور
 Impersonated by {0},نفّذه {0} بانتحال الهوية
-Impersonating {0},انتحال هوية {0}
 Import Zip,استيراد ملف مضغوط
 "In {0}, {1} is required in every row.",في {0}، {1} مطلوب في كل صف.
 "In {0}, {1} is required in row {2}.",في {0}، {1} مطلوب في الصف {2}.
@@ -4224,7 +4169,6 @@ Invalid filter: {0},عامل تصفية غير صالح: {0}
 Is,يكون
 is disabled,معطّل
 is enabled,مفعّل
-Is Global,على مستوى النظام
 Is Group,مجموعة
 Jump to field,الانتقال إلى الحقل
 just now,قبل لحظات
@@ -4232,8 +4176,6 @@ Landscape,أفقي
 Last,الأخير
 Last Edited By You,آخر تعديل بواسطة المستخدم الحالي
 Last Edited By {0},آخر تعديل بواسطة {0}
-Let us continue with the onboarding,متابعة الإعداد الأولي
-Let's take you back to onboarding,العودة إلى الإعداد الأولي
 Liked by {0} people,أعجب به {0} أشخاص
 List View,طريقة العرض
 Load More Communications,تحميل المزيد من المراسلات,Form timeline
@@ -4241,7 +4183,6 @@ Loading...,جار التحميل...
 m,د,Minutes (Field: Duration)
 Make {0},إنشاء {0}
 Manage Billing,إدارة الفوترة
-Map Columns,ربط الأعمدة
 Menu,قائمة الأوامر
 Message clipped,تم اقتطاع الرسالة
 More Options,خيارات إضافية
@@ -4267,7 +4208,6 @@ Next Year,السنة التالية
 No documents found tagged with {0},لم يتم العثور على مستندات موسومة بـ {0}
 No editable fields available for bulk edit.,لا توجد حقول قابلة للتعديل متاحة للتعديل الجماعي.
 No Email Account,لا يوجد حساب بريد إلكتروني
-No email account associated with the User. Please add an account under User > Email Inbox.,لا يوجد حساب بريد إلكتروني مرتبط بالمستخدم. يلزم إضافة حساب ضمن المستخدم > صندوق الوارد.
 No Email Accounts Assigned,لم يتم إسناد أي حسابات بريد إلكتروني
 No Emails,لا توجد رسائل بريد إلكتروني
 No filters found,لم يتم العثور على عوامل تصفية
@@ -4293,7 +4233,6 @@ Note: Changing the Page Name will break previous URL to this page.,ملاحظة:
 Nothing to show,لا يوجد ما يعرض
 of,من
 "On {0}, {1} wrote:",في {0}، كتب {1}:
-Onboarding complete,اكتمل الإعداد الأولي
 Onboarding Name,اسم الإعداد الأولي
 Open Awesomebar,فتح شريط البحث
 Open Communication,فتح المراسلة
@@ -4301,7 +4240,6 @@ Open console,فتح وحدة التحكم
 Open Frappe CRM,فتح Frappe CRM
 Open Frappe Helpdesk,فتح Frappe Helpdesk
 Open Global Search,فتح البحث الشامل
-Open in a new tab,فتح في علامة تبويب جديدة
 Open Source applications for the web.,تطبيقات مفتوحة المصدر للويب.
 "Optionally, set the number of digits in the series using dot (.) followed by hashes (#). For example, '.####' means that the series will have four digits. Default is five digits.",اختياريًا، حدد عدد الأرقام في السلسلة باستخدام نقطة (.) متبوعة بعلامات (#). على سبيل المثال، '.####' تعني أن السلسلة ستتكون من أربعة أرقام. الافتراضي خمسة أرقام.
 Orientation,الاتجاه
@@ -4330,7 +4268,6 @@ Please specify,يلزم التحديد
 Please try again,يلزم إعادة المحاولة
 Portrait,عمودي
 Preparing Report,جار إعداد التقرير
-Prepend the template to the email message,إضافة القالب في بداية رسالة البريد الإلكتروني
 Press Alt Key to trigger additional shortcuts in Menu and Sidebar,الضغط على مفتاح Alt لتشغيل اختصارات إضافية في القائمة والشريط الجانبي
 Previous,السابق
 Previous,السابق,Go to previous slide
@@ -4373,7 +4310,6 @@ Save Report,حفظ التقرير
 Save the document to attach files.,يلزم حفظ المستند لإرفاق الملفات.
 Saving,جار الحفظ
 Saving,جار الحفظ,Freeze message while saving a document
-Saving Sidebar,جار حفظ الشريط الجانبي
 Saving...,جار الحفظ...
 Scan,مسح ضوئي
 Search properties...,ابحث في الخصائص...
@@ -4411,7 +4347,6 @@ Submit,اعتماد,Button in list view actions menu
 Submit,إرسال,Primary action in dialog
 Submit,إرسال,Primary action of prompt dialog
 Submit,إرسال,Submit password for Email Account
-Submit this document to complete this step.,يلزم اعتماد هذا المستند لإكمال هذه الخطوة.
 Submit this document to confirm,اعتماد هذا المستند للتأكيد
 Submit {0} documents?,اعتماد {0} مستندات؟,Title of confirmation dialog
 Submitted document cannot be converted back to draft while transitioning from <b>{0} State</b> to <b>{1} State</b>,لا يمكن إعادة المستند المعتمد إلى مسودة أثناء الانتقال من <b>حالة {0}</b> إلى <b>حالة {1}</b>
@@ -4431,7 +4366,6 @@ The document has been assigned to {0},تم إسناد المستند إلى {0}
 "The report may be too large to render in a single request. Narrow the filters and try again, or use Print and save as PDF from your browser.",قد يكون التقرير أكبر من أن يعرض في طلب واحد. يلزم تضييق عوامل التصفية وإعادة المحاولة، أو الطباعة والحفظ بصيغة PDF من المتصفح.
 The request could not be completed. Check your connection and try again.,تعذر إكمال الطلب. يلزم التحقق من الاتصال وإعادة المحاولة.
 Theme Changed,تم تغيير السمة
-There is nothing new to show you right now.,لا يوجد جديد لعرضه الآن.
 There was an error saving filters,حدث خطأ أثناء حفظ عوامل التصفية
 There were errors,حدثت أخطاء
 There were errors while creating the document. Please try again.,حدثت أخطاء أثناء إنشاء المستند. يلزم إعادة المحاولة.
@@ -4440,16 +4374,13 @@ This cannot be undone,لا يمكن التراجع عن هذا الإجراء
 "This document is already amended, you cannot ammend it again",هذا المستند معاد إصداره مسبقا، ولا يمكن إعادة إصداره مرة أخرى
 This feature is brand new and still experimental,هذه الميزة جديدة تمامًا وما زالت تجريبية
 This form has been modified after you have loaded it,طرأ تعديل على هذا النموذج بعد تحميله
-This is a background report. Please set the appropriate filters and then generate a new one.,هذا تقرير يعمل في الخلفية. يلزم تعيين عوامل التصفية المناسبة ثم إنشاء تقرير جديد.
 This is a snapshot report generated {0}.,هذا تقرير لقطة تم إنشاؤه {0}.
 This Kanban Board will be private,ستكون لوحة كانبان هذه خاصة
 This value is fetched from {0}'s {1} field,تجلب هذه القيمة من الحقل {1} في {0}
 to open Awesome Bar,لفتح شريط البحث الذكي
 to open Global Search,لفتح البحث الشامل
 Toggle Chart,تبديل المخطط
-Toggle Full Width,تبديل العرض
 Toggle Theme,تبديل السمة
-Total:,الإجمالي:
 Totals Row,صف الإجماليات
 Transaction,المعاملة
 Translations,الترجمات
@@ -4481,7 +4412,6 @@ View Documentation,عرض التوثيق
 Visit Frappe Support Portal,زيارة بوابة دعم Frappe
 Week of the year,الأسبوع من السنة
 Welcome to the {0} workspace,مساحة عمل {0}
-What's New,ما الجديد
 With Letter head,مع الترويسة
 Would you like to unpublish this comment? This means it will no longer be visible to website/portal users.,إلغاء نشر هذا التعليق؟ لن يكون مرئيا لمستخدمي الموقع الإلكتروني/البوابة.
 X Axis Field,حقل المحور X
@@ -4493,14 +4423,12 @@ You are not allowed to create columns,غير مسموح بإنشاء أعمدة
 You are not allowed to send emails related to this document,غير مسموح بإرسال رسائل البريد الإلكتروني المتعلقة بهذا المستند
 You are not connected to Internet. Retry after sometime.,لا يوجد اتصال بالإنترنت. يلزم إعادة المحاولة بعد قليل.
 You can also use variables in the series name by putting them between (.) dots,يمكن أيضا استخدام متغيرات في اسم السلسلة بوضعها بين نقطتين (.)
-You can continue with the onboarding after exploring this page,يمكن متابعة الإعداد الأولي بعد استكشاف هذه الصفحة
 You do not have enough permissions to access this resource. Please contact your manager to get access.,صلاحيات الوصول إلى هذا المورد غير كافية. يلزم التواصل مع المدير للحصول على صلاحية الوصول.
 You do not have permissions to cancel all linked documents.,لا توجد صلاحيات لإلغاء جميع المستندات المرتبطة.
 You last edited this,آخر تعديل من المستخدم الحالي
 You selected Draft or Cancelled documents,تتضمن المستندات المحددة مستندات مسودة أو ملغاة
 You submitted this document,اعتمد المستخدم الحالي هذا المستند,Form timeline
 You submitted this document {0},اعتمد المستخدم الحالي هذا المستند {0},Form timeline
-You unfollowed this document,ألغى المستخدم الحالي تتبع هذا المستند
 You've logged in as another user from another tab. Refresh this page to continue using system.,جرى تسجيل الدخول بمستخدم آخر من علامة تبويب أخرى. يلزم تحديث هذه الصفحة لمتابعة استخدام النظام.
 {0} added,تمت إضافة {0}
 {0} added 1 row to {1},أضاف {0} صفًا واحدًا إلى {1}
@@ -4549,11 +4477,6 @@ You've logged in as another user from another tab. Refresh this page to continue
 Accept Invitation,قبول الدعوة
 Back to Desk,العودة إلى المكتب
 CANCELLED,ملغى
-clear,مسح
-Click below to accept your invitation and get started.,قبول الدعوة والبدء عبر الزر أدناه.
-Click the button below to complete your registration and set a new password.,إكمال التسجيل وتعيين كلمة مرور جديدة عبر الزر أدناه.
-Click the button below to sign in to your account. This link will expire in {0} minutes.,تسجيل الدخول إلى الحساب عبر الزر أدناه. تنتهي صلاحية هذا الرابط خلال {0} دقيقة.
-Complete your registration,إكمال التسجيل
 Connection Success,تم الاتصال بنجاح
 Create Account,إنشاء حساب
 Ctrl+Enter to add comment,Ctrl+Enter لإضافة تعليق
@@ -4567,19 +4490,10 @@ Full name is required.,الاسم الكامل مطلوب.
 Have an account? Login,تسجيل الدخول إلى حساب موجود
 Hello,مرحبًا
 "Hello,",مرحبًا،
-"If you did not request a password reset, please ignore this email. Your password will remain unchanged.",في حال عدم طلب إعادة تعيين كلمة المرور، يمكن تجاهل هذه الرسالة. تبقى كلمة المرور دون تغيير.
-"If you did not request this code, you can safely ignore this email.",في حال عدم طلب هذا الرمز، يمكن تجاهل هذه الرسالة بأمان.
-"If you didn't request this link, you can ignore this email. Someone may have entered your email address by mistake.",في حال عدم طلب هذا الرابط، يمكن تجاهل هذه الرسالة. ربما أدخل شخص آخر عنوان البريد الإلكتروني عن طريق الخطأ.
-"If you think this is unauthorized, please change the Administrator password.",إذا لم يكن هذا الإجراء مصرحا به، يلزم تغيير كلمة مرور مسؤول النظام.
 "Invalid credentials, try again.",بيانات الاعتماد غير صحيحة. يلزم إعادة المحاولة.
 Invalid Email.,البريد الإلكتروني غير صالح.
-Invitation cancelled,تم إلغاء الدعوة
-Invitation expired,انتهت صلاحية الدعوة
-Log In to {0},تسجيل الدخول إلى {0}
-Log in to {0},تسجيل الدخول إلى {0}
 Message Sent,تم إرسال الرسالة
 No matching records. Search something new,لا توجد سجلات مطابقة. يلزم البحث بعبارة أخرى
-Or copy and paste this link:,أو نسخ الرابط التالي ولصقه:
 Password is required.,كلمة المرور مطلوبة.
 Please enter a valid email.,يلزم إدخال بريد إلكتروني صالح.
 Post,نشر
@@ -4591,16 +4505,8 @@ Switch To Desk,التبديل إلى المكتب
 Thank you,شكرًا
 Thank you for your email,وصل البريد الإلكتروني
 Thank you for your message,وصلت الرسالة
-Thanks,شكرًا
-Use the code below to complete your sign-in.,إكمال تسجيل الدخول باستخدام الرمز أدناه.
 Verification,التحقق
-Verification code,رمز التحقق
-Verifying...,جار التحقق...
 We have received a request for deletion of {0} data associated with: {1},ورد طلب بحذف بيانات {0} المرتبطة بـ: {1}
-We received a request to reset the password for your account. Click the button below to set a new password.,ورد طلب لإعادة تعيين كلمة مرور الحساب. تعيين كلمة مرور جديدة عبر الزر أدناه.
-You've been invited,دعوة للانضمام
-Your invitation to join {0} has been cancelled by the site administrator.,ألغى مسؤول الموقع الدعوة للانضمام إلى {0}.
-Your invitation to join {0} has expired.,انتهت صلاحية الدعوة للانضمام إلى {0}.
 Your login ID is:,معرف تسجيل الدخول:
 "Your query has been received. We will reply back shortly. If you have any additional information, please reply to this mail.",وصل الاستفسار، والرد قريبا. يمكن إرسال أي معلومات إضافية بالرد على هذه الرسالة.
 2 years ago,قبل سنتين
@@ -4635,7 +4541,6 @@ Nested set error. Please contact the Administrator.,خطأ في المجموعة
 No file attached,لا يوجد ملف مرفق
 Not a valid Comma Separated Value (CSV File),ملف قيم مفصولة بفواصل (CSV) غير صالح
 Operator must be one of {0},يجب أن يكون عامل التشغيل أحد {0}
-PDF generation failed,فشل إنشاء ملف PDF
 PDF generation failed because of broken image links,فشل إنشاء ملف PDF بسبب روابط صور معطلة
 Please check the filter values set for Dashboard Chart: {},يلزم التحقق من قيم التصفية المحددة لمخطط تقارير ذكاء الأعمال: {}
 Please ensure that your profile has an email address,يلزم وجود عنوان بريد إلكتروني في ملف التعريف
@@ -4746,7 +4651,6 @@ HTML for header section. Optional,HTML لقسم رأس الصفحة. اختيا�
 "If enabled, the web form can only be used with a <i>Key</i> from a corresponding <b>Web Form Request</b>.",عند التفعيل، لا يمكن استخدام نموذج الويب إلا بـ<i>مفتاح</i> من <b>طلب نموذج ويب</b> مطابق.
 "If this email is registered with us, a download link will be sent to it.",إذا كان هذا البريد الإلكتروني مسجلًا لدينا، فسيرسل إليه رابط التنزيل.
 "If you set this, this Item will come in a drop-down under the selected parent.",إذا عيّنت هذا، فسيظهر هذا العنصر في قائمة منسدلة تحت العنصر الرئيسي المحدد.
-Include Search in Top Bar,تضمين البحث في الشريط العلوي
 Introduce your company to the website visitor.,تعريف زوار الموقع الإلكتروني بالشركة.
 Invalid JSON,JSON غير صالح
 Invalid Web Form Request,طلب نموذج ويب غير صالح
@@ -4915,7 +4819,6 @@ Back to sign in,العودة إلى تسجيل الدخول
 Didn't receive the link?,لم يصل الرابط
 Get PDF,الحصول على ملف PDF
 Good,جيد
-Great!,ممتاز!
 Hi {0},مرحبًا {0}
 Invalid Login Token,رمز تسجيل الدخول غير صالح
 Invalid Password,كلمة مرور غير صالحة
@@ -4933,12 +4836,10 @@ Not allowed to print cancelled documents,لا يسمح بطباعة المستن
 Not allowed to print draft documents,لا يسمح بطباعة مسودات المستندات
 Not Found,غير موجود
 One Last Step,خطوة أخيرة
-Password set,تم تعيين كلمة المرور
 Passwords do not match,كلمتا المرور غير متطابقتين
 Please check your email.,يلزم مراجعة البريد الإلكتروني.
 Please confirm your action to {0} this document.,يلزم تأكيد الإجراء {0} على هذا المستند.
 "Please enter your email, we'll send you password reset link",يلزم إدخال البريد الإلكتروني لإرسال رابط إعادة تعيين كلمة المرور إليه
-Poor!,ضعيف!
 Revoke,إبطال
 Scan the QR Code and enter the resulting code displayed.,يلزم مسح رمز الاستجابة السريعة وإدخال الرمز الناتج المعروض.
 Sign Up,إنشاء حساب
@@ -4948,7 +4849,6 @@ Thank you for reaching out to us. We will get back to you at the earliest.,وص�
 There was an error building this page,حدث خطأ أثناء إنشاء هذه الصفحة
 This will log out {0} from all other devices,سيؤدي هذا إلى تسجيل خروج {0} من جميع الأجهزة الأخرى
 To enable it follow the instructions in the following link: {0},لتفعيله يلزم اتباع التعليمات في الرابط التالي: {0}
-Use minimum of 8 characters(case sensitive) with at least one number or special character.,يلزم استخدام 8 أحرف على الأقل (مع مراعاة حالة الأحرف) تتضمن رقما واحدا على الأقل أو رمزا خاصا.
 Use strong passwords.,يلزم استخدام كلمات مرور قوية.
 Your password has expired. Please set a new password.,انتهت صلاحية كلمة المرور. يلزم تعيين كلمة مرور جديدة.
  Rate, السعر
@@ -4970,11 +4870,8 @@ Your password has expired. Please set a new password.,انتهت صلاحية ك
 "<label class=""control-label"" style=""margin-bottom: 0px;"">Account Number Settings</label>","<label class=""control-label"" style=""margin-bottom: 0px;"">إعدادات رقم الحساب</label>"
 "<label class=""control-label"" style=""margin-bottom: 0px;"">Amount In Words</label>","<label class=""control-label"" style=""margin-bottom: 0px;"">المبلغ كتابة</label>"
 "<label class=""control-label"" style=""margin-bottom: 0px;"">Date Settings</label>","<label class=""control-label"" style=""margin-bottom: 0px;"">إعدادات التاريخ</label>"
-<li>Clearance date must be after cheque date for row(s): {0}</li>,<li>يجب أن يكون تاريخ المقاصة بعد تاريخ الشيك في الصفوف: {0}</li>
 "<li>Packed Item {0}: Required {1}, Available {2}</li>",<li>الصنف المعبأ {0}: المطلوب {1}، المتاح {2}</li>
-<li>Payment document required for row(s): {0}</li>,<li>مستند الدفع مطلوب في الصفوف: {0}</li>
 <p>Following {0}s doesn't belong to Company {1} :</p>,<p>العناصر التالية من {0} لا تنتمي إلى الشركة {1} :</p>
-<p>Please correct the following row(s):</p><ul>,<p>يلزم تصحيح الصفوف التالية:</p><ul>
 "<span class=""h4""><b>Reports &amp; Masters</b></span>","<span class=""h4""><b>التقارير والبيانات الرئيسية</b></span>"
 <strong>Grand Total:</strong> {0},<strong>الإجمالي الكلي:</strong> {0}
 <strong>Outstanding Amount:</strong> {0},<strong>المبلغ المستحق:</strong> {0}
@@ -5342,12 +5239,10 @@ Company and Posting Date is mandatory,الشركة وتاريخ الترحيل �
 Company Bank Account,الحساب البنكي للشركة
 Company Billing Address,عنوان الفوترة للشركة
 Company Contact Person,مسؤول التواصل في الشركة
-Company currencies of both the companies should match for Inter Company Transactions.,يجب أن تتطابق عملتا الشركتين في المعاملات بين الشركات.
 Company Tax ID,الرقم الضريبي للشركة
 Company {} does not match with POS Profile Company {},الشركة {} لا تطابق شركة ملف نقطة البيع {}
 Conditions will be applied on all the selected items combined. ,ستطبّق الشروط على جميع الأصناف المحددة مجتمعة. 
 Conditions will be applied on all the selected items combined.,ستطبّق الشروط على جميع الأصناف المحددة مجتمعة.
-Configure Chart of Accounts,إعداد دليل الحسابات
 Confirm before resetting posting date,التأكيد قبل إعادة ضبط تاريخ الترحيل
 Consider Accounting Dimensions,احتساب الأبعاد المحاسبية
 Consider for Tax Withholding ,احتساب الاستقطاع الضريبي 
@@ -5409,7 +5304,6 @@ Creditors,الدائنون
 Cumulative Threshold,الحد التراكمي
 Currency can not be changed after making entries using some other currency,لا يمكن تغيير العملة بعد إجراء قيود بعملة أخرى
 Currency Exchange,صرف العملات
-Currency filters are currently unsupported in Custom Financial Report.,لا تدعم التقارير المالية المخصصة حاليًا عوامل تصفية العملات.
 Currency for {0} must be {1},يجب أن تكون عملة {0} هي {1}
 Current Invoice End Date,تاريخ انتهاء الفاتورة الحالية
 Current Invoice Start Date,تاريخ بدء الفاتورة الحالية
@@ -5673,7 +5567,6 @@ GL Entry,قيد دفتر الأستاذ
 GL Entry Processing Status,حالة معالجة قيد دفتر الأستاذ
 Go to <a href='/banking/statement-importer' target='_blank' style='text-decoration: underline;'>Bank Statement Importer</a> in the Banking module to use this importer.,يلزم الانتقال إلى <a href='/banking/statement-importer' target='_blank' style='text-decoration: underline;'>أداة استيراد كشوف الحساب البنكية</a> في وحدة الخدمات البنكية لاستخدام أداة الاستيراد هذه.
 Go to the <a href='/banking' target='_blank' style='text-decoration: underline;'>Banking module</a> to setup this rule.,يلزم الانتقال إلى <a href='/banking' target='_blank' style='text-decoration: underline;'>وحدة الخدمات البنكية</a> لإعداد هذه القاعدة.
-Grand Total (Company Currency,الإجمالي الكلي (عملة الشركة
 Grand Total (Company Currency),الإجمالي الكلي (عملة الشركة)
 Grand Total (Transaction Currency),الإجمالي الكلي (عملة المعاملة)
 Grand Total must match sum of Payment References,يجب أن يطابق الإجمالي الكلي مجموع مراجع الدفع
@@ -5691,7 +5584,6 @@ Group by Voucher,تجميع حسب السند
 Group same items,دمج الأصناف المكررة في صف واحد
 Has Item Scanned,تم مسح الصنف ضوئيًا
 Header Text,نص الرأس
-Heads (or groups) against which Accounting Entries are made and balances are maintained.,البنود (أو المجموعات) التي تسجّل عليها القيود المحاسبية وتحفظ أرصدتها.
 Hidden Line (Internal Use Only),سطر مخفي (مقصور على الاستخدام الداخلي)
 Hidden list maintaining the list of contacts linked to Shareholder,قائمة مخفية تحتفظ بجهات الاتصال المرتبطة بالمساهم
 Hide If Zero,إخفاء إذا كان صفرًا
@@ -5905,7 +5797,6 @@ Max discount allowed for item: {0} is {1}%,الحد الأقصى للخصم ال
 Max Qty,الحد الأقصى للكمية
 Merge Progress,تقدم الدمج
 Merge similar Account Heads,دمج بنود الحسابات المتشابهة
-"Merging is only possible if following properties are same in both records. Is Group, Root Type, Company and Account Currency",لا يمكن الدمج إلا إذا تطابقت الخصائص التالية في السجلين: هل هو مجموعة، والنوع الرئيسي، والشركة، وعملة الحساب
 Method '{0}' must be whitelisted and permit GET requests,يجب أن تكون الطريقة '{0}' مدرجة في القائمة المسموح بها وأن تسمح بطلبات GET
 Method {0} must permit GET requests,يجب أن تسمح الطريقة {0} بطلبات GET
 Min amount cannot be greater than max amount.,لا يمكن أن يكون الحد الأدنى للمبلغ أكبر من الحد الأقصى للمبلغ.
@@ -6222,7 +6113,6 @@ Pre Sales,ما قبل البيع
 Prepaid Expenses,المصروفات المدفوعة مقدمًا
 Prevent Sales Invoice when Customer is Overdue,منع فاتورة المبيعات عند تأخر العميل في السداد
 Previous Financial Year is not closed,السنة المالية السابقة غير مقفلة
-"Previous Year is not closed, please close it first",السنة السابقة غير مقفلة، ويلزم إقفالها أولا
 Price Discount Scheme,خطة خصم السعر
 Price Discount Slabs,شرائح خصم السعر
 Price List & Currency,قائمة الأسعار والعملة
@@ -6370,7 +6260,6 @@ Reposting in the background.,إعادة الترحيل جارية في الخل�
 Reposting is still in progress in background.,لا تزال إعادة الترحيل جارية في الخلفية.
 Reposting Status,حالة إعادة الترحيل
 Reposting {0} {1},إعادة ترحيل {0} {1}
-Represents a Financial Year. All accounting entries and other major transactions are tracked against the Fiscal Year.,تمثل سنة مالية. تتابع جميع القيود المحاسبية والمعاملات الرئيسية الأخرى حسب السنة المالية.
 Requested,مطلوب
 Resend Payment Email,إعادة إرسال رسالة الدفع بالبريد الإلكتروني
 Resolved,تمت المعالجة
@@ -6392,7 +6281,6 @@ Reverse Journal Entry,عكس قيد اليومية
 Reverse {0} already available in draft status: {1},يوجد عكس {0} مسبقًا بحالة مسودة: {1}
 Reversing Journals...,جار عكس قيود اليومية...
 Review Accounts Settings,مراجعة إعدادات الحسابات
-Review Chart of Accounts,مراجعة دليل الحسابات
 Revise Budget,تعديل الموازنة
 Revision cancelled,تم إلغاء التعديل
 Revision Of,تعديل لـ
@@ -6554,10 +6442,7 @@ Source of Funds (Liabilities),مصدر الأموال (المطلوبات)
 Source Warehouse,المستودع المصدر
 Stale Days,أيام التقادم
 Stale Days should start from 1.,يجب أن تبدأ أيام التقادم من 1.
-"Standard tax template that can be applied to all Purchase Transactions. This template can contain a list of tax heads and also other expense heads like ""Shipping"", ""Insurance"", ""Handling"", etc.","قالب ضريبي قياسي يمكن تطبيقه على جميع معاملات الشراء. يحتوي هذا القالب على قائمة ببنود الضرائب، بالإضافة إلى بنود مصروفات أخرى مثل ""الشحن"" و""التأمين"" و""المناولة"" وغيرها."
-"Standard tax template that can be applied to all Sales Transactions. This template can contain a list of tax heads and also other expense/income heads like ""Shipping"", ""Insurance"", ""Handling"" etc.","قالب ضريبي قياسي يمكن تطبيقه على جميع معاملات البيع. يحتوي هذا القالب على قائمة ببنود الضرائب، بالإضافة إلى بنود أخرى للمصروفات/الإيرادات مثل ""الشحن"" و""التأمين"" و""المناولة"" وغيرها."
 Start Date cannot be after End Date,لا يمكن أن يكون تاريخ البدء بعد تاريخ الانتهاء
-Start Date should be lower than End Date,يجب أن يكون تاريخ البدء قبل تاريخ الانتهاء
 Start Reposting,بدء إعادة الترحيل
 Start Year,سنة البداية
 Start Year and End Year are mandatory,سنة البداية وسنة النهاية إلزاميتان
@@ -6643,7 +6528,6 @@ The amount of {0} set in this payment request is different from the calculated a
 The bank account is disabled. Please enable it,الحساب البنكي معطل. يلزم تفعيله
 The bank account is not a company account. Please select a company account,الحساب البنكي ليس حساب شركة. يلزم تحديد حساب شركة
 The closing balance {0} of the Stock Asset accounts does not match the closing value {1} of the Stock Balance report as on {2}. Resolve the difference using the Stock Ledger Variance report before closing the period.,الرصيد الختامي {0} لحسابات أصول المخزون لا يطابق القيمة الختامية {1} في تقرير رصيد المخزون بتاريخ {2}. يلزم معالجة الفرق باستخدام تقرير فروقات دفتر أستاذ المخزون قبل إقفال الفترة.
-The currency of invoice {} ({}) is different from the currency of this dunning ({}).,عملة الفاتورة {} ({}) تختلف عن عملة هذه المطالبة بالسداد ({}).
 The field Asset Account cannot be blank,لا يمكن أن يكون حقل حساب الأصل فارغًا
 The field Equity/Liability Account cannot be blank,لا يمكن أن يكون حقل حساب حقوق الملكية / المطلوبات فارغًا
 The field From Shareholder cannot be blank,لا يمكن أن يكون حقل (من المساهم) فارغا
@@ -6658,7 +6542,6 @@ The following vouchers are not submitted: {0},السندات التالية غي
 The last account row must not have any debit or credit amounts set.,يجب ألا يحتوي صف الحساب الأخير على أي مبالغ مدينة أو دائنة.
 The number of shares and the share numbers are inconsistent,عدد الأسهم وأرقام الأسهم غير متسقة
 The original invoice should be consolidated before or along with the return invoice.,يجب توحيد الفاتورة الأصلية قبل فاتورة الإرجاع أو معها.
-The parent account {0} does not exists in the uploaded template,الحساب الرئيسي {0} غير موجود في القالب المرفوع
 The Payment Term at row {0} is possibly a duplicate.,قد يكون شرط الدفع في الصف {0} مكررًا.
 "The percentage you are allowed to bill more against the amount ordered. For example, if the order value is $100 for an item and tolerance is set as 10%, then you are allowed to bill up to $110 ",النسبة المئوية المسموح بفوترتها زيادة على المبلغ المطلوب. مثال: إذا كانت قيمة الطلب $100 لصنف ما ونسبة السماح 10%، فيسمح بالفوترة حتى $110 
 "The percentage you are allowed to bill more against the amount ordered. For example, if the order value is $100 for an item and tolerance is set as 10%, then you are allowed to bill up to $110",النسبة المئوية المسموح بفوترتها زيادة على المبلغ المطلوب. مثال: إذا كانت قيمة الطلب $100 لصنف ما ونسبة السماح 10%، فيسمح بالفوترة حتى $110
@@ -6694,7 +6577,6 @@ Tip: Select report lines to view their accounts,تلميح: تحديد بنود 
 To cancel a {} you need to cancel the POS Closing Entry {}.,لإلغاء {} يجب إلغاء قيد إقفال نقطة البيع {}.
 To cancel this Sales Invoice you need to cancel the POS Closing Entry {}.,لإلغاء فاتورة المبيعات هذه يجب إلغاء قيد إقفال نقطة البيع {}.
 To create a Payment Request reference document is required,لإنشاء طلب صرف، المستند المرجعي مطلوب
-To Date cannot be less than From Date,لا يمكن أن يكون (إلى تاريخ) قبل (من تاريخ)
 To Date should be within the Fiscal Year. Assuming To Date = {0},يجب أن يكون (إلى تاريخ) ضمن السنة المالية. بافتراض (إلى تاريخ) = {0}
 To Folio No,إلى رقم السجل
 "To include tax in row {0} in Item rate, taxes in rows {1} must also be included",لتضمين الضريبة في الصف {0} في سعر الصنف، يجب أيضًا تضمين الضرائب في الصفوف {1}
@@ -6768,7 +6650,6 @@ Unreconcile Payment Entries,إلغاء تسوية سندات الدفع
 Unreconcile Transaction,إلغاء تسوية المعاملة
 Unreconciled Entries,القيود غير المسواة
 Unset Matched Payment Request,إلغاء تعيين طلب الصرف المطابق
-Unsupported Feature,ميزة غير مدعومة
 UOM Conversion Factor,معامل تحويل وحدة القياس
 Update Auto Repeat Reference,تحديث مرجع التكرار التلقائي
 Update Billed Amount in Delivery Note,تحديث المبلغ المفوتر في سند التسليم
@@ -6794,7 +6675,6 @@ Valid from and valid upto fields are mandatory for the cumulative,"حقلا ""ص
 Valid From must be after {0} as last GL Entry against the cost center {1} posted on this date,"يجب أن يكون ""صالح من"" بعد {0} لأن آخر قيد في دفتر الأستاذ مقابل مركز التكلفة {1} رحّل في هذا التاريخ"
 Valuation rate for the item as per Sales Invoice (Only for Internal Transfers),سعر تقييم الصنف وفقًا لفاتورة المبيعات (يقتصر على التحويلات الداخلية)
 Value After Depreciation,القيمة بعد الإهلاك
-Value of New Capitalized Asset,قيمة الأصل المرسمل الجديد
 Value of Scrapped Asset,قيمة الأصل المخرّد
 variance,فرق
 Variant {0} and its template {1} cannot both be added to the same Pricing Rule,لا يمكن إضافة المتغير {0} وقالبه {1} معًا إلى قاعدة التسعير نفسها
@@ -6921,7 +6801,6 @@ Asset Capitalization Stock Item,صنف المخزون في رسملة الأصو
 Asset capitalized after Asset Capitalization {0} was submitted,رسمل الأصل بعد اعتماد رسملة الأصل {0}
 Asset created,أنشئ الأصل
 Asset created after being split from Asset {0},أنشئ الأصل بعد فصله عن الأصل {0}
-Asset deleted,حذف الأصل
 Asset Depreciation Schedule,جدول إهلاك الأصل
 Asset Depreciation Schedule for Asset {0} and Finance Book {1} is not using shift based depreciation,جدول إهلاك الأصل للأصل {0} والدفتر المالي {1} لا يستخدم الإهلاك القائم على الورديات
 Asset Depreciation Schedule not found for Asset {0} and Finance Book {1},لم يعثر على جدول إهلاك الأصل للأصل {0} والدفتر المالي {1}
@@ -6956,7 +6835,6 @@ Asset {0} is not submitted. Please submit the asset before proceeding.,لم يع
 Asset {0} must be submitted,يجب اعتماد الأصل {0}
 Asset's depreciation schedule updated after Asset Shift Allocation {0},حدّث جدول إهلاك الأصل بعد تخصيص ورديات الأصل {0}
 Asset's value adjusted after submission of Asset Value Adjustment {0},عدلت قيمة الأصل بعد اعتماد تعديل قيمة الأصل {0}
-Assets Setup,إعداد الأصول
 Assign to Name,اسم المكلف
 Available For Use Date,تاريخ الإتاحة للاستخدام
 Available for Use Date,تاريخ الإتاحة للاستخدام
@@ -7128,7 +7006,6 @@ Work In Progress,أعمال تحت التنفيذ
 Written Down Value,القيمة الدفترية المتناقصة
 You can also set default CWIP account in Company {},يمكن أيضا تعيين حساب الأعمال الرأسمالية تحت التنفيذ الافتراضي في الشركة {}
 you must select Capital Work in Progress Account in accounts table,يجب تحديد حساب الأعمال الرأسمالية تحت التنفيذ في جدول الحسابات
-{0} asset cannot be transferred,لا يمكن نقل الأصل {0}
 {0} is in Draft. Submit it before creating the Asset.,{0} في وضع المسودة. يلزم اعتماده قبل إنشاء الأصل.
 1 invoice,فاتورة واحدة
 Accept Matching Rule,قبول قاعدة المطابقة
@@ -7556,7 +7433,6 @@ Blanket Order Rate,سعر الأمر الإطاري
 Blanket Orders,الأوامر الإطارية
 Block Supplier,حظر المورد
 BOM Detail No,رقم تفاصيل قائمة المواد
-Buying Setup,إعداد المشتريات
 "By default, the Supplier Name is set as per the Supplier Name entered. If you want Suppliers to be named by a <a href='https://docs.erpnext.com/docs/user/manual/en/setting-up/settings/naming-series' target='_blank'>Naming Series</a> choose the 'Naming Series' option.",افتراضيا، يعين اسم المورد وفق اسم المورد المدخل. لتسمية الموردين باستخدام <a href='https://docs.erpnext.com/docs/user/manual/en/setting-up/settings/naming-series' target='_blank'>سلسلة الترقيم</a> يلزم اختيار الخيار 'سلسلة الترقيم'.
 Categorize by Item,التصنيف حسب الصنف
 Caution,تنبيه
@@ -7570,7 +7446,6 @@ Could not solve weighted score function. Make sure the formula is valid.,تعذ�
 Create Item,إنشاء صنف
 Create Purchase Invoice,إنشاء فاتورة مشتريات
 Create Supplier,إنشاء مورد
-Create supplier,إنشاء مورد
 Create Supplier Quotation,إنشاء عرض سعر المورد
 Created {0} scorecards for {1} between:,أنشئت {0} بطاقة أداء لـ {1} بين:
 Creating Stock Entry,جار إنشاء حركة مخزون
@@ -7629,7 +7504,6 @@ Item {0}: Ordered qty {1} {2} exceeds the minimum order qty {3} {2} by {4} {2} d
 Item-wise Purchase History,سجل المشتريات حسب الصنف
 Items & Pricing,الأصناف والتسعير
 Items To Be Requested,الأصناف المطلوب طلبها
-Items to Order and Receive,الأصناف للطلب والاستلام
 Last Purchase Rate,آخر سعر شراء
 Lead Time (Days),مدة التوريد (أيام)
 Link to Material Request,ربط بطلب المواد
@@ -7709,7 +7583,6 @@ Returned Quantity,الكمية المرتجعة
 Review Buying Settings,مراجعة إعدادات المشتريات
 RFQ and Purchase Order Settings,إعدادات طلب عرض السعر وأمر الشراء
 RFQs are not allowed for {0} due to a scorecard standing of {1},لا يسمح بطلبات عروض الأسعار لـ {0} بسبب تصنيف بطاقة الأداء {1}
-Row #{0}: BOM is not specified for subcontracting item {0},الصف #{0}: لم تحدّد قائمة المواد لصنف التعاقد من الباطن {0}
 Row #{0}: Default BOM not found for FG Item {1},الصف #{0}: لم يعثر على قائمة المواد الافتراضية لصنف المنتج التام {1}
 Row #{0}: Finished Good Item is not specified for service item {1},الصف #{0}: لم يحدّد صنف المنتج التام للصنف الخدمي {1}
 Row #{0}: Finished Good Item Qty can not be zero,الصف #{0}: لا يمكن أن تكون كمية صنف المنتج التام صفرًا
@@ -7833,7 +7706,6 @@ Billed,مفوتر
 Cannot cancel this document as it is linked with the submitted asset {asset_link}. Please cancel the asset to continue.,لا يمكن إلغاء هذا المستند لأنه مرتبط بالأصل المعتمد {asset_link}. يلزم إلغاء الأصل للمتابعة.
 Cannot cancel this Manufacturing Stock Entry as quantity of Finished Good produced cannot be less than quantity delivered in the linked Subcontracting Inward Order.,لا يمكن إلغاء حركة مخزون التصنيع هذه لأن كمية المنتج التام المنتجة لا يمكن أن تكون أقل من الكمية المسلّمة في أمر التعاقد من الباطن الوارد المرتبط.
 Cannot delete an item which has been ordered,لا يمكن حذف صنف تم طلبه
-"Cannot find a default warehouse for item {0}. Please select one in the Update Items dialog, or set a default in the Item Master or in Stock Settings.",تعذر العثور على مستودع افتراضي للصنف {0}. يلزم اختيار مستودع في مربع حوار تحديث الأصناف، أو تحديد مستودع افتراضي في البيانات الرئيسية للصنف أو في إعدادات المخزون.
 Cannot update rate as item {0} is already ordered or purchased against this quotation,لا يمكن تحديث السعر لأن الصنف {0} تم طلبه أو شراؤه مسبقًا مقابل عرض السعر هذا
 Company Address is missing. You don't have permission to create an Address. Please contact your System Manager.,عنوان الشركة غير موجود. لا توجد صلاحية لإنشاء عنوان. يلزم التواصل مع مدير النظام.
 Conversion factor for item {0} has been reset to 1.0 as the uom {1} is same as stock uom {2}.,تمت إعادة تعيين معامل التحويل للصنف {0} إلى 1.0 لأن وحدة القياس {1} هي نفسها وحدة قياس المخزون {2}.
@@ -7958,7 +7830,6 @@ Row {0}: Item {1} must be a subcontracted item.,الصف {0}: يجب أن يكو
 Row {0}: Item {1} must be linked to a {2}.,الصف {0}: يجب ربط الصنف {1} بـ {2}.
 Row {0}: Item {1}'s quantity cannot be higher than the available quantity.,الصف {0}: لا يمكن أن تكون كمية الصنف {1} أعلى من الكمية المتاحة.
 Row {0}: Please select a BOM for Item {1}.,الصف {0}: يلزم تحديد قائمة المواد للصنف {1}.
-Row {0}: Please select an active BOM for Item {1}.,الصف {0}: يلزم تحديد قائمة مواد نشطة للصنف {1}.
 Row {0}: Please select an valid BOM for Item {1}.,الصف {0}: يلزم تحديد قائمة مواد صالحة للصنف {1}.
 Row {0}: user has not applied the rule {1} on the item {2},الصف {0}: لم يطبق المستخدم القاعدة {1} على الصنف {2}
 Row {0}: {1} {2} cannot be same as {3} (Party Account) {4},الصف {0}: {1} {2} لا يمكن أن يكون هو نفسه {3} (حساب الطرف) {4}
@@ -8012,7 +7883,6 @@ You don't have permission to update this document. Please contact your System Ma
 {field_label} is mandatory for sub-contracted {doctype}.,{field_label} إلزامي لـ {doctype} المتعاقد عليه من الباطن.
 {item_name}'s Sample Size ({sample_size}) cannot be greater than the Accepted Quantity ({accepted_quantity}),لا يمكن أن يكون حجم العينة لـ {item_name} ({sample_size}) أكبر من الكمية المقبولة ({accepted_quantity})
 {ref_doctype} {ref_name} status is {status}.,حالة {ref_doctype} {ref_name} هي {status}.
-{} has submitted assets linked to it. You need to cancel the assets to create purchase return.,لدى {} أصول معتمدة مرتبطة به. يجب إلغاء الأصول لإنشاء مرتجع المشتريات.
 'Verification Link Expiry Duration' must be between 15 to 60 minutes.,يجب أن تكون 'مدة انتهاء صلاحية رابط التحقق' بين 15 و60 دقيقة.
 11-50,11-50
 201-500,201-500
@@ -8100,8 +7970,6 @@ Holiday List - {0} is not valid for current date.,قائمة العطلات - {0
 "In Minutes (min: 15 mins, max: 60 mins)",بالدقائق (الحد الأدنى: 15 دقيقة، الحد الأقصى: 60 دقيقة)
 "In row {0} of Appointment Booking Slots: ""To Time"" must be later than ""From Time"".","في الصف {0} من فترات حجز المواعيد: يجب أن يكون ""إلى وقت"" بعد ""من وقت""."
 Industry,القطاع
-"Keep Track of Sales Campaigns. Keep track of Leads, Quotations, Sales Order etc from Campaigns to gauge Return on Investment. ",متابعة حملات المبيعات، وما يرتبط بها من عملاء محتملين وعروض أسعار وأوامر بيع وغيرها، لتقييم عائد الاستثمار.
-"Keep Track of Sales Campaigns. Keep track of Leads, Quotations, Sales Order etc from Campaigns to gauge Return on Investment.",متابعة حملات المبيعات، وما يرتبط بها من عملاء محتملين وعروض أسعار وأوامر بيع وغيرها، لتقييم عائد الاستثمار.
 Lapsed,منتهي
 Last Communication,آخر مراسلة
 Last Communication Date,تاريخ آخر مراسلة
@@ -8183,7 +8051,6 @@ Skype ID,معرّف Skype
 Success Redirect URL,رابط إعادة التوجيه عند النجاح
 The Campaign '{0}' already exists for the {1} '{2}',الحملة '{0}' موجودة بالفعل لـ {1} '{2}'
 The difference between from time and To Time must be a multiple of Appointment,يجب أن يكون الفرق بين من وقت وإلى وقت من مضاعفات مدة الموعد
-"This module is scheduled for deprecation and will be completely removed in version 17, please use <a href=""https://frappe.io/crm"">Frappe CRM</a> instead.","هذه الوحدة مقررة للإيقاف وستزال كليا في الإصدار 17، والبديل هو <a href=""https://frappe.io/crm"">Frappe CRM</a>."
 To Date is mandatory,إلى تاريخ إلزامي
 Unfulfilled,غير منفذ
 Unverified,غير متحقق منه
@@ -8222,7 +8089,6 @@ sandbox,بيئة الاختبار
 There was an error updating Bank Account {} while linking with Plaid.,حدث خطأ أثناء تحديث الحساب البنكي {} أثناء الربط مع Plaid.
 Add Items in the Purpose Table,إضافة الأصناف في جدول الأغراض
 Breakdown,عطل
-Cancel Material Visits {0} before cancelling this Maintenance Visit,يلزم إلغاء زيارات المواد {0} قبل إلغاء زيارة الصيانة هذه
 Completion Status,حالة الإكمال
 Fully Completed,مكتمل بالكامل
 Item Reference,مرجع الصنف
@@ -8241,7 +8107,6 @@ Please save first,يلزم الحفظ أولا
 Please select item code,يلزم تحديد رمز الصنف
 Please select Start Date and End Date for Item {0},يلزم تحديد تاريخ البدء وتاريخ الانتهاء للصنف {0}
 "Reference: {0}, Item Code: {1} and Customer: {2}",المرجع: {0}، رمز الصنف: {1} والعميل: {2}
-"Row {0}: To set {1} periodicity, difference between from and to date must be greater than or equal to {2}",الصف {0}: لتعيين دورية {1}، يجب أن يكون الفرق بين تاريخي البداية والنهاية أكبر من أو يساوي {2}
 Scheduled Date,تاريخ الجدولة
 Serial No {0} does not belong to Item {1},الرقم التسلسلي {0} لا ينتمي إلى الصنف {1}
 Serial No {0} does not exist,الرقم التسلسلي {0} غير موجود
@@ -8297,8 +8162,6 @@ as a percentage of finished item quantity,كنسبة مئوية من كمية ا
 "As there are sufficient Sub Assembly Items, Work Order is not required for Warehouse {0}.",نظرًا لوجود أصناف تجميع فرعي كافية، فإن أمر العمل غير مطلوب للمستودع {0}.
 Assembly Items,أصناف التجميع
 Assign Job to Employee,إسناد العمل إلى الموظف
-At row {0}: Parent Row No cannot be set for item {1},في الصف {0}: لا يمكن تعيين رقم الصف الرئيسي للصنف {1}
-At row {0}: set Parent Row No for item {1},في الصف {0}: يلزم تعيين رقم الصف الرئيسي للصنف {1}
 Available Qty at Source Warehouse,الكمية المتاحة في المستودع المصدر
 Available Qty at WIP Warehouse,الكمية المتاحة في مستودع الإنتاج تحت التشغيل
 Backflush Materials From WIP Warehouse,الصرف التلقائي للمواد من مستودع الإنتاج تحت التشغيل
@@ -8310,7 +8173,6 @@ Base Hour Rate(Company Currency),تكلفة الساعة الأساسية (عم�
 Base Rate,السعر الأساسي
 Based On Document,بناء على المستند
 Batch No.,رقم التشغيلة
-Batch not created for item {} since it does not have a batch series.,لم تنشأ تشغيلة للصنف {} لأنه لا يحتوي على سلسلة ترقيم للتشغيلات.
 Batch Size,حجم التشغيلة
 Bill of Materials,قائمة المواد
 BIN Qty,كميات المستودع
@@ -8321,12 +8183,10 @@ BOM 2,قائمة المواد 2
 BOM Comparison Tool,أداة مقارنة قوائم المواد
 BOM Configuration,تهيئة قائمة المواد
 BOM Creator Item,صنف منشئ قائمة المواد
-BOM Creator Item with name {0} does not exist,صنف منشئ قائمة المواد بالاسم {0} غير موجود
 BOM Explosion Item,صنف قائمة المواد المفصلة
 BOM ID,معرف قائمة المواد
 BOM No,رقم قائمة المواد
 BOM Operations Time,وقت عمليات قائمة المواد
-BOM recursion: {0} cannot be child of {1},تكرار قائمة المواد: {0} لا يمكن أن يكون تابعًا لـ {1}
 BOM recursion: {1} cannot be parent or child of {0},تكرار قائمة المواد: لا يمكن أن يكون {1} رئيسيًا أو فرعيًا لـ {0}
 BOM Search,البحث في قوائم المواد
 BOM Secondary Item,الصنف الثانوي لقائمة المواد
@@ -8341,8 +8201,6 @@ BOM Website Operation,عملية قائمة المواد على الموقع ا�
 BOM {0} must be active,يجب أن تكون قائمة المواد {0} نشطة
 BOM {0} must be submitted,يجب أن تكون قائمة المواد {0} معتمدة
 BOM {0} not found for the item {1},لم يعثر على قائمة المواد {0} للصنف {1}
-BOMs creation failed,تعذر إنشاء قوائم المواد
-"BOMs creation has been enqueued, kindly check the status after some time",أضيف إنشاء قوائم المواد إلى قائمة الانتظار، ويلزم التحقق من الحالة بعد فترة
 Bucket Size,حجم الفترة الزمنية
 Build All?,تصنيع الكل؟
 Buildable Qty,الكمية القابلة للتصنيع
@@ -8367,7 +8225,6 @@ Completed Quantity cannot be negative,لا يمكن أن تكون الكمية �
 Completed quantity cannot be negative.,لا يمكن أن تكون الكمية المكتملة سالبة.
 Completed Time,وقت الإكمال
 "Completed, Pending and Process Loss quantities must add up to this.",يجب أن يساوي مجموع الكميات المكتملة والمعلقة وفاقد العملية هذه القيمة.
-"Completed, Process Loss or Pending Qty is required for Job Card {0}, please start and complete the job card before submission",الكمية المكتملة أو فاقد العملية أو الكمية المعلقة مطلوبة لبطاقة العمل {0}، ويلزم بدء بطاقة العمل وإكمالها قبل الاعتماد
 Components,المكونات
 Consider Minimum Order Qty,احتساب الحد الأدنى لكمية الطلب
 Consider Projected Qty in Calculation,احتساب الكمية المتوقعة في العمليات الحسابية
@@ -8384,13 +8241,11 @@ Cost Configuration,تهيئة التكلفة
 Cost of Poor Quality Report,تقرير تكلفة الجودة الرديئة
 Costing,احتساب التكلفة
 Create Bill of Materials,إنشاء قائمة المواد
-Create Finished Good,إنشاء منتج تام
 Create Finished Goods,إنشاء المنتجات التامة
 Create Job Card based on Batch Size,إنشاء بطاقة عمل بناء على حجم التشغيلة
 Create MPS,إنشاء جدول الإنتاج الرئيسي
 Create Operation,إنشاء عملية
 Create Operations,إنشاء العمليات
-Create Raw Material,إنشاء مادة خام
 Create Raw Materials,إنشاء المواد الخام
 Create Work Order,إنشاء أمر العمل
 Currency of the price list {0} must be {1} or {2},يجب أن تكون عملة قائمة الأسعار {0} هي {1} أو {2}
@@ -8410,11 +8265,9 @@ Disassemble Order,أمر التفكيك
 Disassemble Qty cannot be less than or equal to <b>0</b>.,لا يمكن أن تكون كمية التفكيك أقل من <b>0</b> أو مساوية له.
 Do Not Explode,عدم التفصيل
 Do you want to submit the material request,تأكيد اعتماد طلب المواد
-Do you want to submit the stock entry?,اعتماد حركة المخزون؟
 Downtime (In Hours),وقت التوقف (بالساعات)
 Downtime Analysis,تحليل وقت التوقف
 Downtime Entry,إدخال وقت التوقف
-Duplicate Item Under Same Parent,صنف مكرر تحت الصنف الرئيسي نفسه
 Elapsed Time,الوقت المنقضي
 End Time,وقت النهاية
 Enter the quantity of the Item that will be manufactured from this Bill of Materials.,إدخال كمية الصنف الذي سينتج من قائمة المواد هذه.
@@ -8447,7 +8300,6 @@ Floor Name,اسم الطابق
 For Item,للصنف
 For Job Card,لبطاقة العمل
 For Operation,للعملية
-"For operation {0} at row {1}, please add raw materials or set a BOM against it.",للعملية {0} في الصف {1}، يلزم إضافة المواد الخام أو تعيين قائمة مواد لها.
 For operation {0}: Quantity ({1}) can not be greater than pending quantity({2}),للعملية {0}: لا يمكن أن تكون الكمية ({1}) أكبر من الكمية المعلقة ({2})
 For Warehouse,للمستودع
 From BOM,من قائمة المواد
@@ -8496,13 +8348,10 @@ Is Stock Item,صنف مخزني
 Is Sub Assembly Item,صنف تجميع فرعي
 Issued Items Against Work Order,الأصناف المنصرفة مقابل أمر العمل
 Item and Warehouse,الصنف والمستودع
-Item Code (Final Product),رمز الصنف (المنتج النهائي)
 Item Image (if not slideshow),صورة الصنف (إن لم تكن عرض شرائح)
 Item Lead Time,مدة توريد الصنف
 Item To Manufacture,الصنف المراد تصنيعه
 Item to Manufacture,الصنف المراد تصنيعه
-Item {0} added multiple times under the same parent item {1} at rows {2} and {3},تمت إضافة الصنف {0} عدة مرات تحت الصنف الرئيسي نفسه {1} في الصفين {2} و {3}
-Item {0} cannot be added as a sub-assembly of itself,لا يمكن إضافة الصنف {0} كتجميع فرعي لنفسه
 Item {0} cannot be ordered more than {1} against Blanket Order {2}.,لا يمكن طلب الصنف {0} بأكثر من {1} مقابل الأمر الإطاري {2}.
 Item {0} does not exist in the system or has expired,الصنف {0} غير موجود في النظام أو انتهت صلاحيته
 Item {0} is not a subcontracted item,الصنف {0} ليس صنفًا متعاقدًا عليه من الباطن
@@ -8529,7 +8378,6 @@ Manufacture against Material Request,تصنيع مقابل طلب المواد
 Manufactured Items Value,قيمة الأصناف المصنعة
 Manufactured Qty (including Process Loss),الكمية المصنعة (شاملة فاقد العملية)
 Manufacturing BOM,قائمة مواد التصنيع
-Manufacturing Setup,إعداد التصنيع
 Master Production Schedule Item,صنف جدول الإنتاج الرئيسي
 Material Consumption,استهلاك المواد
 Material Request Detail,تفاصيل طلب المواد
@@ -8537,7 +8385,6 @@ Material Request Plan Item,صنف خطة طلب المواد
 Material Transferred,المواد المنقولة
 Material Transferred for Manufacture,المواد المنقولة للتصنيع
 material_request_item,صنف طلب المواد
-Materials needs to be transferred to the work in progress warehouse for the job card {0},يجب نقل المواد إلى مستودع الإنتاج تحت التشغيل لبطاقة العمل {0}
 Maximum Producible Items,الحد الأقصى للأصناف القابلة للإنتاج
 Method {0} is not allowed to be run on a Job Card.,لا يسمح بتشغيل الطريقة {0} على بطاقة العمل.
 Min Order Qty,الحد الأدنى لكمية الطلب
@@ -8559,7 +8406,6 @@ Nothing to order from the selected rows,لا يوجد ما يمكن طلبه م�
 "Nothing to order, the selected rows are already covered by stock or existing orders",لا يوجد ما يمكن طلبه، فالصفوف المحددة مغطاة مسبقًا بالمخزون أو بأوامر قائمة
 "On expanding a row in the Items to Manufacture table, you'll see an option to 'Include Exploded Items'. Ticking this includes raw materials of the sub-assembly items in the production process.","عند توسيع صف في جدول ""الأصناف المراد تصنيعها"" يظهر خيار ""تضمين الأصناف المفصلة"". يؤدي تحديده إلى تضمين المواد الخام لأصناف التجميع الفرعي في عملية الإنتاج."
 On-machine press checks,فحوصات المكبس على الآلة
-Only one operation can have 'Is Final Finished Good' checked when 'Track Semi Finished Goods' is enabled.,لا يمكن تحديد 'منتج تام نهائي' إلا لعملية واحدة عند تفعيل 'تتبع المنتجات نصف المصنعة'.
 Open BOM {0},فتح قائمة المواد {0}
 Open Item {0},فتح الصنف {0}
 Open Orders,الأوامر المفتوحة
@@ -8568,7 +8414,6 @@ Operating Cost,تكلفة التشغيل
 Operating Cost (Company Currency),تكلفة التشغيل (عملة الشركة)
 Operating Cost as per Work Order / BOM,تكلفة التشغيل حسب أمر العمل / قائمة المواد
 Operating Cost(Company Currency),تكلفة التشغيل (عملة الشركة)
-Operation & Materials,العملية والمواد
 Operation completed for how many finished goods?,عدد وحدات المنتجات التامة التي اكتملت لها العملية؟
 Operation Cost,تكلفة العملية
 Operation time does not depend on quantity to produce,لا يعتمد وقت العملية على الكمية المراد إنتاجها
@@ -8584,7 +8429,6 @@ Other Settings,إعدادات أخرى
 Overproduction for Sales and Work Order,الإنتاج الزائد لأوامر البيع وأوامر العمل
 Overproduction Percentage For Sales Order,نسبة الإنتاج الزائد لأمر البيع
 Parent Row No,رقم الصف الرئيسي
-Parent Row No not found for {0},لم يعثر على رقم الصف الرئيسي لـ {0}
 Parent Warehouse,المستودع الرئيسي
 Partially Transferred,منقول جزئيًا
 Party Item Code,رمز صنف الطرف
@@ -8616,7 +8460,6 @@ Please select a row to create a Reposting Entry,يلزم تحديد صف لإن�
 Please select atleast one operation to create Job Card,يلزم تحديد عملية واحدة على الأقل لإنشاء بطاقة العمل
 Please select BOM for Item in Row {0},يلزم تحديد قائمة المواد للصنف في الصف {0}
 Please select Price List,يلزم اختيار قائمة الأسعار
-Please set Parent Row No for item {0},يلزم تحديد رقم الصف الرئيسي للصنف {0}
 Please set the Item Code first,يلزم تعيين رمز الصنف أولا
 Please set the Target Warehouse in the Job Card,يلزم تحديد المستودع المستهدف في بطاقة العمل
 Please set the WIP Warehouse in the Job Card,يلزم تحديد مستودع الإنتاج تحت التشغيل في بطاقة العمل
@@ -8672,7 +8515,6 @@ Raw Material,المادة الخام
 Raw Material Code,رمز المادة الخام
 Raw Material Item,صنف المادة الخام
 Raw Materials,المواد الخام
-Remove Parent Row No in Items Table,إزالة رقم الصف الرئيسي في جدول الأصناف
 Replace,استبدال
 Replace BOM,استبدال قائمة المواد
 Reqired Qty,الكمية اللازمة
@@ -8692,16 +8534,13 @@ Row #{0}: Cannot transfer more than Required Qty {1} for Item {2} against Job Ca
 Row #{0}: Customer Provided Item {1} cannot be added multiple times.,الصف #{0}: لا يمكن إضافة الصنف المقدم من العميل {1} عدة مرات.
 Row #{0}: Customer Provided Item {1} does not exist in the Required Items table linked to the Subcontracting Inward Order.,الصف #{0}: الصنف المقدم من العميل {1} غير موجود في جدول الأصناف المطلوبة المرتبط بأمر التعاقد من الباطن الوارد.
 Row #{0}: Customer Provided Item {1} has insufficient quantity in the Subcontracting Inward Order. Available quantity is {2}.,الصف #{0}: الكمية المتوفرة من الصنف المقدم من العميل {1} غير كافية في أمر التعاقد من الباطن الوارد. الكمية المتاحة هي {2}.
-Row #{0}: FG / Semi FG Item is required for the operation {1} as 'Track Semi Finished Goods' is enabled.,الصف #{0}: صنف المنتج التام / نصف المصنع مطلوب للعملية {1} لأن 'تتبع المنتجات نصف المصنعة' مفعّل.
 Row #{0}: Finished Good Item {1} cannot be added in the Secondary Items table.,الصف #{0}: لا يمكن إضافة صنف المنتج التام {1} في جدول الأصناف الثانوية.
 Row #{0}: Item {1} is already added with the same Type in the Secondary Items table.,الصف #{0}: الصنف {1} مضاف مسبقًا بالنوع نفسه في جدول الأصناف الثانوية.
 Row #{0}: Please select Item Code in Assembly Items,الصف #{0}: يلزم تحديد رمز الصنف في أصناف التجميع
 Row #{0}: Please select the BOM No in Assembly Items,الصف #{0}: يلزم تحديد رقم قائمة المواد في أصناف التجميع
 Row #{0}: Process Loss Percentage should be less than 100% for {1} Item {2},الصف #{0}: يجب أن تكون نسبة فاقد العملية أقل من 100% لـ {1} الصنف {2}
-"Row #{0}: Since 'Track Semi Finished Goods' is enabled, the BOM {1} cannot be used for Sub Assembly Items","الصف #{0}: بما أن خيار ""تتبع المنتجات نصف المصنعة"" مفعّل، فلا يمكن استخدام قائمة المواد {1} لأصناف التجميع الفرعي"
 Row #{0}: Source Warehouse {1} for item {2} cannot be a customer warehouse.,الصف #{0}: لا يمكن أن يكون المستودع المصدر {1} للصنف {2} مستودع عميل.
 Row #{0}: Source Warehouse {1} for item {2} must be same as Source Warehouse {3} in the Work Order.,الصف #{0}: يجب أن يكون المستودع المصدر {1} للصنف {2} هو نفسه المستودع المصدر {3} في أمر العمل.
-"Row #{0}: The operation {1} has 'Is Final Finished Good' checked, so its FG / Semi FG Item must be {2}.",الصف #{0}: تم تحديد 'منتج تام نهائي' للعملية {1}، لذا يجب أن يكون صنف المنتج التام / نصف المصنع لها {2}.
 Row #{0}: Timings conflicts with row {1},الصف #{0}: تتعارض الأوقات مع الصف {1}
 Row {0} : Operation is required against the raw material item {1},الصف {0}: العملية مطلوبة مقابل صنف المادة الخام {1}
 Row {0} in {1} {2}: Work Order quantity after process loss {3} exceeds the remaining allowed quantity {4}.,الصف {0} في {1} {2}: كمية أمر العمل بعد فاقد العملية {3} تتجاوز الكمية المتبقية المسموح بها {4}.
@@ -8739,7 +8578,6 @@ Select variant item code for the template item {0},تحديد رمز الصنف 
 Semi Finished Good / Finished Good,منتج نصف مصنع / منتج تام
 Serial / Batch,الرقم التسلسلي / التشغيلة
 Set Operating Cost / Secondary Items From Sub-assemblies,تعيين تكلفة التشغيل / الأصناف الثانوية من التجميعات الفرعية
-Set Parent Row No in Items Table,تعيين رقم الصف الرئيسي في جدول الأصناف
 Set Process Loss Item Quantity,تحديد كمية صنف فاقد العملية
 Set quantity of process loss item:,تحديد كمية صنف فاقد العملية:
 Set rate of sub-assembly item based on BOM,تعيين سعر صنف التجميع الفرعي بناء على قائمة المواد
@@ -8749,7 +8587,6 @@ Show in Bucket View,إظهار في عرض الفترات الزمنية
 Show in Website,عرض في الموقع الإلكتروني
 Show Items,إظهار الأصناف
 Show Operations,إظهار العمليات
-"Since you have enabled 'Track Semi Finished Goods', at least one operation must have 'Is Final Finished Good' checked. For that set the FG / Semi FG Item as {0} against an operation.",عند تفعيل 'تتبع المنتجات نصف المصنعة' يجب تحديد 'منتج تام نهائي' في عملية واحدة على الأقل، وذلك بتعيين صنف المنتج التام / نصف المصنع ليكون {0} في إحدى العمليات.
 Skip Material Transfer,تخطي نقل المواد
 Skip Material Transfer to WIP,تخطي نقل المواد إلى الإنتاج تحت التشغيل
 Skip Material Transfer to WIP Warehouse,تخطي نقل المواد إلى مستودع الإنتاج تحت التشغيل
@@ -8832,10 +8669,8 @@ Valuation Type,نوع التقييم
 Variant BOM,قائمة مواد المتغير
 Variant Item,صنف متغير
 View MRP,عرض تخطيط متطلبات المواد
-View Work Order Summary,عرض ملخص أمر العمل
 View Work Order Summary Report,عرض تقرير ملخص أمر العمل
 Voucher Detail Reference,مرجع تفاصيل السند
-Warehouse is required to get producible FG Items,المستودع مطلوب لجلب أصناف المنتج التام القابلة للإنتاج
 Warning: Quantity exceeds maximum producible quantity based on quantity of raw materials received through the Subcontracting Inward Order {0}.,تحذير: الكمية تتجاوز الحد الأقصى للكمية القابلة للإنتاج بناء على كمية المواد الخام المستلمة من خلال أمر التعاقد من الباطن الوارد {0}.
 Website Description,وصف الموقع الإلكتروني
 Website Image,صورة الموقع الإلكتروني
@@ -8852,7 +8687,6 @@ Work Order Item,صنف أمر العمل
 Work Order must reference a row in Production Plan {0}.,يجب أن يشير أمر العمل إلى صف في خطة الإنتاج {0}.
 Work Order must reference only one Production Plan row.,يجب أن يشير أمر العمل إلى صف واحد فقط من خطة الإنتاج.
 Work Order Operation,عملية أمر العمل
-Work Order Summary Report,تقرير ملخص أمر العمل
 Work Orders,أوامر العمل
 Work Orders in Progress,أوامر العمل قيد التنفيذ
 Work-in-Progress Warehouse,مستودع الإنتاج تحت التشغيل
@@ -8933,14 +8767,12 @@ Parent Task {0} is not a Template Task,المهمة الرئيسية {0} ليس�
 Parent Task {0} must be a Group Task,يجب أن تكون المهمة الرئيسية {0} مهمة مجموعة
 Partially Billed,مفوتر جزئيًا
 Payslip,قسيمة الراتب
-Progress % for a task cannot be more than 100.,لا يمكن أن تتجاوز نسبة الإنجاز في المهمة 100%.
 Progress (%),نسبة الإنجاز (%)
 Project Id,معرّف المشروع
 Project User,مستخدم المشروع
 Project will be accessible on the website to these users,سيكون المشروع متاحًا على الموقع الإلكتروني لهؤلاء المستخدمين
 Project wise Stock Tracking,تتبع المخزون حسب المشروع
 Project wise Stock Tracking ,تتبع المخزون حسب المشروع 
-Projects Setup,إعداد المشاريع
 Projects User,مستخدم المشاريع
 Resume Timer,استئناف المؤقت
 Review Date,تاريخ المراجعة
@@ -8976,21 +8808,15 @@ You cannot delete Project Type 'External',لا يمكن حذف نوع المشر
  BOM,قائمة المواد
 BOM,قائمة المواد
  Item, صنف
- Phantom Item, صنف وهمي
- Raw Material, المادة الخام
 """SN-01::10"" for ""SN-01"" to ""SN-10""","""SN-01::10"" للأرقام من ""SN-01"" إلى ""SN-10"""
-<strong>Total qty</strong> of the rows (<strong>{0}</strong>) does not match the <strong>Qty to Fetch</strong> (<strong>{1}</strong>). Qty of the item will be changed to <strong>{0}</strong>. Are you sure want to proceed?,<strong>إجمالي الكمية</strong> للصفوف (<strong>{0}</strong>) لا يطابق <strong>الكمية المطلوب جلبها</strong> (<strong>{1}</strong>). ستتغير كمية الصنف إلى <strong>{0}</strong>. تأكيد المتابعة؟
 A few quick questions so we can set things up the way you work.,أسئلة قصيرة لإعداد النظام وفق طبيعة العمل.
 A little about you,نبذة عن المستخدم
 Add Item,إضافة صنف
 Add Items,إضافة أصناف
 Add Leads,إضافة عملاء محتملين
-Add Phantom Item,إضافة صنف وهمي
-Add Sub Assembly,إضافة تجميع فرعي
 All items in this document already have a linked Quality Inspection.,جميع الأصناف في هذا المستند مرتبطة مسبقًا بفحص جودة.
 Allocated To:,مخصص إلى:
 Annual Billing: {0},الفوترة السنوية: {0}
-Are you sure you want to delete this Item?,تأكيد حذف هذا الصنف؟
 Auto repeat document updated,تم تحديث مستند التكرار التلقائي
 Bank Transaction {0} Matched,تمت مطابقة الحركة البنكية {0}
 Bank Transaction {0} updated,تم تحديث الحركة البنكية {0}
@@ -9010,14 +8836,12 @@ Child Row Reference,مرجع الصف الفرعي
 Clear Last Scanned Warehouse,مسح آخر مستودع ممسوح ضوئيًا
 "Company is required to apply taxes. Set Company, then select {0} again.",الشركة مطلوبة لتطبيق الضرائب. يلزم تحديد الشركة ثم اختيار {0} مرة أخرى.
 "Company is required to load address, taxes, and payment terms. Set Company, then select {0} again.",الشركة مطلوبة لتحميل العنوان والضرائب وشروط الدفع. يلزم تحديد الشركة ثم اختيار {0} مرة أخرى.
-Company Name cannot be Company,لا يمكن أن يكون اسم الشركة Company
 Create New Contact,إنشاء جهة اتصال جديدة
 Create Payment Request,إنشاء طلب صرف
 Delete Demo Data,حذف البيانات التجريبية
 Demo data cleared,تم مسح البيانات التجريبية
 Download CSV Template,تنزيل قالب CSV
 Edit Note,تعديل الملاحظة
-Either Workstation or Workstation Type is mandatory,يجب تحديد محطة العمل أو نوع محطة العمل
 Enable <b>{0}</b> on the Item master to proceed with {1} inspection.,يلزم تفعيل <b>{0}</b> في بيانات الصنف الرئيسية لمتابعة فحص {1}.
 Finished Good Item,صنف المنتج التام
 Finished Good Item Qty,كمية صنف المنتج التام
@@ -9027,7 +8851,6 @@ Get Items from Product Bundle,جلب الأصناف من حزمة المنتجا
 How big is the team?,ما حجم الفريق؟
 Invalid Blanket Order for the selected Customer and Item,أمر إطاري غير صالح للعميل والصنف المحددين
 It is needed to fetch Item Details.,مطلوب لجلب تفاصيل الصنف.
-Item is mandatory in Raw Materials table.,الصنف إلزامي في جدول المواد الخام.
 Items to Reserve,الأصناف المراد حجزها
 Mapping {0} ...,جار ربط {0} ...
 Mark As Closed,تعيين كمغلق
@@ -9041,11 +8864,9 @@ Open Contact,فتح جهة الاتصال
 Open Events,الأحداث المفتوحة
 Payment Schedules,جداول الدفعات
 Period based On,الفترة بناء على
-Phantom Item is mandatory,الصنف الوهمي إلزامي
 Please add atleast one Serial No / Batch No,يرجى إضافة رقم تسلسلي / رقم تشغيلة واحد على الأقل
 Please enter Item Code to get batch no,يرجى إدخال رمز الصنف للحصول على رقم التشغيلة
 Please enter quantity for item {0},يلزم إدخال الكمية للصنف {0}
-Please enter valid Financial Year Start and End Dates,يرجى إدخال تاريخي بداية ونهاية صالحين للسنة المالية
 Please select at least one schedule.,يرجى تحديد جدول واحد على الأقل.
 Please select items to reserve.,يرجى اختيار الأصناف المراد حجزها.
 Please select items to unreserve.,يرجى تحديد الأصناف المراد إلغاء حجزها.
@@ -9074,12 +8895,9 @@ Serial / Batch Nos,الأرقام التسلسلية / أرقام التشغيل
 Serial Nos / Batch Nos,الأرقام التسلسلية / أرقام التشغيلات
 Set as Lost,تحديد كمفقودة
 Set Source Warehouse,تعيين المستودع المصدر
-Setup your organization,إعداد الجهة
 Stock Analytics,تحليلات المخزون
 Stock Reservation Entry,سجل حجز المخزون
 Stock Unreservation,إلغاء حجز المخزون
-Sub Assembly Item,صنف التجميع الفرعي
-Sub Assembly Item is mandatory,صنف التجميع الفرعي إلزامي
 The last scanned warehouse has been cleared and won't be set in the subsequently scanned items,تم مسح آخر مستودع ممسوح ضوئيًا ولن يعيّن في الأصناف التي ستمسح ضوئيًا لاحقًا
 The reserved stock will be released when you update items. Are you certain you wish to proceed?,يحرر المخزون المحجوز عند تحديث الأصناف. تأكيد المتابعة؟
 The {0} contains Unit Price Items.,يحتوي {0} على أصناف سعر الوحدة.
@@ -9110,7 +8928,6 @@ Completion By,موعد الإنجاز
 Corrective Action,إجراء تصحيحي
 Corrective/Preventive,تصحيحي / وقائي
 Feedback By,ملاحظات من
-Goal and Procedure,الهدف والإجراء
 Invalid Child Procedure,إجراء فرعي غير صالح
 Link existing Quality Procedure.,ربط إجراء جودة قائم.
 Minute,بند المحضر
@@ -9183,7 +9000,6 @@ Advanced Features,ميزات متقدمة
 Against Docname,مقابل اسم المستند
 Against Doctype,مقابل نوع المستند
 Against Document Detail No,مقابل رقم تفاصيل المستند
-Aggregate a group of Items into another Item. This is useful if you are maintaining the stock of the packed items and not the bundled item,تجميع مجموعة من الأصناف في صنف آخر. يفيد ذلك عند الاحتفاظ بمخزون الأصناف المعبأة دون الصنف المجمع
 All Customer Contact,جميع جهات اتصال العملاء
 All invoices and orders for this customer will be created in this currency.,ستنشأ جميع الفواتير والأوامر لهذا العميل بهذه العملة.
 All Items,جميع الأصناف
@@ -9229,7 +9045,6 @@ Contribution to Net Total,المساهمة في صافي الإجمالي
 Controls which tax template is auto-applied when this customer is selected on a transaction.,يحدد قالب الضريبة الذي يطبق تلقائيًا عند تحديد هذا العميل في معاملة.
 Create Customer,إنشاء عميل
 Create Delivery Note,إنشاء سند تسليم
-Create delivery note,إنشاء سند تسليم
 Create POS Opening Entry,إنشاء قيد افتتاح نقطة البيع
 Create Receiver List,إنشاء قائمة المستلمين
 Create Sales Order,إنشاء أمر بيع
@@ -9319,7 +9134,6 @@ Item is removed since no serial / batch no selected.,تمت إزالة الصن�
 Item {0} has no Serial No. Only serialized items can have delivery based on Serial No,الصنف {0} ليس له رقم تسلسلي. لا يمكن التسليم بناء على الرقم التسلسلي إلا للأصناف المرقمة تسلسلياً
 Item {0} is not a serialized Item,الصنف {0} ليس صنفًا مرقمًا تسلسليًا
 Item-wise Sales History,سجل المبيعات حسب الصنف
-Items and Pricing,الأصناف والتسعير
 Items for Raw Material Request,أصناف طلب المواد الخام
 Items not found.,لم يعثر على أصناف.
 Link with Supplier,الربط بمورد
@@ -9345,9 +9159,7 @@ No Items with Bill of Materials to Manufacture or all items already manufactured
 No Items with Bill of Materials.,لا توجد أصناف لها قائمة مواد.
 Not Billed,غير مفوتر
 Not Delivered,لم يتم التسليم
-Number of Order,عدد الأوامر
 Numbers this customer uses to identify your company in their own system.,الأرقام التي يستخدمها هذا العميل لتعريف الشركة في نظامه الخاص.
-Onboarding for Stock!,الإعداد الأولي للمخزون!
 Only Value available for Payment Entry,تتوفر القيمة فقط لسند الدفع
 Open Form View,فتح عرض النموذج
 Opportunities by Campaign,الفرص حسب الحملة
@@ -9435,7 +9247,6 @@ Select Items based on Delivery Date,اختيار الأصناف بناء على 
 Select Items up to Delivery Date,اختيار الأصناف حتى تاريخ التسليم
 Select the group first to filter the applicable withholding categories below.,يلزم اختيار المجموعة أولا لتصفية فئات الاستقطاع المطبقة أدناه.
 Selling Rate,سعر البيع
-Selling Setup,إعداد المبيعات
 Serial No is mandatory for Item {0},الرقم التسلسلي إلزامي للصنف {0}
 Serial No {0} does not belong to Delivery Note {1},الرقم التسلسلي {0} لا ينتمي إلى سند التسليم {1}
 Serial No: {0} has already been transacted into another POS Invoice.,الرقم التسلسلي: {0} تم التعامل به مسبقًا في فاتورة نقطة بيع أخرى.
@@ -9465,7 +9276,6 @@ This item filter has already been applied for the {0},تم تطبيق عامل �
 Total Characters,إجمالي الأحرف
 Total Items,إجمالي الأصناف
 Total Message(s),إجمالي الرسائل
-Total Order Considered,إجمالي الأوامر المحتسبة
 Total Picked Quantity {0} is more than ordered qty {1}. You can set the Over Picking Allowance in Stock Settings.,إجمالي الكمية المنتقاة {0} أكبر من الكمية المطلوبة {1}. يمكن ضبط نسبة السماح بالانتقاء الزائد في إعدادات المخزون.
 "Transactions are blocked when the outstanding balance exceeds the credit limit. When Restrict Customer Over Billing is enabled, new invoices are also blocked when the customer's overdue amount exceeds the Overdue Limit.",تحظر المعاملات عندما يتجاوز الرصيد المستحق الحد الائتماني. عند تفعيل تقييد الفوترة الزائدة للعميل، تحظر الفواتير الجديدة أيضًا عندما يتجاوز المبلغ المتأخر على العميل حد التأخر.
 Use prices from Default Price List as fallback,استخدام أسعار قائمة الأسعار الافتراضية بديلًا احتياطيًا
@@ -9490,8 +9300,6 @@ You must select a customer before adding an item.,يجب تحديد عميل ق�
 "{0}, {1} or {2} are the only allowed options.",{0} أو {1} أو {2} هي الخيارات الوحيدة المسموح بها.
  Default Work In Progress Warehouse ,مستودع الإنتاج تحت التشغيل الافتراضي
 Default Work In Progress Warehouse,مستودع الإنتاج تحت التشغيل الافتراضي
-'{0}' should be in company currency {1}.,يجب أن يكون '{0}' بعملة الشركة {1}.
-A third party distributor / dealer / commission agent / affiliate / reseller who sells the companies products for a commission.,موزع / تاجر / وكيل بالعمولة / شريك تسويق / معيد بيع من طرف ثالث يبيع منتجات الشركة مقابل عمولة.
 Abampere,أبأمبير
 Abbreviation already used for another company,الاختصار مستخدم مسبقًا لشركة أخرى
 Academics User,مستخدم أكاديمي
@@ -9513,10 +9321,8 @@ Advertising,الإعلان
 Aerospace,الطيران والفضاء
 Airline,شركة طيران
 ALL records will be deleted (entire DocType cleared),تحذف جميع السجلات (يمسح نوع المستند بالكامل)
-All Sales Transactions can be tagged against multiple Sales Persons so that you can set and monitor targets.,يمكن ربط جميع معاملات المبيعات بعدة مندوبي مبيعات لتعيين المستهدفات ومراقبتها.
 All Warehouses,جميع المستودعات
 Ampere,أمبير
-An Item Group is a way to classify items based on types.,مجموعة الأصناف هي طريقة لتصنيف الأصناف بناء على أنواعها.
 Another Sales Person {0} exists with the same Employee id,يوجد مندوب مبيعات آخر {0} بالرقم الوظيفي نفسه
 Approving Role (above authorized value),دور الموافقة (أعلى من القيمة المرخص بها)
 Approving Role cannot be same as role the rule is Applicable To,لا يمكن أن يكون دور الموافقة هو نفس الدور الذي تنطبق عليه القاعدة
@@ -9577,7 +9383,6 @@ Copy Attachments to Transaction,نسخ المرفقات إلى المعاملة
 Create User,إنشاء مستخدم
 Create User Automatically,إنشاء المستخدم تلقائيًا
 "Creates a User account for this employee using the Preferred, Company, or Personal email.",ينشئ حساب مستخدم لهذا الموظف باستخدام البريد الإلكتروني المفضل أو بريد الشركة أو البريد الشخصي.
-Creating demo data,جار إنشاء البيانات التجريبية
 Creating User...,جار إنشاء المستخدم...
 Cross Listing of Item in multiple groups,إدراج الصنف في مجموعات متعددة
 Customer / Item / Item Group,العميل / الصنف / مجموعة الأصناف
@@ -9611,8 +9416,6 @@ Deletion will start automatically after submission.,سيبدأ الحذف تلق
 Delivered At Place,التسليم في المكان المحدد
 Delivered At Place Unloaded,التسليم في المكان المحدد مع التفريغ
 Delivered Duty Paid,التسليم مع دفع الرسوم الجمركية
-Demo Data creation failed.,فشل إنشاء البيانات التجريبية.
-Demo data creation failed. Check notifications for more info.,فشل إنشاء البيانات التجريبية. التفاصيل في الإشعارات.
 Dispatch,الإرسال
 Do not show any symbol like $ etc next to currencies.,عدم إظهار أي رمز مثل $ وغيره بجانب العملات.
 DocType {0} with company field '{1}' is already in the list,نوع المستند {0} ذو حقل الشركة '{1}' موجود في القائمة بالفعل
@@ -9651,9 +9454,7 @@ Existing Company ,الشركة الحالية
 Exit Interview Held On,تاريخ مقابلة إنهاء الخدمة
 Expenses Added To Stock Account,المصروفات المضافة إلى حساب المخزون
 Expenses Added To Stock Contra Account,المصروفات المضافة إلى الحساب المقابل للمخزون
-Failed to create demo data,فشل إنشاء البيانات التجريبية
 Failed to personalize your setup,فشل تخصيص الإعداد
-Failed to set defaults,فشل تعيين القيم الافتراضية
 Field '{0}' is not a valid Company link field for DocType {1},الحقل '{0}' ليس حقل ربط صالحًا بالشركة لنوع المستند {1}
 FIFO,الوارد أولاً يصرف أولاً
 File does not belong to this Transaction Deletion Record,الملف لا ينتمي إلى سجل حذف المعاملات هذا
@@ -9720,7 +9521,6 @@ Kilogram/Cubic Meter,كيلوجرام/متر مكعب
 Kilogram/Litre,كيلوجرام/لتر
 Last Carbon Check,آخر فحص للكربون
 Leave Encashed?,تم التعويض النقدي عن الإجازة؟
-Legal Entity / Subsidiary with a separate Chart of Accounts belonging to the Organization.,كيان قانوني / شركة تابعة لها دليل حسابات منفصل خاص بالجهة.
 License Details,تفاصيل الرخصة
 LIFO,الوارد أخيراً يصرف أولاً
 Lower Income,الدخل المنخفض
@@ -9746,7 +9546,6 @@ Missing Parameter,معلمة مفقودة
 Monthly Sales Target,هدف المبيعات الشهري
 Moving Average,المتوسط المرجح
 Multiple company fields available: {0}. Please select manually.,تتوفر عدة حقول للشركة: {0}. يرجى الاختيار يدوياً.
-Naming series '{0}' for DocType '{1}' does not contain standard '.' or '{{' separator. Using fallback extraction.,سلسلة الترقيم '{0}' لنوع المستند '{1}' لا تحتوي على الفاصل القياسي '.' أو '{{'. سيستخدم الاستخراج البديل.
 Negotiation/Review,التفاوض/المراجعة
 New Department,قسم جديد
 New Expenses,مصروفات جديدة
@@ -9788,7 +9587,6 @@ Please enter relieving date.,يرجى إدخال تاريخ إنهاء الخد�
 Please generate the To Delete list before submitting,يرجى إنشاء قائمة الحذف قبل الاعتماد
 Please generate To Delete list before submitting,يرجى إنشاء قائمة الحذف قبل الاعتماد
 Please make sure the employees above report to another Active employee.,يرجى التأكد من أن الموظفين أعلاه يتبعون موظفًا نشطًا آخر.
-Please make sure you really want to delete all the transactions for {0}. Your master data will remain as it is. This action cannot be undone.,تأكيد حذف جميع المعاملات لـ {0}. تبقى البيانات الرئيسية كما هي. لا يمكن التراجع عن هذا الإجراء.
 Please select weekly off day,يرجى اختيار يوم العطلة الأسبوعية
 Please set a default Holiday List for Employee {0} or Company {1},يرجى تعيين قائمة العطلات الافتراضية للموظف {0} أو الشركة {1}
 Pond,بوند
@@ -9847,10 +9645,8 @@ Series for Asset Depreciation Entry (Journal Entry),سلسلة قيد إهلاك
 Set default {0} account for non stock items,تعيين الحساب الافتراضي {0} للأصناف غير المخزنية
 Set Item Group-wise budgets on this Territory. You can also include seasonality by setting the Distribution.,تحديد الموازنات حسب مجموعة الأصناف لهذه المنطقة البيعية. يمكن أيضا مراعاة الموسمية بتعيين التوزيع.
 Set targets Item Group-wise for this Sales Person.,تحديد المستهدفات حسب مجموعة الأصناف لمندوب المبيعات هذا.
-Setting up company,جار إعداد الشركة
 Setup Company,إعداد الشركة
 Setup Email Account,إعداد حساب البريد الإلكتروني
-Setup Organization,إعداد الجهة
 Setup Role Permissions,إعداد صلاحيات الأدوار
 Short biography for website and other publications.,نبذة مختصرة للموقع الإلكتروني والمنشورات الأخرى.
 Show In Website,عرض في الموقع الإلكتروني
@@ -9896,7 +9692,6 @@ Transactions Annual History,السجل السنوي للمعاملات
 Transportation,النقل
 Unable to fetch DocType details. Please contact system administrator.,تعذر جلب تفاصيل نوع المستند. يرجى التواصل مع مسؤول النظام.
 Unable to find exchange rate for {0} to {1} for key date {2}. Please create a Currency Exchange record manually,تعذر العثور على سعر الصرف من {0} إلى {1} للتاريخ المرجعي {2}. يرجى إنشاء سجل صرف العملات يدويًا
-Unexpected Naming Series Pattern,نمط سلسلة تسمية غير متوقع
 Unrealized Exchange Gain/Loss Account,حساب أرباح/خسائر الصرف غير المحققة
 Unsubscribe from this Email Digest,إلغاء الاشتراك في ملخص البريد الإلكتروني هذا
 UOM Name,اسم وحدة القياس
@@ -9937,7 +9732,6 @@ You cannot edit root node.,لا يمكن تعديل العقدة الجذرية.
 % Occupied,% مشغول
 % of materials delivered against this Pick List,% من المواد المسلّمة مقابل قائمة الانتقاء هذه
 'From Date' is required,'من تاريخ' مطلوب
-'From Date' must be after 'To Date',يجب أن يكون 'من تاريخ' بعد 'إلى تاريخ'
 'Has Serial No' can not be 'Yes' for non-stock item,لا يمكن أن تكون قيمة 'له رقم تسلسلي' 'نعم' لصنف غير مخزني
 "'Inspection Required before Delivery' has disabled for the item {0}, no need to create the QI",تم تعطيل 'الفحص مطلوب قبل التسليم' للصنف {0}، فلا حاجة إلى إنشاء فحص الجودة
 "'Inspection Required before Purchase' has disabled for the item {0}, no need to create the QI",تم تعطيل 'الفحص مطلوب قبل الشراء' للصنف {0}، فلا حاجة إلى إنشاء فحص الجودة
@@ -9955,20 +9749,15 @@ You cannot edit root node.,لا يمكن تعديل العقدة الجذرية.
 (I) Valuation Rate,(ط) سعر التقييم
 (J) Valuation Rate as per FIFO,(ي) سعر التقييم وفق الوارد أولاً يصرف أولاً
 (K) Valuation = Value (D) ÷ Qty (A),(ك) التقييم = القيمة (د) ÷ الكمية (أ)
-+ Add Price,+ إضافة سعر
 "<div class=""columnHeading"">Other Details</div>","<div class=""columnHeading"">تفاصيل أخرى</div>"
 "<div style=""margin-bottom:10px; color: var(--gray-500) !important;"">Define alternate units for this item. Eg: 1 Box = 12 Nos, set conversion factor as 12. (Will also apply for variants) <a href=""https://docs.frappe.io/erpnext/uom"" target=""_blank"">Learn more &#8594;</a></div>","<div style=""margin-bottom:10px; color: var(--gray-500) !important;"">تحديد وحدات قياس بديلة لهذا الصنف. مثال: 1 صندوق = 12 وحدة، ويضبط معامل التحويل على 12. (ينطبق أيضا على المتغيرات) <a href=""https://docs.frappe.io/erpnext/uom"" target=""_blank"">مزيد من المعلومات &#8594;</a></div>"
 "<p>Price List Rate has not been set as editable in Selling Settings. In this scenario, setting <strong>Update Price List Based On</strong> to <strong>Price List Rate</strong> will prevent auto-updation of Item Price.</p>Are you sure you want to continue?",<p>لم يضبط سعر قائمة الأسعار ليكون قابلًا للتعديل في إعدادات البيع. في هذه الحالة، سيؤدي ضبط <strong>تحديث قائمة الأسعار بناء على</strong> على <strong>سعر قائمة الأسعار</strong> إلى منع التحديث التلقائي لسعر الصنف.</p>هل تريد المتابعة؟
-"<span class=""h4""><b>Masters &amp; Reports</b></span>","<span class=""h4""><b>البيانات الرئيسية &amp; التقارير</b></span>"
 [Important] [ERPNext] Auto Reorder Errors,[هام] [ERPNext] أخطاء إعادة الطلب التلقائي
 A - B,أ - ب
 A - C,أ - ج
 A driver must be set to submit.,يجب تحديد السائق قبل الاعتماد.
-A logical Warehouse against which stock entries are made.,مستودع منطقي تسجّل مقابله حركات المخزون.
 A naming series conflict occurred while creating serial numbers. Please change the naming series for the item {0}.,حدث تعارض في سلسلة الترقيم أثناء إنشاء الأرقام التسلسلية. يرجى تغيير سلسلة الترقيم للصنف {0}.
 A Packing Slip can only be created for Draft Delivery Note.,لا يمكن إنشاء قائمة التعبئة إلا لسند تسليم في حالة مسودة.
-"A Price List is a collection of Item Prices either Selling, Buying, or both",قائمة الأسعار مجموعة من أسعار الأصناف، إما للبيع أو للشراء أو لكليهما
-"A Product or a Service that is bought, sold or kept in stock.",منتج أو خدمة تشترى أو تباع أو تحفظ في المخزون.
 A quality inspection must be completed before generating a Delivery Note for this item.,يجب إكمال فحص الجودة قبل إنشاء سند تسليم لهذا الصنف.
 A quality inspection must be completed before generating a Purchase Receipt for this item.,يجب إكمال فحص الجودة قبل إنشاء سند استلام مشتريات لهذا الصنف.
 A separate Purchase Order is created for each Supplier.,ينشأ أمر شراء مستقل لكل مورد.
@@ -10169,7 +9958,6 @@ Create Reposting Entries,إنشاء قيود إعادة الترحيل
 Create Reposting Entry,إنشاء قيد إعادة ترحيل
 Create Stock Entry,إنشاء حركة مخزون
 Create Transfer Entry,إنشاء حركة نقل
-Create Warehouses,إنشاء المستودعات
 Creates a single grouped asset instead of individual assets when purchased in bulk.,ينشئ أصلًا مجمّعًا واحدًا بدلًا من أصول منفردة عند الشراء بالجملة.
 Creates an Item Price automatically when the item is saved,ينشئ سعر الصنف تلقائيًا عند حفظ الصنف
 Creating Packing Slip ...,جار إنشاء قائمة التعبئة ...
@@ -10194,7 +9982,6 @@ Default price list for buying or selling this item,قائمة الأسعار ا�
 Default Provisional Account (Service),الحساب المؤقت الافتراضي (خدمة)
 Default Purchase Unit of Measure,وحدة قياس الشراء الافتراضية
 Default Selling Cost Center,مركز التكلفة الافتراضي للبيع
-Default settings for your stock-related transactions,الإعدادات الافتراضية للمعاملات المتعلقة بالمخزون
 Default Stock UOM,وحدة قياس المخزون الافتراضية
 Default Supplier,المورد الافتراضي
 Default Unit of Measure for Item {0} cannot be changed directly because you have already made some transaction(s) with another UOM. You need to either cancel the linked documents or create a new Item.,لا يمكن تغيير وحدة القياس الافتراضية للصنف {0} مباشرة لوجود معاملات سابقة بوحدة قياس أخرى. يلزم إلغاء المستندات المرتبطة أو إنشاء صنف جديد.
@@ -10228,7 +10015,6 @@ Dispatch Address Template,قالب عنوان الإرسال
 Display & Data Formatting,العرض وتنسيق البيانات
 Distance,المسافة
 Distance UOM,وحدة قياس المسافة
-Distinct unit of an Item,وحدة مميزة من صنف
 Distribute Charges Based On,توزيع الرسوم بناء على
 Do not fetch incoming rate from Serial No,عدم جلب سعر الوارد من الرقم التسلسلي
 Do not update Serial / Batch on creation of auto bundle,عدم تحديث الرقم التسلسلي / التشغيلة عند إنشاء الحزمة التلقائية
@@ -10299,7 +10085,6 @@ From Voucher Type,من نوع السند
 Fulfillment User,مستخدم التنفيذ
 "Full Name, Email or Phone/Mobile of the user are mandatory to continue.",الاسم الكامل أو البريد الإلكتروني أو الهاتف/الجوال للمستخدم إلزامي للمتابعة.
 G - D,ز - د
-"Generate packing slips for packages to be delivered. Used to notify package number, package contents and its weight.",إنشاء قوائم التعبئة للطرود المراد تسليمها. تستخدم للإشعار برقم الطرد ومحتوياته ووزنه.
 Generate Stock Closing Entry,إنشاء قيد إقفال المخزون
 Get Item Locations,جلب مواقع الأصناف
 Get Items from BOM,جلب الأصناف من قائمة المواد
@@ -10363,7 +10148,6 @@ Incorrect Reference Document (Purchase Receipt Item),مستند مرجعي غي�
 Incorrect Serial and Batch Bundle,حزمة أرقام تسلسلية وتشغيلات غير صحيحة
 Incorrect Stock Asset Account in {0},حساب أصل المخزون غير صحيح في {0}
 Incorrect Stock Value Report,تقرير قيمة المخزون غير الصحيحة
-Increment cannot be 0,لا يمكن أن تكون الزيادة 0
 Indicates that the package is a part of this delivery (Only Draft),يشير إلى أن الطرد جزء من هذا التسليم (لا ينطبق إلا على المسودة)
 Individual Stock Ledger Entry cannot be cancelled.,لا يمكن إلغاء قيد دفتر أستاذ المخزون منفردًا.
 Inspection Required before Delivery,الفحص مطلوب قبل التسليم
@@ -10398,7 +10182,6 @@ Item Attribute Values,قيم سمات الصنف
 Item Attributes,سمات الصنف
 Item Balance (Simple),رصيد الصنف (بسيط)
 Item Barcode,الرمز الشريطي للصنف
-Item Code cannot be changed for Serial No.,لا يمكن تغيير رمز الصنف للرقم التسلسلي.
 Item Customer Detail,تفاصيل عميل الصنف
 Item Default,افتراضيات الصنف
 Item Defaults,افتراضيات الصنف
@@ -10442,7 +10225,6 @@ Item {0} not found.,الصنف {0} غير موجود.
 Item {} does not exist.,الصنف {} غير موجود.
 Item-wise Price List Rate,سعر قائمة الأسعار حسب الصنف
 Item/Item Code required to get Item Tax Template.,يلزم الصنف أو رمز الصنف للحصول على قالب ضريبة الصنف.
-Items Catalogue,كتالوج الأصناف
 Items Filter,تصفية الأصناف
 Items to Be Repost,الأصناف المطلوب إعادة ترحيلها
 Items under this warehouse will be suggested,ستقترح الأصناف الموجودة في هذا المستودع
@@ -10467,12 +10249,10 @@ Ledgers Posted,دفاتر الأستاذ المرحّلة
 Limit timeslot for Stock Reposting,تقييد الفترة الزمنية لإعادة ترحيل المخزون
 Linked with submitted documents,مرتبط بمستندات معتمدة
 Locked,مقفل
-Log the selling and buying rate of an Item,تسجيل سعر بيع الصنف وشرائه
 Maintain Stock,الاحتفاظ بالمخزون
 Make Return Entry,إنشاء مرتجع
 Make {0} Variant,إنشاء متغير {0}
 Mandatory Depends On (Backend),إلزامي بناء على (الواجهة الخلفية)
-Manufacturers used in Items,الشركات المصنعة المستخدمة في الأصناف
 Manufacturing Quantity is mandatory,كمية التصنيع إلزامية
 Material Consumption is not set in Manufacturing Settings.,لم يضبط استهلاك المواد في إعدادات التصنيع.
 Material Request of maximum {0} can be made for Item {1} against Sales Order {2},يمكن إنشاء طلب مواد بحد أقصى {0} للصنف {1} مقابل أمر البيع {2}
@@ -10525,8 +10305,6 @@ Notify Reposting Error to Role,إشعار الدور بخطأ إعادة الت�
 "On submission of the stock transaction, system will auto create the Serial and Batch Bundle based on the Serial No / Batch fields.",عند اعتماد معاملة المخزون، سينشئ النظام تلقائيًا حزمة الرقم التسلسلي والتشغيلة بناء على حقلي الرقم التسلسلي / التشغيلة.
 Only to be used for Subcontracting Inward.,لا يستخدم إلا في التعاقد من الباطن الوارد.
 "Only works for Purchase Receipt, Purchase Invoice and Stock Entry",يعمل فقط مع سند استلام المشتريات وفاتورة المشتريات وحركة المخزون
-Opening Stock entry created with zero valuation rate: {0},أنشئت حركة مخزون أول المدة بسعر تقييم صفري: {0}
-Opening Stock entry created: {0},أنشئت حركة مخزون أول المدة: {0}
 Out of AMC,خارج عقد الصيانة السنوي
 Out of Stock,نفد من المخزون
 Out of Warranty,خارج الضمان
@@ -10586,7 +10364,6 @@ Please select only one row to create a Reposting Entry,يرجى تحديد صف 
 Please select rows to create GL Reposting Entries,يرجى تحديد الصفوف لإنشاء قيود إعادة ترحيل دفتر الأستاذ العام
 Please select rows to create Reposting Entries,يرجى تحديد الصفوف لإنشاء قيود إعادة الترحيل
 Please select rows to create {0},يرجى تحديد الصفوف لإنشاء {0}
-Please select Sample Retention Warehouse in Stock Settings first,يرجى تحديد مستودع الاحتفاظ بالعينات في إعدادات المخزون أولًا
 Please select Serial/Batch Nos to reserve or change Reservation Based On to Qty.,"يرجى تحديد الأرقام التسلسلية/أرقام التشغيلات للحجز أو تغيير ""الحجز بناء على"" إلى الكمية."
 Please select the required filters,يرجى تحديد عوامل التصفية المطلوبة
 Please set Account in Warehouse {0} or Default Inventory Account in Company {1},يلزم تعيين الحساب في المستودع {0} أو حساب المخزون الافتراضي في الشركة {1}
@@ -10699,7 +10476,6 @@ Reserved for POS Transactions,محجوز لمعاملات نقاط البيع
 Reserved for Production Plan,محجوز لخطة الإنتاج
 Reserved for Sub Contracting,محجوز للتعاقد من الباطن
 Reserved Inventory,المخزون المحجوز
-"Reserved Qty ({0}) cannot be a fraction. To allow this, disable '{1}' in UOM {3}.",لا يمكن أن تكون الكمية المحجوزة ({0}) كسرا. للسماح بذلك، يلزم تعطيل '{1}' في وحدة القياس {3}.
 Reserved Stock for Batch,المخزون المحجوز للتشغيلة
 Retain Sample,الاحتفاظ بعينة
 Return Against Delivery Note,مرتجع مقابل سند التسليم
@@ -10889,8 +10665,6 @@ Stock Reposting Settings,إعدادات إعادة ترحيل المخزون
 Stock Reservation Entries Cancelled,تم إلغاء سجلات حجز المخزون
 Stock Reservation Entry cannot be updated as it has been delivered.,لا يمكن تحديث سجل حجز المخزون لأنه تم تسليمه.
 "Stock Reservation Entry created against a Pick List cannot be updated. If you need to make changes, we recommend canceling the existing entry and creating a new one.",لا يمكن تعديل سجل حجز المخزون المنشأ مقابل قائمة انتقاء. لإجراء تغييرات، يوصى بإلغاء السجل الحالي وإنشاء سجل جديد.
-Stock Setup,إعداد المخزون
-Stock Transactions,معاملات المخزون
 "Stock transactions dated on or before {0} are frozen because the period is closed and the Stock Closing Entry {1} has been generated. To make changes, cancel the Period Closing Voucher first.",معاملات المخزون المؤرخة في {0} أو قبله مجمدة لأن الفترة مقفلة وأنشئ قيد إقفال المخزون {1}. لإجراء تغييرات، يلزم إلغاء قيد إقفال الفترة أولا.
 Stock transactions that are older than the mentioned days cannot be modified.,لا يمكن تعديل معاملات المخزون التي مضى عليها أكثر من عدد الأيام المذكور.
 Stock will be reserved on submission of <b>Purchase Receipt</b> created against Material Request for Sales Order.,سيحجز المخزون عند اعتماد <b>سند استلام المشتريات</b> المنشأ مقابل طلب المواد لأمر البيع.
@@ -10938,7 +10712,6 @@ The value of {0} differs between Items {1} and {2},تختلف قيمة {0} بي�
 The warehouse account(s) below are not of type 'Stock'. Please set a correct Stock asset account on the warehouse (Account Type must be 'Stock'):,حساب (حسابات) المستودع أدناه ليست من النوع 'المخزون'. يرجى ضبط حساب أصل مخزون صحيح في المستودع (يجب أن يكون نوع الحساب 'المخزون'):
 "The {0} prefix '{1}' already exists. Please change the Serial No Series, otherwise you will get a Duplicate Entry error.",البادئة {0} '{1}' موجودة مسبقا. يلزم تغيير سلسلة الأرقام التسلسلية، وإلا سيظهر خطأ 'إدخال مكرر'.
 "There are two options to maintain valuation of stock. FIFO (first in - first out) and Moving Average. To understand this topic in detail please visit <a href='https://docs.frappe.io/erpnext/user/manual/en/calculation-of-valuation-rate-in-fifo-and-moving-average' target='_blank'>Item Valuation, FIFO and Moving Average.</a>",هناك خياران لتقييم المخزون: طريقة الوارد أولاً يصرف أولاً (FIFO) وطريقة المتوسط المرجح. لفهم هذا الموضوع بالتفصيل، يرجى زيارة <a href='https://docs.frappe.io/erpnext/user/manual/en/calculation-of-valuation-rate-in-fifo-and-moving-average' target='_blank'>تقييم الأصناف، وطريقة الوارد أولاً يصرف أولاً، وطريقة المتوسط المرجح.</a>
-There aren't any item variants for the selected item,لا توجد أي متغيرات للصنف المحدد
 There is no batch found against the {0}: {1},لم يعثر على تشغيلة مقابل {0}: {1}
 There must be atleast 1 Finished Good in this Stock Entry,يجب أن يكون هناك منتج تام واحد على الأقل في حركة المخزون هذه
 This can be enabled at specific Item level as well,يمكن تفعيل هذا على مستوى صنف معين أيضًا
@@ -10960,7 +10733,6 @@ Total Applicable Charges in Purchase Receipt Items table must be same as Total T
 Total Delivered Amount,إجمالي المبلغ المسلم
 Total Estimated Distance,إجمالي المسافة المقدرة
 Total Incoming Value (Receipt),إجمالي القيمة الواردة (الاستلام)
-Total Landed Cost,إجمالي تكلفة الوصول
 Total Landed Cost (Company Currency),إجمالي تكلفة الوصول (بعملة الشركة)
 Total Ledgers,إجمالي دفاتر الأستاذ
 Total Outgoing,إجمالي الصادر
@@ -10998,7 +10770,6 @@ Use Serial / Batch fields,استخدام حقول الرقم التسلسلي / 
 Use Serial No Wise Valuation,استخدام التقييم حسب الرقم التسلسلي
 Used to balance the books when recording expenses added to stock,يستخدم لموازنة الدفاتر عند تسجيل المصروفات المضافة إلى المخزون
 Used to balance the books when recording extra purchase costs like freight or customs,يستخدم لموازنة الدفاتر عند تسجيل تكاليف الشراء الإضافية مثل أجور الشحن أو الرسوم الجمركية
-Used to create an opening Stock Entry with the Valuation Rate when the item is saved,يستخدم لإنشاء حركة مخزون افتتاحية بسعر التقييم عند حفظ الصنف
 Users with this role are allowed to over deliver/receive against orders above the allowance percentage,يسمح للمستخدمين الذين لديهم هذا الدور بالتسليم/الاستلام بما يزيد على نسبة السماح في الأوامر
 Using negative stock disables FIFO/Moving average valuation when inventory is negative.,يؤدي استخدام المخزون السالب إلى تعطيل تقييم الوارد أولاً يصرف أولاً/المتوسط المرجح عندما يكون المخزون سالبًا.
 Validate Material Transfer warehouses,التحقق من مستودعات نقل المواد
@@ -11031,7 +10802,6 @@ Visited,تمت الزيارة
 Voucher No is mandatory,رقم السند إلزامي
 Voucher Qty,كمية السند
 Warehouse can not be deleted as stock ledger entry exists for this warehouse.,لا يمكن حذف المستودع لوجود قيود في دفتر أستاذ المخزون لهذا المستودع.
-Warehouse cannot be changed for Serial No.,لا يمكن تغيير المستودع للرقم التسلسلي.
 Warehouse Capacity for Item '{0}' must be greater than the existing stock level of {1} {2}.,يجب أن تكون سعة المستودع للصنف '{0}' أكبر من مستوى المخزون الحالي البالغ {1} {2}.
 Warehouse Contact Info,معلومات الاتصال بالمستودع
 Warehouse Defaults,القيم الافتراضية للمستودع
@@ -11085,7 +10855,6 @@ You have to enable auto re-order in Stock Settings to maintain re-order levels.,
 {0}: select the typed value {1} from the list or clear it,{0}: اختر القيمة المكتوبة {1} من القائمة أو امسحها
 % Produced,% المنتج
 % Raw Material Returned,% المواد الخام المرتجعة
-"<span class=""h4""><b>Subcontracting Inward and Outward</b></span>","<span class=""h4""><b>التعاقد من الباطن الوارد والصادر</b></span>"
 Accounting Entry for Landed Cost Voucher for SCR {0},قيد محاسبي لسند تكلفة الوصول لسند استلام التعاقد من الباطن {0}
 Active Subcontracted Items,الأصناف النشطة المتعاقد عليها من الباطن
 Add Serial / Batch Bundle,إضافة حزمة الرقم التسلسلي / التشغيلة
@@ -11226,7 +10995,6 @@ Support Hour Distribution,توزيع ساعات الدعم
 Support Search Source,مصدر بحث الدعم
 Total Issues,إجمالي المشكلات
 User Resolution Time,وقت الحل لدى المستخدم
-Warranty,الضمان
 Warranty / AMC Status,حالة الضمان / عقد الصيانة السنوي
 {0} parameter is invalid,المعلمة {0} غير صالحة
 Agent Busy Message,رسالة انشغال موظف الدعم
@@ -12777,7 +12545,6 @@ Manufacturing,التصنيع
 Email Id,البريد الإلكتروني
 Purchase Taxes and Charges Template,قالب الضرائب والرسوم على المشتريات
 Party Type,نوع الطرف
-Timeless Night,النمط الداكن
 Item-wise Purchase Register,سجل المشتريات حسب الصنف
 Selling,المبيعات
 Supplier Addresses And Contacts,عناوين الموردين وجهات الاتصال
@@ -13392,7 +13159,6 @@ This is a root supplier group and cannot be edited.,هذه مجموعة مورّ
 This is considered dangerous from accounting point of view.,يعتبر هذا الأمر خطيراً من وجهة نظر المحاسبة.
 "This is enabled by default. If you want to plan materials for sub-assemblies of the Item you're manufacturing leave this enabled. If you plan and manufacture the sub-assemblies separately, you can disable this checkbox.",هذا الخيار مفعل افتراضيا. يبقى مفعلا لتخطيط المواد اللازمة للتجميعات الفرعية للصنف المصنع. عند تخطيط وتصنيع التجميعات الفرعية بشكل منفصل، يمكن تعطيل هذا الخيار.
 "This table is used to set details about the 'Item', 'Qty', 'Basic Rate', etc.","يستخدم هذا الجدول لتعيين تفاصيل حول ""الصنف"" و""الكمية"" و""السعر الأساسي"" وما إلى ذلك."
-This tool helps you to update or fix the quantity and valuation of stock in the system. It is typically used to synchronise the system values and what actually exists in your warehouses.,تتيح هذه الأداة تحديث أو تصحيح كمية وقيمة المخزون في النظام، وتستخدم عادة لمزامنة قيم النظام مع الموجود فعليا في المستودعات.
 This value shall be used when no matching Common Code for a record is found.,تستخدم هذه القيمة عند عدم العثور على رمز مشترك مطابق للسجل.
 Timer,المؤقت
 Total Number of Booked Depreciations ,إجمالي عدد الإهلاكات المسجلة
@@ -13449,7 +13215,6 @@ Snippet and more variables:  {0},مقتطف برمجي ومتغيرات أخرى
 Some columns might get cut off when printing to PDF. Try to keep number of columns under 10.,قد تقتطع بعض الأعمدة عند الطباعة إلى ملف PDF. يوصى بألا يتجاوز عدد الأعمدة 10.
 Spacer,الفاصل
 Spawns actions in a background job,ينشئ إجراءات في مهمة خلفية
-Starting Frappe ...,جار بدء Frappe ...
 Statistics,الإحصائيات
 Step,الخطوة
 Steps,الخطوات
@@ -17764,12 +17529,10 @@ Amount from submitted salary slips,المبلغ محسوب من قسائم ال�
 This payroll entry has no salary slips to pay.,لا توجد في هذا المسير قسائم رواتب للصرف.
 This journal entry does not pay held salaries.,هذا القيد لا يتضمن صرف رواتب معلقة.
 You have no new notifications,لا توجد لديك إشعارات جديدة
-as_of,حتى تاريخ
 Payroll Entry,مسير الرواتب,Payment Requisition
 Department,القسم,Payroll Employee Detail
 Is Salary Withheld,الراتب محجوز,Payroll Employee Detail
 Payroll Entries,مسيرات الرواتب
-New Payroll Entry,مسير رواتب جديد
 Employee Benefits,مزايا الموظف,Salary Structure Assignment
 Maximum Benefit Amount,الحد الأقصى لمبلغ الميزة,Salary Structure Assignment
 Flexible Benefits,المزايا المرنة,Salary Structure Assignment
@@ -17986,7 +17749,6 @@ Integration,التكامل,ZATCA Business Settings
 Address,العنوان
 Seller Details,تفاصيل البائع,ZATCA Business Settings
 Enter Code displayed in OTP App.,يلزم إدخال الرمز المعروض في تطبيق OTP.
-This portal is for AFMCO employees only.,يقتصر الدخول على موظفي شركة عبدالله فهد المطيري للخدمات المساندة.
 Buyer,المشتري
 Unit Price,سعر الوحدة
 The link you trying to login is invalid or expired.,الرابط المستخدم لتسجيل الدخول غير صالح أو منتهي الصلاحية.
@@ -17995,7 +17757,6 @@ Get Production CSID,الحصول على معرف ختم التشفير للإن�
 Java Home,المجلد الرئيسي لجافا,ZATCA Business Settings
 Compliance Request ID,معرف طلب الامتثال,ZATCA Business Settings
 Manufacturer Part Number,رقم قطعة المصنّع,Purchase Invoice Item
-Services outside scope of tax / Not subject to VAT || {manual entry},الخدمات خارج نطاق الضريبة / غير الخاضعة لضريبة القيمة المضافة || {manual entry},ZATCA Business Settings
 Additional Street,شارع إضافي,ZATCA Business Settings
 Check ZATCA CLI,التحقق من أداة سطر أوامر هيئة الزكاة والضريبة والجمارك,ZATCA Business Settings
 Don't Send Emails,عدم إرسال رسائل البريد الإلكتروني,Data Import
@@ -18095,7 +17856,6 @@ A new repayment request was created,تم إنشاء طلب سداد جديد
 Account & Transaction Audit,تدقيق الحساب والمعاملة
 An error occurred while retrieving previous leave data.,لم يتم جلب بيانات الإجازات السابقة لحدوث خطأ.
 Attention,تنبيه
-"Based on the End of Service Reason, it appears the employee <strong>does not qualify</strong> for a ticket allowance. Currently, the ticket allowance is set to <strong>{0}</strong>.",بناء على سبب انتهاء الخدمة، يتبين أن الموظف <strong>غير مستحق</strong> لبدل التذكرة. قيمة بدل التذكرة الحالية <strong>{0}</strong>.
 Do you still wish to proceed with allocating the ticket allowance?,متابعة احتساب بدل التذكرة رغم ذلك؟
 Do you wish to continue?,متابعة الإجراء؟
 Enter SADAD Number & Exemption Status,إدخال رقم سداد وحالة الإعفاء
@@ -18669,8 +18429,6 @@ Dunning Rule,قاعدة المطالبة بالسداد
 Loan Document Type,نوع مستند القرض
 LOS,منح القروض
 Process Collection Dunning,معالجة مطالبات التحصيل
-Services outside scope of tax / Not subject to VAT,خدمات خارج نطاق الضريبة / غير خاضعة لضريبة القيمة المضافة,Sales Invoice
-Standard 15%,خاضع للنسبة الأساسية 15%,Sales Invoice
 Row {0}: Total Payment is required for loan {1}. The installment amount or 0 must be entered.,الصف {0}: إجمالي الدفع مطلوب للقرض {1}، ويلزم إدخال مبلغ القسط أو 0.
 Map To,القيمة في النظام,Data Import Value Mapping
 "frappectl is a command-line client for Frappe sites, built for people and AI agents.",أداة frappectl عميل سطر أوامر لمواقع Frappe، مصمم للمستخدمين ولوكلاء الذكاء الاصطناعي.
@@ -18704,9 +18462,6 @@ KSA Compliance Feedback,ملاحظات تطبيق KSA Compliance
 Overall Integration Dashboard,تقارير ذكاء الأعمال الشاملة للربط والتكامل
 Collection Case Log,سجل ملف التحصيل
 Collection Case,ملف التحصيل
-N,لا,Purchase Invoice
-Y,نعم,Purchase Invoice
-Exempted,معفى,Sales Invoice
 WeasyPrint is deprecated and cannot be selected for a new format. Use Chrome instead.,توقف دعم محرك WeasyPrint، ولا يمكن اختياره لتنسيق جديد. يرجى استخدام محرك Chrome بدلا منه.
 WeasyPrint cannot render this format: {0}. Switch the PDF Renderer to Chrome.,يتعذر على محرك WeasyPrint إخراج هذا التنسيق للأسباب التالية: {0}. يرجى تغيير مولد ملفات PDF إلى Chrome.
 {0} will be removed in version 17. Switch to Chrome.,يتوقف دعم محرك {0} اعتبارا من الإصدار 17. يرجى التحويل إلى محرك Chrome.
