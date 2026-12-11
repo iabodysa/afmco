@@ -11,7 +11,8 @@
    "module": "People and Payroll",
    "name": "Loan-employee",
    "options": "Employee",
-   "hidden": "1"
+   "depends_on": "eval:doc.applicant_type=='Employee' && doc.loan_product",
+   "read_only": "1"
   },
   {
    "dt": "Loan",
@@ -380,6 +381,46 @@
    "property": "depends_on",
    "property_type": "Code",
    "value": "eval:doc.applicant && doc.is_term_loan && doc.repayment_schedule_type != \"Line of Credit\""
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "term_details_section",
+   "module": "People and Payroll",
+   "name": "Loan-term_details_section-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.loan_product"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "moratorium_details_section",
+   "module": "People and Payroll",
+   "name": "Loan-moratorium_details_section-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.loan_product"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "account_info",
+   "module": "People and Payroll",
+   "name": "Loan-account_info-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.loan_product"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "accounting_dimensions_section",
+   "module": "People and Payroll",
+   "name": "Loan-accounting_dimensions_section-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.loan_product"
   }
  ],
  "sync_on_migrate": 1
