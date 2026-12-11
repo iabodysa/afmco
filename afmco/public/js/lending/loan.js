@@ -37,7 +37,7 @@ function afmco_open_loan_kind_dialog(frm) {
 						if (picked) return;
 						picked = true;
 						dialog.$wrapper.find(".modal-body button").prop("disabled", true);
-						frm.set_value("loan_product", product.name).then(() => dialog.hide());
+						frm.fields_dict.loan_product.set_value(product.name).then(() => dialog.hide());
 					},
 				})),
 			});
