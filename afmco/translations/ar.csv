@@ -18092,3 +18092,5 @@ Role 'All' will be given to all system + website users.,"دور ""الكل"" م�
 The fieldname you've specified in Attached To Field is invalid,"اسم الحقل المحدد في حقل ""مرفق بحقل"" غير صالح"
 {0} is rendered from an HTML file and cannot be edited in the builder.,{0} مولد من ملف HTML ولا يمكن تحريره في المنشئ.
 "Loan Disbursement {0} must be submitted first; it submits this schedule.",يلزم اعتماد صرف القرض {0} أولاً، ويعتمد هذا الجدول معه.
+You can only attach files you uploaded.,يقتصر الإرفاق على الملفات المرفوعة من المستخدم نفسه.
+Not permitted to use this file.,لا تتوفر صلاحية استخدام هذا الملف.
