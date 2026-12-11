@@ -16,7 +16,7 @@ Actual/365,فعلي/365
 Actual/Actual,فعلي/فعلي
 Add Supplier Details,إضافة بيانات المورد
 Advance Account,حساب السلف
-Advance paid against {0} {1} cannot be greater than Grand Total {2},السلفة المدفوعة مقابل {0} {1} لا يمكن أن تتجاوز الإجمالي الكلي {2}
+Advance paid against {0} {1} cannot be greater than Grand Total {2},لا يمكن أن تتجاوز السلفة المدفوعة مقابل {0} {1} الإجمالي الكلي {2}
 Advanced expenses,المصروفات المقدمة
 Agency Fees (24 months),رسوم الوكالة (24 شهرًا)
 Agent,موظف الدعم
@@ -240,7 +240,7 @@ IBAN Update,تحديث IBAN
 IBAN Verified,الآيبان موثق
 ID,المعرّف
 ID Number,رقم الهوية
-IRAC Provisioning Configuration,إعدادات مخصصات IRAC
+IRAC Provisioning Configuration,إعدادات مخصصات تصنيف الأصول
 IT Asset,أصل تقنية المعلومات
 Image attached: {0},أرفقت الصورة: {0}
 Image data is empty.,بيانات الصورة فارغة.
@@ -299,7 +299,7 @@ Loading documents...,جار تحميل المستندات...
 Loan,القرض
 Loan Classification Range,نطاق تصنيف القروض
 Loan Classification Ranges,نطاقات تصنيف القروض
-Loan IRAC Provisioning Configuration,إعدادات مخصصات IRAC للقروض
+Loan IRAC Provisioning Configuration,إعدادات مخصصات تصنيف أصول القروض
 Loan Settings,إعدادات القروض
 Localization Costs (Months),تكاليف التوطين (أشهر)
 Location Title,اسم الموقع
@@ -533,7 +533,7 @@ Temporary IBAN,رقم آيبان مؤقت
 WPS Used,مسيرات حماية الأجور المستخدمة
 Tax Code,الرمز الضريبي
 Tax Refund provided to Tourists (AED),الضريبة المستردة للسياح (درهم)
-Tax Withholding Category,فئة ضريبة الاستقطاع
+Tax Withholding Category,فئة الاستقطاع الضريبي
 Termination Penalty Clause,بند غرامة الإنهاء
 Terms,الشروط
 The first Approver in the list will be set as the default Approver.,سيعيّن أول مسؤول موافقة في القائمة بوصفه مسؤول الموافقة الافتراضي.
@@ -712,7 +712,7 @@ Security Management,إدارة الضمانات
 Loan Security Assignment,تخصيص ضمان القرض
 Loan Security Release,الإفراج عن ضمان القرض
 Material Planning,تخطيط المواد
-Quality Action,إجراء الجودة
+Quality Action,إجراء معالجة الجودة
 Review and Action,المراجعة والإجراء
 Sales Order Trends,اتجاهات أوامر البيع
 POS Opening Entry,قيد افتتاح نقطة البيع
@@ -960,7 +960,7 @@ No records match these filters.,لا سجلات تطابق عوامل التصف
 Pick a record.,يلزم اختيار سجل.,Iqama Control
 Nothing at this step.,لا شيء في هذه الخطوة.,Iqama Control
 Nothing waiting on you today.,لا إجراءات معلقة اليوم.,Iqama Control
-Review only,للمراجعة دون تعديل,Iqama Control
+Review only,الاقتصار على المراجعة,Iqama Control
 Show all records,عرض كل السجلات,Iqama Control
 Showing {0} of {1},عرض {0} من {1},Iqama Control
 Needs action today,يحتاج إجراء اليوم,Iqama Control
@@ -1569,7 +1569,7 @@ Export All Requisitions to Excel,تصدير جميع طلبات الصرف إل�
 {0} y,{0} سنة
 EOS,مكافأة نهاية الخدمة
 PR,طلب الصرف
-Advance Leave Salary,راتب الإجازة المقدم
+Advance Leave Salary,سلفة راتب الإجازة
 Advance Leave Salary Details,تفاصيل راتب الإجازة المقدم
 Advance Leave Salary Amount,مبلغ راتب الإجازة المقدم
 Employees on leave today,الموظفون في إجازة اليوم
@@ -1743,7 +1743,7 @@ Accounting Procedures,الإجراءات المحاسبية
 Accounts Details,بيانات الحسابات
 Advance Balance Information,معلومات رصيد السلفة
 Alahli Bank,البنك الأهلي
-Already paid,مدفوع مسبقا
+Already paid,مدفوع سابقا
 Alternative Reward,المكافأة البديلة
 Amount in Words,المبلغ كتابة
 Apex,أبكس
@@ -2241,7 +2241,7 @@ Block Modules,حظر الوحدات
 Bold,عريض
 Bounced,مرتد
 Brute Force Security,الحماية من هجمات القوة الغاشمة
-Build,إنشاء
+Build,التطوير
 Bulk Actions,الإجراءات الجماعية
 Bulk Delete,حذف جماعي
 "By ""Naming Series"" field","حسب حقل ""سلسلة الترقيم"""
@@ -2454,7 +2454,7 @@ Git Branch,فرع Git
 Group your custom doctypes under modules,جمّع أنواع المستندات المخصصة ضمن الوحدات
 Handlers,المعالجات
 Has  Attachment,يحتوي على مرفق
-Has Role,لديه دور
+Has Role,الدور المسند
 HEAD,HEAD
 Header,الرأس
 Heading,عنوان رئيسي
@@ -2556,7 +2556,7 @@ Last Password Reset Date,تاريخ آخر إعادة تعيين لكلمة ال
 Last Seen,آخر ظهور
 Leave this conversation,مغادرة هذه المحادثة
 Left,يسار
-Letter Head,رأس الرسالة
+Letter Head,ترويسة الخطاب
 "Level 0 is for document level permissions, higher levels for field level permissions.",المستوى 0 مخصص لصلاحيات مستوى المستند، والمستويات الأعلى لصلاحيات مستوى الحقل.
 License Type,نوع الرخصة
 Light,فاتح
@@ -2689,7 +2689,7 @@ Pink,وردي
 Placeholder,نص إرشادي
 Please ask your administrator to verify your sign-up,يلزم تحقق مسؤول النظام من التسجيل
 Please attach the package,يلزم إرفاق الحزمة
-Please check your email for verification,رسالة التحقق مرسلة إلى البريد الإلكتروني
+Please check your email for verification,يرجى مراجعة البريد الإلكتروني لإتمام التحقق
 Please do not change the template headings.,يلزم عدم تغيير عناوين القالب.
 Please make sure the Reference Communication Docs are not circularly linked.,يلزم التأكد من عدم وجود ربط دائري بين مستندات المراسلات المرجعية.
 Please select applicable Doctypes,يلزم اختيار أنواع المستندات المعنية
@@ -2922,7 +2922,7 @@ Timeout,انتهاء المهلة
 Title field must be a valid fieldname,يجب أن يكون حقل العنوان اسم حقل صالحا
 To and CC,إلى ونسخة إلى
 "To set the role {0} in the user {1}, kindly set the {2} field as {3} in one of the {4} record.",لتعيين الدور {0} للمستخدم {1}، يلزم تعيين الحقل {2} بالقيمة {3} في أحد سجلات {4}.
-"Too many users signed up recently, so the registration is disabled. Please try back in an hour",سجل عدد كبير من المستخدمين مؤخرا، والتسجيل معطل حاليا. تتاح المحاولة مرة أخرى بعد ساعة
+"Too many users signed up recently, so the registration is disabled. Please try back in an hour",سجل عدد كبير من المستخدمين مؤخرا، والتسجيل معطل حاليا. يرجى إعادة المحاولة بعد ساعة
 Top 10,أعلى 10
 Track Changes,تتبع التغييرات
 Track Seen,تتبع المشاهدة
@@ -3471,7 +3471,7 @@ Your Country,الدولة
 "{0} never sends email, so it cannot be enabled for users.",{0} لا يرسل بريدًا إلكترونيًا، لذا لا يمكن تمكينه للمستخدمين.
 {0} removed their assignment.,أزال {0} إسناده.
 {0} self assigned this task: {1},أسند {0} هذه المهمة إلى نفسه: {1}
-My Workspaces,مساحات العمل الخاصة
+My Workspaces,مساحات العمل الشخصية
 Add Reply-To header,إضافة ترويسة Reply-To
 Add X-Original-From header,إضافة ترويسة X-Original-From
 Addresses added here will be used as the Reply-To header for outgoing emails sent from this account.,ستستخدم العناوين المضافة هنا في ترويسة Reply-To لرسائل البريد الإلكتروني الصادرة من هذا الحساب.
@@ -5009,7 +5009,7 @@ Account Number {0} already used in account {1},رقم الحساب {0} مستخ�
 Account Opening Balance,الرصيد الافتتاحي للحساب
 Account Paid From,الحساب المدفوع منه
 Account Paid To,الحساب المدفوع إليه
-Account Pay Only,لحساب المستفيد الأول
+Account Pay Only,لا يصرف إلا في حساب المستفيد الأول
 Account with child nodes cannot be converted to ledger,لا يمكن تحويل حساب له حسابات فرعية إلى حساب دفتر أستاذ
 Account with child nodes cannot be set as ledger,لا يمكن تعيين حساب له حسابات فرعية كحساب دفتر أستاذ
 Account with existing transaction can not be converted to group.,لا يمكن تحويل حساب عليه معاملات إلى مجموعة.
@@ -5283,7 +5283,7 @@ Cannot select charge type as 'On Previous Row Amount' or 'On Previous Row Total'
 Capital Work in Progress,أعمال رأسمالية تحت التنفيذ
 Cash Entry,قيد نقدي
 Cash Flow from Investing,التدفق النقدي من الاستثمار
-Cash or Bank Account is mandatory for making payment entry,حساب النقد أو البنك إلزامي لإنشاء سند دفع
+Cash or Bank Account is mandatory for making payment entry,حساب النقد أو البنك إلزامي لإنشاء سند القبض والدفع
 Cashier Closing,إقفال أمين الصندوق
 Cashier Closing Payments,مدفوعات إقفال أمين الصندوق
 Cashier is currently assigned to another POS.,أمين الصندوق معيّن حاليًا لنقطة بيع أخرى.
@@ -6060,10 +6060,10 @@ Payment Amount,مبلغ الدفعة
 Payment Entries,سندات القبض والدفع
 Payment Entries {0} are un-linked,سندات الدفع {0} غير مرتبطة
 Payment Entry already exists,سند الدفع موجود مسبقًا
-Payment Entry Deduction,حسم سند الدفع
+Payment Entry Deduction,حسم سند القبض والدفع
 Payment Entry has been modified after you pulled it. Please pull it again.,طرأ تعديل على سند القبض والدفع بعد سحبه. يلزم سحبه مرة أخرى.
 Payment Entry is already created,سند الدفع منشأ مسبقًا
-Payment Entry Reference,مرجع سند الدفع
+Payment Entry Reference,مرجع سند القبض والدفع
 Payment Gateway Account,حساب بوابة الدفع
 "Payment Gateway Account not created, please create one manually.",حساب بوابة الدفع غير منشأ. يلزم إنشاء حساب يدويا.
 Payment Gateway Details,تفاصيل بوابة الدفع
@@ -6149,7 +6149,7 @@ Please review the {0} configuration and complete any required financial setup ac
 Please save before proceeding.,يلزم الحفظ قبل المتابعة.
 Please select <b>Template Type</b> to download template,يلزم تحديد <b>نوع القالب</b> لتنزيل القالب
 Please select a supplier for fetching payments.,يلزم اختيار مورد لجلب المدفوعات.
-Please select a valid {0},يلزم اختيار {0} صالح
+Please select a valid {0},يرجى اختيار {0} صالح
 Please select Category first,يلزم تحديد الفئة أولا
 Please select Company,يلزم اختيار شركة
 Please select Company and Posting Date to getting entries,يلزم اختيار الشركة وتاريخ الترحيل لجلب القيود
@@ -6445,8 +6445,8 @@ Row #{}: The original Invoice {} of return invoice {} is not consolidated.,ال�
 Row #{}: You cannot add positive quantities in a return invoice. Please remove item {} to complete the return.,الصف #{}: لا يمكن إضافة كميات موجبة في فاتورة الإرجاع. يلزم إزالة الصنف {} لإتمام عملية الإرجاع.
 Row #{}: {},الصف #{}: {}
 Row #{}: {} {} does not exist.,الصف #{}: {} {} غير موجود.
-Row {0}: Advance against Customer must be credit,الصف {0}: الدفعة المقدمة مقابل العميل يجب أن تكون دائنة
-Row {0}: Advance against Supplier must be debit,الصف {0}: الدفعة المقدمة مقابل المورد يجب أن تكون مدينة
+Row {0}: Advance against Customer must be credit,الصف {0}: يجب أن تكون الدفعة المقدمة مقابل العميل دائنة
+Row {0}: Advance against Supplier must be debit,الصف {0}: يجب أن تكون الدفعة المقدمة مقابل المورد مدينة
 Row {0}: Credit entry can not be linked with a {1},الصف {0}: لا يمكن ربط قيد دائن بـ {1}
 Row {0}: Exchange Rate is mandatory,الصف {0}: سعر الصرف إلزامي
 Row {0}: Expense Head changed to {1} as no Purchase Receipt is created against Item {2}.,الصف {0}: تم تغيير بند المصروف إلى {1} لعدم إنشاء سند استلام المشتريات مقابل الصنف {2}.
@@ -6462,7 +6462,7 @@ Row {0}: Update Stock must be checked for item {1} because it is against Pick Li
 Row {0}: {1},الصف {0}: {1},Financial Report Template
 Row {0}: {1} account already applied for Accounting Dimension {2},الصف {0}: الحساب {1} مطبق مسبقًا على البعد المحاسبي {2}
 Rows with Same Account heads will be merged on Ledger,تدمج الصفوف ذات الحساب نفسه في دفتر الأستاذ
-Rows: {0} have 'Payment Entry' as reference_type. This should not be set manually.,الصفوف: {0} تحتوي على 'سند القبض والدفع' في reference_type. لا ينبغي تعيين ذلك يدويا.
+Rows: {0} have 'Payment Entry' as reference_type. This should not be set manually.,الصفوف: {0} تحتوي على 'سند القبض والدفع' في نوع المرجع. لا ينبغي تعيين ذلك يدويا.
 Rule Applied,القاعدة المطبقة
 Sales Expenses,مصروفات البيع
 Sales Incoming Rate,سعر الوارد للمبيعات
@@ -6526,8 +6526,8 @@ Shipping Rule Condition,شرط قاعدة الشحن
 Shipping Rule Country,دولة قاعدة الشحن
 Shipping Rule Label,تسمية قاعدة الشحن
 Shipping rule not applicable for country {0} in Shipping Address,قاعدة الشحن لا تنطبق على الدولة {0} في عنوان الشحن
-Shipping rule only applicable for Buying,قاعدة الشحن تقتصر على الشراء
-Shipping rule only applicable for Selling,قاعدة الشحن تقتصر على البيع
+Shipping rule only applicable for Buying,يقتصر تطبيق قاعدة الشحن على الشراء
+Shipping rule only applicable for Selling,يقتصر تطبيق قاعدة الشحن على البيع
 Shipping Rule Type,نوع قاعدة الشحن
 Shipping State,منطقة الشحن
 Shipping Zipcode,الرمز البريدي للشحن
@@ -6629,7 +6629,7 @@ Tax Withholding Rates,نسب الاستقطاع الضريبي
 Taxes and Charges Added,الضرائب والرسوم المضافة
 Taxes and Charges Deducted,الضرائب والرسوم المخصومة
 Taxes and Charges Deducted (Company Currency),الضرائب والرسوم المخصومة (عملة الشركة)
-TDS Computation Summary,ملخص احتساب ضريبة الاستقطاع
+TDS Computation Summary,ملخص احتساب الاستقطاع الضريبي
 TDS Deducted,ضريبة الاستقطاع المستقطعة
 TDS Payable,ضريبة الاستقطاع المستحقة الدفع
 Telephone Expenses,مصروفات الهاتف
@@ -6705,7 +6705,7 @@ To Rename,بانتظار إعادة التسمية
 To Shareholder,إلى المساهم
 To submit the invoice without purchase order please set {0} as {1} in {2},لاعتماد الفاتورة بدون أمر شراء، يلزم ضبط {0} على {1} في {2}
 To submit the invoice without purchase receipt please set {0} as {1} in {2},لاعتماد الفاتورة بدون سند استلام المشتريات، يلزم ضبط {0} على {1} في {2}
-"To use a different finance book, please uncheck 'Include Default FB Assets'",لاستخدام دفتر مالي مختلف، يلزم إلغاء تحديد 'تضمين أصول الدفتر المالي الافتراضي'
+"To use a different finance book, please uncheck 'Include Default FB Assets'",لاستخدام دفتر مالي مختلف، يرجى إلغاء تحديد 'تضمين أصول الدفتر المالي الافتراضي'
 "To use a different finance book, please uncheck 'Include Default FB Entries'",لاستخدام دفتر مالي مختلف، يلزم إلغاء تحديد 'تضمين قيود الدفتر المالي الافتراضي'
 Total (Company Currency),الإجمالي (عملة الشركة)
 Total (Credit),الإجمالي (دائن)
@@ -6884,14 +6884,14 @@ You need to cancel POS Closing Entry {} to be able to cancel this document.,يج
 {0} {1} created,تم إنشاء {0} {1}
 {0} {1} does not exist,{0} {1} غير موجود
 {0} {1} has accounting entries in currency {2} for company {3}. Please select a receivable or payable account with currency {2}.,{0} {1} لديه قيود محاسبية بالعملة {2} للشركة {3}. يلزم تحديد حساب ذمم مدينة أو ذمم دائنة بالعملة {2}.
-{0} {1} has already been fully paid.,تم سداد {0} {1} بالكامل بالفعل.
+{0} {1} has already been fully paid.,سبق دفع {0} {1} بالكامل.
 {0} {1} is allocated twice in this Bank Transaction,خصص {0} {1} مرتين في هذه الحركة البنكية
 {0} {1} is blocked and on hold until {2}.,{0} {1} محظور ومعلق حتى {2}.
 {0} {1} is blocked.,{0} {1} محظور.
 {0} {1} is fully billed,{0} {1} مفوتر بالكامل
 {0} {1} is not associated with {2} {3},{0} {1} غير مرتبط بـ {2} {3}
 {0} {1} is not submitted,{0} {1} غير معتمد
-{0} {1} must be submitted,{0} {1} يجب اعتماده
+{0} {1} must be submitted,يجب اعتماد {0} {1}
 {0} {1} not allowed to be reposted. You can enable it by adding it '{2}' table in {3}.,لا يسمح بإعادة ترحيل {0} {1}. يمكن تفعيل ذلك بإضافته إلى جدول '{2}' في {3}.
 {0} {1} Partially Reconciled,{0} {1} تمت تسويته جزئيًا
 {0} {1}: Account {2} is inactive,{0} {1}: الحساب {2} غير نشط
@@ -8029,7 +8029,7 @@ Adding Lead to Prospect...,جار إضافة العميل المحتمل إلى 
 Additional Information,معلومات إضافية
 Advance Booking Days is mandatory for Appointment Scheduling.,أيام الحجز المسبق إلزامية لجدولة المواعيد.
 Agents,الوكلاء
-All the Comments and Emails will be copied from one document to another newly created document(Lead -> Opportunity -> Quotation) throughout the CRM documents.,تنسخ جميع التعليقات ورسائل البريد الإلكتروني من مستند إلى المستند الجديد المنشأ منه (عميل محتمل -> فرصة -> عرض سعر) عبر مستندات إدارة علاقات العملاء.
+All the Comments and Emails will be copied from one document to another newly created document(Lead -> Opportunity -> Quotation) throughout the CRM documents.,تنسخ جميع الملاحظات ورسائل البريد الإلكتروني من مستند إلى المستند الجديد المنشأ منه (عميل محتمل -> فرصة -> عرض سعر) عبر مستندات إدارة علاقات العملاء.
 Allowed Users,المستخدمون المسموح لهم
 Allowed Users is not required as Frappe CRM is already installed on the site.,حقل المستخدمين المسموح لهم غير مطلوب لأن Frappe CRM مثبت مسبقًا على الموقع.
 Allowed Users is required for data synchronization from remote Frappe CRM site.,حقل المستخدمين المسموح لهم مطلوب لمزامنة البيانات من موقع Frappe CRM البعيد.
@@ -8075,7 +8075,7 @@ Delete Permanently,حذف نهائي
 Duration in Days,المدة بالأيام
 Email Campaign Error,خطأ في حملة البريد الإلكتروني
 Email Campaign For ,حملة البريد الإلكتروني لـ 
-Email Campaign For,حملة البريد الإلكتروني لـ
+Email Campaign For,حملة البريد الإلكتروني الموجهة إلى
 Email Campaign Send Error,خطأ في إرسال حملة البريد الإلكتروني
 Email Verified,تم التحقق من البريد الإلكتروني
 Enable Appointment Booking Through Portal,تفعيل حجز المواعيد عبر البوابة
@@ -8605,7 +8605,7 @@ Planned Qty,الكمية المخططة
 Planned Start Date,تاريخ البدء المخطط
 Planned Start Time,وقت البداية المخطط
 Plant Dashboard,تقارير ذكاء الأعمال للمصنع
-Plant Floor,طابق المصنع
+Plant Floor,صالة الإنتاج
 Please check either with operations or FG Based Operating Cost.,يلزم تحديد خيار العمليات أو خيار تكلفة التشغيل بناء على المنتجات التامة.
 Please complete the job first before entering Pending Quantity,يلزم إكمال العمل أولا قبل إدخال الكمية المعلقة
 Please enter Item first,يلزم إدخال الصنف أولا
@@ -8890,7 +8890,7 @@ Base Total Billed Amount,إجمالي المبلغ المفوتر (عملة ال
 Base Total Costing Amount,إجمالي مبلغ التكلفة (عملة الشركة)
 Begin On (Days),البدء بعد (أيام)
 Billing Details,تفاصيل الفوترة
-Cannot complete task {0} as its dependant task {1} are not completed / cancelled.,لا يمكن إكمال المهمة {0} لأن المهمة التابعة لها {1} لم تكتمل / لم تلغ.
+Cannot complete task {0} as its dependant task {1} are not completed / cancelled.,لا يمكن إكمال المهمة {0} لأن المهام التي تعتمد عليها {1} لم تكتمل / لم تلغ.
 Cannot convert Task to non-group because the following child Tasks exist: {0}.,لا يمكن تحويل المهمة إلى غير مجموعة لوجود المهام الفرعية التالية: {0}.
 Child Task exists for this Task. You can not delete this Task.,توجد مهمة فرعية لهذه المهمة. لا يمكن حذف هذه المهمة.
 Collect Progress,جمع نسبة الإنجاز
@@ -9421,8 +9421,8 @@ Sales Order {0} is not available for production,أمر البيع {0} غير م�
 Sales Partner Target Variance Based On Item Group,فرق مستهدفات شريك المبيعات بناء على مجموعة الأصناف
 Sales Partner Target Variance based on Item Group,فرق مستهدفات شريك المبيعات بناء على مجموعة الأصناف
 Sales Person Commission Summary,ملخص عمولة مندوب المبيعات
-Sales Person-wise Transaction Summary,ملخص المبيعات على مستوى مندوب المبيعات
-Sales Pipeline,خط المبيعات
+Sales Person-wise Transaction Summary,ملخص المعاملات حسب مندوب المبيعات
+Sales Pipeline,مسار المبيعات
 "Search by customer name, phone, email.",البحث حسب اسم العميل، الهاتف، البريد الإلكتروني.
 "Search by item code, serial number or barcode",البحث برمز الصنف أو الرقم التسلسلي أو الرمز الشريطي
 Select a Supplier,اختر موردًا
@@ -12775,7 +12775,7 @@ Reports,التقارير
 Set Advances and Allocate (FIFO),تعيين الدفعات المقدمة وتخصيصها (FIFO)
 Manufacturing,التصنيع
 Email Id,البريد الإلكتروني
-Purchase Taxes and Charges Template,قالب الضرائب على المشتريات
+Purchase Taxes and Charges Template,قالب الضرائب والرسوم على المشتريات
 Party Type,نوع الطرف
 Timeless Night,النمط الداكن
 Item-wise Purchase Register,سجل المشتريات حسب الصنف
@@ -13015,7 +13015,7 @@ Applicant name,اسم المتقدم
 Application period cannot be across two allocation records,لا يمكن أن تمتد فترة الطلب عبر سجلي تخصيص
 Application period cannot be outside leave allocation period,لا يمكن أن تكون فترة الطلب خارج فترة تخصيص الإجازة
 Apply Now,التقديم الآن
-Appointment Letter,رسالة التعيين
+Appointment Letter,خطاب التعيين
 Appraisal,تقييم الأداء
 Appraisal Goal,هدف التقييم
 Appraisal Template Goal,هدف قالب تقييم الأداء
@@ -13660,7 +13660,7 @@ Agents will no longer be able to view and create saved replies with global scope
 All SLAs on track,جميع اتفاقيات مستوى الخدمة ضمن المسار
 All Time,كل الوقت
 All Views,جميع العروض
-All comments and emails from both tickets will be merged into the selected ticket,تدمج جميع التعليقات ورسائل البريد الإلكتروني من كلا التذكرتين في التذكرة المحددة
+All comments and emails from both tickets will be merged into the selected ticket,تدمج جميع الملاحظات ورسائل البريد الإلكتروني من كلا التذكرتين في التذكرة المحددة
 All your assigned tickets have been responded to,لا توجد تذاكر معينة بانتظار الرد
 Allow anyone to create tickets,السماح لأي شخص بإنشاء تذاكر
 Allow users to react to comments with emojis,السماح للمستخدمين بالتفاعل مع التعليقات باستخدام الرموز التعبيرية
@@ -13949,13 +13949,13 @@ HD Agent Status,حالة وكيل الدعم الفني
 HD Article,مقالة الدعم الفني
 HD Article Category,فئة مقالة الدعم الفني
 HD Article Feedback,تقييم مقالة الدعم الفني
-HD Comment Reaction,تفاعل تعليق الدعم الفني
+HD Comment Reaction,تفاعل ملاحظة الدعم الفني
 HD Customer,عميل الدعم الفني
 HD Customer Manager,مدير عميل الدعم الفني
 HD Customer Member,عضو عميل الدعم الفني
 HD Email Feedback,تقييم البريد الإلكتروني للدعم الفني
 HD Field Layout,تخطيط حقول الدعم الفني
-HD Form Script,نص نموذج الدعم الفني
+HD Form Script,النص البرمجي لنموذج الدعم الفني
 HD Holiday,عطلة الدعم الفني
 HD Notification,إشعار الدعم الفني
 HD Saved Reply,الرد المحفوظ للدعم الفني
@@ -13968,7 +13968,7 @@ HD Synonym,مرادف الدعم الفني
 HD Synonyms,مرادفات الدعم الفني
 HD Team Member,عضو فريق الدعم الفني
 HD Ticket Activity,نشاط تذكرة الدعم الفني
-HD Ticket Comment,تعليق تذكرة الدعم الفني
+HD Ticket Comment,ملاحظة تذكرة الدعم الفني
 HD Ticket Feedback Option,خيار تقييم تذكرة الدعم الفني
 HD Ticket Status,حالة تذكرة الدعم الفني
 HD Ticket Template,قالب تذكرة الدعم الفني
@@ -14588,7 +14588,7 @@ Collection Percentage,نسبة التحصيل
 Collection at partner's percentage,التحصيل بنسبة الشريك
 Company Collection Percentage,نسبة تحصيل الشركة
 Completed Tenure,المدة المنقضية من القرض
-Corporate Guarantee Only,الضمان المؤسسي دون الإيداع الثابت
+Corporate Guarantee Only,الاقتصار على الضمان المؤسسي
 Cost center is mandatory for loans having rate of interest greater than 0,مركز التكلفة إلزامي للقروض التي يكون معدل الفائدة فيها أكبر من 0
 Credit Account is mandatory,الحساب الدائن إلزامي
 Credit Adjustment,تسوية دائنة
@@ -14663,7 +14663,7 @@ FLDG Trigger Date,تاريخ تحفيز ضمان خسائر التعثر الأ�
 FLDG Triggered,تم تحفيز ضمان خسائر التعثر الأولى
 Failed Repayment,سداد فاشل
 Fixed Amount,مبلغ ثابت
-Fixed Deposit Only,الإيداع الثابت دون الضمان المؤسسي
+Fixed Deposit Only,الاقتصار على الإيداع الثابت
 "For backdated process loan classification, a Loan account is mandatory.",لمعالجة تصنيف القرض بتاريخ سابق، يجب تحديد حساب القرض.
 Force Update DPD in Loan,فرض تحديث أيام التأخر عن السداد في القرض
 Foreclosure Type,نوع الإغلاق المبكر
@@ -14678,7 +14678,7 @@ Haircut %,نسبة الخصم %
 Haircut percentage is the percentage difference between market value of the Loan Security and the value ascribed to that Loan Security when used as collateral for that loan.,نسبة الخصم هي نسبة الفرق بين القيمة السوقية لضمان القرض والقيمة المعتمدة لذلك الضمان عند استخدامه كرهن لذلك القرض.
 Ignore On Cancel Amount Update,تجاهل تحديث المبلغ عند الإلغاء
 In Process Limit,حد المعاملات الجارية
-"Incorrect repayment type, please write off the loan first",نوع السداد غير صحيح، يجب شطب القرض أولا
+"Incorrect repayment type, please write off the loan first",نوع السداد غير صحيح، يرجى شطب القرض أولا
 Installments Overdue,الأقساط المتأخرة
 Interest Accounts,حسابات الفائدة
 Interest Accruals,استحقاقات الفائدة
@@ -14940,7 +14940,7 @@ Please enter repayment Amount,يلزم إدخال مبلغ السداد
 Please select Applicant Type first,يلزم تحديد نوع مقدم الطلب أولا
 Please select As on Date.,يلزم تحديد التاريخ (كما في).
 Please select Company.,يلزم تحديد الشركة.
-Please select Loan Disbursement for Line of Credit repayment,يلزم تحديد صرف القرض لسداد خط الائتمان
+Please select Loan Disbursement for Line of Credit repayment,يرجى تحديد صرف القرض لسداد خط الائتمان
 Please select Loan Product for company {0},يلزم تحديد منتج القرض للشركة {0}
 Please set Additional Interest Accrued Account in Loan Product {0},يرجى تعيين حساب الفائدة الإضافية المستحقة في منتج القرض {0}
 Please set Additional Interest Income Account in Loan Product {0},يرجى تعيين حساب إيراد الفائدة الإضافية في منتج القرض {0}
@@ -15372,7 +15372,7 @@ Update your,تحديث
 Update your salary account,تحديث حساب الراتب
 Valid Until,صالح حتى تاريخ
 Whose name is the account in?,اسم صاحب الحساب
-Your request could not be sent. Please try again.,تعذر إرسال الطلب. يمكن إعادة المحاولة.
+Your request could not be sent. Please try again.,تعذر إرسال الطلب. يرجى إعادة المحاولة.
 Your request {0} was received. HR reviews it before the salary moves to the new account.,وصل الطلب {0}، وتراجعه الموارد البشرية قبل تحويل الراتب إلى الحساب الجديد.
 salary account,حساب الراتب
 Temporary account from {0} to {1},حساب مؤقت من {0} إلى {1}
@@ -15382,7 +15382,7 @@ This bank is not available for salary payments yet. Please contact HR.,البن�
 "Please check the ID number. If it is correct, please contact HR.",يلزم التأكد من رقم الهوية، وإذا كان صحيحا يلزم التواصل مع الموارد البشرية.
 IBAN certificate from your bank,شهادة الآيبان من البنك
 "PDF, JPG or PNG, up to {0} MB.",PDF أو JPG أو PNG، بحد أقصى {0} ميغابايت.
-"Please attach the IBAN certificate as a PDF, JPG or PNG file.",يلزم إرفاق شهادة الآيبان بصيغة PDF أو JPG أو PNG.
+"Please attach the IBAN certificate as a PDF, JPG or PNG file.",يرجى إرفاق شهادة الآيبان بصيغة PDF أو JPG أو PNG.
 The IBAN certificate file is larger than {0} MB.,حجم ملف شهادة الآيبان يتجاوز {0} ميغابايت.
 Please attach the IBAN certificate from your bank.,يلزم إرفاق شهادة الآيبان من البنك.
 Bot Log,سجل مساعد الرواتب
@@ -15408,7 +15408,7 @@ Sent to Bot On,تاريخ الإرسال إلى مساعد الرواتب
 Sent to Bot Language,لغة المرسل إلى مساعد الرواتب
 Sent to the Payroll Bot.,تم الإرسال إلى مساعد الرواتب.
 Start Payroll Bot,تشغيل مساعد الرواتب
-The Payroll Bot is already working on this timesheet.,مساعد الرواتب يعمل على هذا الكشف حاليًا.
+The Payroll Bot is already working on this timesheet.,يعمل مساعد الرواتب على هذا الكشف حاليا.
 Timesheet File,ملف كشف الدوام
 Totals Match,الإجماليات متطابقة
 Tracking,المتابعة
@@ -15982,7 +15982,7 @@ A business or person you buy from. See [Supplier](https://docs.frappe.io/erpnext
 A business or person you sell to. See [Customer](https://docs.frappe.io/erpnext/user/manual/en/customer).,منشأة أو شخص يجري البيع له. المرجع: [عميل](https://docs.frappe.io/erpnext/user/manual/en/customer).
 "A course you run for employees, with its trainer and what it covers. See [Training Program](https://docs.frappe.io/hr/training-program).",دورة مقدمة للموظفين، مع مدربها ومحتواها. المرجع: [برنامج تدريب](https://docs.frappe.io/hr/training-program).
 "A kind of leave, such as casual or sick, and its rules. See [Leave Type](https://docs.frappe.io/hr/leave-type).",نوع من الإجازات، مثل الإجازة العارضة أو المرضية، وقواعده. راجع [نوع الإجازة](https://docs.frappe.io/hr/leave-type).
-"A measurable target for an employee, tracked against a KRA. See [Goal](https://docs.frappe.io/hr/goal).",هدف قابل للقياس لموظف، ويقاس تقدمه في إطار مجال النتائج الرئيسي. راجع [الهدف](https://docs.frappe.io/hr/goal).
+"A measurable target for an employee, tracked against a KRA. See [Goal](https://docs.frappe.io/hr/goal).",هدف قابل للقياس لموظف، ويقاس تقدمه في إطار مجال النتائج الرئيسي. يرجى مراجعة [الهدف](https://docs.frappe.io/hr/goal).
 A product or a service you sell. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item).,منتج أو خدمة للبيع. المرجع: [الصنف](https://docs.frappe.io/erpnext/user/manual/en/item).
 A punch from a biometric device or the mobile app. Auto attendance turns these into attendance. See [Employee Checkin](https://docs.frappe.io/hr/employee-checkin).,بصمة من جهاز البصمة أو من تطبيق الجوال، ويحوّلها الحضور التلقائي إلى سجلات حضور. راجع [تسجيل حضور وانصراف](https://docs.frappe.io/hr/employee-checkin).
 A reviewer's ratings and comments on an employee for the cycle. See [Employee Performance Feedback](https://docs.frappe.io/hr/employee-performance-feedback).,تقييمات المراجع وملاحظاته على الموظف خلال الدورة. راجع [ملاحظات أداء الموظف](https://docs.frappe.io/hr/employee-performance-feedback).
@@ -16018,7 +16018,7 @@ Add an item you stock,إضافة صنف مخزن
 Add income tax slabs,إضافة شرائح ضريبة الدخل
 Add the bank account you use,إضافة الحساب المصرفي المستخدم
 Add the people you work with and choose what they can see.,إضافة المستخدمين وتحديد ما يظهر لكل منهم.
-"An area an employee is measured on, such as quality or delivery. See [Appraisal Template](https://docs.frappe.io/hr/appraisal-template).",مجال يقاس عليه أداء الموظف، مثل الجودة أو التسليم. راجع [قالب تقييم الأداء](https://docs.frappe.io/hr/appraisal-template).
+"An area an employee is measured on, such as quality or delivery. See [Appraisal Template](https://docs.frappe.io/hr/appraisal-template).",مجال يقاس عليه أداء الموظف، مثل الجودة أو التسليم. يرجى مراجعة [قالب تقييم الأداء](https://docs.frappe.io/hr/appraisal-template).
 "An earning or deduction on the salary slip, such as Basic or Provident Fund. See [Salary Component](https://docs.frappe.io/hr/salary-component).",استحقاق أو استقطاع في قسيمة الراتب، مثل الراتب الأساسي أو صندوق الادخار. راجع [مكون الراتب](https://docs.frappe.io/hr/salary-component).
 An employee's claim for money they spent on work. The expense approver approves and submits it. See [Expense Claim](https://docs.frappe.io/hr/expense-claim).,مطالبة الموظف بمبلغ أنفقه على العمل. يوافق عليها مسؤول الموافقة على المصروفات ويعتمدها. راجع [مطالبة مصروف](https://docs.frappe.io/hr/expense-claim).
 An employee's request for time off. Their leave approver approves and submits it. See [Leave Application](https://docs.frappe.io/hr/leave-application).,طلب الموظف للحصول على إجازة. يوافق عليه معتمد إجازاته ثم يعتمده. راجع [طلب إجازة](https://docs.frappe.io/hr/leave-application).
@@ -16060,7 +16060,7 @@ Check your stock levels,مراجعة مستويات المخزون
 Choose flexible benefits,اختيار المزايا المرنة
 Compare scores across a cycle,مقارنة الدرجات خلال الدورة
 "Compare the results against the goal, and decide what to change. See [Quality Management](https://docs.frappe.io/erpnext/user/manual/en/quality-management).",مقارنة النتائج بالهدف وتحديد ما يلزم تغييره. المرجع: [إدارة الجودة](https://docs.frappe.io/erpnext/user/manual/en/quality-management).
-"Computers, vehicles, furniture: how each kind depreciates, and which accounts it posts to. See [Asset Category](https://docs.frappe.io/erpnext/user/manual/en/asset-category).",الحواسيب والمركبات والأثاث: كيفية إهلاك كل نوع، والحسابات التي يرحّل إليها. راجع [فئة الأصول](https://docs.frappe.io/erpnext/user/manual/en/asset-category).
+"Computers, vehicles, furniture: how each kind depreciates, and which accounts it posts to. See [Asset Category](https://docs.frappe.io/erpnext/user/manual/en/asset-category).",الحواسيب والمركبات والأثاث: كيفية إهلاك كل نوع، والحسابات التي يرحل إليها. يرجى مراجعة [فئة الأصول](https://docs.frappe.io/erpnext/user/manual/en/asset-category).
 Configure Account Settings,ضبط إعدادات الحسابات
 Configure Buying Settings.,ضبط إعدادات الشراء.
 Configure Selling Settings.,ضبط إعدادات البيع.
@@ -16443,11 +16443,11 @@ The Stock Module is all set up!,اكتمل إعداد وحدة المستودع�
 "The bill your supplier sent, so you know what you owe and when it is due. See [Purchase Invoice](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice).",الفاتورة الواردة من المورد، لمعرفة المبلغ المستحق وموعد سداده. المرجع: [فاتورة مشتريات](https://docs.frappe.io/erpnext/user/manual/en/purchase-invoice).
 The days an employee can take of a leave type in a period. See [Leave Allocation](https://docs.frappe.io/hr/leave-allocation).,عدد الأيام التي يحق للموظف أخذها من نوع إجازة معيّن خلال فترة محددة. راجع [تخصيص إجازة](https://docs.frappe.io/hr/leave-allocation).
 "The earnings and deductions that make up a salary, and how each is calculated. See [Salary Structure](https://docs.frappe.io/hr/salary-structure).",الاستحقاقات والاستقطاعات التي يتكون منها الراتب، وطريقة احتساب كل منها. راجع [هيكل الراتب](https://docs.frappe.io/hr/salary-structure).
-The financial year that tax is calculated over. See [Payroll Period](https://docs.frappe.io/hr/payroll-period).,السنة المالية التي تحسب عليها الضريبة. راجع [فترة الرواتب](https://docs.frappe.io/hr/payroll-period).
+The financial year that tax is calculated over. See [Payroll Period](https://docs.frappe.io/hr/payroll-period).,السنة المالية التي تحسب عليها الضريبة. يرجى مراجعة [فترة الرواتب](https://docs.frappe.io/hr/payroll-period).
 The formal letter that confirms the role and its terms. See [Appointment Letter](https://docs.frappe.io/hr/appointment-letter).,الخطاب الرسمي الذي يؤكد الوظيفة وشروطها. راجع [رسالة التعيين](https://docs.frappe.io/hr/appointment-letter).
 The investments and expenses an employee plans to claim against tax. See [Employee Tax Exemption Declaration](https://docs.frappe.io/hr/employee-tax-exemption-declaration).,الاستثمارات والمصروفات التي ينوي الموظف خصمها من الضريبة. المرجع: [إقرار الإعفاء الضريبي للموظف](https://docs.frappe.io/hr/employee-tax-exemption-declaration).
 "The kind of thing you own, marked as a fixed asset. See [Item](https://docs.frappe.io/erpnext/user/manual/en/item).",الصنف الذي يمثل الأصل المملوك، مع تحديده كأصل ثابت. المرجع: [الصنف](https://docs.frappe.io/erpnext/user/manual/en/item).
-"The parameters to inspect and what counts as a pass, reused on every inspection. See [Quality Inspection Template](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection-template).",المعايير التي تفحص وشروط النجاح، وتستخدم في كل فحص. راجع [قالب فحص الجودة](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection-template).
+"The parameters to inspect and what counts as a pass, reused on every inspection. See [Quality Inspection Template](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection-template).",المعايير التي تفحص وشروط النجاح، وتستخدم في كل فحص. يرجى مراجعة [قالب فحص الجودة](https://docs.frappe.io/erpnext/user/manual/en/quality-inspection-template).
 "The people you manage, with their joining date, department and reporting manager. See [Employee](https://docs.frappe.io/hr/employee).",الموظفون مع تاريخ مباشرتهم وقسمهم ومديرهم المباشر. المرجع: [الموظف](https://docs.frappe.io/hr/employee).
 "The raw materials, and how much of each, that go into one unit of your product. Submit it to use it in production. See [BOM](https://docs.frappe.io/erpnext/user/manual/en/bill-of-materials).
 
@@ -16456,7 +16456,7 @@ Sending some of the work to a supplier? See [Subcontracting](https://docs.frappe
 لإسناد جزء من العمل إلى مورد، المرجع: [التعاقد بالباطن](https://docs.frappe.io/erpnext/user/manual/en/subcontracting)."
 "The review period, and the employees and templates in it. See [Appraisal Cycle](https://docs.frappe.io/hr/appraisal-cycle).",فترة التقييم، والموظفون والقوالب المشمولة فيها. راجع [دورة تقييم الأداء](https://docs.frappe.io/hr/appraisal-cycle).
 "The steps your team follows, so it is done the same way every time. See [Quality Management](https://docs.frappe.io/erpnext/user/manual/en/quality-management).",الخطوات التي يتبعها الفريق لإنجاز العمل بالطريقة نفسها في كل مرة. المرجع: [إدارة الجودة](https://docs.frappe.io/erpnext/user/manual/en/quality-management).
-"The tasks to finish when someone joins, reused for every new hire. See [Employee Onboarding](https://docs.frappe.io/hr/employee-onboarding).",المهام التي يجب إنجازها عند انضمام موظف، وتستخدم لكل موظف جديد. راجع [إعداد الموظف](https://docs.frappe.io/hr/employee-onboarding).
+"The tasks to finish when someone joins, reused for every new hire. See [Employee Onboarding](https://docs.frappe.io/hr/employee-onboarding).",المهام التي يجب إنجازها عند انضمام موظف، وتستخدم لكل موظف جديد. يرجى مراجعة [إعداد الموظف](https://docs.frappe.io/hr/employee-onboarding).
 The tax rate for each range of income. See [Income Tax Slab](https://docs.frappe.io/hr/income-tax-slab).,نسبة الضريبة لكل شريحة دخل. راجع [شرائح ضريبة الدخل](https://docs.frappe.io/hr/income-tax-slab).
 The taxes that fill in on every invoice. We added your country's where we had them; check the rates match what you charge. Purchase taxes live in [Purchase Taxes and Charges Template](/desk/purchase-taxes-and-charges-template). See [Setting Up Taxes](https://docs.frappe.io/erpnext/user/manual/en/setting-up-taxes).,الضرائب التي تعبأ تلقائيا في كل فاتورة. أضيفت ضرائب البلد متى توفرت، ويلزم التحقق من مطابقة النسب للمحتسب فعليا. توجد ضرائب المشتريات في [قالب الضرائب على المشتريات](/desk/purchase-taxes-and-charges-template). المرجع: [إعداد الضرائب](https://docs.frappe.io/erpnext/user/manual/en/setting-up-taxes).
 The terms you offer the applicant. Submit it once they accept. See [Job Offer](https://docs.frappe.io/hr/job-offer).,الشروط المعروضة على المتقدم، ويعتمد العرض بعد موافقته. المرجع: [عرض عمل](https://docs.frappe.io/hr/job-offer).
@@ -17044,7 +17044,7 @@ Additional Salary by Component This Month,الرواتب الإضافية حسب
 Total Declaration Submitted,إجمالي الإقرارات المقدمة
 Total Salary Structure,إجمالي هياكل الرواتب
 Total Incentive Given(Last month),إجمالي الحوافز المصروفة (الشهر الماضي)
-Total Outgoing Salary(Last month),إجمالي الرواتب الصادرة (الشهر الماضي)
+Total Outgoing Salary(Last month),إجمالي الرواتب المصروفة (الشهر الماضي)
 Designation Wise Salary(Last Month),الرواتب حسب المسمى الوظيفي (الشهر الماضي)
 Department Wise Salary(Last Month),الرواتب حسب القسم (الشهر الماضي)
 Tax Exemption Proofs (This Year),إثباتات الإعفاء الضريبي (العام الجاري)
@@ -17688,7 +17688,7 @@ When,التوقيت,Flow Trigger
 Windows / Windshield,النوافذ / الزجاج الأمامي,Vehicle Inspection
 Windshield,الزجاج الأمامي,Vehicle Inspection
 Windshield Image,صورة الزجاج الأمامي,Vehicle Inspection
-Work Anniversaries,الذكريات السنوية للعمل,HR Settings
+Work Anniversaries,الذكرى السنوية للخدمة,HR Settings
 Y-O-Y Promotions,الترقيات على أساس سنوي
 Y-O-Y Transfers,عمليات النقل على أساس سنوي
 ZATCA - Company category for CSR Configuration,زاتكا - فئة الشركة لإعداد طلب توقيع الشهادة,Company
@@ -18202,7 +18202,7 @@ Adjustment during the period,التسوية خلال الفترة
 Brands,العلامات التجارية
 Convert company currency amounts to account currency at the exchange rate on To Date,تحويل مبالغ عملة الشركة إلى عملة الحساب بسعر الصرف في «إلى تاريخ»
 GL Balance (Account Currency),رصيد دفتر الأستاذ العام (عملة الحساب)
-How was this calculated?,كيف احتسبت القيمة؟
+How was this calculated?,ما طريقة احتساب القيمة؟
 Payment Ledger Balance (Account Currency),رصيد دفتر المدفوعات (عملة الحساب)
 Value of Assets Consumed in Capitalization,قيمة الأصول المستهلكة في الرسملة
 You are not permitted to view {0},لا تتوفر صلاحية عرض {0}
@@ -18256,7 +18256,7 @@ All ({0}),الكل ({0})
 Allowed: {0},المسموح به: {0}
 Already imported row {0},سبق استيراد الصف {0}
 App password,كلمة مرور التطبيق
-applied the editor draft,طبق مسودة المحرر
+applied the editor draft,تم تطبيق مسودة المحرر
 Board name is required,اسم اللوحة مطلوب
 Bulk role assignment is limited to 500 users at a time.,يقتصر الإسناد الجماعي للأدوار على 500 مستخدم في المرة الواحدة.
 Bulk role unassignment is limited to 500 users at a time.,يقتصر إلغاء الإسناد الجماعي للأدوار على 500 مستخدم في المرة الواحدة.
@@ -18369,7 +18369,7 @@ Parent {0} not found in file,السجل الأصل {0} غير موجود في ا
 PDF Generator set to Chromium: {0},تم ضبط مولد ملفات PDF على Chromium: {0}
 Permission row not found after conversion. Please refresh.,صف الصلاحية غير موجود بعد التحويل. يرجى تحديث الصفحة.
 Pick a module,اختيار الوحدة
-"Please allow Frappe to access Gmail for our team (one-time, about 2 minutes):",يرجى منح Frappe صلاحية الوصول إلى Gmail لفريق العمل (لمرة واحدة، المدة التقريبية: 2 دقيقة):
+"Please allow Frappe to access Gmail for our team (one-time, about 2 minutes):",يرجى منح Frappe صلاحية الوصول إلى Gmail لفريق العمل (لمرة واحدة، وتستغرق نحو دقيقتين):
 Please attach an import file or provide a Google Sheets URL.,يرجى إرفاق ملف الاستيراد أو إدخال رابط جداول بيانات Google.
 Please select Document Type and Import Type.,يرجى اختيار نوع المستند ونوع الاستيراد.
 "Please {0}, click on the three dots (⋯) and select Manage to configure it.",يرجى {0}، ثم النقر على النقاط الثلاث (⋯) واختيار «إدارة» لإعدادها.
@@ -18398,7 +18398,7 @@ rows {0},الصفوف {0}
 Save the Letter Head to preview your changes.,يرجى حفظ رأس الرسالة لمعاينة التعديلات.
 Save the role first to view this information.,يرجى حفظ الدور أولا لعرض هذه المعلومات.
 Save your changes before importing.,يرجى حفظ التعديلات قبل الاستيراد.
-saved version {0},حفظ الإصدار {0}
+saved version {0},تم حفظ الإصدار {0}
 Select records to update roles,يرجى تحديد السجلات لتحديث الأدوار
 "Select Trusted and click Continue, then click Finish on the review screen",يرجى اختيار «موثوق به» والنقر على «متابعة»، ثم النقر على «إنهاء» في شاشة المراجعة
 "Select Trusted and click Continue, then click Finish on the review screen.",يرجى اختيار «موثوق به» والنقر على «متابعة»، ثم النقر على «إنهاء» في شاشة المراجعة.
@@ -18531,7 +18531,7 @@ Audits,عمليات التدقيق
 Automation Flow,مسار التشغيل الآلي
 Automation Trigger Queue,قائمة انتظار مشغلات التشغيل الآلي
 Background Job,المهمة الخلفية
-Health Report,تقرير السلامة
+Health Report,تقرير حالة النظام
 AI Agents,وكلاء الذكاء الاصطناعي,System Settings
 Card Fields,حقول البطاقة,Kanban Board
 Preview Fields,حقول المعاينة,Kanban Board
@@ -18540,7 +18540,7 @@ No active user found with email address {0},لا يوجد مستخدم نشط ب
 Reset link emailed,تم إرسال رابط إعادة التعيين بالبريد الإلكتروني
 Scheduled Jobs,المهام المجدولة
 Notifications By Type,الإشعارات حسب النوع
-"Dear employee,<br><br>It seems you've found yourself in the wrong place – but hey, that's okay! We've all been there. Remember that one time the printer decided to become our new receptionist? We had to remind it that its real talent lies in making sure we all get our documents!<br><br>So, let's get you back on track.<br><br>Here are some quick links to help you navigate to where you need to be:<br><br>- <b>Self-Service System (HRMS)</b>: You can access the HR portal through <a href=""/hrms/"">Self-Service System (HRMS)</a>. This is your one-stop shop for everything HR-related. <b>Want to request leave?</b> You can do it there. <b>Need to check your payroll slip or update your personal information?</b> Yep, you can find it there too.<br><br>- <b>Helpdesk - My Tickets</b>: Got an issue that needs sorting out? Whether it's a technical problem or a general question, head over to the <a href=""/helpdesk/my-tickets"">Helpdesk - My Tickets</a> to raise a ticket and get the help you need. We're always here to assist you, and even if it's something small – like the coffee machine trying to work its way into management again – we're just one ticket away from getting it solved!<br><br><h3>We Stand by You</h3>We understand that work can come with its ups and downs. Life isn’t always smooth sailing, and we want you to know that <b>AFMCO is here for you</b> – not just as an employer, but as your partner. If you're facing challenges or need someone to listen, we're committed to standing by your side.<br><br>Have a concern about management, a colleague, a specific process, or any of your rights? You can raise a ticket confidently. <b>We guarantee complete confidentiality</b> and take every report seriously, whether it’s about workplace fairness, a particular grievance, or reporting misconduct or potential corruption. We assure you that your input is valued, and we'll do everything we can to address it in a timely and effective manner.<br><br>Remember, this is <b>your workplace</b>. Together, we thrive, and together, we overcome challenges. So, if there's anything on your mind, <b>don’t hesitate to let us know</b>. We’re in this journey together, and you are an essential part of our success.<br><br>Thank you for being an incredible part of our team. Now, let’s navigate to where you need to be and keep making things happen – one successful day at a time!","الزملاء الكرام،<br><br>يبدو أن هذه الصفحة ليست الوجهة المقصودة، وهو أمر وارد للجميع.<br><br>المهم هو الوصول إلى الوجهة الصحيحة.<br><br>فيما يلي روابط مختصرة إلى الخدمات المتاحة:<br><br>- <b>نظام الخدمة الذاتية</b>: تتاح بوابة الموارد البشرية عبر <a href=""/hrms/"">نظام الخدمة الذاتية</a>، وهي المرجع الموحد لجميع خدمات الموارد البشرية. <b>طلب الإجازة</b> يقدم من خلالها، و<b>الاطلاع على قسيمة الراتب وتحديث البيانات الشخصية</b> متاحان فيها كذلك.<br><br>- <b>الدعم الفني - تذاكري</b>: تستقبل صفحة <a href=""/helpdesk/my-tickets"">الدعم الفني - تذاكري</a> طلبات المساعدة في المشكلات الفنية والاستفسارات العامة عبر فتح تذكرة. يحرص فريق الدعم على المساعدة في أي طلب مهما صغر، فتذكرة واحدة تكفي لبدء معالجته.<br><br><h3>المساندة الدائمة</h3>لا يخلو العمل من الصعوبات، ولا تسير الظروف دائما على ما يرام، و<b>شركة عبدالله فهد المطيري للخدمات المساندة سند لموظفيها</b> بصفتها شريكا لهم لا جهة عمل فحسب. تلتزم الشركة بالوقوف إلى جانب أي موظف يواجه صعوبة أو يحتاج إلى من يستمع إليه.<br><br>يستطيع الموظف الذي لديه ملاحظة على الإدارة أو على زميل أو على إجراء معين أو على أي حق من حقوقه أن يفتح تذكرة بثقة تامة. <b>تضمن الشركة السرية التامة</b>، وتتعامل بجدية مع أي بلاغ، سواء تعلق بالعدالة في بيئة العمل أو بتظلم محدد أو بالإبلاغ عن مخالفة أو شبهة فساد. تحظى أي ملاحظة بالتقدير، وتبذل الشركة ما في وسعها لمعالجتها في الوقت المناسب وبصورة فعالة.<br><br>فبيئة العمل هي <b>بيئة الموظفين جميعا</b>، وبالتكاتف يتحقق النجاح وتذلل الصعوبات. لذا <b>ترحب الشركة بأي ملاحظة يطرحها الموظف</b>، فالمسيرة مشتركة، والموظف شريك أساسي في النجاح.<br><br>تشكر الشركة منسوبيها على إسهامهم المتميز في فريق العمل، متطلعة إلى مزيد من الإنجاز يوما بعد يوم!"
+"Dear employee,<br><br>It seems you've found yourself in the wrong place – but hey, that's okay! We've all been there. Remember that one time the printer decided to become our new receptionist? We had to remind it that its real talent lies in making sure we all get our documents!<br><br>So, let's get you back on track.<br><br>Here are some quick links to help you navigate to where you need to be:<br><br>- <b>Self-Service System (HRMS)</b>: You can access the HR portal through <a href=""/hrms/"">Self-Service System (HRMS)</a>. This is your one-stop shop for everything HR-related. <b>Want to request leave?</b> You can do it there. <b>Need to check your payroll slip or update your personal information?</b> Yep, you can find it there too.<br><br>- <b>Helpdesk - My Tickets</b>: Got an issue that needs sorting out? Whether it's a technical problem or a general question, head over to the <a href=""/helpdesk/my-tickets"">Helpdesk - My Tickets</a> to raise a ticket and get the help you need. We're always here to assist you, and even if it's something small – like the coffee machine trying to work its way into management again – we're just one ticket away from getting it solved!<br><br><h3>We Stand by You</h3>We understand that work can come with its ups and downs. Life isn’t always smooth sailing, and we want you to know that <b>AFMCO is here for you</b> – not just as an employer, but as your partner. If you're facing challenges or need someone to listen, we're committed to standing by your side.<br><br>Have a concern about management, a colleague, a specific process, or any of your rights? You can raise a ticket confidently. <b>We guarantee complete confidentiality</b> and take every report seriously, whether it’s about workplace fairness, a particular grievance, or reporting misconduct or potential corruption. We assure you that your input is valued, and we'll do everything we can to address it in a timely and effective manner.<br><br>Remember, this is <b>your workplace</b>. Together, we thrive, and together, we overcome challenges. So, if there's anything on your mind, <b>don’t hesitate to let us know</b>. We’re in this journey together, and you are an essential part of our success.<br><br>Thank you for being an incredible part of our team. Now, let’s navigate to where you need to be and keep making things happen – one successful day at a time!","الزملاء الكرام،<br><br>يبدو أن هذه الصفحة ليست الوجهة المقصودة، وهو أمر وارد للجميع.<br><br>المهم هو الوصول إلى الوجهة الصحيحة.<br><br>فيما يلي روابط مختصرة إلى الخدمات المتاحة:<br><br>- <b>نظام الخدمة الذاتية</b>: تتاح بوابة الموارد البشرية عبر <a href=""/hrms/"">نظام الخدمة الذاتية</a>، وهي المرجع الموحد لجميع خدمات الموارد البشرية. تتيح البوابة <b>تقديم طلب الإجازة</b>، و<b>الاطلاع على قسيمة الراتب وتحديث البيانات الشخصية</b>.<br><br>- <b>الدعم الفني - تذاكري</b>: تستقبل صفحة <a href=""/helpdesk/my-tickets"">الدعم الفني - تذاكري</a> طلبات المساعدة في المشكلات الفنية والاستفسارات العامة عبر فتح تذكرة. يحرص فريق الدعم على المساعدة في أي طلب مهما صغر، فتذكرة واحدة تكفي لبدء معالجته.<br><br><h3>المساندة الدائمة</h3>لا يخلو العمل من الصعوبات، ولا تسير الظروف دائما على ما يرام، و<b>شركة عبدالله فهد المطيري للخدمات المساندة سند لموظفيها</b> بصفتها شريكا لهم لا جهة عمل فحسب. تلتزم الشركة بالوقوف إلى جانب أي موظف يواجه صعوبة أو يحتاج إلى من يستمع إليه.<br><br>يستطيع الموظف الذي لديه ملاحظة على الإدارة أو على زميل أو على إجراء معين أو على أي حق من حقوقه أن يفتح تذكرة بثقة تامة. <b>تضمن الشركة السرية التامة</b>، وتتعامل بجدية مع أي بلاغ، سواء تعلق بالعدالة في بيئة العمل أو بتظلم محدد أو بالإبلاغ عن مخالفة أو شبهة فساد. تحظى أي ملاحظة بالتقدير، وتبذل الشركة ما في وسعها لمعالجتها في الوقت المناسب وبصورة فعالة.<br><br>فبيئة العمل هي <b>بيئة الموظفين جميعا</b>، وبالتكاتف يتحقق النجاح وتذلل الصعوبات. لذا <b>ترحب الشركة بأي ملاحظة يطرحها الموظف</b>، فالمسيرة مشتركة، والموظف شريك أساسي في النجاح.<br><br>تشكر الشركة منسوبيها على إسهامهم المتميز في فريق العمل، متطلعة إلى مزيد من الإنجاز يوما بعد يوم!"
 Document Number,رقم المستند,Employee Document
 Verified On,تاريخ التحقق,Employee Document
 Amount Exceeds Available Balance,تجاوز المبلغ للرصيد المتاح
@@ -18676,3 +18676,41 @@ Process Collection Dunning,معالجة مطالبات التحصيل
 Services outside scope of tax / Not subject to VAT,خدمات خارج نطاق الضريبة / غير خاضعة لضريبة القيمة المضافة,Sales Invoice
 Standard 15%,خاضع للنسبة الأساسية 15%,Sales Invoice
 Row {0}: Total Payment is required for loan {1}. The installment amount or 0 must be entered.,الصف {0}: إجمالي الدفع مطلوب للقرض {1}، ويلزم إدخال مبلغ القسط أو 0.
+Map To,القيمة في النظام,Data Import Value Mapping
+"frappectl is a command-line client for Frappe sites, built for people and AI agents.",أداة frappectl عميل سطر أوامر لمواقع Frappe، مصمم للمستخدمين ولوكلاء الذكاء الاصطناعي.
+"IMAP is turned off for this mailbox. In Yandex Mail settings, under Email clients, turn on IMAP and ""App passwords and OAuth tokens"".",بروتوكول IMAP غير مفعل في صندوق البريد هذا. يرجى تفعيل IMAP وخيار «كلمات مرور التطبيقات ورموز OAuth» من إعدادات Yandex Mail ضمن قسم برامج البريد الإلكتروني.
+"IMAP is turned off for this mailbox. Turn it on in Gmail settings under Forwarding and POP/IMAP, or ask your Google Workspace admin.",بروتوكول IMAP غير مفعل في صندوق البريد هذا. يرجى تفعيله من إعدادات Gmail ضمن قسم إعادة التوجيه وبروتوكول POP/IMAP، أو التواصل مع مسؤول Google Workspace.
+IMAP is turned off for this mailbox. Turn it on in Outlook settings or ask your admin.,بروتوكول IMAP غير مفعل في صندوق البريد هذا. يرجى تفعيله من إعدادات Outlook أو التواصل مع مسؤول النظام.
+Invalid Typst markup,ترميز Typst غير صالح
+Open Yandex Mail settings,فتح إعدادات Yandex Mail
+PlutoPrint renderer unavailable,محرك العرض PlutoPrint غير متاح
+Sign in as a Google Workspace admin.,يرجى تسجيل الدخول بحساب مسؤول Google Workspace.
+SMTP AUTH is turned off for this mailbox. Ask your Microsoft 365 admin to turn on Authenticated SMTP for it.,خيار SMTP AUTH معطل في صندوق البريد هذا. يرجى طلب تفعيل Authenticated SMTP له من مسؤول Microsoft 365.
+SMTP is turned off for this mailbox. Ask your admin to turn it on.,خدمة إرسال البريد معطلة في صندوق البريد هذا. يرجى طلب تفعيلها من مسؤول النظام.
+The Gmail or Google Workspace email ID you're connecting.,عنوان البريد الإلكتروني في Gmail أو Google Workspace المراد ربطه.
+The Typst block in {0} does not compile: {1},تعذر تجميع كتلة Typst في {0}: {1}
+The Typst block in {0} has a template error: {1},يوجد خطأ في قالب كتلة Typst في {0}: {1}
+This format cannot use the PlutoPrint renderer: {0},لا يمكن استخدام محرك PlutoPrint في هذا التنسيق: {0}
+This format cannot use the Typst renderer: {0},لا يمكن استخدام محرك Typst في هذا التنسيق: {0}
+"This format uses a Typst block, so its PDF Renderer must be Typst.",يحتوي هذا التنسيق على كتلة Typst، لذا يلزم ضبط مولد ملفات PDF على Typst.
+Typst block requires the Typst renderer,تتطلب كتلة Typst محرك Typst
+Typst renderer unavailable,محرك Typst غير متاح
+Your Google Workspace admin hasn't allowed Frappe yet.,لم يسمح مسؤول Google Workspace بتطبيق Frappe بعد.
+Your Google Workspace admin must allow Frappe first,يلزم أن يسمح مسؤول Google Workspace بتطبيق Frappe أولا
+{0} must be a hex color code like #1a5fb4,يلزم أن تكون قيمة {0} رمز لون سداسيا عشريا، مثل #123456
+ERPNext and Frappe HR dashboards have new versions built with Insights.,تتوفر إصدارات جديدة من تقارير ذكاء الأعمال في نظامي ERPNext و Frappe HR مبنية على Insights.
+Hide until Insights dashboards can be switched on,الإخفاء حتى يتاح تفعيل تقارير ذكاء الأعمال في Insights
+Install Insights,تثبيت Insights
+Switch to Insights dashboards,التحويل إلى تقارير ذكاء الأعمال في Insights
+The ERPNext and Frappe HR dashboards will open their Insights version for all users on this site. You can switch back anytime in System Settings → Dashboards.,ستفتح تقارير ذكاء الأعمال في نظامي ERPNext و Frappe HR بإصدارها في Insights لجميع مستخدمي هذا الموقع. يمكن الرجوع إلى الإصدار التقليدي في أي وقت من إعدادات النظام ← تقارير ذكاء الأعمال.
+Update Insights to v3.50 or later to use them.,يرجى تحديث Insights إلى الإصدار v3.50 أو إصدار أحدث لاستخدامها.
+KSA Compliance Feedback,ملاحظات تطبيق KSA Compliance
+Overall Integration Dashboard,تقارير ذكاء الأعمال الشاملة للربط والتكامل
+Collection Case Log,سجل ملف التحصيل
+Collection Case,ملف التحصيل
+N,لا,Purchase Invoice
+Y,نعم,Purchase Invoice
+Exempted,معفى,Sales Invoice
+WeasyPrint is deprecated and cannot be selected for a new format. Use Chrome instead.,توقف دعم محرك WeasyPrint، ولا يمكن اختياره لتنسيق جديد. يرجى استخدام محرك Chrome بدلا منه.
+WeasyPrint cannot render this format: {0}. Switch the PDF Renderer to Chrome.,يتعذر على محرك WeasyPrint إخراج هذا التنسيق للأسباب التالية: {0}. يرجى تغيير مولد ملفات PDF إلى Chrome.
+{0} will be removed in version 17. Switch to Chrome.,يتوقف دعم محرك {0} اعتبارا من الإصدار 17. يرجى التحويل إلى محرك Chrome.

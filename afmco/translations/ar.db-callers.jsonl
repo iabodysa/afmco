@@ -826,3 +826,128 @@ fmt:jsonl|keys:key,caller|key:ar.csv source string whose live caller sits only i
 {"key": "Total With VAT", "caller": "Print Format:html"}
 {"key": "I, the undersigned, hereby acknowledge that I have received the aforementioned amount as a cash custody from the company. I commit to maintaining this custody and exclusively using it for the purposes and requirements specified by the company. I also pledge not to dispose of this custody without prior approval from my direct superior, and to settle the custody within the specified period. My responsibility for it remains until I receive a clearance document regarding it from the relevant administration of the company.", "caller": "Print Format:html"}
 {"key": "I, the undersigned, hereby acknowledge that all the liquidation invoices I submit will be authentic and accurate. I bear full responsibility in case any of these invoices are non-compliant with tax requirements, forged, or tampered with, or in case of entering agreements with suppliers involving added commissions or personal benefits without prior written approval from the company. In the event of any such violations, the company reserves the right to notify the relevant official authorities when necessary to claim compensation amounting to one hundred thousand (100,000) Saudi Riyals, in addition to any losses and damages caused to the company.", "caller": "Print Format:html"}
+{"key": "Accounting Masters", "caller": "Workspace Link:label"}
+{"key": "Accounting Onboarding", "caller": "Onboarding Step:module_onboarding"}
+{"key": "Assistant", "caller": "Designation:designation_name"}
+{"key": "Audits", "caller": "Sidebar Item:label"}
+{"key": "BOM Tree", "caller": "DocField:label"}
+{"key": "Barista", "caller": "Designation:designation_name"}
+{"key": "COMMISSION", "caller": "Custom Field:label"}
+{"key": "Collect Progress", "caller": "DocField:label"}
+{"key": "Cost Center and Budgeting", "caller": "Workspace Link:label"}
+{"key": "Create Asset Item", "caller": "Onboarding Step Map:step"}
+{"key": "Create Asset Location", "caller": "Onboarding Step:title"}
+{"key": "Create Bill of Materials", "caller": "Onboarding Step Map:step"}
+{"key": "Create Existing Asset", "caller": "Onboarding Step Map:step"}
+{"key": "Create Finished Goods", "caller": "Onboarding Step Map:step"}
+{"key": "Create Item", "caller": "Onboarding Step Map:step"}
+{"key": "Create Operation", "caller": "Onboarding Step:action_label"}
+{"key": "Create Operations", "caller": "Onboarding Step:title"}
+{"key": "Create Raw Materials", "caller": "Onboarding Step Map:step"}
+{"key": "Create Service Item", "caller": "Onboarding Step:title"}
+{"key": "Create Subcontracted Item", "caller": "Onboarding Step:title"}
+{"key": "Create Subcontracting Order", "caller": "Onboarding Step:title"}
+{"key": "Create Subcontracting PO", "caller": "Onboarding Step:title"}
+{"key": "Create Subcontracting Purchase Order", "caller": "Onboarding Step:action_label"}
+{"key": "Create Supplier", "caller": "Onboarding Step Map:step"}
+{"key": "Create Tasks", "caller": "Onboarding Step Map:step"}
+{"key": "Create Transfer Entry", "caller": "Onboarding Step:title"}
+{"key": "Dear employee,<br><br>It seems you've found yourself in the wrong place – but hey, that's okay! We've all been there. Remember that one time the printer decided to become our new receptionist? We had to remind it that its real talent lies in making sure we all get our documents!<br><br>So, let's get you back on track.<br><br>Here are some quick links to help you navigate to where you need to be:<br><br>- <b>Self-Service System (HRMS)</b>: You can access the HR portal through <a href=\"/hrms/\">Self-Service System (HRMS)</a>. This is your one-stop shop for everything HR-related. <b>Want to request leave?</b> You can do it there. <b>Need to check your payroll slip or update your personal information?</b> Yep, you can find it there too.<br><br>- <b>Helpdesk - My Tickets</b>: Got an issue that needs sorting out? Whether it's a technical problem or a general question, head over to the <a href=\"/helpdesk/my-tickets\">Helpdesk - My Tickets</a> to raise a ticket and get the help you need. We're always here to assist you, and even if it's something small – like the coffee machine trying to work its way into management again – we're just one ticket away from getting it solved!<br><br><h3>We Stand by You</h3>We understand that work can come with its ups and downs. Life isn’t always smooth sailing, and we want you to know that <b>AFMCO is here for you</b> – not just as an employer, but as your partner. If you're facing challenges or need someone to listen, we're committed to standing by your side.<br><br>Have a concern about management, a colleague, a specific process, or any of your rights? You can raise a ticket confidently. <b>We guarantee complete confidentiality</b> and take every report seriously, whether it’s about workplace fairness, a particular grievance, or reporting misconduct or potential corruption. We assure you that your input is valued, and we'll do everything we can to address it in a timely and effective manner.<br><br>Remember, this is <b>your workplace</b>. Together, we thrive, and together, we overcome challenges. So, if there's anything on your mind, <b>don’t hesitate to let us know</b>. We’re in this journey together, and you are an essential part of our success.<br><br>Thank you for being an incredible part of our team. Now, let’s navigate to where you need to be and keep making things happen – one successful day at a time!", "caller": "Workspace:content"}
+{"key": "Delete Bins", "caller": "DocField:label"}
+{"key": "Deleted Documents", "caller": "Workspace Link:label"}
+{"key": "FG / Semi FG Item", "caller": "DocField:label"}
+{"key": "Financial Controller, Payroll Department.", "caller": "Designation:designation_name"}
+{"key": "Finished Goods Item", "caller": "DocField:label"}
+{"key": "Finished Goods Reference", "caller": "DocField:label"}
+{"key": "Frequency To Collect Progress", "caller": "DocField:label"}
+{"key": "Google Calender", "caller": "Workspace Sidebar Item:label"}
+{"key": "Head of Accounts Department", "caller": "Designation:designation_name"}
+{"key": "Headline of the in-app notification. Falls back to Subject if left blank. Supports Jinja.", "caller": "DocField:description"}
+{"key": "Health Report", "caller": "Sidebar Item:label"}
+{"key": "If checked, Rejected Quantity will be included while making Purchase Invoice from Purchase Receipt.", "caller": "DocField:description"}
+{"key": "If enabled, the system will generate an accounting entry for materials rejected in the Purchase Receipt.", "caller": "DocField:description"}
+{"key": "Import Data", "caller": "Workspace Link:label"}
+{"key": "Incoming Bills", "caller": "Workspace Number Card:label"}
+{"key": "Incoming Payment", "caller": "Workspace Number Card:label"}
+{"key": "Invite Users", "caller": "Onboarding Step Map:step"}
+{"key": "Inward Order", "caller": "Workspace Sidebar Item:label"}
+{"key": "Is Final Finished Good", "caller": "DocField:label"}
+{"key": "Learn Asset", "caller": "Onboarding Step:title"}
+{"key": "Learn Subcontracting", "caller": "Onboarding Step:title"}
+{"key": "My Workspaces", "caller": "Workspace Sidebar:title"}
+{"key": "Note: Email will not be sent to disabled users", "caller": "DocField:description"}
+{"key": "Notification Message", "caller": "DocField:label"}
+{"key": "Notification Title", "caller": "DocField:label"}
+{"key": "Number of days after invoice date has elapsed before canceling subscription or marking subscription as unpaid", "caller": "DocField:description"}
+{"key": "Only works for Purchase Receipt, Purchase Invoice and Stock Entry", "caller": "DocField:description"}
+{"key": "Opening and Closing", "caller": "Workspace Link:label"}
+{"key": "Optional body of the in-app notification. Supports Jinja.", "caller": "DocField:description"}
+{"key": "Outgoing Bills", "caller": "Workspace Number Card:label"}
+{"key": "Outgoing Payment", "caller": "Workspace Number Card:label"}
+{"key": "Outward Order", "caller": "Workspace Sidebar Item:label"}
+{"key": "Parent Row No", "caller": "DocField:label"}
+{"key": "Payroll Entries", "caller": "DocField:label"}
+{"key": "Permission Manager", "caller": "Sidebar Item:label"}
+{"key": "Representative", "caller": "Designation:designation_name"}
+{"key": "Review Accounts Settings", "caller": "Onboarding Step:title"}
+{"key": "Review Buying Settings", "caller": "Onboarding Step:title"}
+{"key": "Review Manufacturing Settings", "caller": "Onboarding Step:title"}
+{"key": "Review Selling Settings", "caller": "Onboarding Step:title"}
+{"key": "Review Stock Settings", "caller": "Onboarding Step:title"}
+{"key": "Review System Settings", "caller": "Onboarding Step:title"}
+{"key": "Rows with Same Account heads will be merged on Ledger", "caller": "DocField:description"}
+{"key": "Setup Company", "caller": "Onboarding Step:title"}
+{"key": "Setup Email Account", "caller": "Onboarding Step:title"}
+{"key": "Setup Role Permissions", "caller": "Onboarding Step:title"}
+{"key": "Setup Sales Taxes", "caller": "Onboarding Step:action_label"}
+{"key": "Setup Sales taxes", "caller": "Onboarding Step:title"}
+{"key": "Setup Warehouse", "caller": "Onboarding Step Map:step"}
+{"key": "Subcontracting Inward and Outward", "caller": "Workspace:content"}
+{"key": "Subcontracting Outward Order", "caller": "Workspace Chart:label"}
+{"key": "Subcontracting Setup", "caller": "Module Onboarding:title"}
+{"key": "Subscription Management", "caller": "Workspace Link:label"}
+{"key": "Tax Masters", "caller": "Workspace Link:label"}
+{"key": "Team Leader", "caller": "Designation:designation_name"}
+{"key": "The frequency at which project progress and company transaction details will be updated. Set it to daily or monthly if you post a lot of transactions.", "caller": "DocField:description"}
+{"key": "Total Consumed Material Cost (via Stock Entry)", "caller": "DocField:label"}
+{"key": "Total Sales Amount (via Sales Order)", "caller": "DocField:label"}
+{"key": "Track Semi Finished Goods", "caller": "DocField:label"}
+{"key": "Users can make manufacture entry against Job Cards", "caller": "DocField:description"}
+{"key": "Vacation Allowance", "caller": "DocType Layout Field:label"}
+{"key": "View Balance Sheet", "caller": "Onboarding Step Map:step"}
+{"key": "View Project Summary", "caller": "Onboarding Step Map:step"}
+{"key": "View Purchase Order Analysis", "caller": "Onboarding Step Map:step"}
+{"key": "View Sales Order Analysis", "caller": "Onboarding Step:title"}
+{"key": "View Stock Balance Report", "caller": "Onboarding Step Map:step"}
+{"key": "View Work Order Summary Report", "caller": "Onboarding Step Map:step"}
+{"key": "WPS", "caller": "Report:report_name"}
+{"key": "Welcome Workspace", "caller": "Desktop Icon:label"}
+{"key": "While making Purchase Invoice from Purchase Order, use Exchange Rate on Invoice's transaction date rather than inheriting it from Purchase Order. Only applies for Purchase Invoice.", "caller": "DocField:description"}
+{"key": "Workforce Manager", "caller": "Designation:designation_name"}
+{"key": "completed", "caller": "DocField:fieldname"}
+{"key": "fieldname", "caller": "DocField:fieldname"}
+{"key": "iQama Renewal Payment Management", "caller": "Iqama Renewal Payment Management Item:parenttype"}
+{"key": "إدارة المشاركة", "caller": "Workspace Link:label"}
+{"key": "اتجهات فاتورة الشراء", "caller": "Workspace Link:label"}
+{"key": "استاذ عام مختصر", "caller": "Workspace Shortcut:label"}
+{"key": "افتتاح واختتام", "caller": "Workspace Link:label"}
+{"key": "الأصناف المستلمة الغير مفوترة", "caller": "Workspace Link:label"}
+{"key": "الماجستير المحاسبة", "caller": "Workspace Link:label"}
+{"key": "المدفوعات و الأعمال المصرفية", "caller": "Workspace Link:label"}
+{"key": "بيان تسوية حساب بنكية", "caller": "Workspace Link:label"}
+{"key": "تقرير الحد الائتماني وارصدة العملاء", "caller": "Workspace Link:label"}
+{"key": "تقرير المشتريات علي مستوي الصنف", "caller": "Workspace Link:label"}
+{"key": "دفتر الاستاذ العام المختصر", "caller": "Report:report_name"}
+{"key": "دفتر الاستاذ المختصر للعملاء", "caller": "Workspace Link:label"}
+{"key": "دفع المصالحة", "caller": "Workspace Link:label"}
+{"key": "سندات التسليم الغير مفوترة", "caller": "Workspace Link:label"}
+{"key": "طلب الدفع من قبل المورد", "caller": "Workspace Link:label"}
+{"key": "فئة حجب الضرائب", "caller": "Workspace Link:label"}
+{"key": "قالب الضرائب علي المبيعات", "caller": "Workspace Link:label"}
+{"key": "قالب الضريبة البند", "caller": "Workspace Link:label"}
+{"key": "قيد اغلاق الفترة", "caller": "Workspace Link:label"}
+{"key": "كتاب المالية", "caller": "Workspace Link:label"}
+{"key": "مخطط حسابات المستورد", "caller": "Workspace Link:label"}
+{"key": "مصطلح الدفع", "caller": "Workspace Link:label"}
+{"key": "نقل المشاركة", "caller": "Workspace Link:label"}
+{"key": "ِEmployee", "caller": "Report:report_name"}
