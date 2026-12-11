@@ -30,7 +30,7 @@
    "name": "Loan Product-suspense_interest_income-depends_on",
    "property": "depends_on",
    "property_type": "Code",
-   "value": "eval:doc.rate_of_interest"
+   "value": "eval:flt(doc.rate_of_interest)"
   },
   {
    "doc_type": "Loan Product",
@@ -40,7 +40,7 @@
    "name": "Loan Product-penalty_suspense_account-depends_on",
    "property": "depends_on",
    "property_type": "Code",
-   "value": "eval:doc.penalty_interest_rate"
+   "value": "eval:flt(doc.penalty_interest_rate)"
   },
   {
    "doc_type": "Loan Product",
@@ -50,7 +50,7 @@
    "name": "Loan Product-additional_interest_accounts_section-depends_on",
    "property": "depends_on",
    "property_type": "Code",
-   "value": "eval:doc.rate_of_interest"
+   "value": "eval:flt(doc.rate_of_interest)"
   },
   {
    "doc_type": "Loan Product",
@@ -60,7 +60,7 @@
    "name": "Loan Product-no_interest_till_month_end-depends_on",
    "property": "depends_on",
    "property_type": "Code",
-   "value": "eval:doc.rate_of_interest && doc.repayment_schedule_type == \"Line of Credit\""
+   "value": "eval:flt(doc.rate_of_interest) && doc.repayment_schedule_type == \"Line of Credit\""
   }
  ],
  "sync_on_migrate": 1
