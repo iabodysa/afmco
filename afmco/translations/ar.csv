@@ -12070,7 +12070,6 @@ Your Interview session is rescheduled from {0} {1} - {2} to {3} {4} - {5},أعي
 {0} {1} {2}?,{0} {1} {2}؟
 {0}. Check error log for more details.,{0}. راجع سجل الأخطاء لمزيد من التفاصيل.
 {} ,{} 
-{},{}
 {} Active,{} نشط
 {} Unclaimed,{} غير مطالب به
 {} {} open for this position.,{} {} مفتوحة لهذه الوظيفة.
@@ -13303,7 +13302,6 @@ From Date cannot be after As On Date,لا يمكن أن يكون تاريخ ال
 "Group the report by Sales Order or by Item, not both.",يجمع التقرير حسب أمر البيع أو حسب الصنف، وليس حسبهما معا.
 Hide this line if amount is zero,إخفاء هذا السطر إذا كان المبلغ صفرا
 If <b>Enabled</b> - Reconciliation happens on the <b>Advance Payment posting date</b><br>\nIf <b>Disabled</b> - Reconciliation happens on oldest of 2 Dates: <b>Invoice Date</b> or the <b>Advance Payment posting date</b><br>\n,إذا كان <b>مفعّلاً</b> - تجري المطابقة في <b>تاريخ ترحيل الدفعة المقدمة</b><br>\nإذا كان <b>معطّلاً</b> - تجري المطابقة في أقدم تاريخين من: <b>تاريخ الفاتورة</b> أو <b>تاريخ ترحيل الدفعة المقدمة</b><br>
-If <b>Enabled</b> - Reconciliation happens on the <b>Advance Payment posting date</b><br>\nIf <b>Disabled</b> - Reconciliation happens on oldest of 2 Dates: <b>Invoice Date</b> or the <b>Advance Payment posting date</b><br>,إذا كان <b>مفعّلاً</b> - تجري المطابقة في <b>تاريخ ترحيل الدفعة المقدمة</b><br>\nإذا كان <b>معطّلاً</b> - تجري المطابقة في أقدم تاريخين من: <b>تاريخ الفاتورة</b> أو <b>تاريخ ترحيل الدفعة المقدمة</b><br>
 "If enabled, formula for <b>Qty to Order</b>: <br>\nRequired Qty (BOM) - <a href=""https://docs.frappe.io/erpnext/user/manual/en/projected-quantity"">Projected Qty</a>. <br> This helps avoid over-ordering.","إذا تم التفعيل، معادلة <b>الكمية المطلوب طلبها</b>: <br>\nالكمية المطلوبة (قائمة المواد) - <a href=""https://docs.frappe.io/erpnext/user/manual/en/projected-quantity"">الكمية المتوقعة</a>. <br> يساعد ذلك على تجنب الطلب الزائد."
 "If enabled, formula for <b>Required Qty</b>: <br>\nRequired Qty (BOM) - <a href=""https://docs.frappe.io/erpnext/user/manual/en/projected-quantity"">Projected Qty</a>. <br> This helps avoid over-ordering.","إذا تم التفعيل، معادلة <b>الكمية المطلوبة</b>: <br>\nالكمية المطلوبة (قائمة المواد) - <a href=""https://docs.frappe.io/erpnext/user/manual/en/projected-quantity"">الكمية المتوقعة</a>. <br> يساعد ذلك على تجنب الطلب الزائد."
 "If enabled, the system will use the inventory account set in the Item Master or Item Group or Brand. Otherwise, it will use the inventory account set in the Warehouse.",في حال تفعيل هذا الخيار، سيستخدم النظام حساب المخزون المحدد في بيانات الصنف الرئيسية أو مجموعة الأصناف أو العلامة التجارية، وإلا فسيستخدم حساب المخزون المحدد في المستودع.
@@ -14923,7 +14921,6 @@ Assignee's updated successfully.,تم تحديث المعيّن إليهم بن�
 Assignees updated successfully.,تم تحديث المعيّن إليهم بنجاح.
 Assignment Rules automatically route tickets to the right team members based on predefined conditions.,توجّه قواعد التعيين التذاكر تلقائياً إلى أعضاء الفريق المناسبين بناء على شروط محددة مسبقاً.
 Auto-generated from the portal view — do not edit directly unless you know what you're doing! ,أنشئ تلقائيا من عرض البوابة. التعديل المباشر غير موصى به!
-Auto-generated from the portal view — do not edit directly unless you know what you're doing!,أنشئ تلقائيا من عرض البوابة. التعديل المباشر غير موصى به!
 Cc,النسخة
 Closed or rated tickets cannot be updated by non-agents,لا يمكن لغير الوكلاء تحديث التذاكر المغلقة أو المقيّمة
 Commented By,المعلّق
@@ -14955,7 +14952,6 @@ Positive,الإيجابي
 Rated Tickets,التذاكر المقيّمة
 Required,المطلوب
 SLAs align your team and customers with defined timelines for a reliable experience. Learn more about SLA ,تنسق اتفاقيات مستوى الخدمة بين الفريق والعملاء عبر جداول زمنية محددة لتجربة موثوقة. معرفة المزيد حول اتفاقية مستوى الخدمة
-SLAs align your team and customers with defined timelines for a reliable experience. Learn more about SLA,تنسق اتفاقيات مستوى الخدمة بين الفريق والعملاء عبر جداول زمنية محددة لتجربة موثوقة. معرفة المزيد حول اتفاقية مستوى الخدمة
 Sent to all of the agents assigned to the ticket whenever a contact has replied.,يرسل إلى جميع الوكلاء المكلفين بالتذكرة عند رد جهة الاتصال.
 Sent to all of the recipients associated with the ticket whenever an agent has replied.,يرسل إلى جميع المستلمين المرتبطين بالتذكرة عند رد الوكيل.
 Sent to the user right after creating an email ticket.,يرسل إلى المستخدم مباشرة بعد إنشاء تذكرة بالبريد الإلكتروني.
