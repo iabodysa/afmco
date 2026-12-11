@@ -41,6 +41,7 @@ frappe.ui.form.on("Loan", {
 		if (frm.is_new() && !frm.doc.loan_product && !frm.afmco_kind_dialog) {
 			afmco_open_loan_kind_dialog(frm);
 		}
+		afmco_add_payment_requisition_button(frm);
 	},
 	applicant(frm) {
 		afmco_suggest_installment(frm);
@@ -49,6 +50,45 @@ frappe.ui.form.on("Loan", {
 		afmco_suggest_installment(frm);
 	},
 });
+
+function afmco_add_payment_requisition_button(frm) {
+	const doc = frm.doc;
+	if (doc.docstatus !== 1 || doc.applicant_type !== "Employee") return;
+	if (!frappe.model.can_create("Payment Requisition")) return;
+	Promise.all([
+		frappe.db.get_value("Loan Product", doc.loan_product, "paid_before_loan"),
+		frappe.db.exists("Payment Requisition", { tax_invoice_number: doc.name, docstatus: ["<", 2] }),
+	]).then(([{ message: product }, requested]) => {
+		if (requested || !product || cint(product.paid_before_loan)) return;
+		frm.add_custom_button(__("Create Payment Requisition", null, "Loan"), () =>
+			afmco_create_payment_requisition(frm)
+		);
+	});
+}
+
+function afmco_create_payment_requisition(frm) {
+	const doc = frm.doc;
+	frappe.db
+		.get_value("Employee", doc.applicant, ["employee_name", "bank_ac_no", "payroll_cost_center", "branch"])
+		.then(({ message: employee }) => {
+			const requisition = frappe.model.get_new_doc("Payment Requisition");
+			requisition.tax_invoice_number = doc.name;
+			requisition.account_no = employee.bank_ac_no;
+			requisition.beneficiary_name = `${employee.employee_name} ${doc.applicant}`;
+			requisition.amount = doc.loan_amount;
+			requisition.project = employee.payroll_cost_center;
+			requisition.cost_center = employee.branch;
+			requisition.jv_status = "JV Not Created";
+			requisition.naming_series = "PR-.YYYY.-";
+			requisition.payment_type = "Employee Loan";
+			requisition.mode_of_payment = "Bank Transfer";
+			requisition.remark = `Employee Loan: ${doc.name}
+- Employee Name: ${employee.employee_name}
+- Employee ID: ${doc.applicant}
+- Loan Amount: ${doc.loan_amount}`;
+			frappe.set_route("Form", requisition.doctype, requisition.name);
+		});
+}
 
 function afmco_suggest_installment(frm) {
 	const doc = frm.doc;

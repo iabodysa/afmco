@@ -1,5 +1,16 @@
 {
- "custom_fields": [],
+ "custom_fields": [
+  {
+   "default": "0",
+   "dt": "Loan Product",
+   "fieldname": "paid_before_loan",
+   "fieldtype": "Check",
+   "insert_after": "is_term_loan",
+   "label": "Paid Before Loan",
+   "module": "People and Payroll",
+   "name": "Loan Product-paid_before_loan"
+  }
+ ],
  "doctype": "Loan Product",
  "property_setters": [
   {

@@ -50,7 +50,17 @@
   }
  ],
  "doctype": "Loan",
- "links": [],
+ "links": [
+  {
+   "custom": "1",
+   "group": "Reference",
+   "link_doctype": "Payment Requisition",
+   "link_fieldname": "tax_invoice_number",
+   "parent": "Loan",
+   "parentfield": "links",
+   "parenttype": "DocType"
+  }
+ ],
  "property_setters": [
   {
    "doc_type": "Loan",
