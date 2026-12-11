@@ -1119,6 +1119,26 @@
    "property": "hidden",
    "property_type": "Check",
    "value": "1"
+  },
+  {
+   "doc_type": "Salary Slip",
+   "doctype_or_field": "DocField",
+   "field_name": "total_interest_amount",
+   "module": "People and Payroll",
+   "name": "Salary Slip-total_interest_amount-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "1"
+  },
+  {
+   "doc_type": "Salary Slip",
+   "doctype_or_field": "DocField",
+   "field_name": "total_interest_amount",
+   "module": "People and Payroll",
+   "name": "Salary Slip-total_interest_amount-print_hide",
+   "property": "print_hide",
+   "property_type": "Check",
+   "value": "1"
   }
  ],
  "sync_on_migrate": 1
