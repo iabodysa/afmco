@@ -9319,3 +9319,1074 @@ group_by	helpdesk	override	R29
 Please add partner FLGD Account for Loan Partner {0}	lending	override	R28
 No data yet	frappe	override	R01
 This chart couldn't load	frappe	override	R02
+# Req'd Items	erpnext	kept	R09
+% Occupied	erpnext	kept	R09
+% Utilization (B + NB) / T	hrms	kept	R09
+% of Component Cost	erpnext	kept	R09
+'To Package No.' cannot be less than 'From Package No.'	erpnext	kept	R09
+0 - 30 Days	erpnext	kept	R09
+0-30 Days	erpnext	kept	R09
+0.25	hrms	kept	R09
+0.5	hrms	kept	R09
+00:00	hrms	kept	R09
+01:00	hrms	kept	R09
+02:00	hrms	kept	R09
+03:00	hrms	kept	R09
+04:00	hrms	kept	R09
+05:00	hrms	kept	R09
+06:00	hrms	kept	R09
+07:00	hrms	kept	R09
+08:00	hrms	kept	R09
+09:00	hrms	kept	R09
+1 invoice	erpnext	kept	R09
+1.0	hrms	kept	R09
+10:00	hrms	kept	R09
+11-50	erpnext	kept	R09
+11:00	hrms	kept	R09
+12:00	hrms	kept	R09
+13:00	hrms	kept	R09
+14:00	hrms	kept	R09
+15:00	hrms	kept	R09
+16:00	hrms	kept	R09
+17:00	hrms	kept	R09
+18:00	hrms	kept	R09
+19:00	hrms	kept	R09
+201-500	erpnext	kept	R09
+20:00	hrms	kept	R09
+21:00	hrms	kept	R09
+22:00	hrms	kept	R09
+23:00	hrms	kept	R09
+3 Yearly	erpnext	kept	R09
+30 - 60 Days	erpnext	kept	R09
+30-60	erpnext	kept	R09
+30-60 Days	erpnext	kept	R09
+60 - 90 Days	erpnext	kept	R09
+60-90	erpnext	kept	R09
+60-90 Days	erpnext	kept	R09
+90 - 120 Days	erpnext	kept	R09
+<div class="columnHeading">Other Details</div>	erpnext	kept	R09
+<div class="text-muted text-center">{0}</div>	erpnext	kept	R09
+<hr>	hrms	kept	R09
+<label class="control-label" style="margin-bottom: 0px;">Account Number Settings</label>	erpnext	kept	R09
+<label class="control-label" style="margin-bottom: 0px;">Date Settings</label>	erpnext	kept	R09
+<strong>Outstanding Amount:</strong> {0}	erpnext	kept	R09
+A condition for a Shipping Rule	erpnext	kept	R09
+A new fiscal year has been automatically created.	erpnext	kept	R09
+A verified appointment cannot be moved back to 'Unverified' status.	erpnext	kept	R09
+AP Summary	erpnext	kept	R09
+API Details	erpnext	kept	R09
+API Method Path	erpnext	kept	R09
+Abampere	erpnext	kept	R09
+Abbr	erpnext	kept	R09
+Accepted Qty in Stock UOM	erpnext	kept	R09
+Account Currency (From)	erpnext	kept	R09
+Account Currency (To)	erpnext	kept	R09
+Account Detail Level	erpnext	kept	R09
+Account Opening Balance	erpnext	kept	R09
+Account is required	erpnext	kept	R09
+Account {0} does not match with Company {1}	hrms	kept	R09
+Account {0} doesn't belong to Company {1}	erpnext	kept	R09
+Accounting & Payment	hrms	kept	R09
+Accounting Dimensions 	erpnext	kept	R09
+Accounts Setup	erpnext	kept	R09
+Accrual	hrms	kept	R09
+Accrual Component	hrms	kept	R09
+Accrued Benefits	hrms	kept	R09
+Accrued amount {0} is less than paid amount {1} for Benefit {2} in payroll period {3}	hrms	kept	R09
+Activities	erpnext	kept	R09
+Actual Demand	erpnext	kept	R09
+Actual Expenses	erpnext	kept	R09
+Actual Overtime Duration	hrms	kept	R09
+Actual Posting	erpnext	kept	R09
+Actual Qty {0} / Waiting Qty {1}	erpnext	kept	R09
+Add Asset	erpnext	kept	R09
+Add Bank Account	erpnext	kept	R09
+Add Columns in Transaction Currency	erpnext	kept	R09
+Add Expense	hrms	kept	R09
+Add Feedback	hrms	kept	R09
+Add Local Holidays	erpnext	kept	R09
+Add Manually	erpnext	kept	R09
+Add Or Deduct	erpnext	kept	R09
+Add Row	erpnext	kept	R09
+Add Rule	erpnext	kept	R09
+Add Stock	erpnext	kept	R09
+Add Tax	hrms	kept	R09
+Add a customer	erpnext	kept	R09
+Add a raw material	erpnext	kept	R09
+Add a row with the difference amount	erpnext	kept	R09
+Add a supplier	erpnext	kept	R09
+Add an asset item	erpnext	kept	R09
+Additional Data	erpnext	kept	R09
+Additional Discount Amount ({discount_amount}) cannot exceed the total before such discount ({total_before_discount})	erpnext	kept	R09
+Additional Finished Good	erpnext	kept	R09
+Additional Transferred Qty	erpnext	kept	R09
+Adjustment Created Successfully	hrms	kept	R09
+Administrative Assistant	erpnext	kept	R09
+Administrative Officer	erpnext	kept	R09
+Advance Booking Days is mandatory for Appointment Scheduling.	erpnext	kept	R09
+Advance Payment	erpnext	kept	R09
+Advance Payment Date	erpnext	kept	R09
+Advance Voucher No	erpnext	kept	R09
+Advance Voucher Type	erpnext	kept	R09
+Advertisement	erpnext	kept	R09
+Advertising	erpnext	kept	R09
+Airline	erpnext	kept	R09
+Alias	erpnext	kept	R09
+All Goals	hrms	kept	R09
+All Supplier Groups	erpnext	kept	R09
+All linked Sales Orders must be subcontracted.	erpnext	kept	R09
+All the mandatory tasks for employee creation are not completed yet.	hrms	kept	R09
+Allocate Based On Leave Policy	hrms	kept	R09
+Allocate Leave	hrms	kept	R09
+Allocated Amount	erpnext	kept	R09
+Allocated Amount (Company Currency)	hrms	kept	R09
+Allocated Leaves	hrms	kept	R09
+Allocation Date	hrms	kept	R09
+Allocation Details	hrms	kept	R09
+Allocation is greater than the maximum allowed {0} for leave type {1}	hrms	kept	R09
+Allow Editing of Items and Quantities in Work Order	erpnext	kept	R09
+Allow Excess Material Transfer	erpnext	kept	R09
+Allow Geolocation Tracking	hrms	kept	R09
+Allow Over Allocation	hrms	kept	R09
+Allow Partial Payment	erpnext	kept	R09
+Allow Quotation with zero quantity	erpnext	kept	R09
+Allow Sales Order creation for expired Quotation	erpnext	kept	R09
+Allow User to Edit Rate	erpnext	kept	R09
+Allow editing Price List rate in transactions	erpnext	kept	R09
+Allow multiple Sales Orders against a customer's Purchase Order	erpnext	kept	R09
+Allow negative rates for Items	erpnext	kept	R09
+Allow negative stock	erpnext	kept	R09
+Allow notifications	frappe	kept	R09
+Allow partial reservation	erpnext	kept	R09
+Allow this item to be used in purchase transactions.	erpnext	kept	R09
+Allow this item to be used in sales transactions.	erpnext	kept	R09
+Allowed Users	erpnext	kept	R09
+Allows printing or PDF download of documents.	frappe	kept	R09
+Allows sharing document access with other users.	frappe	kept	R09
+Allows the user to create new documents.	frappe	kept	R09
+Allows the user to delete documents.	frappe	kept	R09
+Allows the user to view the document.	frappe	kept	R09
+Allows users to enable the mask property for any field of the respective doctype.	frappe	kept	R09
+Alt UOM	erpnext	kept	R09
+Alternative For Item	erpnext	kept	R09
+Amount Based on Formula	hrms	kept	R09
+Amount in Account Currency	erpnext	kept	R09
+Amount of expense	hrms	kept	R09
+Ampere	erpnext	kept	R09
+Analytical Accounting	erpnext	kept	R09
+Annual Allocation Exceeded	hrms	kept	R09
+Annual Revenue	erpnext	kept	R09
+Annual Taxable Amount	hrms	kept	R09
+Any	erpnext	kept	R09
+App name is required.	frappe	kept	R09
+Applicant for a Job	hrms	kept	R09
+Applications Received	hrms	kept	R09
+Applications received:	hrms	kept	R09
+Applies to deposits	erpnext	kept	R09
+Apply discounts and margins on products	erpnext	kept	R09
+Apply for Weekend	hrms	kept	R09
+Appointment Booking Portal Settings	erpnext	kept	R09
+Appointment Confirmed	erpnext	kept	R09
+Appointment Scheduling	erpnext	kept	R09
+Appointment Scheduling needs to be enabled for Appointment Booking through portal.	erpnext	kept	R09
+Appointment cannot be scheduled on a holiday.	erpnext	kept	R09
+Approval	hrms	kept	R09
+Approve	hrms	kept	R09
+Approved	hrms	kept	R09
+Apps Involved	frappe	kept	R09
+Asset Movement record {0} created	erpnext	kept	R09
+Asset Type	erpnext	kept	R09
+Asset cancelled	erpnext	kept	R09
+Asset created	erpnext	kept	R09
+Assets Allocated	hrms	kept	R09
+Associate Job Opening	hrms	kept	R09
+Associated Document	hrms	kept	R09
+Associated Document Type	hrms	kept	R09
+At least one interview has to be selected.	hrms	kept	R09
+At least one row is required for a financial report template	erpnext	kept	R09
+Attach Proof	hrms	kept	R09
+Attachments	frappe	kept	R09
+Attempted	hrms	kept	R09
+Attendance	hrms	kept	R09
+Attendance Calendar	hrms	kept	R09
+Attendance Request History	hrms	kept	R09
+Attendance Settings	hrms	kept	R09
+Attendance Updated	hrms	kept	R09
+Attendance Warnings	hrms	kept	R09
+Attendance marked successfully	hrms	kept	R09
+AttendanceRequestListView	hrms	kept	R09
+Attribute {0} is disabled.	erpnext	kept	R09
+Auditor	erpnext	kept	R09
+Auto Reconcile	erpnext	kept	R09
+Auto Reposting of Incorrect Valuation	erpnext	kept	R09
+Auto create assets on purchase	erpnext	kept	R09
+Available / Future Inventory	erpnext	kept	R09
+Available Leave(s)	hrms	kept	R09
+Available Leaves	hrms	kept	R09
+Average Feedback Score	hrms	kept	R09
+Average Rating	hrms	kept	R09
+Average of Goal Score, Feedback Score, and Self Appraisal Score	hrms	kept	R09
+Avg Feedback Score	hrms	kept	R09
+Avg Utilization	hrms	kept	R09
+BOM Secondary Item Reference	erpnext	kept	R09
+Balance Type is required for Account Data	erpnext	kept	R09
+Bank Account Balance	erpnext	kept	R09
+Bank Account No	erpnext	kept	R09
+Bank Entry Created	erpnext	kept	R09
+Bank Entry Type	erpnext	kept	R09
+Bank Name	erpnext	kept	R09
+Bank statement imported.	erpnext	kept	R09
+Base Cost (Company Currency)	erpnext	kept	R09
+Below is a list of all accounting entries posted against the bank account {0} between {1} and {2}.	erpnext	kept	R09
+Benefit Amount	hrms	kept	R09
+Benefit Details	hrms	kept	R09
+Benefit amount of component {0} exceeds {1}	hrms	kept	R09
+Benefit amount of component {0} should be greater than 0	hrms	kept	R09
+Bill Amount	hrms	kept	R09
+Billed Hours	hrms	kept	R09
+Billed Hours (B)	hrms	kept	R09
+Blank Template	frappe	kept	R09
+Blocks this customer from being used on any new transaction.	erpnext	kept	R09
+Bulk Actions	frappe	kept	R09
+Bulk Payment	erpnext	kept	R09
+Buy & Sell	erpnext	kept	R09
+Buying	erpnext	kept	R09
+Calculated Bank Statement Balance	erpnext	kept	R09
+Campaign {0} not found	erpnext	kept	R09
+Cannot Modify Time	hrms	kept	R09
+Cannot load {0} details	erpnext	kept	R09
+Cannot mark attendance for an Inactive employee {0}	hrms	kept	R09
+Cannot update status of Goal groups	hrms	kept	R09
+Cause of Grievance	hrms	kept	R09
+Changed the status from {0} to {1} and Status for Other Half to {2} via Attendance Request	hrms	kept	R09
+Check In	hrms	kept	R09
+Check Out	hrms	kept	R09
+Check-in	hrms	kept	R09
+Check-out	hrms	kept	R09
+Cheque/Reference Number	erpnext	kept	R09
+Claim an Expense	hrms	kept	R09
+Claimed amount of employee {0} exceeds maximum amount eligible for claim {1}	hrms	kept	R09
+Claimed amount of employee {0} should be greater than 0	hrms	kept	R09
+Claims	hrms	kept	R09
+Cloud settings	frappe	kept	R09
+Co-Product	erpnext	kept	R09
+Commission Rate %	erpnext	kept	R09
+Company Account is mandatory	erpnext	kept	R09
+Company Field	erpnext	kept	R09
+Company Information	hrms	kept	R09
+Company is required	erpnext	kept	R09
+Company name not same	erpnext	kept	R09
+Company {0} is not in South Africa.	erpnext	kept	R09
+Completed Quantity cannot be greater than {0}	erpnext	kept	R09
+Completed Quantity cannot be negative	erpnext	kept	R09
+Completed quantity cannot be negative.	erpnext	kept	R09
+Composite Asset	erpnext	kept	R09
+Condition & Formula	hrms	kept	R09
+Condition and Formula Help	hrms	kept	R09
+Confirm {0}	hrms	kept	R09
+Confirmation Email Template	frappe	kept	R09
+Consolidate Leave Types	hrms	kept	R09
+Consume Components	erpnext	kept	R09
+Contact Mobile	erpnext	kept	R09
+Contact No.	erpnext	kept	R09
+Contains	erpnext	kept	R09
+Contribution %	erpnext	kept	R09
+Convert Item description to clean HTML in transactions	erpnext	kept	R09
+Copy Attachments to Transaction	erpnext	kept	R09
+Cost Center is required	erpnext	kept	R09
+Could not save the table settings.	erpnext	kept	R09
+Could not update Goal	hrms	kept	R09
+Could not update goals	hrms	kept	R09
+Country Setup failed	hrms	kept	R09
+Create Asset Maintenance	erpnext	kept	R09
+Create Asset Movement	erpnext	kept	R09
+Create Bank Entry against	erpnext	kept	R09
+Create Interview	hrms	kept	R09
+Create Job Applicant	hrms	kept	R09
+Create Job Opening	hrms	kept	R09
+Create Maintenance Schedule	erpnext	kept	R09
+Create New {0}	erpnext	kept	R09
+Create Overtime Slips	hrms	kept	R09
+Create Production Plan	erpnext	kept	R09
+Create Project	erpnext	kept	R09
+Create Quality Goal	erpnext	kept	R09
+Create Quality Inspection	erpnext	kept	R09
+Create Quality Procedure	erpnext	kept	R09
+Create Shifts After	hrms	kept	R09
+Create Task	erpnext	kept	R09
+Create User Automatically	erpnext	kept	R09
+Create Work Order	erpnext	kept	R09
+Creates an Item Price automatically when the item is saved	erpnext	kept	R09
+Creation Date	hrms	kept	R09
+Credits	erpnext	kept	R09
+Criteria	erpnext	kept	R09
+Current Invoice End Date	erpnext	kept	R09
+Current Job Title	hrms	kept	R09
+Current Month Income Tax	hrms	kept	R09
+Current Payroll Period	hrms	kept	R09
+Current Slab	hrms	kept	R09
+Custom Range	hrms	kept	R09
+Custom Remark	erpnext	kept	R09
+Cycle Name	hrms	kept	R09
+Cycles	hrms	kept	R09
+Data fetch method	erpnext	kept	R09
+Date of Birth	erpnext	kept	R09
+Date of Incorporation	erpnext	kept	R09
+Date {0} is repeated in Overtime Details	hrms	kept	R09
+Dates & Reason	hrms	kept	R09
+Dates Based On	hrms	kept	R09
+Days to Reverse	hrms	kept	R09
+Debit/Credit	erpnext	kept	R09
+Default Account	erpnext	kept	R09
+Default COGS Account	erpnext	kept	R09
+Default Discount Account	erpnext	kept	R09
+Default Expense Account	erpnext	kept	R09
+Default Shift	hrms	kept	R09
+Default Supplier	erpnext	kept	R09
+Deferred Expense Account	erpnext	kept	R09
+Defines the date after which the item can no longer be used in transactions or manufacturing	erpnext	kept	R09
+Delay (In Days)	erpnext	kept	R09
+Delete Attachment	hrms	kept	R09
+Delete Demo Data	erpnext	kept	R09
+Delete Dimension	erpnext	kept	R09
+Delete Permanently	erpnext	kept	R09
+Delete Transactions	erpnext	kept	R09
+Delete {0}	hrms	kept	R09
+Deletion process restarted	erpnext	kept	R09
+Deliver (Dropship)	erpnext	kept	R09
+Deliver secondary Items	erpnext	kept	R09
+Delivered Qty cannot be increased by more than {0} for item {1}	erpnext	kept	R09
+Delivery to	erpnext	kept	R09
+Demo data cleared	erpnext	kept	R09
+Department: {0}	hrms	kept	R09
+Depth	frappe	kept	R09
+Description Rules	erpnext	kept	R09
+Detected Date Format	erpnext	kept	R09
+Detected Tables	erpnext	kept	R09
+Determine Address Tax Category from	erpnext	kept	R09
+Disable Rounded Total	erpnext	kept	R09
+Disable last purchase rate	erpnext	kept	R09
+Disabled Bank Account	erpnext	kept	R09
+Disabled Item {0} cannot be used in BOMs.	erpnext	kept	R09
+Disabled template must not be default template	erpnext	kept	R09
+Display & Data Formatting	erpnext	kept	R09
+Do not fetch incoming rate from Serial No	erpnext	kept	R09
+Do not import	erpnext	kept	R09
+Document Count	erpnext	kept	R09
+Document No	erpnext	kept	R09
+Document Types	frappe	kept	R09
+Domain is required.	frappe	kept	R09
+Duplicate Attendance	hrms	kept	R09
+Duplicate entry: {0}{1}	erpnext	kept	R09
+Duration (Days)	erpnext	kept	R09
+Earned Leave Schedule	hrms	kept	R09
+Earned Leaves	hrms	kept	R09
+Edit Expense Tax	hrms	kept	R09
+Edit Section	frappe	kept	R09
+Effective From	hrms	kept	R09
+Effective To	hrms	kept	R09
+Elapsed Time	erpnext	kept	R09
+Email Campaign Error	erpnext	kept	R09
+Email Id	frappe	kept	R09
+Email Salary Slips	hrms	kept	R09
+Email Verified	erpnext	kept	R09
+Email couldn't be sent.	erpnext	kept	R09
+Email is required to create a user.	erpnext	kept	R09
+Email:	erpnext	kept	R09
+Employee Advance	erpnext	kept	R09
+Employee Benefit Detail	hrms	kept	R09
+Employee Birthday	hrms	kept	R09
+Employee Cost Center	hrms	kept	R09
+Employee Exit Settings	hrms	kept	R09
+Employee Feedback Criteria	hrms	kept	R09
+Employee Feedback Rating	hrms	kept	R09
+Employee Info	hrms	kept	R09
+Employee Information	hrms	kept	R09
+Employee Naming By	hrms	kept	R09
+Employee Performance Feedback	hrms	kept	R09
+Employee Retained	hrms	kept	R09
+Employee Status	hrms	kept	R09
+Employee is required	erpnext	kept	R09
+Employee name	hrms	kept	R09
+Employee {0} : {1}	hrms	kept	R09
+Employee {0} not found	erpnext	kept	R09
+Enable Discounts and Margin	erpnext	kept	R09
+End date: {0}	hrms	kept	R09
+End of the current subscription period	erpnext	kept	R09
+Ends With	erpnext	kept	R09
+Ends with	erpnext	kept	R09
+Equity	erpnext	kept	R09
+Error creating {0}	hrms	kept	R09
+Error deleting {0}	hrms	kept	R09
+Error in formula or condition	hrms	kept	R09
+Error in some rows	hrms	kept	R09
+Error updating {0}	hrms	kept	R09
+Error while evaluating the {doctype} {doclink} at row {row_id}. <br><br> <b>Error:</b> {error} <br><br> <b>Hint:</b> {description}	hrms	kept	R09
+Error: {0} is mandatory field	erpnext	kept	R09
+Event Notifications	frappe	kept	R09
+Every 2 Weeks	hrms	kept	R09
+Every 3 Weeks	hrms	kept	R09
+Every 4 Weeks	hrms	kept	R09
+Every Week	hrms	kept	R09
+Excess Disassembly	erpnext	kept	R09
+Exchange Rate	erpnext	kept	R09
+Exclude Holidays	hrms	kept	R09
+Exemption Proofs	hrms	kept	R09
+Existing Record	hrms	kept	R09
+Exit Details	hrms	kept	R09
+Exit Interview	hrms	kept	R09
+Exit Questionnaire	hrms	kept	R09
+Exit Questionnaire Notification	hrms	kept	R09
+Expected Average Rating	hrms	kept	R09
+Expected Skill Set	hrms	kept	R09
+Expense Item	hrms	kept	R09
+Expense Tax	hrms	kept	R09
+Expenses & Advances	hrms	kept	R09
+Expenses Added To Stock for Item {0}	erpnext	kept	R09
+Expire Leaves	hrms	kept	R09
+Expired Leave(s)	hrms	kept	R09
+Expired Leaves	hrms	kept	R09
+FY	erpnext	kept	R09
+Failed to delete rule.	erpnext	kept	R09
+Failed to run rules evaluation	erpnext	kept	R09
+Failed to update rule priorities	erpnext	kept	R09
+Failure Details	hrms	kept	R09
+Failure of Automatic Allocation of Earned Leaves	hrms	kept	R09
+Feedback Count	hrms	kept	R09
+Feedback HTML	hrms	kept	R09
+Feedback Ratings	hrms	kept	R09
+Feedback Score	hrms	kept	R09
+Feedback Summary	hrms	kept	R09
+Feedback cannot be recorded for an absent Employee.	hrms	kept	R09
+Feedback {0} added successfully	hrms	kept	R09
+Female	frappe	kept	R09
+Fetch Geolocation	hrms	kept	R09
+Fetch Overtime Details	hrms	kept	R09
+Fetch Shift	hrms	kept	R09
+Fetch Shifts	hrms	kept	R09
+Fetch valuation rate for internal Transaction	erpnext	kept	R09
+Fieldname Conflict	erpnext	kept	R09
+Fieldtype of {0} in {1} cannot be changed from {2} to {3}	frappe	kept	R09
+File Preview	hrms	kept	R09
+File not found	erpnext	kept	R09
+File not found on server	erpnext	kept	R09
+Filter Employees	hrms	kept	R09
+Final Decision	hrms	kept	R09
+Final Score	hrms	kept	R09
+Final Score Formula	hrms	kept	R09
+Financial Report Template {0} is disabled	erpnext	kept	R09
+Financial Report Template {0} not found	erpnext	kept	R09
+First Day	hrms	kept	R09
+Fiscal Year Details	erpnext	kept	R09
+Fiscal Year {0} Does Not Exist	erpnext	kept	R09
+Fleet Management	hrms	kept	R09
+Flexible Benefit	hrms	kept	R09
+For Item {0} cannot be received more than {1} qty against the {2} {3}	erpnext	kept	R09
+Force evaluate all	erpnext	kept	R09
+Formula references itself ('{0}')	erpnext	kept	R09
+Fractional Cost	hrms	kept	R09
+From	helpdesk	kept	R09
+From Employee	erpnext	kept	R09
+From Time 	erpnext	kept	R09
+From {0} to {1}	hrms	kept	R09
+Fuchsia	hrms	kept	R09
+Future Income Tax	hrms	kept	R09
+General Ledger Report	erpnext	kept	R09
+General Ledger remarks length	erpnext	kept	R09
+General Ledger requires {0} to be synced to DuckDB	erpnext	kept	R09
+Generate New Invoices Past Due Date	erpnext	kept	R09
+Generate To Delete List	erpnext	kept	R09
+Geolocation Error	hrms	kept	R09
+Get Secondary Items	erpnext	kept	R09
+Go to Access Control section	frappe	kept	R09
+Go to Desktop	erpnext	kept	R09
+Go to Login	hrms	kept	R09
+Goal Score	hrms	kept	R09
+Goal Score (%)	hrms	kept	R09
+Goal updated successfully	hrms	kept	R09
+Goals updated successfully	hrms	kept	R09
+Grade	hrms	kept	R09
+Gratuity	hrms	kept	R09
+Gratuity Rule	hrms	kept	R09
+Gratuity Rule Slab	hrms	kept	R09
+Grievance	hrms	kept	R09
+Grievance Details	hrms	kept	R09
+Grievance Type	hrms	kept	R09
+HR	hrms	kept	R09
+HR & Payroll	hrms	kept	R09
+HR & Payroll Settings	hrms	kept	R09
+HRMS	hrms	kept	R09
+Half Day Records	hrms	kept	R09
+Handlers	frappe	kept	R09
+Health Insurance	hrms	kept	R09
+Health Insurance No	hrms	kept	R09
+Hey, {0} 👋	hrms	kept	R09
+Hide	frappe	kept	R09
+Hold Type	erpnext	kept	R09
+Holidays	erpnext	kept	R09
+Horizontal Break	hrms	kept	R09
+How many units of the final product this BOM makes.	erpnext	kept	R09
+IFSC	hrms	kept	R09
+Import Employees	erpnext	kept	R09
+Import Summary	erpnext	kept	R09
+Imported On	erpnext	kept	R09
+In Minutes (min: 15 mins, max: 60 mins)	erpnext	kept	R09
+Incentive	hrms	kept	R09
+Include	erpnext	kept	R09
+Include Holidays	hrms	kept	R09
+Income Tax Breakup	hrms	kept	R09
+Income Tax Computation	hrms	kept	R09
+Income and Expense	erpnext	kept	R09
+Income from Other Sources	hrms	kept	R09
+Incorrect Account	erpnext	kept	R09
+Incorrect Company	erpnext	kept	R09
+Incorrect value in row {0}:	frappe	kept	R09
+Incorrect value:	frappe	kept	R09
+Insert Row Above	frappe	kept	R09
+Insert Row Below	frappe	kept	R09
+Insert Table	frappe	kept	R09
+Install	hrms	kept	R09
+Interest	erpnext	kept	R09
+Internal Customer Accounting	erpnext	kept	R09
+Internal Supplier Details	erpnext	kept	R09
+Internal Transfer Rules	erpnext	kept	R09
+Interval	frappe	kept	R09
+Interview Detail	hrms	kept	R09
+Interview Details	hrms	kept	R09
+Interview Not Rescheduled	hrms	kept	R09
+Interview Reminder	hrms	kept	R09
+Interview Rescheduled successfully	hrms	kept	R09
+Interview Scheduled Date	hrms	kept	R09
+Interview Status	hrms	kept	R09
+Interview Summary	hrms	kept	R09
+Interview Type	hrms	kept	R09
+Interviews (This Week)	hrms	kept	R09
+Inventory Valuation	erpnext	kept	R09
+Investigation Details	hrms	kept	R09
+Invoice No	erpnext	kept	R09
+Invoicing	erpnext	kept	R09
+Is Allocated	hrms	kept	R09
+Is Compensatory Leave	hrms	kept	R09
+Is Mandatory	erpnext	kept	R09
+Item Price added for {0} in Price List - {1}	erpnext	kept	R09
+Item Wise Consumption	erpnext	kept	R09
+Item rates have been updated based on the selected Buying Price List {0}	erpnext	kept	R09
+Item {0}: Ordered qty {1} {2} exceeds the minimum order qty {3} {2} by {4} {2} due to purchase UOM rounding.	erpnext	kept	R09
+Item-wise sales Register	erpnext	kept	R09
+Job Applicant	hrms	kept	R09
+Job Applicant {0} created successfully.	hrms	kept	R09
+Job Opening Associated	hrms	kept	R09
+Job Openings	hrms	kept	R09
+Job Title	erpnext	kept	R09
+Key Required	frappe	kept	R09
+Language	helpdesk	kept	R09
+Latitude: {0}°	hrms	kept	R09
+Leave History	hrms	kept	R09
+Leaves to Adjust	hrms	kept	R09
+Ledger	frappe	kept	R09
+Linked Documents	erpnext	kept	R09
+Location	frappe	kept	R09
+Log Out	hrms	kept	R09
+Logical operators must be 'and' or 'or'	erpnext	kept	R09
+Login Failed	hrms	kept	R09
+Longitude: {0}°	hrms	kept	R09
+Loyalty Points	erpnext	kept	R09
+Loyalty Program	erpnext	kept	R09
+MICR	hrms	kept	R09
+Madam	frappe	kept	R09
+Make Attachment Public (by default)	frappe	kept	R09
+Make Bank Entry	hrms	kept	R09
+Manage sales partner's and sales team's commissions	erpnext	kept	R09
+Management	erpnext	kept	R09
+Manual Rating	hrms	kept	R09
+Manually	hrms	kept	R09
+Manufacturing	erpnext	kept	R09
+Mark Auto Attendance on Holidays	hrms	kept	R09
+Match or Create	erpnext	kept	R09
+Match transfers within 'N' days	erpnext	kept	R09
+Matching Rules	erpnext	kept	R09
+Material Planning	erpnext	kept	R09
+Max Amount Eligible For Claim	hrms	kept	R09
+Maximum Amount	erpnext	kept	R09
+Maximum Consecutive Leaves Allowed	hrms	kept	R09
+Maximum Overtime Hours Allowed	hrms	kept	R09
+Maybe	frappe	kept	R09
+Method {0} must permit GET requests	erpnext	kept	R09
+Min amount cannot be greater than max amount.	erpnext	kept	R09
+Minimum Amount	erpnext	kept	R09
+Miss	frappe	kept	R09
+Move stock between warehouses	erpnext	kept	R09
+Mr	frappe	kept	R09
+Mrs	frappe	kept	R09
+Ms	frappe	kept	R09
+Multiple Accounts	erpnext	kept	R09
+My Claims	hrms	kept	R09
+My Leaves	hrms	kept	R09
+My Requests	hrms	kept	R09
+Name error	hrms	kept	R09
+Net Pay (Company Currency)	hrms	kept	R09
+Net Pay Info	hrms	kept	R09
+New Expense Item	hrms	kept	R09
+New Expense Tax	hrms	kept	R09
+New Feedback	hrms	kept	R09
+New Fiscal Year - {0}	erpnext	kept	R09
+New Rule	erpnext	kept	R09
+Next Document	frappe	kept	R09
+No <strong>Account Data</strong> row found	erpnext	kept	R09
+No Records for these settings.	erpnext	kept	R09
+No Salary Structures	hrms	kept	R09
+No attendance records found.	hrms	kept	R09
+No bank accounts found	erpnext	kept	R09
+No employees found	hrms	kept	R09
+No invoice linked	erpnext	kept	R09
+No leaves have been allocated.	hrms	kept	R09
+No page image is available for this page.	erpnext	kept	R09
+No recipients found for campaign {0}	erpnext	kept	R09
+No reconciliation actions found	erpnext	kept	R09
+No results found.	erpnext	kept	R09
+No rules setup yet	erpnext	kept	R09
+No salary slips found	hrms	kept	R09
+No {0} added	hrms	kept	R09
+Not permitted to update Serial No	erpnext	kept	R09
+Number of Events	frappe	kept	R09
+Number of Leaves	hrms	kept	R09
+Number of days to match transfers	erpnext	kept	R09
+Off-Shift	hrms	kept	R09
+Off-shift	hrms	kept	R09
+Offer Terms	hrms	kept	R09
+Open Accounts	erpnext	kept	R09
+Open Assets	erpnext	kept	R09
+Open Buying	erpnext	kept	R09
+Open Chart of Accounts	erpnext	kept	R09
+Open Delayed Tasks Summary	erpnext	kept	R09
+Open Fixed Asset Register	erpnext	kept	R09
+Open Frappe CRM	frappe	kept	R09
+Open Frappe Helpdesk	frappe	kept	R09
+Open General Ledger	erpnext	kept	R09
+Open Manufacturing	erpnext	kept	R09
+Open Project Summary	erpnext	kept	R09
+Open Quality	erpnext	kept	R09
+Open Sales Analytics	erpnext	kept	R09
+Open Selling	erpnext	kept	R09
+Open Stock Balance	erpnext	kept	R09
+Open Warehouse	erpnext	kept	R09
+Open in New Tab	frappe	kept	R09
+Open the settings dialog	erpnext	kept	R09
+Open {0} in a new tab	erpnext	kept	R09
+Opening closed.	hrms	kept	R09
+Other Settings	erpnext	kept	R09
+Outstanding Amount	erpnext	kept	R09
+Over Allocation	hrms	kept	R09
+Overlapping Attendance Request	hrms	kept	R09
+Overtime	hrms	kept	R09
+Overtime Details	hrms	kept	R09
+Overtime Duration	hrms	kept	R09
+Overtime Salary Component	hrms	kept	R09
+Overtime Slip Step	hrms	kept	R09
+Overtime Slips Created	hrms	kept	R09
+Overtime Type	hrms	kept	R09
+Owned	erpnext	kept	R09
+Ownership	erpnext	kept	R09
+PDF Tables	erpnext	kept	R09
+POS Profile {} does not belong to company {}	erpnext	kept	R09
+POS Profile {} does not exist.	erpnext	kept	R09
+POS Profile {} is disabled.	erpnext	kept	R09
+Page preview	erpnext	kept	R09
+Paid Amount	erpnext	kept	R09
+Paid From	erpnext	kept	R09
+Paid To	erpnext	kept	R09
+Paid to	erpnext	kept	R09
+Paid via Salary Slip	hrms	kept	R09
+Parent Goal	hrms	kept	R09
+Parent Task	erpnext	kept	R09
+Partly Claimed and Returned	hrms	kept	R09
+Party Account No.	erpnext	kept	R09
+Party ID	erpnext	kept	R09
+Party Name/Account Holder	erpnext	kept	R09
+Party Type	erpnext	kept	R09
+Party is required	erpnext	kept	R09
+Passport Number	erpnext	kept	R09
+Payment Account	erpnext	kept	R09
+Payment Options	erpnext	kept	R09
+Payment Recorded	erpnext	kept	R09
+Payment Terms Template	erpnext	kept	R09
+Payment and Accounting	hrms	kept	R09
+Payout Method	hrms	kept	R09
+Payroll Cost Center	hrms	kept	R09
+Payroll Cost Centers	hrms	kept	R09
+Payroll Info	hrms	kept	R09
+Payroll Reports	hrms	kept	R09
+Pending Quantity cannot be greater than {0}	erpnext	kept	R09
+Pending Quantity cannot be less than 0	erpnext	kept	R09
+Pending quantity cannot be negative.	erpnext	kept	R09
+Percentage (%)	erpnext	kept	R09
+Performance	hrms	kept	R09
+Permanently submit {0}	hrms	kept	R09
+Permission	frappe	kept	R09
+Phantom BOM cannot be created for stock item {0}.	erpnext	kept	R09
+Please add an account for the Bank Entry rule.	erpnext	kept	R09
+Please delete the Employee {0} to cancel this document	hrms	kept	R09
+Please enter Serial No	erpnext	kept	R09
+Please fill in Employee, Posting Date, and Company before fetching overtime details.	hrms	kept	R09
+Please reduce {0} to avoid shift time overlapping with itself	hrms	kept	R09
+Please see attachment	hrms	kept	R09
+Please select From Date.	hrms	kept	R09
+Please select at least one row to perform this action.	hrms	kept	R09
+Please select company.	hrms	kept	R09
+Please select month and year.	hrms	kept	R09
+Please select the attendance status.	hrms	kept	R09
+Please set Accounting Dimension {} in {}	erpnext	kept	R09
+Please set Tax ID for the customer '%s'	erpnext	kept	R09
+Please set an Address on the Company '%s'	erpnext	kept	R09
+Please set company on the Document before requesting for invoices.	erpnext	kept	R09
+Please set the Holiday List.	hrms	kept	R09
+Please set {0} and {1} in {2}.	hrms	kept	R09
+Please set {0} for Employee {1}	hrms	kept	R09
+Please set {0} for the Employee: {1}	hrms	kept	R09
+Please set {0}.	hrms	kept	R09
+Please specify the job applicant to be updated.	hrms	kept	R09
+Please submit the {0} before marking the cycle as Completed	hrms	kept	R09
+Posting Date cannot be future date	erpnext	kept	R09
+Posting date	hrms	kept	R09
+Posting date and posting time is mandatory	erpnext	kept	R09
+Posting date is required	erpnext	kept	R09
+Preferences updated	erpnext	kept	R09
+Prevents the automatic reservation of stock quantities from sales orders when processing sales returns.	erpnext	kept	R09
+Previous Document	frappe	kept	R09
+Previous Imports	erpnext	kept	R09
+Previous Qty	erpnext	kept	R09
+Price List	erpnext	kept	R09
+Price List & Currency	erpnext	kept	R09
+Price List {0} is disabled	erpnext	kept	R09
+Printing Details	erpnext	kept	R09
+Priority cannot be lesser than 1.	erpnext	kept	R09
+Process Requests	hrms	kept	R09
+Production Item Info	erpnext	kept	R09
+Production Plan Quantity Exceeded	erpnext	kept	R09
+Products	erpnext	kept	R09
+Profit	hrms	kept	R09
+Progress, hours and costs for every project.	erpnext	kept	R09
+Project Management	erpnext	kept	R09
+Publish Applications Received	hrms	kept	R09
+Publish Salary Range	hrms	kept	R09
+Qty (As per BOM)	erpnext	kept	R09
+Quality Inspection is required for the item {0} before completing the job card {1}	erpnext	kept	R09
+Quantities updated successfully.	erpnext	kept	R09
+Quick Links	hrms	kept	R09
+Rate Goals Manually	hrms	kept	R09
+Rating Criteria	hrms	kept	R09
+Ratings	hrms	kept	R09
+Raw Method	frappe	kept	R09
+Reason for Requesting	hrms	kept	R09
+Reason for skipping auto attendance:	hrms	kept	R09
+Recalculate Valuation Rate	erpnext	kept	R09
+Recalculate Values	erpnext	kept	R09
+Recent Attendance Requests	hrms	kept	R09
+Recent Expenses	hrms	kept	R09
+Recent Leaves	hrms	kept	R09
+Recommended Action	erpnext	kept	R09
+Reconciliation Type	erpnext	kept	R09
+Reconciliation queue size	erpnext	kept	R09
+Record Payment	erpnext	kept	R09
+Recover Cost	hrms	kept	R09
+Recruitment	hrms	kept	R09
+Redact Message After Send	frappe	kept	R09
+Ref	erpnext	kept	R09
+Ref.	erpnext	kept	R09
+Reference Date is required	erpnext	kept	R09
+Reference No	erpnext	kept	R09
+Reference is required	erpnext	kept	R09
+Reference: {0}	hrms	kept	R09
+Regex	erpnext	kept	R09
+Registers	erpnext	kept	R09
+Reject	hrms	kept	R09
+Rejection	hrms	kept	R09
+Remove Zero Counts	erpnext	kept	R09
+Reposting Entries	erpnext	kept	R09
+Reposting Item and Warehouse	erpnext	kept	R09
+Reposting Status	erpnext	kept	R09
+Reposting Vouchers Progress	erpnext	kept	R09
+Reposting cannot be started when status is {0}.	erpnext	kept	R09
+Reposting for Vouchers Completed {0}%	erpnext	kept	R09
+Request Attendance	hrms	kept	R09
+Request Leave	hrms	kept	R09
+Request a Leave	hrms	kept	R09
+Request a Shift	hrms	kept	R09
+Required Skills	hrms	kept	R09
+Reschedule Interview	hrms	kept	R09
+Reserved Inventory	erpnext	kept	R09
+Reset Clearing Date	erpnext	kept	R09
+Reset Password Template	frappe	kept	R09
+Resolution Date	erpnext	kept	R09
+Resolution Details	erpnext	kept	R09
+Resume Link	hrms	kept	R09
+Resume link	hrms	kept	R09
+Retained	hrms	kept	R09
+Retirement Age (In Years)	hrms	kept	R09
+Retry Failed Allocations	hrms	kept	R09
+Retry Successful	hrms	kept	R09
+Return amount cannot be greater than unclaimed amount	hrms	kept	R09
+Returned	erpnext	kept	R09
+Returned Quantity	erpnext	kept	R09
+Reversal Of Exchange Rate Revaluation	erpnext	kept	R09
+Reviewer	hrms	kept	R09
+Round off Work Experience	hrms	kept	R09
+Round tax amount row-wise	erpnext	kept	R09
+Rounded Total (Company Currency)	erpnext	kept	R09
+Row {0}: Cannot sell item {1} from Sample Retention Warehouse {2}	erpnext	kept	R09
+Row {0}: Goal Score cannot be greater than {1}	hrms	kept	R09
+Row {0}: Operation time should be greater than 0 for operation {1}	erpnext	kept	R09
+Row {0}: The item {1}, quantity must be positive number	erpnext	kept	R09
+Row {0}: Warehouse is required	erpnext	kept	R09
+Rule created successfully	erpnext	kept	R09
+Rule deleted.	erpnext	kept	R09
+Rule name is required	erpnext	kept	R09
+Rule priorities updated	erpnext	kept	R09
+Rule updated.	erpnext	kept	R09
+Rules evaluation completed	erpnext	kept	R09
+Rules evaluation started	erpnext	kept	R09
+Run Rules	erpnext	kept	R09
+Salary Component {0} is currently not used in any Salary Structure.	hrms	kept	R09
+Salary Information	hrms	kept	R09
+Salary Range	hrms	kept	R09
+Salary Slip Reference	hrms	kept	R09
+Salary Slip not found.	hrms	kept	R09
+Salary Slips	hrms	kept	R09
+Salary Structures updated successfully	hrms	kept	R09
+Salary components should be part of the Salary Structure.	hrms	kept	R09
+Sales Order {0} is not available for production	erpnext	kept	R09
+Sales Person <b>{0}</b> is disabled.	erpnext	kept	R09
+Salutation	frappe	kept	R09
+Schedule its upkeep	erpnext	kept	R09
+Scheduled On	hrms	kept	R09
+Scores	hrms	kept	R09
+Secondary Item Code	erpnext	kept	R09
+Secondary Item Name	erpnext	kept	R09
+Secondary Items (as per BOM)	erpnext	kept	R09
+Secondary Items Cost	erpnext	kept	R09
+Secondary Items Cost (Company Currency)	erpnext	kept	R09
+Select row {0}	erpnext	kept	R09
+Self Appraisal Score	hrms	kept	R09
+Self Score	hrms	kept	R09
+Selling	erpnext	kept	R09
+Send Acknowledgement Email	frappe	kept	R09
+Send Exit Questionnaire	hrms	kept	R09
+Send Exit Questionnaires	hrms	kept	R09
+Send Interview Reminder	hrms	kept	R09
+Send Leave Notification	hrms	kept	R09
+Separate columns for withdrawal and deposit	erpnext	kept	R09
+Serial No {0} is under maintenance contract upto {1}	erpnext	kept	R09
+Service Provider	erpnext	kept	R09
+Set Leave Details	hrms	kept	R09
+Set Operating Cost / Secondary Items From Sub-assemblies	erpnext	kept	R09
+Set valuation rate for rejected Materials	erpnext	kept	R09
+Set {0} for selected employees	hrms	kept	R09
+Shift Actual Start Time	hrms	kept	R09
+Shift Location	hrms	kept	R09
+Shift Start Time	hrms	kept	R09
+Shift Status	hrms	kept	R09
+Shift has been successfully updated to {0}.	hrms	kept	R09
+Shipment Parcel Template	erpnext	kept	R09
+Short Name	erpnext	kept	R09
+Showing	hrms	kept	R09
+Single Account	erpnext	kept	R09
+Skill Assessment	hrms	kept	R09
+Skills	hrms	kept	R09
+Source warehouse is mandatory for row {0}	erpnext	kept	R09
+Staffing Details	hrms	kept	R09
+Standard Multiplier	hrms	kept	R09
+Standard Working Hours	hrms	kept	R09
+Start date cannot be greater than end date.	hrms	kept	R09
+Starts With	erpnext	kept	R09
+Starts with	erpnext	kept	R09
+Statement Details	erpnext	kept	R09
+Statement File	erpnext	kept	R09
+Statement Import Instructions	erpnext	kept	R09
+Statement Period	erpnext	kept	R09
+Status and Reference	erpnext	kept	R09
+Status: {0}	frappe	kept	R09
+Stock Expense Accounting	erpnext	kept	R09
+Stock Frozen	erpnext	kept	R09
+Stock Value Mismatch	erpnext	kept	R09
+Stock entries exist with the old account. Changing the account may lead to a mismatch between the warehouse closing balance and the account closing balance. The overall closing balance will still match, but not for the specific account.	erpnext	kept	R09
+Stock frozen up to	erpnext	kept	R09
+Stock not available to reserve for the Item {0} in Warehouse {1}.	erpnext	kept	R09
+Subcontracting	erpnext	kept	R09
+Subcontracting Finished Good	erpnext	kept	R09
+Suggested	erpnext	kept	R09
+Suggested Transfer to {0}	erpnext	kept	R09
+Supplier Addresses And Contacts	erpnext	kept	R09
+Switch to CRM	frappe	kept	R09
+Sync {0}	hrms	kept	R09
+Target warehouse is mandatory for row {0}	erpnext	kept	R09
+Task Weight	erpnext	kept	R09
+Task id is required.	frappe	kept	R09
+Tax & Benefits	hrms	kept	R09
+Tax Exemption Declaration	hrms	kept	R09
+Taxes & Charges	hrms	kept	R09
+Team Advances	hrms	kept	R09
+Team Claims	hrms	kept	R09
+Team Leaves	hrms	kept	R09
+Team Requests	hrms	kept	R09
+Terms	erpnext	kept	R09
+Terms Template	erpnext	kept	R09
+The invoice is not fully allocated as there is a difference of {0}.	erpnext	kept	R09
+The last account row must not have any debit or credit amounts set.	erpnext	kept	R09
+The print button is enabled for the user in the document.	frappe	kept	R09
+The user can export report data.	frappe	kept	R09
+The user can share document access with another user.	frappe	kept	R09
+There are no accounting entries in the system for the selected account and dates.	erpnext	kept	R09
+There was an error while importing the bank statement.	erpnext	kept	R09
+There was an error while performing the action.	erpnext	kept	R09
+There was an error.	erpnext	kept	R09
+This email was sent from {0}	erpnext	kept	R09
+This is a formula based value.	erpnext	kept	R09
+This screen is not supported on mobile devices.	erpnext	kept	R09
+Time in mins.	erpnext	kept	R09
+Time taken to fill the open positions	hrms	kept	R09
+Time to Fill	hrms	kept	R09
+Timelines	hrms	kept	R09
+Timesheet Details	hrms	kept	R09
+To	helpdesk	kept	R09
+Today {0} at our Company! 🎉	hrms	kept	R09
+Total Accrued	hrms	kept	R09
+Total Allocated Leave(s)	hrms	kept	R09
+Total Allocated Leaves	hrms	kept	R09
+Total Amount cannot be zero	hrms	kept	R09
+Total Billed Hours	erpnext	kept	R09
+Total Claimed Amount (Company Currency)	hrms	kept	R09
+Total Credits	erpnext	kept	R09
+Total Debits	erpnext	kept	R09
+Total Holidays	erpnext	kept	R09
+Total Hours (T)	hrms	kept	R09
+Total Income Tax	hrms	kept	R09
+Total Leaves ({0})	hrms	kept	R09
+Total Ledgers	erpnext	kept	R09
+Total Net Pay	hrms	kept	R09
+Total Non-Billed Hours	hrms	kept	R09
+Total Overtime Duration	hrms	kept	R09
+Total Payout	hrms	kept	R09
+Total Resignations	hrms	kept	R09
+Total Sales Amount	erpnext	kept	R09
+Total Taxes and Charges	erpnext	kept	R09
+Total Working Hours	erpnext	kept	R09
+Total hours: {0}	erpnext	kept	R09
+Total in words (Company Currency)	hrms	kept	R09
+Total leaves allocated cannot exceed annual allocation of {0}.	hrms	kept	R09
+Total working Days Per Year	hrms	kept	R09
+Totals (Company Currency)	erpnext	kept	R09
+Transaction Deletion Document {0} has been triggered for company {1}	erpnext	kept	R09
+Transaction Qty	erpnext	kept	R09
+Transferred Qty (in Stock UOM)	erpnext	kept	R09
+Transferred from	erpnext	kept	R09
+Transferred to	erpnext	kept	R09
+Trial Balance requires {0} to be synced to DuckDB	erpnext	kept	R09
+Type of check	erpnext	kept	R09
+UTM Analytics	erpnext	kept	R09
+Unable to find variable:	erpnext	kept	R09
+Unallocated	erpnext	kept	R09
+Unarchive	hrms	kept	R09
+Unclaimed Amount	hrms	kept	R09
+Unclaimed Amount (Company Currency)	hrms	kept	R09
+Under Review	hrms	kept	R09
+Unit Of Measure	erpnext	kept	R09
+Unlinked logs	hrms	kept	R09
+Unpaid Accrual	hrms	kept	R09
+Unreconcile	erpnext	kept	R09
+Unsettled	hrms	kept	R09
+Untracked Hours	hrms	kept	R09
+Upcoming Calendar Events 	erpnext	kept	R09
+Upcoming Holidays	hrms	kept	R09
+Upcoming Holidays Reminder	hrms	kept	R09
+Upcoming Shifts	hrms	kept	R09
+Update Expense	hrms	kept	R09
+Update Job Applicant	hrms	kept	R09
+Update Price List based on	erpnext	kept	R09
+Update Progress	hrms	kept	R09
+Update Salary Structures	hrms	kept	R09
+Update Status	hrms	kept	R09
+Update Tax	hrms	kept	R09
+Update existing Price List Rate	erpnext	kept	R09
+Updated status from {0} to {1} for date {2} in the attendance record {3}	hrms	kept	R09
+Updated the Job Applicant status to {0}	hrms	kept	R09
+Use Serial No Wise Valuation	erpnext	kept	R09
+Used Leave(s)	hrms	kept	R09
+Used Leaves	hrms	kept	R09
+User Remark	erpnext	kept	R09
+Validate Material Transfer warehouses	erpnext	kept	R09
+Validity Details	erpnext	kept	R09
+Valuation Rate	erpnext	kept	R09
+Valuation Type	erpnext	kept	R09
+Variants	frappe	kept	R09
+Vehicle Expenses	hrms	kept	R09
+Verification link has expired.	erpnext	kept	R09
+View All Prices	erpnext	kept	R09
+View Goals	hrms	kept	R09
+View Instructions	erpnext	kept	R09
+View Leave History	hrms	kept	R09
+View Salary Slips	hrms	kept	R09
+Violet	hrms	kept	R09
+Voucher	erpnext	kept	R09
+Voucher Created	erpnext	kept	R09
+Voucher Details	erpnext	kept	R09
+Voucher Name	erpnext	kept	R09
+Warning!	erpnext	kept	R09
+Warning: Account changed for warehouse	erpnext	kept	R09
+Warning: This action cannot be undone!	erpnext	kept	R09
+Watch Video	erpnext	kept	R09
+Website:	erpnext	kept	R09
+Weekend Multiplier	hrms	kept	R09
+Weightage (%)	hrms	kept	R09
+Within 1 day	erpnext	kept	R09
+Within 2 days	erpnext	kept	R09
+Within 3 days	erpnext	kept	R09
+Within 4 days	erpnext	kept	R09
+Within 5 days	erpnext	kept	R09
+Work Order Additional Item	erpnext	kept	R09
+Work Order Mismatch	erpnext	kept	R09
+Work Order cannot be created for following reason: <br> {0}	erpnext	kept	R09
+Work Order must reference a row in Production Plan {0}.	erpnext	kept	R09
+Work Order {0}: Job Card not found for the operation {1}	erpnext	kept	R09
+Work References	hrms	kept	R09
+Workflow	helpdesk	kept	R09
+Workflow Action	frappe	kept	R09
+Yearly Amount	hrms	kept	R09
+Yearly Benefit	hrms	kept	R09
+Yes, Proceed	hrms	kept	R09
+[{0}] {1}	erpnext	kept	R09
+based on	hrms	kept	R09
+cannot be greater than 100	erpnext	kept	R09
+description	erpnext	kept	R09
+e.g. Bank Charges	erpnext	kept	R09
+hidden	erpnext	kept	R09
+hours	erpnext	kept	R09
+johndoe@mail.com	hrms	kept	R09
+or for the Employee's Department: {0}	hrms	kept	R09
+payments app is not installed. Please install it from {} or {}	erpnext	kept	R09
+process	hrms	kept	R09
+result	frappe	kept	R09
+updated delivered quantity for item {0} to {1}	erpnext	kept	R09
+via Salary Component sync	hrms	kept	R09
+years	hrms	kept	R09
+{0} & {1}	hrms	kept	R09
+{0} & {1} more	hrms	kept	R09
+{0} : {1}	hrms	kept	R09
+{0} <br> This error can be due to missing or deleted field.	hrms	kept	R09
+{0} Field	hrms	kept	R09
+{0} balance	hrms	kept	R09
+{0} can be either {1} or {2}.	erpnext	kept	R09
+{0} deleted successfully!	hrms	kept	R09
+{0} failed!	hrms	kept	R09
+{0} is not a CSV file.	erpnext	kept	R09
+{0} must be {1} {2}	frappe	kept	R09
+{0} of {1} Completed	hrms	kept	R09
+{0} successful!	hrms	kept	R09
+{0} successfully!	hrms	kept	R09
+{0} updated successfully!	hrms	kept	R09
+{0} {1} {2}?	hrms	kept	R09
+{0}%	erpnext	kept	R09
+{0}: Not found	erpnext	kept	R09
+{0}: {1} does not exist	erpnext	kept	R09
+{} {} is already linked with another {}	erpnext	kept	R09
+{} {} is already linked with {} {}	erpnext	kept	R09
+{} {} is not affecting bank account {}	erpnext	kept	R09
