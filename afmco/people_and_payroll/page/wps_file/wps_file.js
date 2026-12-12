@@ -239,7 +239,7 @@ class WpsFile {
 	}
 
 	download(args) {
-		frappe.call({ method: `${WPS_API}.download`, type: "GET", args, freeze: true }).then((r) => {
+		frappe.call({ method: `${WPS_API}.download`, type: "POST", args, freeze: true }).then((r) => {
 			this.issued = { filename: r.message.filename, file_format: args.file_format };
 			this.save(r.message);
 		});

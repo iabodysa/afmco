@@ -1,0 +1,24 @@
+{
+ "app": "afmco",
+ "doctype": "Sidebar",
+ "header_icon": "book-open",
+ "items": [
+  {
+   "collapsible": 1,
+   "doctype": "Sidebar Item",
+   "filters": "[[\"Note\", \"public\", \"=\", 1]]",
+   "icon": "book-open",
+   "idx": 1,
+   "label": "Guides",
+   "link_to": "Note",
+   "link_type": "DocType",
+   "parentfield": "items",
+   "parenttype": "Sidebar",
+   "type": "Link"
+  }
+ ],
+ "module": "My Tasks",
+ "name": "Guides",
+ "standard": 1,
+ "title": "Guides"
+}

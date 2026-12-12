@@ -2,6 +2,7 @@
  "custom_fields": [
   {
    "allow_on_submit": "1",
+   "depends_on": "eval:doc.applicant_type=='Employee' && doc.loan_product && doc.employee != doc.applicant",
    "dt": "Loan",
    "fieldname": "employee",
    "fieldtype": "Link",
@@ -11,42 +12,41 @@
    "module": "People and Payroll",
    "name": "Loan-employee",
    "options": "Employee",
-   "depends_on": "eval:doc.applicant_type=='Employee' && doc.loan_product",
    "read_only": "1"
   },
   {
    "dt": "Loan",
    "fieldname": "loan_repayment_schedule_section",
    "fieldtype": "Section Break",
+   "hidden": "1",
    "idx": "0",
    "insert_after": "loan_repayment_schedule_tab",
    "label": "Loan Repayment Schedule",
    "module": "People and Payroll",
-   "name": "Loan-loan_repayment_schedule_section",
-   "hidden": "1"
+   "name": "Loan-loan_repayment_schedule_section"
   },
   {
    "dt": "Loan",
    "fieldname": "loan_repayment_schedule_tab",
    "fieldtype": "Tab Break",
+   "hidden": "1",
    "idx": "0",
    "insert_after": "amended_from",
    "label": "Loan Repayment Schedule",
    "module": "People and Payroll",
-   "name": "Loan-loan_repayment_schedule_tab",
-   "hidden": "1"
+   "name": "Loan-loan_repayment_schedule_tab"
   },
   {
    "dt": "Loan",
    "fieldname": "repayment_details",
    "fieldtype": "Table",
+   "hidden": "1",
    "idx": "0",
    "insert_after": "loan_repayment_schedule_section",
    "label": "Repayment Details",
    "module": "People and Payroll",
    "name": "Loan-repayment_details",
-   "options": "loan Schedule",
-   "hidden": "1"
+   "options": "loan Schedule"
   }
  ],
  "doctype": "Loan",
@@ -150,7 +150,7 @@
    "name": "Loan-rate_of_interest-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan",
@@ -160,7 +160,7 @@
    "name": "Loan-settlement_date-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan",
@@ -200,7 +200,7 @@
    "name": "Loan-interest_income_account-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan",
@@ -210,7 +210,7 @@
    "name": "Loan-penalty_income_account-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan",
@@ -220,7 +220,7 @@
    "name": "Loan-written_off_amount-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan",
@@ -230,7 +230,7 @@
    "name": "Loan-debit_adjustment_amount-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan",
@@ -240,7 +240,7 @@
    "name": "Loan-credit_adjustment_amount-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan",
@@ -250,7 +250,7 @@
    "name": "Loan-refund_amount-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan",
@@ -260,7 +260,7 @@
    "name": "Loan-excess_amount_paid-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan",
@@ -440,7 +440,7 @@
    "name": "Loan-penalty_charges_rate-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan",
@@ -450,7 +450,227 @@
    "name": "Loan-total_interest_payable-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "is_secured_loan",
+   "module": "People and Payroll",
+   "name": "Loan-is_secured_loan-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "0"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "moratorium_type",
+   "module": "People and Payroll",
+   "name": "Loan-moratorium_type-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "0"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "moratorium_tenure",
+   "module": "People and Payroll",
+   "name": "Loan-moratorium_tenure-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "0"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "treatment_of_interest",
+   "module": "People and Payroll",
+   "name": "Loan-treatment_of_interest-hidden",
+   "property": "hidden",
+   "property_type": "Check",
+   "value": "0"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "employee",
+   "module": "People and Payroll",
+   "name": "Loan-employee-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.applicant_type=='Employee' && doc.loan_product && doc.employee != doc.applicant"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "rate_of_interest",
+   "module": "People and Payroll",
+   "name": "Loan-rate_of_interest-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.rate_of_interest"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "penalty_charges_rate",
+   "module": "People and Payroll",
+   "name": "Loan-penalty_charges_rate-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.penalty_charges_rate"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "interest_income_account",
+   "module": "People and Payroll",
+   "name": "Loan-interest_income_account-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.rate_of_interest"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "penalty_income_account",
+   "module": "People and Payroll",
+   "name": "Loan-penalty_income_account-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.penalty_charges_rate"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "total_interest_payable",
+   "module": "People and Payroll",
+   "name": "Loan-total_interest_payable-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.is_term_loan && doc.rate_of_interest"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "written_off_amount",
+   "module": "People and Payroll",
+   "name": "Loan-written_off_amount-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.written_off_amount"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "refund_amount",
+   "module": "People and Payroll",
+   "name": "Loan-refund_amount-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.refund_amount"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "is_secured_loan",
+   "module": "People and Payroll",
+   "name": "Loan-is_secured_loan-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.is_secured_loan"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "debit_adjustment_amount",
+   "module": "People and Payroll",
+   "name": "Loan-debit_adjustment_amount-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.debit_adjustment_amount"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "credit_adjustment_amount",
+   "module": "People and Payroll",
+   "name": "Loan-credit_adjustment_amount-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.credit_adjustment_amount"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "excess_amount_paid",
+   "module": "People and Payroll",
+   "name": "Loan-excess_amount_paid-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.excess_amount_paid"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "settlement_date",
+   "module": "People and Payroll",
+   "name": "Loan-settlement_date-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.settlement_date"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "moratorium_tenure",
+   "module": "People and Payroll",
+   "name": "Loan-moratorium_tenure-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.moratorium_tenure"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "moratorium_type",
+   "module": "People and Payroll",
+   "name": "Loan-moratorium_type-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.moratorium_tenure > 0"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "treatment_of_interest",
+   "module": "People and Payroll",
+   "name": "Loan-treatment_of_interest-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.moratorium_tenure > 0"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "applicant_name",
+   "module": "People and Payroll",
+   "name": "Loan-applicant_name-fetch_from",
+   "property": "fetch_from",
+   "property_type": "Small Text",
+   "value": "applicant.employee_name"
+  },
+  {
+   "doc_type": "Loan",
+   "doctype_or_field": "DocField",
+   "field_name": "applicant_name",
+   "module": "People and Payroll",
+   "name": "Loan-applicant_name-label",
+   "property": "label",
+   "property_type": "Data",
+   "value": "Employee Name"
   }
  ],
  "sync_on_migrate": 1

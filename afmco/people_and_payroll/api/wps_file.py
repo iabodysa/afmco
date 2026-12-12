@@ -28,7 +28,7 @@ def preview(company, payroll_entry=None):
 	}
 
 
-@frappe.whitelist(methods=["GET"])
+@frappe.whitelist(methods=["GET", "POST"])
 def download(company, payroll_entry=None, file_format=DEFAULT_BANK_FORMAT, contents="both"):
 	check_access()
 	return build_file(

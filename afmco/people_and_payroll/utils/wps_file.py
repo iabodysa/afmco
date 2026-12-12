@@ -37,6 +37,7 @@ SUBMITTED_FIELDS = (
 	"iban_holder_name",
 	"payroll_entry",
 	"labor_office_file_number",
+	"corporation",
 	"bank_name",
 	"bank_account_no",
 	"basic33",
@@ -95,6 +96,7 @@ SAIB_TEXT_COLUMNS = (1, 12)
 SAIB_CELL_FORMATS = [{"num_format": "General"}, {"num_format": "@"}]
 SAIB_DESCRIPTION = "Salary %b %y"
 NO_OFFICE_GROUP = "NO_LABOR_OFFICE"
+EMPLOYEE_NUMBERS = ("labor_office_file_number", "corporation")
 SLIP_BATCH = 1_000
 PAYROLL_SETTINGS = "Payroll Settings"
 EMAIL_TEMPLATE = "afmco/templates/emails/wps_file_email.html"
@@ -119,6 +121,7 @@ def get_slips(company, payroll_entry):
 			"payroll_entry",
 			"iban_holder_name",
 			"labor_office_file_number",
+			"corporation",
 			"end_date",
 			"rounded_total",
 			"cost_center",
@@ -216,27 +219,30 @@ def get_warnings(slips):
 	return warnings
 
 
+def unified_numbers(corporations):
+	names = list({corporation for corporation in corporations if corporation})
+	if not names:
+		return {}
+	return dict(
+		frappe.get_all(
+			"Corporation", filters={"name": ["in", names]}, fields=["name", "unified_number"], as_list=True
+		)
+	)
+
+
 def get_file_groups(slips):
 	grouped = group_by_labor_office(slips)
-	offices = [office for office in grouped if office != NO_OFFICE_GROUP]
-	crs = {}
-	if offices:
-		for office, cr in frappe.get_all(
-			"Corporation",
-			filters={"establishment_number": ["in", offices]},
-			fields=["establishment_number", "cr"],
-			as_list=True,
-		):
-			crs.setdefault(office, cr)
+	numbers = unified_numbers(corporation for corporation, office in grouped)
 	files = [
 		{
 			"labor_office_file_number": "" if office == NO_OFFICE_GROUP else office,
-			"corporation_cr": crs.get(office) or "",
+			"corporation": corporation,
+			"unified_number": numbers.get(corporation) or "",
 			"employees_count": len(rows),
 			"total_net_pay": flt(sum(row.net_pay for row in rows), 2),
 			"rounded_total": flt(sum(row.rounded_total for row in rows), 2),
 		}
-		for office, rows in grouped.items()
+		for (corporation, office), rows in grouped.items()
 	]
 	return {
 		"files": files,
@@ -261,7 +267,35 @@ def build_file(slips, file_format, contents, archive_name):
 	return {"filename": filename, "content": base64.b64encode(content).decode("ascii")}
 
 
+def fill_empty_office_numbers(slips):
+	empty = [
+		slip
+		for slip in slips
+		if flt(slip.get("net_pay")) > 0 and not all(slip.get(field) for field in EMPLOYEE_NUMBERS)
+	]
+	if not empty:
+		return
+	employees = {
+		employee.name: employee
+		for employee in frappe.get_all(
+			"Employee",
+			filters={"name": ["in", list({slip.get("employee") for slip in empty})]},
+			fields=["name", *EMPLOYEE_NUMBERS],
+		)
+	}
+	filled = {}
+	for slip in empty:
+		employee = employees.get(slip.get("employee")) or {}
+		for field in EMPLOYEE_NUMBERS:
+			if not slip.get(field) and (value := employee.get(field)):
+				slip[field] = value
+				filled.setdefault((field, value), []).append(slip.get("name"))
+	for (field, value), names in filled.items():
+		frappe.db.set_value("Salary Slip", {"name": ["in", names], field: ["is", "not set"]}, field, value)
+
+
 def bank_files(slips, bank_format, file_type, payroll_entries):
+	fill_empty_office_numbers(slips)
 	files, bat_blocks = build_bank_files(
 		group_by_labor_office(slips), bank_format, BANK_FILE_TYPES.get(bank_format, file_type)
 	)
@@ -329,7 +363,7 @@ def email_body(company, payroll_entry, payment_requisition=None):
 			"files": [
 				{
 					"mol": f"1 - {file['labor_office_file_number']}" if file["labor_office_file_number"] else "N/A",
-					"cr": file["corporation_cr"] or "-",
+					"cr": file["unified_number"] or "-",
 					"count": file["employees_count"],
 					"total": f"{file['total_net_pay']:,.2f}",
 					"rounded": f"{file['rounded_total']:,.0f}",
@@ -360,30 +394,21 @@ def group_by_labor_office(slips):
 	for slip in slips:
 		if not slip.get("net_pay") or slip["net_pay"] <= 0:
 			continue
-		grouped.setdefault(slip.get("labor_office_file_number") or NO_OFFICE_GROUP, []).append(slip)
+		key = (slip.get("corporation") or "", slip.get("labor_office_file_number") or NO_OFFICE_GROUP)
+		grouped.setdefault(key, []).append(slip)
 	return grouped
 
 
 def build_bank_files(grouped, bank_format, file_type):
 	files, bat_blocks = [], []
-	for office, slips in grouped.items():
+	numbers = unified_numbers(corporation for corporation, office in grouped)
+	for (corporation, office), slips in grouped.items():
 		slips = [slip for slip in slips if slip.get("net_pay") and slip["net_pay"] > 0]
 		if not slips:
 			continue
 		total_net = flt(sum(slip.get("net_pay", 0) for slip in slips), 2)
-		corporation = ""
-		corporation_cr = ""
-		if office != NO_OFFICE_GROUP:
-			corps = frappe.get_all(
-				"Corporation",
-				filters=[["establishment_number", "=", office]],
-				fields=["name", "cr"],
-				limit=1,
-			)
-			if corps:
-				corporation = corps[0].name
-				corporation_cr = corps[0].get("cr", "")
-		filename = bank_file_name(office, corporation_cr, slips, total_net, file_type)
+		unified_number = numbers.get(corporation) or ""
+		filename = bank_file_name(office, unified_number, slips, total_net, file_type)
 		headers, rows = bank_rows(slips, bank_format)
 		if bank_format == SAIB_FORMAT:
 			content = make_saib_xlsx(rows)
@@ -399,7 +424,7 @@ def build_bank_files(grouped, bank_format, file_type):
 				"employees_count": len(slips),
 				"total_net_pay": total_net,
 				"corporation": corporation,
-				"corporation_cr": corporation_cr,
+				"unified_number": unified_number,
 				"rows": rows,
 			}
 		)
@@ -408,7 +433,7 @@ def build_bank_files(grouped, bank_format, file_type):
 	return files, bat_blocks
 
 
-def bank_file_name(office, corporation_cr, slips, total_net, file_type):
+def bank_file_name(office, unified_number, slips, total_net, file_type):
 	extension = FILE_EXTENSIONS[file_type]
 	end_date = slips_end_date(slips)
 	riyals, halalas = divmod(round(total_net * 100), 100)
@@ -418,7 +443,7 @@ def bank_file_name(office, corporation_cr, slips, total_net, file_type):
 	project_name = " - ".join(
 		[part.strip() for part in cost_center.split("-") if not ARABIC_LETTER.search(part)][:2]
 	)
-	return f"{office} {corporation_cr} {len(slips)} {riyals} {halalas:02d} {project_name} {month_abbr} {year_two_digit}.{extension}"
+	return f"{office} {unified_number} {len(slips)} {riyals} {halalas:02d} {project_name} {month_abbr} {year_two_digit}.{extension}"
 
 
 def slips_end_date(slips):

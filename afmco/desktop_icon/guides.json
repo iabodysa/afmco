@@ -1,0 +1,18 @@
+{
+ "app": "afmco",
+ "bg_color": "gray",
+ "creation": "2026-12-12 12:00:00.000000",
+ "doctype": "Desktop Icon",
+ "icon": "book-open",
+ "icon_type": "Link",
+ "idx": 1,
+ "label": "Guides",
+ "link_to": "Guides",
+ "link_type": "Workspace Sidebar",
+ "logo_url": "/assets/afmco/icons/desktop_icons/solid/guides.svg",
+ "modified": "2026-12-12 12:00:00.000000",
+ "name": "Guides",
+ "owner": "Administrator",
+ "roles": [],
+ "standard": 1
+}

@@ -1,0 +1,27 @@
+{
+ "custom_fields": [],
+ "doctype": "Loan Demand",
+ "property_setters": [
+  {
+   "doc_type": "Loan Demand",
+   "doctype_or_field": "DocField",
+   "field_name": "is_partial_pre_paid_interest",
+   "module": "People and Payroll",
+   "name": "Loan Demand-is_partial_pre_paid_interest-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.is_partial_pre_paid_interest"
+  },
+  {
+   "doc_type": "Loan Demand",
+   "doctype_or_field": "DocField",
+   "field_name": "employee",
+   "module": "People and Payroll",
+   "name": "Loan Demand-employee-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.applicant_type != \"Employee\" || doc.employee != doc.applicant"
+  }
+ ],
+ "sync_on_migrate": 1
+}

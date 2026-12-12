@@ -10,7 +10,7 @@
    "name": "Loan Repayment Schedule-rate_of_interest-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan Repayment Schedule",
@@ -20,7 +20,7 @@
    "name": "Loan Repayment Schedule-adjusted_interest-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan Repayment Schedule",
@@ -30,7 +30,7 @@
    "name": "Loan Repayment Schedule-treatment_of_interest-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan Repayment Schedule",
@@ -40,7 +40,7 @@
    "name": "Loan Repayment Schedule-broken_period_interest-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan Repayment Schedule",
@@ -50,7 +50,7 @@
    "name": "Loan Repayment Schedule-broken_period_interest_days-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan Repayment Schedule",
@@ -60,7 +60,7 @@
    "name": "Loan Repayment Schedule-loan_partner_rate_of_interest-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan Repayment Schedule",
@@ -70,7 +70,87 @@
    "name": "Loan Repayment Schedule-partner_base_interest_rate-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
+  },
+  {
+   "doc_type": "Loan Repayment Schedule",
+   "doctype_or_field": "DocField",
+   "field_name": "moratorium_type",
+   "module": "People and Payroll",
+   "name": "Loan Repayment Schedule-moratorium_type-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.moratorium_tenure > 0"
+  },
+  {
+   "doc_type": "Loan Repayment Schedule",
+   "doctype_or_field": "DocField",
+   "field_name": "moratorium_tenure",
+   "module": "People and Payroll",
+   "name": "Loan Repayment Schedule-moratorium_tenure-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.moratorium_tenure > 0"
+  },
+  {
+   "doc_type": "Loan Repayment Schedule",
+   "doctype_or_field": "DocField",
+   "field_name": "rate_of_interest",
+   "module": "People and Payroll",
+   "name": "Loan Repayment Schedule-rate_of_interest-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.rate_of_interest"
+  },
+  {
+   "doc_type": "Loan Repayment Schedule",
+   "doctype_or_field": "DocField",
+   "field_name": "broken_period_interest",
+   "module": "People and Payroll",
+   "name": "Loan Repayment Schedule-broken_period_interest-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.broken_period_interest"
+  },
+  {
+   "doc_type": "Loan Repayment Schedule",
+   "doctype_or_field": "DocField",
+   "field_name": "broken_period_interest_days",
+   "module": "People and Payroll",
+   "name": "Loan Repayment Schedule-broken_period_interest_days-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.broken_period_interest"
+  },
+  {
+   "doc_type": "Loan Repayment Schedule",
+   "doctype_or_field": "DocField",
+   "field_name": "adjusted_interest",
+   "module": "People and Payroll",
+   "name": "Loan Repayment Schedule-adjusted_interest-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.adjusted_interest"
+  },
+  {
+   "doc_type": "Loan Repayment Schedule",
+   "doctype_or_field": "DocField",
+   "field_name": "loan_partner_rate_of_interest",
+   "module": "People and Payroll",
+   "name": "Loan Repayment Schedule-loan_partner_rate_of_interest-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.loan_partner"
+  },
+  {
+   "doc_type": "Loan Repayment Schedule",
+   "doctype_or_field": "DocField",
+   "field_name": "partner_base_interest_rate",
+   "module": "People and Payroll",
+   "name": "Loan Repayment Schedule-partner_base_interest_rate-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.loan_partner"
   }
  ],
  "sync_on_migrate": 1

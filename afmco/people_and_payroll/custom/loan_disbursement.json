@@ -11,7 +11,7 @@
    "name": "Loan Disbursement-mode_of_payment-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan Disbursement",
@@ -21,7 +21,7 @@
    "name": "Loan Disbursement-bank_account-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan Disbursement",
@@ -41,7 +41,7 @@
    "name": "Loan Disbursement-withhold_security_deposit-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan Disbursement",
@@ -51,7 +51,7 @@
    "name": "Loan Disbursement-broken_period_interest-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan Disbursement",
@@ -61,7 +61,97 @@
    "name": "Loan Disbursement-broken_period_interest_days-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
+  },
+  {
+   "doc_type": "Loan Disbursement",
+   "doctype_or_field": "DocField",
+   "field_name": "bpi_amount_difference",
+   "module": "People and Payroll",
+   "name": "Loan Disbursement-bpi_amount_difference-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:flt(doc.broken_period_interest) || flt(doc.bpi_amount_difference)"
+  },
+  {
+   "doc_type": "Loan Disbursement",
+   "doctype_or_field": "DocField",
+   "field_name": "bpi_difference_date",
+   "module": "People and Payroll",
+   "name": "Loan Disbursement-bpi_difference_date-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:flt(doc.broken_period_interest) || doc.bpi_difference_date"
+  },
+  {
+   "doc_type": "Loan Disbursement",
+   "doctype_or_field": "DocField",
+   "field_name": "refund_account",
+   "module": "People and Payroll",
+   "name": "Loan Disbursement-refund_account-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.refund_account || (doc.docstatus == 1 && doc.disbursement_account != doc.loan_account)"
+  },
+  {
+   "doc_type": "Loan Disbursement",
+   "doctype_or_field": "DocField",
+   "field_name": "employee",
+   "module": "People and Payroll",
+   "name": "Loan Disbursement-employee-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.applicant_type != \"Employee\" || doc.employee != doc.applicant"
+  },
+  {
+   "doc_type": "Loan Disbursement",
+   "doctype_or_field": "DocField",
+   "field_name": "mode_of_payment",
+   "module": "People and Payroll",
+   "name": "Loan Disbursement-mode_of_payment-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.applicant_type==\"Customer\""
+  },
+  {
+   "doc_type": "Loan Disbursement",
+   "doctype_or_field": "DocField",
+   "field_name": "bank_account",
+   "module": "People and Payroll",
+   "name": "Loan Disbursement-bank_account-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.applicant_type==\"Customer\""
+  },
+  {
+   "doc_type": "Loan Disbursement",
+   "doctype_or_field": "DocField",
+   "field_name": "withhold_security_deposit",
+   "module": "People and Payroll",
+   "name": "Loan Disbursement-withhold_security_deposit-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.withhold_security_deposit"
+  },
+  {
+   "doc_type": "Loan Disbursement",
+   "doctype_or_field": "DocField",
+   "field_name": "broken_period_interest",
+   "module": "People and Payroll",
+   "name": "Loan Disbursement-broken_period_interest-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:flt(doc.broken_period_interest)"
+  },
+  {
+   "doc_type": "Loan Disbursement",
+   "doctype_or_field": "DocField",
+   "field_name": "broken_period_interest_days",
+   "module": "People and Payroll",
+   "name": "Loan Disbursement-broken_period_interest_days-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:flt(doc.broken_period_interest) || doc.broken_period_interest_days"
   }
  ],
  "sync_on_migrate": 1

@@ -706,6 +706,7 @@ Activate Serial / Batch No for Item,تفعيل الرقم التسلسلي / ر�
 Active,نشط,Iqama Control
 Active,على رأس العمل,Sponsor
 active,نشط
+Active employee has no corporation,موظف على رأس العمل غير مرتبط بمنشأة
 Active Employees,الموظفون على رأس العمل
 Active Leads,العملاء المحتملون النشطون
 Active Loans,السلف النشطة
@@ -3141,6 +3142,7 @@ Comments and Communications will be associated with this linked document,ستر�
 Commercial Registration,السجل التجاري
 Commercial Registration,السجل التجاري,Samsa Tax Invoice
 Commercial Registration Number,رقم السجل التجاري
+"Commercial registration number is empty, equals the ID, or is not 10 digits",رقم السجل التجاري فارغ أو مطابق لمعرّف المنشأة أو لا يتكون من 10 أرقام
 COMMISSION,العمولة
 Commission - AFMCO,عمولة - إدارة
 Commission - OP,عمولة - تشغيل
@@ -3444,6 +3446,12 @@ Core Modules {0} cannot be searched in Global Search.,لا يمكن البحث �
 Corporate Guarantee Only,الاقتصار على الضمان المؤسسي
 Corporation,المنشأة
 Corporation,الشركة,Iqama Control
+Corporation ID is not a unified number,معرّف المنشأة ليس رقمًا موحدًا
+Corporation {0} cannot be disabled. Active employees: {1}. Enabled branches: {2}.,لا يمكن تعطيل المنشأة {0}. عدد الموظفين على رأس العمل: {1}. عدد الفروع المفعّلة: {2}.
+Corporation {0} has branches and cannot become a branch.,لا يمكن تحويل المنشأة {0} إلى فرع لوجود فروع تابعة لها.
+Corporation {0} is a branch of {1}. A branch cannot hold branches.,المنشأة {0} فرع للمنشأة {1}. لا يمكن ربط فرع بفرع آخر.
+Corporation {0} is a branch of {1}. Please select the main establishment {1}.,المنشأة {0} فرع للمنشأة {1}. يرجى تحديد المنشأة الرئيسية {1}.
+Corporation {0} is disabled.,المنشأة {0} معطلة.
 Corrective Action,إجراء تصحيحي
 Corrective/Preventive,تصحيحي / وقائي
 Cost,التكلفة
@@ -4405,6 +4413,7 @@ Disable Standard Email Footer,تعطيل تذييل البريد الإلكتر�
 "Disable {0} for the {1} component, to prevent the amount from being deducted twice, as its formula already uses a payment-days-based component.",يرجى تعطيل {0} للمكون {1} لتجنب استقطاع المبلغ مرتين، لأن صيغته تستخدم بالفعل مكونًا مبنيًا على أيام الاستحقاق.
 Disable {0} or {1} to proceed.,يرجى تعطيل {0} أو {1} للمتابعة.
 Disabled,موقوف عن الصرف,Additional Salary
+Disabled corporation has active employees,منشأة معطلة لديها موظفون على رأس العمل
 Disabled items cannot be selected in any transaction.,لا يمكن تحديد الأصناف المعطلة في أي معاملة.
 Disabled Price List,قائمة الأسعار معطلة
 Disabled pricing rules since this {} is an internal transfer,تم تعطيل قواعد التسعير لأن {} تحويل داخلي
@@ -4912,6 +4921,8 @@ Employee Checkin,بصمة الموظف
 Employee Checkin History,سجل بصمات الموظف
 Employee Classification,تصنيف الموظف
 Employee Company,شركة الموظف,Holiday List Assignment
+Employee corporation is a branch or is disabled,منشأة الموظف فرع أو معطلة
+Employee corporation is not a unified number record,منشأة الموظف ليست سجلًا برقم موحد
 Employee CTC Break-up,تفاصيل تكلفة الموظف على الشركة
 Employee data must be added before saving the file: {0},يجب إدخال بيانات الموظف قبل حفظ الملف: {0}
 Employee Data Records,سجلات بيانات الموظف
@@ -5119,6 +5130,7 @@ Enable stock reservation,تفعيل حجز المخزون
 Enable Subscription,تفعيل الاشتراك
 Enable Subscription tracking in invoice,تفعيل تتبع الاشتراك في الفاتورة
 Enable System Notification,تفعيل إشعار النظام
+Enable the main establishment or link the branch to an enabled main establishment.,تفعيل المنشأة الرئيسية أو ربط الفرع بمنشأة رئيسية مفعّلة.
 Enable the notification type before emailing it to users.,يلزم تفعيل نوع الإشعار قبل إرساله بالبريد الإلكتروني إلى المستخدمين.
 Enable this checkbox even if you want to set the zero priority,يلزم تفعيل هذا الخيار حتى عند تعيين الأولوية صفرًا
 Enable this if you are experiencing issues with the new budget controller. Uses the older budget validation logic,تفعيل هذا الخيار عند ظهور مشكلات في آلية الرقابة الجديدة على الموازنة يعيد استخدام منطق التحقق القديم من الموازنة
@@ -5202,10 +5214,13 @@ Enter Reason for Urgency,إدخال سبب الاستعجال
 Enter Renewal Preference,إدخال رغبة التجديد
 Enter SADAD Number & Exemption Status,إدخال رقم سداد وحالة الإعفاء
 "Enter static url parameters here (Eg. sender=ERPNext, username=ERPNext, password=1234 etc.)",إدخال معلمات الرابط الثابتة هنا (مثلًا sender=ERPNext، username=ERPNext، password=1234 إلخ)
+Enter the 10-digit commercial registration number.,إدخال رقم السجل التجاري المكون من 10 أرقام.
 Enter the Bank Guarantee Number before submitting.,يلزم إدخال رقم خطاب الضمان البنكي قبل الاعتماد.
 Enter the closing balance you see in your bank statement for {0} as of the {1},إدخال الرصيد الختامي الظاهر في كشف الحساب البنكي لـ{0} كما في {1}
 Enter the closing balance you see in your bank statement for {0} as of the {1},إدخال الرصيد الختامي الظاهر في كشف الحساب البنكي لـ {0} في {1},Do MMM YYYY
+Enter the establishment number of 6 to 7 digits.,إدخال رقم المنشأة المكون من 6 إلى 7 أرقام.
 "Enter the full monthly salary, including the food allowance.",يرجى إدخال الراتب الشهري كاملًا شاملًا بدل الطعام.
+Enter the GOSI subscription number.,إدخال رقم الاشتراك في التأمينات الاجتماعية.
 Enter the Item Code that this customer uses at their end. This will be shown in Sales Orders for the customer's reference.,رمز الصنف الذي يستخدمه هذا العميل لديه. يظهر في أوامر البيع كمرجع للعميل.
 Enter the name of the bank or lending institution before submitting.,يلزم إدخال اسم البنك أو المؤسسة المقرضة قبل الاعتماد.
 Enter the name of the Beneficiary before submitting.,يلزم إدخال اسم المستفيد قبل الاعتماد.
@@ -5281,8 +5296,11 @@ ERROR({0}): {1},خطأ({0}): {1}
 Error: Value missing for {0}: {1},خطأ: لا توجد قيمة في {0}: {1}
 Errors encountered for documents:,أخطاء في المستندات التالية:
 Establishment,المنشأة
+Establishment Data Check,فحص بيانات المنشآت
 Establishment Name,اسم المنشأة
 Establishment Number,رقم المنشأة
+Establishment number is empty or is not 6 to 7 digits,رقم المنشأة فارغ أو لا يتكون من 6 إلى 7 أرقام
+Establishment number is held by more than one enabled corporation,رقم المنشأة مسجل لأكثر من منشأة مفعّلة
 Estimate As Of,تاريخ التقدير
 Estimated Cost Per Position,التكلفة التقديرية لكل وظيفة
 Evacuation Roles Assigned,تحديد أدوار الإخلاء
@@ -5707,6 +5725,7 @@ Financial reports will be generated using GL Entry doctypes (should be enabled i
 Financial Statements,القوائم المالية
 Financial Summary,الملخص المالي
 Find out all of the variables that can be used in the content,عرض جميع المتغيرات التي يمكن استخدامها في المحتوى
+Finding,الملاحظة
 Fine,الغرامة,Loan Product
 Fingerprint,البصمة
 Fingerprint Stats,إحصاءات البصمة
@@ -6252,6 +6271,7 @@ GOSI (Months),التأمينات الاجتماعية (شهري)
 GOSI - Company Contribution,التأمينات - حصة الشركة
 GOSI - Employer Contribution,التأمينات - حصة صاحب العمل
 GOSI Subscription Number,رقم الاشتراك في التأمينات الاجتماعية
+GOSI subscription number is held by more than one enabled corporation,رقم الاشتراك في التأمينات الاجتماعية مسجل لأكثر من منشأة مفعّلة
 Grace Period in Days,فترة السماح بالأيام
 Graduate,خريج
 Grain,حبة
@@ -6316,6 +6336,7 @@ group_by,تجميع حسب
 Guest Token,رمز الزائر,Flow Session
 Guests are not allowed to upload files for {0} Doctype,لا يسمح للزوار برفع الملفات إلى نوع المستند {0}
 Guide users to articles before tickets.,توجيه المستخدمين إلى المقالات قبل التذاكر.
+Guides,الأدلة
 GULF,GULF
 h,س,Hours (Field: Duration)
 H - F,ح - و
@@ -7393,6 +7414,7 @@ Is Optional Leave,إجازة اختيارية
 Is Optional State,حالة اختيارية
 Is Outward,صادر
 Is Paid,مدفوع
+Is Partial Pre-Paid Interest,فائدة جزئية مدفوعة مقدمًا
 Is Partially Paid Leave,إجازة مدفوعة جزئيًا
 Is participant aware of emergency policy,هل المشارك على علم بسياسة الطوارئ
 Is participant aware of exit/leave policy,هل المشارك مطلع على سياسة إنهاء الخدمة والإجازات
@@ -7734,6 +7756,8 @@ Keep,إبقاء
 Keep classic dashboards. You can switch later in System Settings.,الإبقاء على تقارير ذكاء الأعمال التقليدية. يمكن التحويل لاحقًا من إعدادات النظام.
 Keep Closed,إبقاؤه مغلقًا
 Keep Gravatar URLs,الإبقاء على روابط Gravatar
+Keep one enabled record per establishment number and disable the rest.,الإبقاء على سجل مفعّل واحد لكل رقم منشأة وتعطيل بقية السجلات.
+Keep one enabled record per GOSI subscription number and disable the rest.,الإبقاء على سجل مفعّل واحد لكل رقم اشتراك في التأمينات الاجتماعية وتعطيل بقية السجلات.
 Keep quality in check,مراقبة الجودة
 Keep request,إبقاء الطلب
 "Keep Row {0}, Skip Rest",الإبقاء على الصف {0} وتخطي البقية
@@ -7778,6 +7802,8 @@ Label Color,لون عنوان الحقل
 Label Help,تعليمات التسمية
 Labor File No.,رقم ملف مكتب العمل
 Labor Office File Number,رقم ملف مكتب العمل
+Labor office file number is empty or is not 6 to 7 digits,رقم ملف مكتب العمل فارغ أو لا يتكون من 6 إلى 7 أرقام
+Labor office file number matches no establishment number of the main establishment or its branches,رقم ملف مكتب العمل لا يطابق رقم المنشأة الرئيسية أو رقم أي من فروعها
 Labor Operating Costs Quotation,عرض سعر تكاليف تشغيل العمالة
 Labor Operating Costs Quotation,عرض سعر تكاليف التشغيل العمالية,Labor Operating Costs Quotation
 Labor Operational Costs Quotation Calculator,حاسبة عرض سعر التكاليف التشغيلية للعمالة
@@ -8154,6 +8180,7 @@ Link existing Quality Procedure.,ربط إجراء جودة قائم.
 Link Field Results Limit,حد نتائج حقل الرابط
 Link Filters,عوامل تصفية الروابط
 "Link for About Us Page is ""/about"".","رابط صفحة ""من نحن"" هو ""/about""."
+Link the branch to the main establishment {0}.,ربط الفرع بالمنشأة الرئيسية {0}.
 Link the cycle and tag KRA to your goal to update the appraisal's goal score based on the goal progress,يلزم ربط الهدف بالدورة وبمجال النتائج الرئيسي لتحديث درجة الهدف في تقييم الأداء بناءً على تقدمه
 Link the Serial and Batch Bundles of the raw materials and finished goods first. Serial / batch nos picked on submit can be mapped after the entry is submitted.,يلزم ربط حزم الأرقام التسلسلية والتشغيلات للمواد الخام والمنتجات التامة أولًا. يمكن ربط الأرقام التسلسلية / أرقام التشغيلة المحددة عند الاعتماد بعد اعتماد القيد.
 Link Title,عنوان الرابط
@@ -8434,6 +8461,9 @@ LWP Days Reversed ({0}) does not match actual Payroll Corrections total ({1}) fo
 m,د,Minutes (Field: Duration)
 Mailbox connected,تم ربط صندوق البريد
 Mailbox reconnected,تمت إعادة ربط صندوق البريد
+Main establishment and branch structure is not valid,هيكل المنشأة الرئيسية والفروع غير صحيح
+Main establishment with active employees has no GOSI subscription number,لا يوجد رقم اشتراك في التأمينات الاجتماعية لمنشأة رئيسية لديها موظفون على رأس العمل
+Main establishment {0} is disabled.,المنشأة الرئيسية {0} معطلة.
 Main Item Code,رمز الصنف الرئيسي
 Main menu,القائمة الرئيسية
 Main Project,المشروع الرئيسي,Employee
@@ -8868,6 +8898,9 @@ Move cursor to above row,نقل المؤشر إلى الصف العلوي
 Move cursor to below row,نقل المؤشر إلى الصف السفلي
 Move down,نقل للأسفل
 Move Item,نقل الصنف
+Move the active employees to an enabled main establishment.,نقل الموظفين على رأس العمل إلى منشأة رئيسية مفعّلة.
+"Move the employees to the record in the value column, then disable this record.",نقل الموظفين إلى السجل الظاهر في عمود القيمة ثم تعطيل السجل.
+"Move the employees to the unified number record, then disable this record.",نقل الموظفين إلى سجل الرقم الموحد ثم تعطيل السجل.
 Move To,نقل إلى
 Move to Row Number,نقل إلى رقم الصف
 Move To Trash,نقل إلى سلة المهملات
@@ -9671,6 +9704,7 @@ Onboardings (This Month),عمليات التهيئة (هذا الشهر)
 "Once you have set this, the users will only be able access documents (eg. Blog Post) where the link exists (eg. Blogger).",عند ضبط هذا الخيار، يقتصر وصول المستخدمين على المستندات (مثل منشور المدونة) التي يوجد فيها الرابط (مثل الكاتب).
 One customer can be part of only single Loyalty Program.,لا ينتمي العميل إلا إلى برنامج ولاء واحد.
 One employee's ratings for a cycle. The cycle can create these for everyone in it. See [Appraisal](https://docs.frappe.io/hr/appraisal).,تقييمات موظف واحد خلال دورة التقييم، ويمكن للدورة إنشاؤها لجميع المشمولين فيها. راجع [تقييم](https://docs.frappe.io/hr/appraisal).
+One enabled unified number record shares the establishment number,يوجد سجل مفعّل واحد برقم موحد يطابق رقم المنشأة
 One Last Step,خطوة أخيرة
 "One line about you, at the top of your profile",سطر واحد تعريفي يظهر أعلى الملف
 One of the fields is too long.,أحد الحقول يتجاوز الطول المسموح به.
@@ -13109,6 +13143,7 @@ Save Report,حفظ التقرير
 Save the currently opened form,حفظ النموذج المفتوح حاليًا
 Save the document to attach files.,يلزم حفظ المستند لإرفاق الملفات.
 Save the Letter Head to preview your changes.,يرجى حفظ الترويسة لمعاينة التعديلات.
+Save the record once to mark it as a main establishment.,حفظ السجل مرة واحدة لتعريفه منشأة رئيسية.
 Save the role first to view this information.,يرجى حفظ مجموعة الصلاحيات أولًا لعرض هذه المعلومات.
 "Save the tasks you repeat on every job, and start the next project from them.",حفظ المهام المتكررة في كل عمل وبدء المشروع التالي منها.
 Save your changes before importing.,يرجى حفظ التعديلات قبل الاستيراد.
@@ -13365,16 +13400,19 @@ Select the date from which this Leave Allocation will be valid.,يرجى تحد�
 Select the Default Workstation where the Operation will be performed. This will be fetched in BOMs and Work Orders.,تحديد محطة العمل الافتراضية لتنفيذ العملية. يجلب النظام هذه المحطة تلقائيًا إلى قوائم المواد وأوامر العمل.
 Select the Employee for which you want to allocate leaves.,الموظف المراد تخصيص الإجازات له.
 Select the Employee.,يرجى تحديد الموظف.
+Select the enabled main establishment of the employee.,تحديد المنشأة الرئيسية المفعّلة للموظف.
 Select the end date for your Leave Application.,يرجى تحديد تاريخ نهاية طلب الإجازة.
 Select the group first to filter the applicable withholding categories below.,يلزم اختيار المجموعة أولًا لتصفية فئات الاستقطاع المطبقة أدناه.
 Select the Item to be manufactured.,تحديد الصنف المراد تصنيعه.
 "Select the Item to be manufactured. The Item name, UoM, Company, and Currency will be fetched automatically.",تحديد الصنف المراد تصنيعه. يجلب النظام اسم الصنف ووحدة القياس والشركة والعملة تلقائيًا.
 Select the label after which you want to insert new field.,التسمية التي يدرج الحقل الجديد بعدها.
 "Select the Leave Type like Sick leave, Privilege Leave, Casual Leave, etc.",يرجى تحديد نوع الإجازة مثل الإجازة المرضية، الإجازة السنوية، الإجازة العارضة، إلخ.
+Select the main establishment of the employee.,تحديد المنشأة الرئيسية للموظف.
 Select the modules that you plan to implement,تحديد الوحدات المخطط تطبيقها
 Select the raw materials (Items) required to manufacture the Item,تحديد المواد الخام (الأصناف) المطلوبة لتصنيع الصنف
 Select the salary components whose total will be used from the salary slip to calculate the hourly overtime rate.,يرجى تحديد مكونات الراتب التي سيستخدم إجماليها من قسيمة الراتب لاحتساب أجر الساعة للعمل الإضافي.
 Select the start date for your Leave Application.,يرجى تحديد تاريخ بداية طلب الإجازة.
+Select the unified number record of the establishment.,تحديد سجل الرقم الموحد للمنشأة.
 Select this if you want shift assignments to be automatically created indefinitely.,عند التحديد، تنشأ إسنادات الورديات تلقائيًا إلى أجل غير مسمى.
 Select this record,تحديد هذا السجل,Iqama Control
 Select Ticket,اختيار التذكرة
@@ -14473,6 +14511,7 @@ Successfully updated {0} records.,عدد السجلات المحدّثة بنج�
 Successfully {0} {1} for the following employees:,{0} النظام {1} بنجاح للموظفين التاليين:
 Suggest creating a,اقتراح إنشاء
 Suggested Username: {0},اسم المستخدم المقترح: {0}
+Suggestion,الإجراء المقترح
 Suggestions,الاقتراحات
 Sum,المجموع
 Sum of all previous slabs,مجموع كل الشرائح السابقة
@@ -15903,6 +15942,7 @@ Unfulfilled,غير منفذ
 Unhandled Email,البريد الإلكتروني غير المعالج
 Unified National Number,الرقم الوطني الموحد
 Unified Number,الرقم الموحد
+Unified Number {0} is not valid. It must contain 10 digits starting with 7.,الرقم الموحد {0} غير صحيح. يلزم أن يتكون من 10 أرقام تبدأ بالرقم 7.
 Uniform Cost (Annual),تكلفة الزي الموحد (سنوية)
 Unique,فريد
 Unique Customer,عميل فريد
@@ -16040,6 +16080,7 @@ Update Settings,تحديث الإعدادات
 Update status to,تحديث الحالة إلى
 Update stock must be enabled for the purchase invoice {0},يجب تفعيل خيار تحديث المخزون لفاتورة المشتريات {0}
 Update Stock Opening Balance,تحديث الرصيد الافتتاحي للمخزون
+Update the labor office file number from GOSI.,تحديث رقم ملف مكتب العمل من بيانات التأمينات الاجتماعية.
 Update the modified timestamp on new communications received in Lead & Opportunity.,تحديث الطابع الزمني للتعديل عند ورود مراسلات جديدة في العميل المحتمل والفرصة.
 Update Time,وقت التحديث
 Update timestamp on new communication,تحديث الطابع الزمني عند ورود مراسلة جديدة
@@ -17390,6 +17431,7 @@ Zip file extracts to more than the maximum allowed size of {0} MB,يتجاوز �
 {0} {1} has been modified. Please refresh.,تم تعديل {0} {1}. يرجى تحديث الصفحة.
 {0} {1} has not been submitted so the action cannot be completed,لم يتم اعتماد {0} {1}، لذلك لا يمكن إكمال الإجراء
 {0} {1} is allocated twice in this Bank Transaction,تم تخصيص {0} {1} مرتين في هذه الحركة البنكية
+{0} {1} is already held by the enabled Corporation {2}.,{0} {1} مسجل مسبقًا للمنشأة المفعّلة {2}.
 {0} {1} is blocked and on hold until {2}.,تم تعليق {0} {1} حتى {2}.
 {0} {1} is blocked.,{0} {1} محظور.
 {0} {1} is cancelled or closed,{0} {1} ملغى أو مغلق
@@ -17398,6 +17440,8 @@ Zip file extracts to more than the maximum allowed size of {0} MB,يتجاوز �
 {0} {1} is linked with the following submitted documents: {2},{0} {1} مرتبط بالمستندات المعتمدة التالية: {2}
 {0} {1} is not associated with {2} {3},{0} {1} غير مرتبط بـ {2} {3}
 {0} {1} is not submitted,{0} {1} غير معتمد
+{0} {1} is not valid. It must contain {2} digits.,{0} {1} غير صحيح. عدد الأرقام المطلوب: {2}.
+{0} {1} is not valid. It must contain {2} to {3} digits.,{0} {1} غير صحيح. عدد الأرقام المطلوب: من {2} إلى {3}.
 {0} {1} must be submitted,يجب اعتماد {0} {1}
 {0} {1} not allowed to be reposted. You can enable it by adding it '{2}' table in {3}.,لا يسمح بإعادة ترحيل {0} {1}. يمكن تفعيل ذلك بإضافته إلى جدول '{2}' في {3}.
 {0} {1} Partially Reconciled,{0} {1} تمت تسويته جزئيًا

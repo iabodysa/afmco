@@ -5,6 +5,7 @@ import frappe
 from frappe import _
 
 from afmco.people_and_payroll.doctype.temporary_iban.temporary_iban import get_payment_bank
+from afmco.people_and_payroll.utils.iban import strip_bank_numbers
 from afmco.overrides.employee import HOLD_STATUS, validate_not_on_hold
 from afmco.people_and_payroll.utils.payment_hold import payment_hold_covering
 
@@ -14,6 +15,7 @@ RETURN_TO_ACTIVE_SAVEPOINT = "afmco_return_to_active"
 
 class AfmcoSalarySlip:
 	def validate(self):
+		strip_bank_numbers(self)
 		self.validate_loan_total_payment()
 		super().validate()
 		if not self.is_payroll_entry_employee():
@@ -21,7 +23,7 @@ class AfmcoSalarySlip:
 		self.payment_hold = int(bool(payment_hold_covering(self.employee, self.end_date)))
 		if frappe.flags.in_install or frappe.flags.in_migrate:
 			return
-		if self.docstatus == 0:
+		if self.docstatus == 0 and self.has_value_changed("employee"):
 			self.pull_emp_details()
 		total = (self.basic33 or 0) + (self.housing33 or 0)
 		if self.net_pay > total:

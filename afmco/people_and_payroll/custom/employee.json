@@ -137,6 +137,7 @@
    "in_standard_filter": "0",
    "insert_after": "muqeem",
    "label": "Corporation",
+   "link_filters": "[[\"Corporation\",\"parent_company\",\"is\",\"not set\"]]",
    "module": "People and Payroll",
    "name": "Employee-corporation",
    "options": "Corporation"

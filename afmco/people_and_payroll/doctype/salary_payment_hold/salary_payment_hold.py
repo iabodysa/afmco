@@ -18,6 +18,7 @@ from afmco.people_and_payroll.utils.payroll_requisition import existing_requisit
 from afmco.people_and_payroll.utils.wps_file import (
 	DEFAULT_BANK_FORMAT,
 	SUBMITTED_FIELDS,
+	fill_empty_office_numbers,
 	group_by_labor_office,
 	package_files,
 )
@@ -104,6 +105,7 @@ def pay_held_salaries(names):
 	if not slips:
 		return None
 	entries = {name: frappe.get_doc("Payroll Entry", name) for name in {slip.payroll_entry for slip in slips}}
+	fill_empty_office_numbers(slips)
 	journal_entry = build_release_entry(holds, slips, entries)
 	journal_entry.insert()
 	file_name, content = package_files(
@@ -168,13 +170,13 @@ def build_release_entry(holds, slips, entries):
 		)
 
 	credits = {}
-	for office, file_slips in group_by_labor_office(slips).items():
+	for (corporation, office), file_slips in group_by_labor_office(slips).items():
 		for slip in file_slips:
 			entry = entries[slip.payroll_entry]
-			key = (entry.payment_account, entry.bank_account, entry.cost_center, office)
+			key = (entry.payment_account, entry.bank_account, entry.cost_center, corporation, office)
 			credits.setdefault(key, []).append(slip)
 	precision = journal_entry.accounts[0].precision("credit")
-	for (account, bank_account, cost_center, office), file_slips in credits.items():
+	for (account, bank_account, cost_center, corporation, office), file_slips in credits.items():
 		append_account_row(
 			journal_entry,
 			{

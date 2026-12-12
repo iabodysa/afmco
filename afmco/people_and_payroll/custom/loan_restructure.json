@@ -1,0 +1,47 @@
+{
+ "custom_fields": [],
+ "doctype": "Loan Restructure",
+ "property_setters": [
+  {
+   "doc_type": "Loan Restructure",
+   "doctype_or_field": "DocField",
+   "field_name": "old_rate_of_interest",
+   "module": "People and Payroll",
+   "name": "Loan Restructure-old_rate_of_interest-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.old_rate_of_interest"
+  },
+  {
+   "doc_type": "Loan Restructure",
+   "doctype_or_field": "DocField",
+   "field_name": "new_rate_of_interest",
+   "module": "People and Payroll",
+   "name": "Loan Restructure-new_rate_of_interest-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.old_rate_of_interest"
+  },
+  {
+   "doc_type": "Loan Restructure",
+   "doctype_or_field": "DocField",
+   "field_name": "available_security_deposit",
+   "module": "People and Payroll",
+   "name": "Loan Restructure-available_security_deposit-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.available_security_deposit"
+  },
+  {
+   "doc_type": "Loan Restructure",
+   "doctype_or_field": "DocField",
+   "field_name": "section_break_suab",
+   "module": "People and Payroll",
+   "name": "Loan Restructure-section_break_suab-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.interest_overdue || doc.unaccrued_interest || doc.penalty_overdue"
+  }
+ ],
+ "sync_on_migrate": 1
+}

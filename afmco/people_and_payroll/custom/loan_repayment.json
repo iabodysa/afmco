@@ -56,7 +56,7 @@
    "name": "Loan Repayment-penalty_amount-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan Repayment",
@@ -66,7 +66,7 @@
    "name": "Loan Repayment-interest_payable-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan Repayment",
@@ -76,7 +76,7 @@
    "name": "Loan Repayment-total_interest_paid-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan Repayment",
@@ -86,7 +86,7 @@
    "name": "Loan Repayment-total_penalty_paid-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan Repayment",
@@ -96,7 +96,7 @@
    "name": "Loan Repayment-unbooked_interest_paid-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan Repayment",
@@ -106,7 +106,7 @@
    "name": "Loan Repayment-unbooked_penalty_paid-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan Repayment",
@@ -116,7 +116,7 @@
    "name": "Loan Repayment-total_partner_interest_share-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
   },
   {
    "doc_type": "Loan Repayment",
@@ -126,7 +126,107 @@
    "name": "Loan Repayment-loan_partner_interest_rate-hidden",
    "property": "hidden",
    "property_type": "Check",
-   "value": "1"
+   "value": "0"
+  },
+  {
+   "doc_type": "Loan Repayment",
+   "doctype_or_field": "DocField",
+   "field_name": "is_write_off_waiver",
+   "module": "People and Payroll",
+   "name": "Loan Repayment-is_write_off_waiver-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.is_write_off_waiver"
+  },
+  {
+   "doc_type": "Loan Repayment",
+   "doctype_or_field": "DocField",
+   "field_name": "employee",
+   "module": "People and Payroll",
+   "name": "Loan Repayment-employee-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.applicant_type != \"Employee\" || doc.employee != doc.applicant"
+  },
+  {
+   "doc_type": "Loan Repayment",
+   "doctype_or_field": "DocField",
+   "field_name": "interest_payable",
+   "module": "People and Payroll",
+   "name": "Loan Repayment-interest_payable-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.interest_payable"
+  },
+  {
+   "doc_type": "Loan Repayment",
+   "doctype_or_field": "DocField",
+   "field_name": "penalty_amount",
+   "module": "People and Payroll",
+   "name": "Loan Repayment-penalty_amount-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.penalty_amount"
+  },
+  {
+   "doc_type": "Loan Repayment",
+   "doctype_or_field": "DocField",
+   "field_name": "total_interest_paid",
+   "module": "People and Payroll",
+   "name": "Loan Repayment-total_interest_paid-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.total_interest_paid"
+  },
+  {
+   "doc_type": "Loan Repayment",
+   "doctype_or_field": "DocField",
+   "field_name": "total_penalty_paid",
+   "module": "People and Payroll",
+   "name": "Loan Repayment-total_penalty_paid-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.total_penalty_paid"
+  },
+  {
+   "doc_type": "Loan Repayment",
+   "doctype_or_field": "DocField",
+   "field_name": "unbooked_interest_paid",
+   "module": "People and Payroll",
+   "name": "Loan Repayment-unbooked_interest_paid-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.unbooked_interest_paid"
+  },
+  {
+   "doc_type": "Loan Repayment",
+   "doctype_or_field": "DocField",
+   "field_name": "unbooked_penalty_paid",
+   "module": "People and Payroll",
+   "name": "Loan Repayment-unbooked_penalty_paid-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.unbooked_penalty_paid"
+  },
+  {
+   "doc_type": "Loan Repayment",
+   "doctype_or_field": "DocField",
+   "field_name": "total_partner_interest_share",
+   "module": "People and Payroll",
+   "name": "Loan Repayment-total_partner_interest_share-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.loan_partner"
+  },
+  {
+   "doc_type": "Loan Repayment",
+   "doctype_or_field": "DocField",
+   "field_name": "loan_partner_interest_rate",
+   "module": "People and Payroll",
+   "name": "Loan Repayment-loan_partner_interest_rate-depends_on",
+   "property": "depends_on",
+   "property_type": "Code",
+   "value": "eval:doc.loan_partner"
   }
  ],
  "sync_on_migrate": 1

@@ -50,7 +50,7 @@ WHITESPACE = re.compile(
 	r"\U000110bd\U000110cd\U00013430-\U0001343f\U0001bca0-\U0001bca3\U0001d173-\U0001d17a"
 	r"\U000e0001\U000e0020-\U000e007f\U000e0100-\U000e01ef]+"
 )
-BANK_NUMBER_FIELDS = ("bank_ac_no", "iban")
+BANK_NUMBER_FIELDS = ("bank_ac_no", "iban", "bank_account_no")
 
 MISSING = "missing"
 SHAPE = "shape"

@@ -14,6 +14,7 @@
   "column_break_parent_company",
   "parent_company",
   "is_group",
+  "disabled",
   "registration_info",
   "cr",
   "unified_number",
@@ -56,7 +57,6 @@
    "fieldtype": "Column Break"
   },
   {
-   "depends_on": "eval:doc.is_group",
    "fieldname": "parent_company",
    "fieldtype": "Link",
    "ignore_user_permissions": 1,
@@ -68,7 +68,15 @@
    "default": "0",
    "fieldname": "is_group",
    "fieldtype": "Check",
-   "label": "Is Group"
+   "label": "Is Group",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "disabled",
+   "fieldtype": "Check",
+   "in_standard_filter": 1,
+   "label": "Disabled"
   },
   {
    "fieldname": "registration_info",
@@ -88,6 +96,7 @@
    "in_global_search": 1,
    "in_list_view": 1,
    "label": "Unified Number",
+   "set_only_once": 1,
    "unique": 1
   },
   {
@@ -184,14 +193,13 @@
    "fieldtype": "Select",
    "hidden": 1,
    "label": "naming_series",
-   "options": "CO-.YYYY.-",
-   "reqd": 1
+   "options": "CO-.YYYY.-"
   }
  ],
  "icon": "fa fa-building",
  "is_tree": 1,
  "migration_hash": "ac271515db97557e95fcfb0d852d0cde",
- "modified": "2026-10-12 23:57:00.000000",
+ "modified": "2026-12-12 00:00:00.000000",
  "module": "People and Payroll",
  "name": "Corporation",
  "name_case": "Title Case",

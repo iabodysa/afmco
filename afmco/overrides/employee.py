@@ -10,13 +10,13 @@ from frappe.utils import add_days, cstr, flt, get_first_day, get_link_to_form, g
 from hrms.utils.holiday_list import get_holiday_list_for_employee
 
 from afmco.people_and_payroll.doctype.iban_update.iban_update import validate_saudi_iban
+from afmco.people_and_payroll.utils.establishment import normalise_number
 from afmco.people_and_payroll.utils.gov_sync import mark_gov_sync
 from afmco.people_and_payroll.utils.iban import (
 	BANK_FIELDS,
 	can_edit_freelancer_bank,
 	normalise_account,
 	parse_saudi_iban,
-	refresh_draft_slips,
 	strip_bank_numbers,
 )
 from afmco.people_and_payroll.utils.payment_hold import PAYMENT_HOLD, active_payment_hold
@@ -46,6 +46,8 @@ class AfmcoEmployee:
 	def validate(self):
 		mark_gov_sync(self)
 		strip_bank_numbers(self)
+		normalise_number(self, "labor_office_file_number", 6, 7)
+		self.validate_corporation()
 		self.run_with_core_status(super().validate)
 		account = normalise_account(self.bank_ac_no)
 		if self.bank_account_entered(account) and (account.startswith("SA") or not self.swift_code):
@@ -54,6 +56,21 @@ class AfmcoEmployee:
 			self.swift_code = self.bank_country = None
 		elif not cstr(self.bank_name).strip() and (bank := parse_saudi_iban(self.bank_ac_no)[2]):
 			self.bank_name = bank
+
+	def validate_corporation(self):
+		if not self.corporation or not self.has_value_changed("corporation"):
+			return
+		corporation = frappe.db.get_value(
+			"Corporation", self.corporation, ["disabled", "parent_company"], as_dict=True
+		)
+		if corporation.disabled:
+			frappe.throw(_("Corporation {0} is disabled.").format(self.corporation))
+		if corporation.parent_company:
+			frappe.throw(
+				_("Corporation {0} is a branch of {1}. Please select the main establishment {1}.").format(
+					self.corporation, corporation.parent_company
+				)
+			)
 
 	def bank_account_entered(self, account):
 		if not account or self.flags.restore_bank_details:
@@ -72,10 +89,6 @@ class AfmcoEmployee:
 		before = self.get_doc_before_save()
 		if before and before.employment_type != FULL_TIME and self.employment_type == FULL_TIME:
 			self.set_up_leave(getdate(today()))
-
-	def on_change(self):
-		if any(self.has_value_changed(field) for field in ("bank_ac_no", "bank_name", "iban_holder_name")):
-			refresh_draft_slips(self.name)
 
 	def set_up_leave(self, start):
 		days = flt(self.number_of_vacation_days_per_year)
