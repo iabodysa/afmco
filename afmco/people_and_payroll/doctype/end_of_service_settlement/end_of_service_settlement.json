@@ -27,7 +27,6 @@
   "accounting_procedures_section",
   "table_14",
   "cva",
-  "contract_year_note",
   "leave_extension",
   "before_2024_leave",
   "leave_decision_by",
@@ -292,12 +291,6 @@
    "label": "Advance Leave Salary Details",
    "options": "Contract Vacation Allowance",
    "read_only_depends_on": "eval:doc.workflow_state!=\"Waiting Accountant Approval\""
-  },
-  {
-   "fieldname": "contract_year_note",
-   "fieldtype": "Small Text",
-   "label": "Contract Year Note",
-   "read_only": 1
   },
   {
    "fieldname": "leave_extension",

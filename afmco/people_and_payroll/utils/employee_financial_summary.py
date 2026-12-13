@@ -6,7 +6,7 @@ from frappe.utils import add_days, cint, flt, getdate
 from hrms.hr.doctype.leave_application.leave_application import get_leave_balance_on
 from afmco.people_and_payroll.utils.advance_leave_salary import daily_wage, settlement_award
 from afmco.overrides.leave_application import annual_leave_types
-from afmco.people_and_payroll.utils.service_calendar import eos_unpaid, service_years, unpaid_leave, worked_days
+from afmco.people_and_payroll.utils.service_calendar import service_years, worked_days
 
 
 PAGE_SIZE = 5
@@ -435,11 +435,10 @@ def eos_estimate(ctx, source):
 	if end < getdate(source.date_of_joining):
 		return None
 	per_day = daily_wage(wage)
-	unpaid = eos_unpaid([span for span in unpaid_leave(ctx.employee) if span[0] <= end])
-	span, eos_days, amount = settlement_award(EOS_REASON, source.date_of_joining, end, per_day, unpaid=unpaid)
+	span, eos_days, amount = settlement_award(EOS_REASON, source.date_of_joining, end, per_day)
 	return {
 		"years": round(service_years(*span), 2),
-		"service_days": worked_days(source.date_of_joining, end, unpaid),
+		"service_days": worked_days(source.date_of_joining, end),
 		"eos_days": round(eos_days, 2),
 		"wage": wage,
 		"per_day": per_day,

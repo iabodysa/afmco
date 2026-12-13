@@ -22,7 +22,6 @@ from afmco.people_and_payroll.utils.service_calendar import (
     UNPAID as UNPAID_DAY,
     contract_year_of,
     contract_years,
-    eos_unpaid,
     inclusive_days,
     leave_days,
     leave_ledger,
@@ -198,14 +197,12 @@ def recompute_settlement(doc):
     doc.salary_per_day = daily_wage(doc.total_salary)
     if not (doc.date_1 and doc.date_2):
         return
-    unpaid = eos_unpaid(unpaid_leave(doc.employee))
     span, eos_days, total_eos = settlement_award(
         doc.end_of_service_reason,
         doc.date_1,
         doc.date_2,
         doc.salary_per_day,
         doc.days_of_eos,
-        unpaid,
     )
     deducted = total_deductions(doc)
     doc.years, doc.months, doc.days = (fixed(part) for part in span)
@@ -217,8 +214,7 @@ def recompute_settlement(doc):
     allowance = js_round(unpaid_allowance(doc))
     doc.total_eos = total_eos
     doc.dos_years = fixed(service_years(*span))
-    doc.duration_of_service = fixed(worked_days(doc.date_1, doc.date_2, unpaid))
-    doc.contract_year_note = leave_note(doc)
+    doc.duration_of_service = fixed(worked_days(doc.date_1, doc.date_2))
     if eos_days is not None:
         doc.days_of_eos = money(eos_days)
     doc.cva_total = money(allowance)
