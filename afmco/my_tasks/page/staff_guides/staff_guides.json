@@ -1,0 +1,17 @@
+{
+ "content": null,
+ "creation": "2026-12-12 22:30:00.000000",
+ "doctype": "Page",
+ "modified": "2026-12-12 22:30:00.000000",
+ "module": "My Tasks",
+ "name": "staff-guides",
+ "owner": "Administrator",
+ "page_name": "staff-guides",
+ "roles": [
+  {
+   "role": "Desk User"
+  }
+ ],
+ "standard": "Yes",
+ "title": "Guides"
+}

@@ -17552,3 +17552,7 @@ Zip file extracts to more than the maximum allowed size of {0} MB,يتجاوز �
 ← Back to upload files,← العودة إلى رفع الملفات
 "✅ Employee analysis complete. {0} records processed, {1} found.",✅ اكتمل تحليل الموظفين. عدد السجلات المعالجة: {0}، عدد السجلات المطابقة: {1}.
 🔍 Analyze Employees,🔍 تحليل الموظفين
+Staff Guide,دليل الموظفين
+Cover Image,صورة الغلاف
+Guide File,ملف الدليل
+Title,العنوان,Staff Guide

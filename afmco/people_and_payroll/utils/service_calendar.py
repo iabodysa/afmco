@@ -9,6 +9,7 @@ from frappe.utils import getdate
 
 ONE_DAY = timedelta(days=1)
 ADVANCE_WINDOW_DAYS = 90
+EOS_COUNTED_UNPAID_DAYS = 20
 RECORDS_START = date(2024, 1, 1)
 DEBIT, UNPAID, ABSENT = "debit", "unpaid", "absent"
 
@@ -76,6 +77,14 @@ def unpaid_leave(employee):
             },
             fields=["from_date", "to_date"],
         )
+    ]
+
+
+def eos_unpaid(unpaid):
+    return [
+        (getdate(first) + timedelta(days=EOS_COUNTED_UNPAID_DAYS), getdate(last))
+        for first, last in unpaid
+        if inclusive_days(first, last) > EOS_COUNTED_UNPAID_DAYS
     ]
 
 

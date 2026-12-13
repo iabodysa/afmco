@@ -14,7 +14,7 @@ from afmco.people_and_payroll.utils.advance_leave_salary import (
     fill_periods,
     ticket_allowance_for,
 )
-from afmco.people_and_payroll.utils.service_calendar import service_value, unpaid_leave
+from afmco.people_and_payroll.utils.service_calendar import eos_unpaid, service_value, unpaid_leave
 from afmco.people_and_payroll.utils.advance_leave_salary import chosen, leave_document
 
 
@@ -95,7 +95,7 @@ def create_advance_leave_salary(employee: str, vacation_start_date: str, check1:
 def end_of_service_years(start: str, end: str, employee: str | None = None) -> float:
     if employee:
         frappe.has_permission("Employee", "read", employee, throw=True)
-    return service_value(start, end, unpaid_leave(employee))
+    return service_value(start, end, eos_unpaid(unpaid_leave(employee)))
 
 
 @frappe.whitelist(methods=["GET"])

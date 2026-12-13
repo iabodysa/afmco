@@ -6,12 +6,11 @@
   {
    "collapsible": 1,
    "doctype": "Sidebar Item",
-   "filters": "[[\"Note\", \"public\", \"=\", 1]]",
    "icon": "book-open",
    "idx": 1,
    "label": "Guides",
-   "link_to": "Note",
-   "link_type": "DocType",
+   "link_to": "staff-guides",
+   "link_type": "Page",
    "parentfield": "items",
    "parenttype": "Sidebar",
    "type": "Link"

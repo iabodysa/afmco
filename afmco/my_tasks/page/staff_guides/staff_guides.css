@@ -1,0 +1,56 @@
+.staff-guides {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	gap: var(--padding-lg);
+	padding-block: var(--padding-md);
+}
+
+.staff-guides .staff-guide-card {
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+	background: var(--card-bg);
+	border: 1px solid var(--border-color);
+	border-radius: var(--border-radius-md);
+	color: var(--text-color);
+	text-decoration: none;
+}
+
+.staff-guides .staff-guide-card:hover {
+	box-shadow: var(--shadow-md);
+	text-decoration: none;
+}
+
+.staff-guides .staff-guide-cover {
+	width: 100%;
+	aspect-ratio: 3 / 4;
+	object-fit: cover;
+	background: var(--bg-light-gray);
+}
+
+.staff-guides .staff-guide-body {
+	display: flex;
+	flex-direction: column;
+	gap: var(--padding-xs);
+	padding: var(--padding-md);
+	text-align: start;
+}
+
+.staff-guides .staff-guide-title {
+	font-size: var(--text-lg);
+	font-weight: var(--weight-semibold);
+}
+
+.staff-guides .staff-guide-description {
+	color: var(--text-muted);
+}
+
+.staff-guides .staff-guide-date {
+	color: var(--text-light);
+	font-size: var(--text-sm);
+}
+
+.staff-guides .staff-guides-empty {
+	grid-column: 1 / -1;
+	color: var(--text-muted);
+}

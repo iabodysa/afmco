@@ -13,7 +13,7 @@ from afmco.people_and_payroll.utils.advance_leave_salary import (
 )
 from afmco.people_and_payroll.doctype.temporary_iban.temporary_iban import set_payment_bank
 from afmco.overrides.employee import validate_not_on_hold
-from afmco.people_and_payroll.utils.service_calendar import service_span, unpaid_leave
+from afmco.people_and_payroll.utils.service_calendar import eos_unpaid, service_span, unpaid_leave
 
 
 class EndofServiceSettlement(Document):
@@ -101,7 +101,7 @@ def service_duration(record) -> str:
     start, end = _value(record, "date_1"), _value(record, "date_2")
     if not (start and end):
         return ""
-    years, months, days = service_span(start, end, unpaid_leave(_value(record, "employee")))
+    years, months, days = service_span(start, end, eos_unpaid(unpaid_leave(_value(record, "employee"))))
     return f"{years} Year(s), {months} Month(s), {days} Day(s)"
 
 
