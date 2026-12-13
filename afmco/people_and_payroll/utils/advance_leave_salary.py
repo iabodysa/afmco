@@ -149,10 +149,10 @@ def contract_year_note(anchor, last_day, unpaid, used=None):
     return "\n".join(lines)
 
 
-def settlement_award(reason, start, end, per_day, stored=None, unpaid=()):
+def settlement_award(reason, start, end, wage, stored=None, unpaid=()):
     span = service_span(start, end, unpaid)
     eos_days = settlement_days(reason, service_years(*span), stored)
-    return span, eos_days, money(flt(eos_days) * flt(per_day))
+    return span, eos_days, money(flt(eos_days) * flt(wage) / 30)
 
 
 def settlement_days(reason, service, stored):
@@ -201,7 +201,7 @@ def recompute_settlement(doc):
         doc.end_of_service_reason,
         doc.date_1,
         doc.date_2,
-        doc.salary_per_day,
+        doc.total_salary,
         doc.days_of_eos,
     )
     deducted = total_deductions(doc)

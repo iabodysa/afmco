@@ -435,7 +435,7 @@ def eos_estimate(ctx, source):
 	if end < getdate(source.date_of_joining):
 		return None
 	per_day = daily_wage(wage)
-	span, eos_days, amount = settlement_award(EOS_REASON, source.date_of_joining, end, per_day)
+	span, eos_days, amount = settlement_award(EOS_REASON, source.date_of_joining, end, wage)
 	return {
 		"years": round(service_years(*span), 2),
 		"service_days": worked_days(source.date_of_joining, end),
